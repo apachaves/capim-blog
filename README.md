@@ -1,3 +1,5 @@
+
+
 # Capim 🌿
 
 **A personal journal blog exploring the tension between organic wisdom and engineered intelligence.**
@@ -136,6 +138,9 @@ pnpm dev
 
 # Build for production
 pnpm build
+
+# Start production server
+pnpm start
 
 # Generate new daily posts (requires OPENAI_API_KEY)
 python3 scripts/generate_daily_posts.py
