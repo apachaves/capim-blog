@@ -8,8 +8,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
 
-const CAPIM_IMG =
-  "https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png";
+const CAPIM_IMG = import.meta.env.BASE_URL + "art/mascot.webp";
 
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);

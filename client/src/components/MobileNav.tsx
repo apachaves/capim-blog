@@ -84,7 +84,7 @@ export default function MobileNav() {
 
           <Link href="/" className="flex items-center gap-2">
             <img
-              src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png"
+              src={import.meta.env.BASE_URL + "art/mascot.webp"}
               alt="Capybara mascot"
               className="w-8 h-8 rounded-full object-cover"
               style={{ border: "1.5px solid oklch(0.86 0.022 75)" }}

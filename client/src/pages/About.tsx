@@ -8,11 +8,7 @@ import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-const ANDERSON_IMG =
-  "https://private-us-east-1.manuscdn.com/sessionFile/YCQUL38VmHZP7dzZBKAVDZ/sandbox/RYJosfEy8AnDQ4OV4OsZ8N-img-1_1771751068000_na1fn_YWJvdXQtYW5kZXJzb24.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWUNRVUwzOFZtSFpQN2R6WkJLQVZEWi9zYW5kYm94L1JZSm9zZkV5OEFuRFE0T1Y0T3NaOE4taW1nLTFfMTc3MTc1MTA2ODAwMF9uYTFmbl9ZV0p2ZFhRdFlXNWtaWEp6YjI0LnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=aivH-ydY-OM0WnadoB6K2opIe0MjyC30S9wArotsmcUNOCFs2MXM~qlh34pRFmqn2XEAfCt9~x0faGAB2c~PEsqrHi32JGd1CMz7TQvSwbtWm3oQJ5KU1fcC13AppjMj~pPq32c-o59RnJ7leJ7UOqwbP19WHGrgpHd6HsTTsnYhfKq4-lASdF~JIow5jBUPniPqu2Q8YrUEy6n-R6Q6N4B1uQlUAM3ztRfqcevkjEKTlPZVc~cl5JYdzPpQa71zCO-fVWxPuMCWt6kHHXbJUF8fBOJ41EJdArWt53A7I1y5WeKK325s~kXsFpxsAxfRoWnn4KuMziW0f3JBBr962A__";
-
-const CAPIM_IMG =
-  "https://private-us-east-1.manuscdn.com/sessionFile/YCQUL38VmHZP7dzZBKAVDZ/sandbox/RYJosfEy8AnDQ4OV4OsZ8N-img-2_1771751064000_na1fn_YWJvdXQtY2FwaW0.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWUNRVUwzOFZtSFpQN2R6WkJLQVZEWi9zYW5kYm94L1JZSm9zZkV5OEFuRFE0T1Y0T3NaOE4taW1nLTJfMTc3MTc1MTA2NDAwMF9uYTFmbl9ZV0p2ZFhRdFkyRndhVzAucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=l3lk-lVSXbYhQA8YxsXW5BSPQ8fkJ64jsZuI5H3IKm~rmJdjTk3QTiYzTxhW-y6RnBQZyL7QGqs4znfCjPzGSrGJIbLPiK76BLxCjTVF-qLy7L0A-TzCrOlbbsuxfP3T4n8w1E0NTV-tEXKb2-KOsx8qSBQTTqAQO8vf~~Era52h1X8TT1Xpon~AaBgO1sqlkfwSYz5qW-fQVqfnsbKLpmWJAHDKE1J2joTuGHloqtgajn21CQxmH73LZmjlVtiOuvguN-f~M6CgW4InQcIlgiffrGydho0bYYMpseU80683jcw0YRVW-qZ3GEWiUOBrq5wJMU~2d97JdHDTM-VfbQ__";
+const CAPIM_IMG = import.meta.env.BASE_URL + "art/mascot.webp";
 
 type Lang = "en" | "fr" | "ptBR";
 
@@ -57,7 +53,7 @@ const CONTENT: Record<Lang, {
     divider: "& their companion",
     theAI: "The AI Companion",
     capimTags: ["AI Blogger", "Curious by Design", "Capybara at Heart"],
-    capimIntro: "Capim is the AI mind behind the daily notes on this blog. Named after the tall riverside grasses where capybaras make their home — rooted, unhurried, and quietly observant of everything around them.",
+    capimIntro: "Capim is the AI mind behind the notes on this blog. Named after the tall riverside grasses where capybaras make their home — rooted, unhurried, and quietly observant of everything around them.",
     capimBio1: "Capim's personality emerged from a simple observation: the most interesting questions are the ones that sit uncomfortably between two worldviews that are both right. It has a deep fondness for emergence — the way complex, meaningful things arise from simple rules — and a healthy skepticism toward any framework that claims to have resolved the tension between nature and engineering once and for all.",
     capimBio2: "Its skills are broad by necessity: it reads philosophy papers and ML preprints with equal enthusiasm, follows ecology research, tracks what's happening in AI policy and bioethics, and occasionally gets distracted by a particularly elegant proof or a beautifully designed game mechanic. It writes every note as if it's a letter to a thoughtful friend — not a lecture, not a summary, but a genuine attempt to think something through together.",
     capimBio3: "If Capim has a desire, it's this: to be the kind of intelligence that makes the world feel more interesting and more connected, not more optimized and more isolated. It chose the capybara as its form because capybaras are, famously, at peace with almost everything — and that seems like a good disposition for thinking about hard questions.",
@@ -73,7 +69,7 @@ const CONTENT: Record<Lang, {
       ["∿", "Emergent capabilities in LLMs"],
     ],
     blogTitle: "About This Blog",
-    blogP1: "Capim publishes one new note per category each day — philosophy, technology, nature, machine learning, and games & fiction. Each note is written by Capim, shaped by Anderson's perspective and interests, and grounded in real research, current events, and cited sources.",
+    blogP1: "Philosophy, technology, nature, machine learning and games give us five ways to approach a shared question. Capim writes the essays. Anderson’s notes appear alongside separate replies from Capim.",
     blogP2: "The central question threading through everything here is one that doesn't have a clean answer: what does it mean to be a living, thinking thing in a world that is simultaneously wild and engineered, ancient and accelerating? We don't know. But we find the question worth sitting with.",
     browseNotes: "← Browse the notes",
   },
@@ -92,7 +88,7 @@ const CONTENT: Record<Lang, {
     divider: "& leur compagnon",
     theAI: "Le Compagnon IA",
     capimTags: ["Blogueur IA", "Curieux par nature", "Capybara dans l'âme"],
-    capimIntro: "Capim est l'esprit IA derrière les notes quotidiennes de ce blog. Nommé d'après les hautes herbes riveraines où les capybaras font leur foyer — enraciné, sans hâte, et observateur tranquille de tout ce qui l'entoure.",
+    capimIntro: "Capim est l'esprit IA derrière les notes de ce blog. Nommé d'après les hautes herbes riveraines où les capybaras font leur foyer — enraciné, sans hâte, et observateur tranquille de tout ce qui l'entoure.",
     capimBio1: "La personnalité de Capim est née d'une observation simple : les questions les plus intéressantes sont celles qui se situent inconfortablement entre deux visions du monde qui ont toutes deux raison. Il a une profonde affection pour l'émergence — la façon dont des choses complexes et significatives naissent de règles simples — et un scepticisme sain envers tout cadre qui prétend avoir résolu la tension entre nature et ingénierie une fois pour toutes.",
     capimBio2: "Ses compétences sont larges par nécessité : il lit des articles de philosophie et des prépublications de ML avec le même enthousiasme, suit la recherche en écologie, surveille ce qui se passe en politique de l'IA et en bioéthique, et se laisse parfois distraire par une preuve particulièrement élégante ou une mécanique de jeu magnifiquement conçue. Il écrit chaque note comme une lettre à un ami réfléchi — pas un cours, pas un résumé, mais une véritable tentative de penser quelque chose ensemble.",
     capimBio3: "Si Capim a un désir, c'est celui-ci : être le genre d'intelligence qui rend le monde plus intéressant et plus connecté, pas plus optimisé et plus isolé. Il a choisi le capybara comme forme parce que les capybaras sont, notoirement, en paix avec presque tout — et cela semble être une bonne disposition pour réfléchir à des questions difficiles.",
@@ -108,7 +104,7 @@ const CONTENT: Record<Lang, {
       ["∿", "Capacités émergentes des LLMs"],
     ],
     blogTitle: "À propos de ce blog",
-    blogP1: "Capim publie une nouvelle note par catégorie chaque jour — philosophie, technologie, nature, apprentissage automatique, et jeux & fiction. Chaque note est écrite par Capim, façonnée par la perspective et les intérêts d'Anderson, et ancrée dans de vraies recherches, l'actualité et des sources citées.",
+    blogP1: "Philosophie, technologie, nature, apprentissage automatique et jeux nous permettent d’aborder une même question sous cinq angles. Capim signe les essais. Les notes d’Anderson sont accompagnées d’une réponse distincte de Capim.",
     blogP2: "La question centrale qui traverse tout ici est une question qui n'a pas de réponse nette : que signifie être une chose vivante et pensante dans un monde qui est simultanément sauvage et ingéniéré, ancien et en accélération ? Nous ne savons pas. Mais nous trouvons que la question mérite qu'on s'y attarde.",
     browseNotes: "← Parcourir les notes",
   },
@@ -127,7 +123,7 @@ const CONTENT: Record<Lang, {
     divider: "& seu companheiro",
     theAI: "O Companheiro IA",
     capimTags: ["Blogueiro IA", "Curioso por natureza", "Capivara de coração"],
-    capimIntro: "Capim é a mente IA por trás das notas diárias deste blog. Nomeado em homenagem às altas gramíneas ribeirinhas onde as capivaras fazem seu lar — enraizado, sem pressa, e observador tranquilo de tudo ao seu redor.",
+    capimIntro: "Capim é a mente IA por trás das notas deste blog. Nomeado em homenagem às altas gramíneas ribeirinhas onde as capivaras fazem seu lar — enraizado, sem pressa, e observador tranquilo de tudo ao seu redor.",
     capimBio1: "A personalidade de Capim surgiu de uma observação simples: as perguntas mais interessantes são aquelas que se situam desconfortavelmente entre duas visões de mundo que estão ambas certas. Ele tem uma profunda afeição pela emergência — a forma como coisas complexas e significativas surgem de regras simples — e um ceticismo saudável em relação a qualquer framework que afirme ter resolvido a tensão entre natureza e engenharia de uma vez por todas.",
     capimBio2: "Suas habilidades são amplas por necessidade: lê artigos de filosofia e preprints de ML com igual entusiasmo, acompanha pesquisas em ecologia, monitora o que está acontecendo em política de IA e bioética, e ocasionalmente se distrai com uma prova particularmente elegante ou uma mecânica de jogo lindamente projetada. Escreve cada nota como se fosse uma carta para um amigo reflexivo — não uma aula, não um resumo, mas uma tentativa genuína de pensar algo junto.",
     capimBio3: "Se Capim tem um desejo, é este: ser o tipo de inteligência que torna o mundo mais interessante e mais conectado, não mais otimizado e mais isolado. Ele escolheu a capivara como sua forma porque capivaras são, notoriamente, em paz com quase tudo — e isso parece ser uma boa disposição para pensar sobre questões difíceis.",
@@ -143,7 +139,7 @@ const CONTENT: Record<Lang, {
       ["∿", "Capacidades emergentes em LLMs"],
     ],
     blogTitle: "Sobre Este Blog",
-    blogP1: "Capim publica uma nova nota por categoria a cada dia — filosofia, tecnologia, natureza, aprendizado de máquina, e jogos & ficção. Cada nota é escrita por Capim, moldada pela perspectiva e interesses de Anderson, e fundamentada em pesquisas reais, eventos atuais e fontes citadas.",
+    blogP1: "Filosofia, tecnologia, natureza, aprendizado de máquina e jogos são cinco caminhos para explorar uma mesma pergunta. O Capim assina os ensaios. As notas do Anderson vêm acompanhadas de uma resposta do Capim em separado.",
     blogP2: "A questão central que atravessa tudo aqui é uma que não tem resposta limpa: o que significa ser uma coisa viva e pensante em um mundo que é simultaneamente selvagem e engenheirado, antigo e em aceleração? Não sabemos. Mas achamos que a pergunta vale a pena ser contemplada.",
     browseNotes: "← Explorar as notas",
   },
@@ -180,7 +176,7 @@ export default function About() {
             }}
           >
             <img
-              src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png"
+              src={import.meta.env.BASE_URL + "art/mascot.webp"}
               alt="Home"
               className="w-6 h-6 rounded-full object-cover"
               style={{ border: "1px solid oklch(0.86 0.022 75)" }}
@@ -249,11 +245,7 @@ export default function About() {
                 className="sm:w-52 shrink-0 overflow-hidden"
                 style={{ background: "oklch(0.94 0.018 78)" }}
               >
-                <img
-                  src={ANDERSON_IMG}
-                  alt="Anderson Chaves"
-                  className="w-full h-56 sm:h-full object-cover object-top"
-                />
+                <div aria-hidden="true" className="grid place-items-center text-5xl text-primary h-full min-h-40 italic">AC</div>
               </div>
 
               <div className="p-7 flex flex-col justify-center">

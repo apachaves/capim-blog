@@ -2,6 +2,7 @@
 // Design: Warm Naturalist — parchment tones, Lora headings, Source Serif 4 body
 // Shows Anderson's shared note followed by Capim's commentary
 
+import { renderMarkdown } from "@/lib/markdown";
 import { useMemo } from "react";
 import { Link, useParams } from "wouter";
 import { humanNotes } from "@/lib/humanNotes";
@@ -9,8 +10,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
 
-const CAPIM_IMG =
-  "https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png";
+const CAPIM_IMG = import.meta.env.BASE_URL + "art/mascot.webp";
 
 const LABELS = {
   en: {
@@ -42,59 +42,6 @@ function formatDate(dateStr: string, lang: string) {
     day: "numeric",
     year: "numeric",
   });
-}
-
-// Markdown renderer (same as PostPage)
-function renderMarkdown(md: string): string {
-  let html = md
-    .replace(/```(\w*)\n([\s\S]*?)```/g, (_m, _lang, code) => {
-      const escaped = code.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-      return `<pre><code>${escaped}</code></pre>`;
-    })
-    .replace(/`([^`]+)`/g, "<code>$1</code>")
-    .replace(/^## (.+)$/gm, "<h2>$1</h2>")
-    .replace(/^### (.+)$/gm, "<h3>$1</h3>")
-    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-    .replace(/\*([^*\n]+?)\*/g, "<em>$1</em>")
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
-    .replace(/^> (.+)$/gm, "<blockquote>$1</blockquote>")
-    .replace(/^- (.+)$/gm, "<li>$1</li>")
-    .replace(/(<li>.*<\/li>\n?)+/g, (m) => `<ul>${m}</ul>`);
-
-  // Tables
-  html = html.replace(
-    /\|(.+)\|\n\|[-| :]+\|\n((?:\|.+\|\n?)*)/g,
-    (_match, headerRow, bodyRows) => {
-      const headers = headerRow.split("|").map((h: string) => h.trim()).filter(Boolean);
-      const headerHtml = headers.map((h: string) => `<th>${h}</th>`).join("");
-      const rows = bodyRows.trim().split("\n").map((row: string) => {
-        const cells = row.split("|").map((c: string) => c.trim()).filter(Boolean);
-        return `<tr>${cells.map((c: string) => `<td>${c}</td>`).join("")}</tr>`;
-      }).join("");
-      return `<table><thead><tr>${headerHtml}</tr></thead><tbody>${rows}</tbody></table>`;
-    }
-  );
-
-  html = html
-    .split(/\n\n+/)
-    .map((block) => {
-      const trimmed = block.trim();
-      if (!trimmed) return "";
-      if (
-        trimmed.startsWith("<h2>") ||
-        trimmed.startsWith("<h3>") ||
-        trimmed.startsWith("<pre>") ||
-        trimmed.startsWith("<blockquote>") ||
-        trimmed.startsWith("<ul>") ||
-        trimmed.startsWith("<table>")
-      ) {
-        return trimmed;
-      }
-      return `<p>${trimmed.replace(/\n/g, " ")}</p>`;
-    })
-    .join("\n");
-
-  return html;
 }
 
 export default function HumanNotePage() {

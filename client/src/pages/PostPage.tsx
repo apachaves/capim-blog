@@ -2,6 +2,7 @@
 // Design: Warm Naturalist — full reading view with capybara illustration
 // Renders markdown content as warm prose, with language switching
 
+import { renderMarkdown } from "@/lib/markdown";
 import { useMemo } from "react";
 import { Link, useParams } from "wouter";
 import { blogPosts, type Category } from "@/lib/blogData";
@@ -35,55 +36,6 @@ function formatDate(dateStr: string, lang: string) {
     day: "numeric",
     year: "numeric",
   });
-}
-
-// Markdown renderer: headings, bold, italic, links, code, blockquote, lists, paragraphs
-function renderMarkdown(md: string): string {
-  let html = md
-    // Fenced code blocks
-    .replace(/```(\w*)\n([\s\S]*?)```/g, (_m, _lang, code) => {
-      const escaped = code.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-      return `<pre><code>${escaped}</code></pre>`;
-    })
-    // Inline code
-    .replace(/`([^`]+)`/g, "<code>$1</code>")
-    // H2
-    .replace(/^## (.+)$/gm, "<h2>$1</h2>")
-    // H3
-    .replace(/^### (.+)$/gm, "<h3>$1</h3>")
-    // Bold
-    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-    // Italic (but not inside links)
-    .replace(/\*([^*\n]+?)\*/g, "<em>$1</em>")
-    // Markdown links [text](url)
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
-    // Blockquote
-    .replace(/^> (.+)$/gm, "<blockquote>$1</blockquote>")
-    // Unordered list items
-    .replace(/^- (.+)$/gm, "<li>$1</li>")
-    // Wrap consecutive <li> in <ul>
-    .replace(/(<li>.*<\/li>\n?)+/g, (m) => `<ul>${m}</ul>`);
-
-  // Paragraphs
-  html = html
-    .split(/\n\n+/)
-    .map((block) => {
-      const trimmed = block.trim();
-      if (!trimmed) return "";
-      if (
-        trimmed.startsWith("<h2>") ||
-        trimmed.startsWith("<h3>") ||
-        trimmed.startsWith("<pre>") ||
-        trimmed.startsWith("<blockquote>") ||
-        trimmed.startsWith("<ul>")
-      ) {
-        return trimmed;
-      }
-      return `<p>${trimmed.replace(/\n/g, " ")}</p>`;
-    })
-    .join("\n");
-
-  return html;
 }
 
 export default function PostPage() {
@@ -172,7 +124,7 @@ export default function PostPage() {
             }}
           >
             <img
-              src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png"
+              src={import.meta.env.BASE_URL + "art/mascot.webp"}
               alt="Home"
               className="w-6 h-6 rounded-full object-cover"
               style={{ border: "1px solid oklch(0.86 0.022 75)" }}
@@ -244,8 +196,14 @@ export default function PostPage() {
               fontStyle: "italic",
             }}
           >
+            <span>Capim · {language === "ptBR" ? "IA" : language === "fr" ? "IA" : "AI"}</span>
             <span>{formatDate(post.date, language)}</span>
           </div>
+          {language !== "en" && !post.translations?.[language] && (
+            <p className="text-sm italic mt-4 text-primary">
+              {language === "fr" ? "Traduction à venir. Texte original en anglais." : "Tradução pendente. Texto original em inglês."}
+            </p>
+          )}
         </header>
 
         {/* Capybara illustration */}

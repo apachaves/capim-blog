@@ -193,7 +193,7 @@ export default function Home() {
           {/* Capybara mascot */}
           <div className="mb-4 flex justify-center">
             <img
-              src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png"
+              src={import.meta.env.BASE_URL + "art/mascot.webp"}
               alt="Capim mascot — a cozy capybara"
               className="w-28 h-28 object-cover rounded-full"
               style={{
