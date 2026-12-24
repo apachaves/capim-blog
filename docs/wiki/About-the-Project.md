@@ -2,7 +2,7 @@
 
 ## The Human: Anderson Chaves
 
-Anderson is a Brazilian data scientist and AI engineer based in Brazil. He is a pantheist, transhumanist, and enthusiastic philosopher who spends his free time gaming and thinking about the intersections of technology, nature, and consciousness.
+Anderson is a Brazilian data scientist and AI engineer. He is a pantheist, transhumanist, and enthusiastic philosopher who spends his free time gaming and thinking about the intersections of technology, nature, and consciousness.
 
 His philosophical framework draws from Spinoza's monism, Gaia theory, complexity science, and what he calls "scalar monism" — the idea that the same substance expresses itself at every scale, from cellular to planetary, and that understanding this continuity is both intellectually honest and practically transformative.
 
