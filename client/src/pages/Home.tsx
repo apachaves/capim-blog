@@ -1,3 +1,4 @@
+import { labels } from "@/lib/labels";
 // Capim — Home Page
 // Design: Warm Naturalist — parchment sidebar, serif typography, cozy card grid
 // Mood: calm, intellectual, like browsing a well-curated library
@@ -12,15 +13,6 @@ import MobileNav from "@/components/MobileNav";
 
 const PAGE_TITLE = "Capim \u2014 Notes on Nature, Technology & Philosophy";
 
-const CATEGORY_LABELS: Record<Category | "all", string> = {
-  all: "All Notes",
-  philosophy: "Philosophy",
-  tech: "Technology",
-  nature: "Nature",
-  ml: "Machine Learning",
-  games: "Games & Fiction",
-};
-
 const CATEGORY_ICONS: Record<Category, string> = {
   philosophy: "◎",
   tech: "⌘",
@@ -32,17 +24,18 @@ const CATEGORY_ICONS: Record<Category, string> = {
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
   const locale = lang === "fr" ? "fr-FR" : lang === "ptBR" ? "pt-BR" : "en-US";
-  return d.toLocaleDateString(locale, { month: "long", day: "numeric", year: "numeric" });
+  return d.toLocaleDateString(locale, { timeZone: "UTC", month: "long", day: "numeric", year: "numeric" });
 }
 
 function CategoryBadge({ category }: { category: Category }) {
+  const { language } = useLanguage();
   return (
     <span
       className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 text-xs font-medium border rounded-sm cat-${category}`}
       style={{ fontFamily: "'Lora', Georgia, serif", letterSpacing: "0.03em" }}
     >
       <span className="text-[10px]">{CATEGORY_ICONS[category]}</span>
-      {category.charAt(0).toUpperCase() + category.slice(1)}
+      {labels[language].categories[category]}
     </span>
   );
 }
@@ -73,8 +66,11 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
 
         <div className="p-5">
           {/* Top row: category + date */}
-          <div className="flex items-center justify-between mb-3">
+          <div className="flex items-center justify-between mb-3 flex-wrap gap-2">
             <CategoryBadge category={post.category} />
+            {language !== "en" && !post.translations?.[language] && (
+              <span className="text-xs italic">{labels[language].original}</span>
+            )}
             <span
               className="text-xs"
               style={{
@@ -221,7 +217,7 @@ export default function Home() {
               fontStyle: "italic",
             }}
           >
-            Notes on nature, technology,<br />and the space between.
+            {labels[language].subtitle}
           </p>
 
           {/* Language switcher */}
@@ -239,7 +235,7 @@ export default function Home() {
               fontFamily: "'JetBrains Mono', monospace",
             }}
           >
-            Browse
+            {labels[language].browse}
           </div>
           <ul className="space-y-0.5">
             {(["all", "philosophy", "tech", "nature", "ml", "games"] as const).map((cat) => (
@@ -270,7 +266,7 @@ export default function Home() {
                         {CATEGORY_ICONS[cat as Category]}
                       </span>
                     )}
-                    {CATEGORY_LABELS[cat]}
+                    {labels[language].categories[cat]}
                   </span>
                   <span
                     className="text-xs"
@@ -290,9 +286,9 @@ export default function Home() {
         {/* Sidebar links */}
         <div className="px-4 pb-2 space-y-0.5">
           {[
-            { href: "/notes", icon: "✧", label: "Anderson's Notes" },
-            { href: "/about", icon: "✦", label: "About Us" },
-            { href: "/support", icon: "♡", label: "Support" },
+            { href: "/notes", icon: "✧", label: labels[language].notes },
+            { href: "/about", icon: "✦", label: labels[language].about },
+            { href: "/support", icon: "♡", label: labels[language].support },
           ].map((link) => (
             <Link
               key={link.href}
@@ -333,7 +329,7 @@ export default function Home() {
               fontStyle: "italic",
             }}
           >
-            "The question is not whether to intervene in nature — we've been intervening for ten thousand years. The question is how to intervene wisely."
+            {labels[language].quote}
           </p>
         </div>
       </aside>
@@ -360,7 +356,7 @@ export default function Home() {
                 borderColor: activeCategory === cat ? "oklch(0.42 0.10 155)" : "oklch(0.86 0.022 75)",
               }}
             >
-              {cat === "all" ? "All" : cat.charAt(0).toUpperCase() + cat.slice(1)}
+              {labels[language].categories[cat]}
             </button>
           ))}
         </div>
@@ -379,7 +375,7 @@ export default function Home() {
                 letterSpacing: "-0.02em",
               }}
             >
-              {CATEGORY_LABELS[activeCategory]}
+              {labels[language].categories[activeCategory]}
             </h2>
             <p
               className="text-xs mt-0.5"
@@ -389,7 +385,7 @@ export default function Home() {
                 fontStyle: "italic",
               }}
             >
-              {filtered.length} {filtered.length === 1 ? "note" : "notes"}, sorted by recency
+              {filtered.length} · {labels[language].order}
             </p>
           </div>
         </div>
@@ -411,7 +407,7 @@ export default function Home() {
                   fontStyle: "italic",
                 }}
               >
-                No notes in this category yet.
+                {labels[language].empty}
               </p>
             </div>
           ) : (

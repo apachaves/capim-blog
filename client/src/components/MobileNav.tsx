@@ -1,3 +1,5 @@
+import { useLanguage } from "@/contexts/LanguageContext";
+import { labels } from "@/lib/labels";
 // Capim — Mobile Navigation Component
 // Design: Warm Naturalist — slide-down menu with all navigation links
 // Used on all pages to ensure Anderson's Notes, About, and Support are accessible on mobile
@@ -6,14 +8,14 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 
-const NAV_LINKS = [
-  { href: "/", icon: "◉", label: "All Notes" },
-  { href: "/notes", icon: "✧", label: "Anderson's Notes" },
-  { href: "/about", icon: "✦", label: "About Us" },
-  { href: "/support", icon: "♡", label: "Support" },
-];
-
 export default function MobileNav() {
+  const { language } = useLanguage();
+  const NAV_LINKS = [
+    { href: "/", icon: "◉", label: labels[language].categories.all },
+    { href: "/notes", icon: "✧", label: labels[language].notes },
+    { href: "/about", icon: "✦", label: labels[language].about },
+    { href: "/support", icon: "♡", label: labels[language].support },
+  ];
   const [isOpen, setIsOpen] = useState(false);
   const [location] = useLocation();
 
@@ -53,7 +55,7 @@ export default function MobileNav() {
             style={{
               background: isOpen ? "oklch(0.90 0.030 145)" : "transparent",
             }}
-            aria-label="Toggle navigation menu"
+            aria-label={labels[language].menu} aria-expanded={isOpen}
             aria-expanded={isOpen}
           >
             <span

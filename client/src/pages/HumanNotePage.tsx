@@ -1,3 +1,4 @@
+import { Conversation } from "@/components/Conversation";
 // Capim — Human Note Page (individual reading view)
 // Design: Warm Naturalist — parchment tones, Lora headings, Source Serif 4 body
 // Shows Anderson's shared note followed by Capim's commentary
@@ -36,7 +37,7 @@ const LABELS = {
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
   const locale = lang === "fr" ? "fr-FR" : lang === "ptBR" ? "pt-BR" : "en-US";
-  return d.toLocaleDateString(locale, {
+  return d.toLocaleDateString(locale, { timeZone: "UTC",
     weekday: "long",
     month: "long",
     day: "numeric",
@@ -287,6 +288,8 @@ export default function HumanNotePage() {
             dangerouslySetInnerHTML={{ __html: renderedCapim }}
           />
         </section>
+
+        <Conversation id={note.id} />
 
         {/* Tags */}
         <div

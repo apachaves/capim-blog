@@ -1,3 +1,5 @@
+import { Conversation } from "@/components/Conversation";
+import { labels } from "@/lib/labels";
 // Capim — Post Page
 // Design: Warm Naturalist — full reading view with capybara illustration
 // Renders markdown content as warm prose, with language switching
@@ -19,18 +21,10 @@ const CATEGORY_ICONS: Record<Category, string> = {
   games: "◈",
 };
 
-const CATEGORY_LABELS: Record<Category, string> = {
-  philosophy: "Philosophy",
-  tech: "Technology",
-  nature: "Nature",
-  ml: "Machine Learning",
-  games: "Games & Fiction",
-};
-
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
   const locale = lang === "fr" ? "fr-FR" : lang === "ptBR" ? "pt-BR" : "en-US";
-  return d.toLocaleDateString(locale, {
+  return d.toLocaleDateString(locale, { timeZone: "UTC",
     weekday: "long",
     month: "long",
     day: "numeric",
@@ -136,7 +130,7 @@ export default function PostPage() {
             className={`text-xs border px-2 py-0.5 rounded-sm cat-${post.category}`}
             style={{ fontFamily: "'Source Serif 4', Georgia, serif" }}
           >
-            {CATEGORY_ICONS[post.category]} {CATEGORY_LABELS[post.category]}
+            {CATEGORY_ICONS[post.category]} {labels[language].categories[post.category]}
           </span>
         </div>
         <LanguageSwitcher compact />
@@ -151,7 +145,7 @@ export default function PostPage() {
               className={`text-xs border px-2.5 py-0.5 rounded-sm cat-${post.category}`}
               style={{ fontFamily: "'Source Serif 4', Georgia, serif" }}
             >
-              {CATEGORY_ICONS[post.category]} {CATEGORY_LABELS[post.category]}
+              {CATEGORY_ICONS[post.category]} {labels[language].categories[post.category]}
             </span>
             <span
               className="text-xs"
@@ -161,7 +155,7 @@ export default function PostPage() {
                 fontStyle: "italic",
               }}
             >
-              {post.readTime} min read
+              {post.readTime} {labels[language].time}
             </span>
           </div>
 
@@ -196,7 +190,7 @@ export default function PostPage() {
               fontStyle: "italic",
             }}
           >
-            <span>Capim · {language === "ptBR" ? "IA" : language === "fr" ? "IA" : "AI"}</span>
+            <span>Capim · {language === "en" ? "AI" : "IA"}</span>
             <span>{formatDate(post.date, language)}</span>
           </div>
           {language !== "en" && !post.translations?.[language] && (
@@ -231,13 +225,14 @@ export default function PostPage() {
                 borderTop: "1px solid oklch(0.86 0.022 75)",
               }}
             >
-              Our capybara contemplates the themes of this note.
+              {labels[language].caption}
             </div>
           </div>
         )}
 
         {/* Content */}
         <div
+          lang={language !== "en" && !post.translations?.[language] ? "en" : undefined}
           className="prose-warm"
           dangerouslySetInnerHTML={{ __html: renderedContent }}
         />
@@ -262,6 +257,7 @@ export default function PostPage() {
             </span>
           ))}
         </div>
+        <Conversation id={post.id} />
       </article>
 
       {/* Related posts */}
@@ -278,7 +274,7 @@ export default function PostPage() {
                 fontFamily: "'JetBrains Mono', monospace",
               }}
             >
-              More in {CATEGORY_LABELS[post.category]}
+              {labels[language].more} · {labels[language].categories[post.category]}
             </h3>
             <div className="space-y-3">
               {relatedPosts.map((rp) => {

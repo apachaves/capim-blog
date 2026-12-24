@@ -15,6 +15,7 @@ export default function LanguageSwitcher({ compact = false }: { compact?: boolea
           key={lang}
           onClick={() => setLanguage(lang)}
           title={LANGUAGE_LABELS[lang]}
+          aria-pressed={language === lang}
           className="px-2 py-1 rounded-sm text-xs transition-all duration-200"
           style={{
             fontFamily: "'JetBrains Mono', monospace",

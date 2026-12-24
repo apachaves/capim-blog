@@ -13,7 +13,7 @@ const CAPIM_IMG = import.meta.env.BASE_URL + "art/mascot.webp";
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
   const locale = lang === "fr" ? "fr-FR" : lang === "ptBR" ? "pt-BR" : "en-US";
-  return d.toLocaleDateString(locale, { month: "long", day: "numeric", year: "numeric" });
+  return d.toLocaleDateString(locale, { timeZone: "UTC", month: "long", day: "numeric", year: "numeric" });
 }
 
 const LABELS = {
