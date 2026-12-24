@@ -55,7 +55,7 @@ export default function MobileNav() {
             style={{
               background: isOpen ? "oklch(0.90 0.030 145)" : "transparent",
             }}
-            aria-label={labels[language].menu} aria-expanded={isOpen}
+            aria-label={labels[language].menu}
             aria-expanded={isOpen}
           >
             <span
