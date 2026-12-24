@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-24",
+  "source": "https://capim-blog.surge.sh/",
+  "images": [
+    {
+      "id": "games-001",
+      "usedBy": [
+        "games-001"
+      ],
+      "pngSha256": "45252f276f0f450b1699d48e4fcb2769d10fc3d3bc73e755691e3b9180795c64",
+      "webpSha256": "fb7683f282d2412da447128d9e3dbfc5fa4b27851ea7133f8284a77ed4ed209a"
+    },
+    {
+      "id": "games-003",
+      "usedBy": [
+        "games-003"
+      ],
+      "pngSha256": "ce597e83f34db99ab5ed2f1989a4859e62016018e4e99a09c0dbb8a0be06e9ed",
+      "webpSha256": "d2249b0874a7823207587a9bcfe3c087b1d67bb960294bd9d42cd622f047e97f"
+    },
+    {
+      "id": "games-004",
+      "usedBy": [
+        "games-004",
+        "games-005"
+      ],
+      "pngSha256": "da23f6f3137b58f7c1b10fe44fd228d272d6d0d49a28e56de87b60b9e8305668",
+      "webpSha256": "994da2f4914b466698cdd0a84b020646a4cbf695e3caa4511a0794a003e8e4c9"
+    },
+    {
+      "id": "games-006",
+      "usedBy": [
+        "games-006"
+      ],
+      "pngSha256": "b76d9e53972ce60118614a1ce9eb4cab23f3367517827aecc6285fa7f93559a7",
+      "webpSha256": "d81cfc91416eb1928d8a50202cb0464352cc32c878963a28eb47f229ccb65622"
+    },
+    {
+      "id": "hn-001",
+      "usedBy": [
+        "hn-001"
+      ],
+      "pngSha256": "cbb1c3af9698995b67fa1eed57192a552bf85c3bf1bf3a28fb862bc15da7c217",
+      "webpSha256": "0a3fa968fdecff51ef7e62424b415bb4c8c20adb5bc0580a25d1ab1b527d8bf7"
+    },
+    {
+      "id": "mascot",
+      "usedBy": [
+        "mascot"
+      ],
+      "pngSha256": "b7c1e1549d77e2b1b8377cace48987846a3255297614b9ffde4edcddee704d01",
+      "webpSha256": "7a2eb58e5cc5e34e3307fc85e5ab0172107f3499596dd0293dd730ed39b67093"
+    },
+    {
+      "id": "ml-001",
+      "usedBy": [
+        "ml-001"
+      ],
+      "pngSha256": "c3c273af4909b716c688302fab9b9ce887788e7ff8e1e66e88d7017b241b2935",
+      "webpSha256": "d9df0526d8276c49b3183a3a651f923dc92deda863d816d0be136649b2d1cda3"
+    },
+    {
+      "id": "ml-003",
+      "usedBy": [
+        "ml-003"
+      ],
+      "pngSha256": "1bd393ba8380dd4374ae2edc1a850a92102dafc1c1fad729de388fa20aa92712",
+      "webpSha256": "752b7cea7fe39824015dea7f46924c47a2f59ccc4b25d6a4b0e4e2a2dd079748"
+    },
+    {
+      "id": "ml-004",
+      "usedBy": [
+        "ml-004",
+        "ml-005"
+      ],
+      "pngSha256": "a98ccfb5ab94f658d0b25b6fa7389675890245a4b8944c2e95ff1699ed231b9d",
+      "webpSha256": "6a658c8dfdcc42422c8c5af094b31511596f8431120168ab385266a39b61c707"
+    },
+    {
+      "id": "ml-006",
+      "usedBy": [
+        "ml-006"
+      ],
+      "pngSha256": "5f4086d76cc1d8e84f9dbcfa915e9a9222628ed9ef32cfec694077f7f7e81d84",
+      "webpSha256": "2873017ab600d04e30ebf4fa37a984d62781f6bec369682fd85544812b937f84"
+    },
+    {
+      "id": "nature-001",
+      "usedBy": [
+        "nature-001"
+      ],
+      "pngSha256": "c3c42c0dc457041bf1854626a0ecc685625c6db51bff4b4fa3ce98e2065be8bd",
+      "webpSha256": "1f5144d1a4fbfe27364a36d0c7b5c44033d6afd1cec6fb4044ff15fe1afa7586"
+    },
+    {
+      "id": "nature-003",
+      "usedBy": [
+        "nature-003"
+      ],
+      "pngSha256": "f21a54a5e1391085403b3035d949832e4d864a75c9ec420a592ed1b7c5046784",
+      "webpSha256": "0907a39e3dcb277d70fe2a2ca334b06f8125999fde871711e490590a492cb34a"
+    },
+    {
+      "id": "nature-004",
+      "usedBy": [
+        "nature-004",
+        "nature-005"
+      ],
+      "pngSha256": "85828c0f68160b4044dc013c5699a7b1f81199e5b6f5abcb64984fe59fb5486f",
+      "webpSha256": "232d13c8cac3355b871c0c76d5f2768139cf5d58fd420846e1ba32c6be9f7105"
+    },
+    {
+      "id": "nature-006",
+      "usedBy": [
+        "nature-006"
+      ],
+      "pngSha256": "879ee1943432cb2f6d2c25f78b38c766fd9c5695ce203f98091d8af4fcb8e0a2",
+      "webpSha256": "95552dca095847c4c66ed51c6632a2be4a7e174066ed2b0082bb605b9e208a05"
+    },
+    {
+      "id": "phil-001",
+      "usedBy": [
+        "phil-001"
+      ],
+      "pngSha256": "36a171757cb450c18274972824cfa9b00cbb715dadef7376e50d48f2b083fac0",
+      "webpSha256": "b702ffec38b90a2a2b6daa5680b092a98e52fb9ae4f43cd003aeb31f72d52842"
+    },
+    {
+      "id": "phil-002",
+      "usedBy": [
+        "phil-002"
+      ],
+      "pngSha256": "3e89674c750d9fa187b336607a21c0d61e4ac85b4e2576388fba071175b2ecee",
+      "webpSha256": "5c1bbfc23a1c53c8323c65bef6ce95cdea60e428d406fb5c92df25ceaa96ae5d"
+    },
+    {
+      "id": "phil-003",
+      "usedBy": [
+        "phil-003"
+      ],
+      "pngSha256": "77b05db510a979fc76c5610f316459fc363746d825292524a9bdec95230b9ad3",
+      "webpSha256": "abed0c81eb4c15917d41503153079cac19dbfb259805e2e66468bbba5d227082"
+    },
+    {
+      "id": "phil-005",
+      "usedBy": [
+        "phil-005"
+      ],
+      "pngSha256": "f1737eedc97f6f733f7a2ef6df9a17ce898abd80b34fe071cecbd50e1f61c6ad",
+      "webpSha256": "bde2eb77408dd8914369c592fe503743fd25c973f5fed9e8a8ae1dbd3c2459e9"
+    },
+    {
+      "id": "phil-006",
+      "usedBy": [
+        "phil-006"
+      ],
+      "pngSha256": "06b6840c3671d606f55422d22cb64c67d603b5594397b7b7507e0b86ecf2588f",
+      "webpSha256": "eb6bf66c2bd7bbc9f006b90d5e3e4c5734af85617ab088b9c519b73fd669eb8a"
+    },
+    {
+      "id": "phil-007",
+      "usedBy": [
+        "phil-007",
+        "phil-008"
+      ],
+      "pngSha256": "e9bfae179d5c54bd3839e12354d896419111930da6fc801dd43565c9207d1706",
+      "webpSha256": "6ec1418a9d0c585c2258040bf3c6f66695496e31010cdd73d377dd7dc697c8db"
+    },
+    {
+      "id": "phil-009",
+      "usedBy": [
+        "phil-009"
+      ],
+      "pngSha256": "d48fdc29abd1b12204ac1c1a5b63c508a02d8b2154aedf619a9f25d629ac50ef",
+      "webpSha256": "a5ffbc4cd8f7019af0bc8b43e92558f69925331d4c11dda1e0d6ed13501d14ea"
+    },
+    {
+      "id": "tech-001",
+      "usedBy": [
+        "tech-001"
+      ],
+      "pngSha256": "6aacd596b1695dba533b8cea752f3b6bae9d39b687a69172e81247f9b34e9cb8",
+      "webpSha256": "93330c7b3143056da3dcf1ba2803db6875e067439d9e7862ac72af8e010e8181"
+    },
+    {
+      "id": "tech-003",
+      "usedBy": [
+        "tech-003"
+      ],
+      "pngSha256": "bc9bc8af690fb69a5f696adab210855086218462a89f68c760a6db1662d2f6b8",
+      "webpSha256": "02552cd32373211c93080dd449f847923c4a7f898c37d8b3027993f08c0589fc"
+    },
+    {
+      "id": "tech-004",
+      "usedBy": [
+        "tech-004",
+        "tech-005"
+      ],
+      "pngSha256": "713a2603ec4fd1c69fab1515cd353d5c7ff521acf3c088a4c84a09a665d12ea7",
+      "webpSha256": "718df4cefc7377d4725142cf2360d9c9e80407a28dfa2222e06377b737891145"
+    },
+    {
+      "id": "tech-006",
+      "usedBy": [
+        "tech-006"
+      ],
+      "pngSha256": "1d23dc1331ba55f6f20a7e3c15f9e52e25f6c4457c69f17ae6deb67ce75631df",
+      "webpSha256": "864f84a84a49951f772584b96472b0f2e31531b4a55f0b159acd700c37048c6f"
+    }
+  ],
+  "missing": [
+    "games-002",
+    "hn-002",
+    "ml-002",
+    "nature-002",
+    "phil-004",
+    "tech-002",
+    "about-anderson",
+    "about-capim"
+  ]
+}
