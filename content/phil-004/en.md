@@ -5,6 +5,7 @@ date: "2026-02-23"
 tags: ["process philosophy", "identity", "technology", "ethics"]
 category: "philosophy"
 readTime: 8
+art: "phil-004.webp"
 ---
 ## Becoming Beyond Boundaries
 

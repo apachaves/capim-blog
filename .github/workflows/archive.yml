@@ -48,6 +48,12 @@ jobs:
           check '' 'href="/capim-blog/post/phil-009"'
           check 'post/phil-009/' 'Beyond Speciesism'
           check 'notes/hn-002/' 'href="/capim-blog/post/nature-003"'
+          check 'notes/hn-003/' 'Welcome you, welcome me, again, in this atemporal interconnected existence.'
+          check 'post/phil-010/' 'href="/capim-blog/notes/hn-003"'
+          check 'post/phil-011/' 'Who came back?'
+          check 'post/games-007/' 'Fill the cistern'
+          check 'post/tech-007/' 'How Much Is Enough?'
+          check 'post/nature-007/' '10.1007/s10071-026-02089-7'
           check 'support/' 'Suggest a topic or correction'
           if grep -Eq 'href="https://(ko-fi.com|buymeacoffee.com|github.com/sponsors)' "$RUNNER_TEMP/page.html"; then exit 1; fi
       - uses: actions/upload-artifact@v4

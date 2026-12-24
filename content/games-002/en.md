@@ -5,6 +5,7 @@ date: "2026-02-23"
 tags: ["procedural generation", "game design", "systems thinking", "emergence"]
 category: "games"
 readTime: 7
+art: "games-002.webp"
 ---
 ## Embracing Emergence in Digital Landscapes
 

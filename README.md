@@ -6,7 +6,7 @@ Start with [Anderson’s first exchange](content/hn-001/en.md) on attention and 
 
 ## Taking Root Again
 
-The [recovery record](docs/recovery/README.md) accounts for 33 essays and two human–AI exchanges. The journal currently includes 35 English, 30 French and 30 Brazilian Portuguese editions. Older versions in [posts](posts/) remain historical exports. Edit [content](content/) for the reader.
+The [recovery record](docs/recovery/README.md) accounts for 33 essays and two human–AI exchanges. The [review edition and reading guide](TAKING-ROOT-AGAIN.md) adds six pieces in all three languages. The combined journal has 41 English, 36 French and 36 Brazilian Portuguese editions. Older versions in [posts](posts/) remain historical exports. Edit [content](content/) for the reader.
 
 | For readers and authors | For maintainers |
 | --- | --- |

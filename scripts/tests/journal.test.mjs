@@ -57,7 +57,8 @@ test("reader permits citations, escapes HTML and renders tables",()=>{
   for (const x of all) for(const t of [x,...Object.values(x.translations)]) {
     for(const key of x.category?["content"]:["andersonNote","capimCommentary"]) {
       const rendered = renderMarkdown(t[key]);
-      assert.ok(rendered.length>200);
+      if (x.id === "hn-003" && key === "andersonNote") assert.ok(rendered.includes("Welcome you, welcome me,"));
+      else assert.ok(rendered.length > 200, x.id + " " + key);
       assert.doesNotMatch(rendered,/<(?:script|iframe|img)\b/i);
     }
   }
@@ -77,4 +78,59 @@ test("static entry points, metadata and feeds work under project paths",()=>{
     assert.equal(readFileSync(join(d,"feed.xml"),"utf8").match(/<item>/g).length,all.length);
     assert.equal(readFileSync(join(d,"sitemap.xml"),"utf8").match(/<loc>/g).length,all.length+4);
   } finally { rmSync(d,{recursive:true,force:true}); }
+});
+
+import { pilot, pairs } from "../../client/src/lib/pilot.ts";
+import { describeArt, replacements } from "../../client/src/lib/artwork.ts";
+import { instructions, playIsland } from "../../client/src/lib/island.ts";
+
+test("the six review pieces are complete, distinct and connected in all three languages", () => {
+  const ids = Object.keys(pilot);
+  assert.equal(ids.length, 6);
+  for (const id of pairs.flat()) assert.ok(all.some(item => item.id === id), id);
+  const greeting = "Welcome you, welcome me, again, in this atemporal interconnected existence.";
+  for (const id of ids) {
+    const p = all.find(entry => entry.id === id);
+    assert.ok(p.capybaraImage && !inventory[id]);
+    for (const lang of ["en", "fr", "ptBR"]) {
+      const t = lang === "en" ? p : p.translations[lang];
+      assert.ok(t.title && pilot[id][lang].every(Boolean));
+      if (id === "hn-003") {
+        assert.equal(t.andersonNote.split("\n")[0], greeting);
+        if (lang === "en") assert.equal(t.andersonNote, greeting);
+        assert.ok(t.capimCommentary.length > 800);
+      } else {
+        assert.ok(t.content.length > 1200 && t.excerpt.length > 20);
+        const links = content => content.match(/https:\/\/[^)]+/g) ?? [];
+        assert.deepEqual(links(t.content), links(p.content));
+        if (id === "phil-011") assert.equal(links(t.content).length, 3);
+        if (id === "nature-007") assert.equal(links(t.content).length, 1);
+        if (id === "games-007") assert.ok(renderMarkdown(t.content).indexOf("<h2>") > 0);
+      }
+    }
+  }
+});
+
+test("replacements stay distinct from the original art inventory", () => {
+  const original = JSON.parse(readFileSync(join(root, "docs/recovery/artwork.json")));
+  const recent = JSON.parse(readFileSync(join(root, "docs/review-artwork.json")));
+  assert.deepEqual([...replacements].sort(), original.missing.filter(id => id in inventory).sort());
+  assert.equal(recent.images.length, 11);
+  for (const entry of all.filter(p => p.id in inventory || p.id in pilot)) assert.ok(entry.capybaraImage);
+  for (const image of recent.images) {
+    const id = image.id;
+    assert.equal(image.role === "replacement", replacements.has(id));
+    assert.equal(all.find(p => p.id === id).capybaraImage, "art/" + image.webp.name);
+    const bytes = readFileSync(join(root, "client/public/art", image.webp.name));
+    assert.equal(createHash("sha256").update(bytes).digest("hex"), image.webp.sha256);
+    for (const l of ["en","fr","ptBR"]) assert.ok(describeArt(id, l, ""));
+  }
+});
+
+test("the two errands and the mail deadline have the stated consequences", () => {
+  for (const words of Object.values(instructions)) {
+    const run = move => playIsland(move, words).map(row => row.slice(1));
+    assert.deepEqual(run("water"), [[3,0,"—"], [0,0,"—"], [0,0,words[11]]]);
+    assert.deepEqual(run("ferry"), [[2,0,"—"], [0,1,"—"], [0,1,words[12]]]);
+  }
 });

@@ -12,4 +12,4 @@ Use [the mascot](client/public/art/mascot.webp) and [the slime mold illustration
 
 Keep one unmodified master and record its origin, permissions, subject, dimensions and checksum. Use an optimized local WebP for the site, preferably around 1,350 pixels wide for landscape illustrations. Write a short literal description in each language. Review the mobile thumbnail, desktop card and uncropped image.
 
-The [recovery inventory](docs/recovery/artwork.json) records eight unavailable images. Missing covers remain absent. The About view uses initials and the existing mascot. Treat a future replacement as a new work and keep its provenance separate.
+The [recovery inventory](docs/recovery/artwork.json) records eight unavailable images. The [review inventory](docs/review-artwork.json) records six new replacements and five new illustrations. The return essay reuses the painting it discusses. The About view uses initials and the existing mascot.

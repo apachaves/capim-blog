@@ -1,3 +1,6 @@
+import { pilot } from "@/lib/pilot";
+import { describeArt } from "@/lib/artwork";
+import { PilotLabel, PilotGuide } from "@/components/Pilot";
 import { labels } from "@/lib/labels";
 // Capim — Home Page
 // Design: Warm Naturalist — parchment sidebar, serif typography, cozy card grid
@@ -49,7 +52,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
       <article
         className="group relative border border-border rounded-sm bg-card hover:shadow-md transition-all duration-300 cursor-pointer overflow-hidden gentle-emerge"
         style={{
-          animationDelay: `${index * 0.05}s`,
+          animationDelay: `${Math.min(index, 6) * 0.05}s`,
           animationFillMode: "both",
         }}
       >
@@ -57,8 +60,9 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
         {post.capybaraImage && (
           <div className="w-full h-36 overflow-hidden">
             <img
+              loading={index < 3 ? "eager" : "lazy"}
               src={post.capybaraImage}
-              alt={`Illustration for: ${localized.title}`}
+              alt={describeArt(post.id, language, localized.title)}
               className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
             />
           </div>
@@ -83,6 +87,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
             </span>
           </div>
 
+          <PilotLabel id={post.id} />
           {/* Title */}
           <h2
             className="text-base font-semibold mb-2 leading-snug group-hover:text-primary transition-colors duration-200"
@@ -156,8 +161,9 @@ export default function Home() {
   }, []);
 
   const filtered = useMemo(() => {
+    const order = Object.keys(pilot);
     const sorted = [...blogPosts].sort(
-      (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+      (a, b) => b.date.localeCompare(a.date) || order.indexOf(a.id) - order.indexOf(b.id)
     );
     if (activeCategory === "all") return sorted;
     return sorted.filter((p) => p.category === activeCategory);
@@ -392,6 +398,7 @@ export default function Home() {
 
         {/* Posts grid */}
         <div className="p-6">
+          {activeCategory === "all" && <PilotGuide />}
           {filtered.length === 0 ? (
             <div className="text-center py-16">
               <div

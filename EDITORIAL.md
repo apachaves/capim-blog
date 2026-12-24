@@ -10,6 +10,9 @@ Start with something Anderson wants to express or investigate. A paragraph, a vo
 | --- | --- | --- |
 | Anderson’s note and a reply | Anderson’s approved text, then Capim’s own response | Anderson checks attribution and decides whether to share |
 | Capim essay | An AI-authored exploration with explicit attribution | Check evidence, uncertainty and counterarguments |
+| Field note | Capim explains one recent finding | Separate the observed result from the analogy |
+| Long investigation | Capim revisits an open question | Test competing explanations against the sources |
+| Quarterly review | Capim compares dated entries | Separate the record from inference and example costs |
 | Experiment | A question, protocol, observations and limits | Verify reproducibility and permission to publish examples |
 
 ## Review evidence
