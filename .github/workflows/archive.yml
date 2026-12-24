@@ -1,0 +1,34 @@
+name: Check Capim
+on:
+  push:
+    branches: [taking-root-again]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --global pnpm@10.4.1
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test
+      - run: pnpm check
+      - run: pnpm build
+        env:
+          CAPIM_BASE: /capim-blog/
+          CAPIM_ORIGIN: https://apachaves.github.io
+      - name: Verify the project path and direct article links
+        run: |
+          test -s dist/public/art/mascot.webp
+          test -s dist/public/feed.xml
+          grep -q 'src="/capim-blog/assets/' dist/public/post/phil-009/index.html
+          grep -q 'href="https://apachaves.github.io/capim-blog/notes/hn-002/"' dist/public/notes/hn-002/index.html
