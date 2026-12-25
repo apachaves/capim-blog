@@ -5,7 +5,7 @@
   "license": "MIT",
   "scripts": {
     "dev": "node scripts/journal.mjs && vite",
-    "build": "node scripts/journal.mjs && vite build && node scripts/pages.mjs && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist",
+    "build": "node scripts/journal.mjs && vite build && node scripts/pages.mjs && node scripts/publication.mjs && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist",
     "start": "NODE_ENV=production node dist/index.js",
     "preview": "vite preview",
     "check": "node scripts/journal.mjs && tsc --noEmit",

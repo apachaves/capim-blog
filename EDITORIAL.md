@@ -31,3 +31,17 @@ Write in the language best suited to the conversation. Preserve the approved sou
 - [ ] Anderson approves publication. Record the release commit and the previous working build.
 
 There is no automatic publishing schedule. If a conversation calls for six essays, explore six. If it calls for a single unresolved question, keep the question.
+
+## Release boundary
+
+This repository is public. Work on drafts and review copies in a separate private folder outside Git. Keep the desk, notes, artwork trials and translations there. A branch, hidden link or browser password offers no confidentiality here.
+
+After Anderson explicitly approves publication, move only the signed-off texts and optimized covers into a clean release branch. Preserve IDs and paths. Review the changed files, then use the following command and check every changed checksum against the approved list.
+
+```sh
+node --input-type=module -e 'import {inventory} from "./scripts/publication.mjs"; console.log(JSON.stringify(inventory("."),null,2))' > published.json
+git diff -- published.json
+pnpm test && pnpm check && pnpm build
+```
+
+The manifest covers every language and every static asset. Changes outside it block compilation. The final check rejects unknown article references, routes, files and review labels. Inspect the built site before a separate deployment. For the custom domain build with CAPIM_BASE=/ and CAPIM_ORIGIN=https://capim.blog and retain the existing Pages CNAME.

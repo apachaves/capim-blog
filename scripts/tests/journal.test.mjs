@@ -78,3 +78,25 @@ test("static entry points, metadata and feeds work under project paths",()=>{
     assert.equal(readFileSync(join(d,"sitemap.xml"),"utf8").match(/<loc>/g).length,all.length+4);
   } finally { rmSync(d,{recursive:true,force:true}); }
 });
+import { mkdirSync } from "node:fs";
+import { checkPublication, inventory as inputs, checkOutput } from "../publication.mjs";
+test("unexpected drafts, translations, edits, public files and cross-links block release",()=>{
+  const d=mkdtempSync(join(tmpdir(),"capim-gate-"));
+  try {
+    for(const dir of ["content/tech-001","client/public","output"]) mkdirSync(join(d,dir),{recursive:true});
+    const save=(path,text)=>writeFileSync(join(d,path),text);
+    save("content/tech-001/en.md","Approved");
+    save("published.json",JSON.stringify(inputs(d)));
+    checkPublication(d);
+    for(const path of ["content/tech-001/fr.md","content/new.md","client/public/extra.webp","content/tech-001/en.md"]) {
+      save(path,"Pending");
+      assert.throws(()=>checkPublication(d),/Unapproved/);
+      rmSync(join(d,path));
+    }
+    save("content/tech-001/en.md","Approved");
+    for(const text of ["Review edition","/post/tech-999"]) {
+      save("output/index.html",text);
+      assert.throws(()=>checkOutput(d,join(d,"output")),/Editorial material|Unknown entry/);
+    }
+  } finally { rmSync(d,{recursive:true,force:true}); }
+});
