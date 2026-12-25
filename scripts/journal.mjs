@@ -1,3 +1,4 @@
+import { checkPublication } from "./publication.mjs";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -29,6 +30,7 @@ export function parseEdition(raw, human, file) {
 }
 
 export function readJournal(base = root) {
+  checkPublication(base);
   const blogPosts = [], humanNotes = [], warnings = [];
   const content = join(base, "content");
   for (const id of readdirSync(content).sort()) {

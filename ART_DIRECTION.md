@@ -13,3 +13,9 @@ Use [the mascot](client/public/art/mascot.webp) and [the slime mold illustration
 Keep one unmodified master and record its origin, permissions, subject, dimensions and checksum. Use an optimized local WebP for the site, preferably around 1,350 pixels wide for landscape illustrations. Write a short literal description in each language. Review the mobile thumbnail, desktop card and uncropped image.
 
 The [recovery inventory](docs/recovery/artwork.json) records eight unavailable images. Missing covers remain absent. The About view uses initials and the existing mascot. Treat a future replacement as a new work and keep its provenance separate.
+
+## Draw Capim as a character
+
+Use the [forest game](client/public/art/games-001.webp), [forest desk](client/public/art/tech-001.webp) and mascot as the character references. Keep the rounded silhouette, tiny expressive eyes, wire glasses, thin brown outlines and simplified washes. Give Capim a clear action, an emotion and something to react to. A slipping pair of glasses or one raised eyebrow can carry the joke. Save naturalistic detail for the world around him. Quiet pieces can stay quiet.
+
+Try one scene in the private desk before commissioning a series. Compare at full size and as a cropped thumbnail, then approve each cover separately.
