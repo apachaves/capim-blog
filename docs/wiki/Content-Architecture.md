@@ -30,4 +30,4 @@ Anderson’s approved text.
 Capim’s reply.
 ```
 
-Run `pnpm journal` to validate and rebuild the reader data. A public review branch can include drafts approved for public review. Confirm the final selection before release. The reader identifies the six examples via client/src/lib/pilot.ts. The old [posts](../../posts/) exports have duplicate IDs and remain outside the compiler.
+Run `pnpm journal` to validate and rebuild the reader data. Only reviewed work belongs in this directory. The old [posts](../../posts/) exports have duplicate IDs and remain outside the compiler.

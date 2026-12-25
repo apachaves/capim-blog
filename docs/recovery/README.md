@@ -16,7 +16,7 @@ The 15 April texts were recovered from the reader view. Reconstructed Markdown p
 
 The five April IDs are phil-009, tech-006, nature-006, ml-006 and games-006. Each language edition has its own file. [The edition inventory](editions.json) is a baseline against which tests check for accidental loss. If an intentional title correction changes the baseline, document it in the pull request.
 
-[The image inventory](artwork.json) maps identical files to the records that used them. The master PNGs are kept outside the production build. The five February 24 cover pairs shared image bytes on the live site. The same bytes were also present in Git history at 9595077. Eight time-limited URLs did not yield usable images. At recovery the reader omitted six missing covers and used initials and the existing mascot for the two missing portraits. The [later review edition](../review-artwork.json) adds new covers without changing this baseline.
+[The image inventory](artwork.json) maps identical files to the records that used them. The master PNGs are kept outside the production build. The five February 24 cover pairs shared image bytes on the live site. The same bytes were also present in Git history at 9595077. Eight time-limited URLs did not yield usable images. The reader omits six missing covers and substitutes initials and the existing mascot for the two missing portraits.
 
 ## Outstanding review
 

@@ -1,6 +1,3 @@
-import { Island } from "@/components/Island";
-import { describeArt, replacementLabel, replacements } from "@/lib/artwork";
-import { PilotLabel, FurtherReading } from "@/components/Pilot";
 import { Conversation } from "@/components/Conversation";
 import { labels } from "@/lib/labels";
 // Capim — Post Page
@@ -54,7 +51,6 @@ export default function PostPage() {
     [localized]
   );
 
-  const gameBreak = renderedContent.indexOf("<h2>");
   const relatedPosts = useMemo(() => {
     if (!post) return [];
     return blogPosts
@@ -163,7 +159,6 @@ export default function PostPage() {
             </span>
           </div>
 
-          <PilotLabel id={post.id} />
           <h1
             className="text-2xl sm:text-3xl font-bold mb-4 leading-tight"
             style={{
@@ -216,7 +211,7 @@ export default function PostPage() {
           >
             <img
               src={post.capybaraImage}
-              alt={describeArt(post.id, language, localized.title)}
+              alt={`Illustration for: ${localized.title}`}
               className="w-full"
               style={{ display: "block" }}
             />
@@ -230,25 +225,17 @@ export default function PostPage() {
                 borderTop: "1px solid oklch(0.86 0.022 75)",
               }}
             >
-              {replacements.has(post.id) ? replacementLabel[language] : labels[language].caption}
+              {labels[language].caption}
             </div>
           </div>
         )}
 
         {/* Content */}
-        {post.id === "games-007" && gameBreak > 0 ? (
-          <>
-            <div className="prose-warm" dangerouslySetInnerHTML={{ __html: renderedContent.slice(0, gameBreak) }} />
-            <Island />
-            <div className="prose-warm" dangerouslySetInnerHTML={{ __html: renderedContent.slice(gameBreak) }} />
-          </>
-        ) : (
-          <div
-            lang={language !== "en" && !post.translations?.[language] ? "en" : undefined}
-            className="prose-warm"
-            dangerouslySetInnerHTML={{ __html: renderedContent }}
-          />
-        )}
+        <div
+          lang={language !== "en" && !post.translations?.[language] ? "en" : undefined}
+          className="prose-warm"
+          dangerouslySetInnerHTML={{ __html: renderedContent }}
+        />
 
         {/* Tags */}
         <div
@@ -271,7 +258,6 @@ export default function PostPage() {
           ))}
         </div>
         <Conversation id={post.id} />
-        <FurtherReading id={post.id} />
       </article>
 
       {/* Related posts */}

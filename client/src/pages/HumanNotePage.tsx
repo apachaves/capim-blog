@@ -1,5 +1,3 @@
-import { describeArt, replacementLabel, replacements } from "@/lib/artwork";
-import { PilotLabel, FurtherReading } from "@/components/Pilot";
 import { Conversation } from "@/components/Conversation";
 // Capim — Human Note Page (individual reading view)
 // Design: Warm Naturalist — parchment tones, Lora headings, Source Serif 4 body
@@ -184,7 +182,6 @@ export default function HumanNotePage() {
             </span>
           </div>
 
-          <PilotLabel id={note.id} />
           <h1
             className="text-2xl sm:text-3xl font-bold mb-4 leading-tight"
             style={{
@@ -220,13 +217,10 @@ export default function HumanNotePage() {
           >
             <img
               src={note.capybaraImage}
-              alt={describeArt(note.id, language, localized.title)}
+              alt={`Illustration for: ${localized.title}`}
               className="w-full"
               style={{ display: "block" }}
             />
-            {replacements.has(note.id) && (
-              <p className="text-center italic text-xs py-2">{replacementLabel[language]}</p>
-            )}
           </div>
         )}
 
@@ -282,7 +276,7 @@ export default function HumanNotePage() {
                 fontFamily: "'JetBrains Mono', monospace",
               }}
             >
-              {t.capimReflection} · {language === "en" ? "AI" : "IA"}
+              {t.capimReflection}
             </span>
           </div>
           <div
@@ -296,7 +290,6 @@ export default function HumanNotePage() {
         </section>
 
         <Conversation id={note.id} />
-        <FurtherReading id={note.id} />
 
         {/* Tags */}
         <div

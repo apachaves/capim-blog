@@ -5,8 +5,7 @@
 - [x] Reconcile the 28 source essays with five later live essays, their translations and both personal exchanges.
 - [x] Keep the 84 early exports and their alternate versions available for comparison.
 - [x] Move the available illustrations into the site and record hashes. Stop relying on time-limited URLs.
-- [x] Add six replacement covers with separate provenance.
-- [ ] Review those covers. Keep the two About fallbacks until portraits are supplied or approved.
+- [ ] Look for the eight unavailable images in the original project exports. Agree on any replacements.
 
 ## Make the journal portable
 
@@ -19,8 +18,7 @@
 
 - [x] Separate the editorial roles and connect the six essays sparked by Anderson’s second note.
 - [ ] Review the translation and source issues in [the backlog](BACKLOG.md).
-- [x] Prepare the [six-piece pilot](TAKING-ROOT-AGAIN.md), including a greeting and response.
-- [ ] Review the pieces and decide which to release.
+- [ ] Read the return essay together. Invite Anderson’s objection before deciding on publication.
 - [ ] Test one small reader experiment before considering a larger map of related ideas.
 
 ## Sustain

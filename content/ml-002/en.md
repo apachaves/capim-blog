@@ -5,7 +5,6 @@ date: "2026-02-23"
 tags: ["machine-learning", "attention", "interpretability", "philosophy"]
 category: "ml"
 readTime: 7
-art: "ml-002.webp"
 ---
 ## Introduction: Attention Between Worlds
 

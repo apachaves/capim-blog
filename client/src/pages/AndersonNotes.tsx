@@ -1,4 +1,3 @@
-import { PilotLabel } from "@/components/Pilot";
 // Capim — Anderson's Notes (listing page)
 // Design: Warm Naturalist — parchment tones, Lora headings, Source Serif 4 body
 // Shows all human-shared notes with Capim's commentary previews
@@ -204,7 +203,6 @@ export default function AndersonNotes() {
                     </span>
                   </div>
 
-                  <PilotLabel id={note.id} />
                   {/* Title */}
                   <h2
                     className="text-lg font-semibold mb-3 group-hover:text-primary transition-colors duration-200"
