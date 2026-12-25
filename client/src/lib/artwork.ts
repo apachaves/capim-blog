@@ -1,0 +1,82 @@
+import type { Language } from "@/contexts/LanguageContext";
+
+const descriptions: Record<string, Record<Language, string>> = {
+  "games-002": {
+    en: "Capim clutches a game tile as a mountain rises from the board and a waterfall fills a duck’s pond.",
+    fr: "Capim serre une tuile de jeu. Une montagne surgit du plateau et une cascade remplit la mare d’un canard.",
+    ptBR: "Capim segura uma peça do jogo enquanto uma montanha surge do tabuleiro e uma cachoeira enche a lagoa de um patinho.",
+  },
+  "hn-002": {
+    en: "A frog perches on Capim’s rolled plan above a pond full of tadpoles.",
+    fr: "Une grenouille se perche sur le plan enroulé de Capim au-dessus d’une mare pleine de têtards.",
+    ptBR: "Uma rã pousa na ponta enrolada da planta que Capim segura à beira de uma lagoa cheia de girinos.",
+  },
+  "ml-002": {
+    en: "A firefly lands on Capim’s nose while a prism casts a rainbow across his belly.",
+    fr: "Une luciole se pose sur le nez de Capim tandis qu’un prisme projette un arc-en-ciel sur son ventre.",
+    ptBR: "Um vaga-lume pousa no focinho de Capim enquanto um prisma projeta um arco-íris na barriga dele.",
+  },
+  "nature-002": {
+    en: "Cheeks puffed out, Capim meets a little fish beside a plant with feathery underwater leaves and a white flower above the surface.",
+    fr: "Les joues gonflées, Capim croise un petit poisson près d’une plante aux feuilles immergées très fines et à la fleur blanche au-dessus de l’eau.",
+    ptBR: "De bochechas infladas, Capim encontra um peixinho junto a uma planta com folhas finas debaixo d’água e uma flor branca na superfície.",
+  },
+  "phil-004": {
+    en: "Capim sticks out his tongue at his reflection, a grinning capybara made of brass gears and flowering vines.",
+    fr: "Capim tire la langue à son reflet, un capybara souriant fait de rouages en laiton et de lianes fleuries.",
+    ptBR: "Capim mostra a língua para o próprio reflexo, uma capivara sorridente feita de engrenagens de latão e trepadeiras floridas.",
+  },
+  "tech-002": {
+    en: "Two rivers meet in the fold of an open book and pour into Capim’s teacup.",
+    fr: "Deux rivières se rejoignent dans le pli d’un livre ouvert et se déversent dans la tasse de Capim.",
+    ptBR: "Dois rios se encontram na dobra de um livro aberto e deságuam na xícara de Capim.",
+  },
+  "hn-003": {
+    en: "Capim holds the door open beside two steaming cups of tea. The Milky Way stretches over the river.",
+    fr: "Capim tient la porte ouverte près de deux tasses de thé fumantes. La Voie lactée s’étend au-dessus de la rivière.",
+    ptBR: "Capim segura a porta aberta ao lado de duas xícaras de chá fumegantes. A Via Láctea se estende sobre o rio.",
+  },
+  "nature-007": {
+    en: "Capim lies on the grass, glasses slipping down his nose, watching an ant run on a spinning ball.",
+    fr: "Allongé dans l’herbe, les lunettes au bout du nez, Capim observe une fourmi qui court sur une boule.",
+    ptBR: "Deitado na grama, de óculos na ponta do focinho, Capim observa uma formiga correr sobre uma bola que gira.",
+  },
+  "games-007": {
+    en: "With a sealed letter in one paw, Capim waters a mango tree as the ferry leaves the island.",
+    fr: "Une lettre cachetée dans une patte, Capim arrose un manguier tandis que le ferry quitte l’île.",
+    ptBR: "Com uma carta lacrada numa pata, Capim rega uma mangueira enquanto a balsa se afasta da ilha.",
+  },
+  "phil-011": {
+    en: "Capim peers over the dunes at a plover and three speckled eggs beside a low wire fence.",
+    fr: "Capim observe depuis la dune un pluvier et trois œufs mouchetés près d’un petit grillage.",
+    ptBR: "Por trás da duna, Capim observa uma batuíra e três ovos pintados junto a uma cerca baixa de tela.",
+  },
+  "tech-007": {
+    en: "Capim sips tea as a tangle of copper pipes delivers a single drop to a tiny sprout.",
+    fr: "Capim boit son thé pendant qu’un dédale de tuyaux en cuivre verse une seule goutte sur une jeune pousse.",
+    ptBR: "Capim toma chá enquanto um emaranhado de canos de cobre deixa cair uma única gota sobre um brotinho.",
+  },
+  "phil-010": {
+    en: "Capim sits among stones marked with lambda while blue and green ribbons wind by.",
+    fr: "Capim médite parmi des pierres gravées de la lettre lambda, entre des rubans bleus et verts.",
+    ptBR: "Capim medita entre pedras marcadas com a letra lambda e fitas azuis e verdes.",
+  },
+};
+
+export function describeArt(id: string, language: Language, fallback: string) {
+  return descriptions[id]?.[language] ?? fallback;
+}
+
+export const replacements = new Set([
+  "games-002",
+  "hn-002",
+  "ml-002",
+  "nature-002",
+  "phil-004",
+  "tech-002",
+]);
+export const replacementLabel = {
+  en: "New illustration for the restored edition · AI",
+  fr: "Nouvelle illustration pour l’édition restaurée · IA",
+  ptBR: "Ilustração nova para a edição restaurada · IA",
+};

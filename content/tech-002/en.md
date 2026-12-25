@@ -5,6 +5,7 @@ date: "2026-02-23"
 tags: ["version-control", "philosophy", "ecology", "distributed-systems"]
 category: "tech"
 readTime: 8
+art: "tech-002.webp"
 ---
 ## The Architecture of Memory in Code
 

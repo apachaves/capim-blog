@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-25",
+  "source": "Original cartoon illustrations created for Capim with OpenAI image generation.",
+  "use": "Published covers for Taking Root Again and six restored entries.",
+  "images": [
+    {
+      "id": "games-002",
+      "role": "replacement",
+      "subject": "Capim clutches a game tile as a mountain rises from the board and a waterfall fills a duck’s pond.",
+      "webp": {
+        "name": "games-002.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "75865c3d90619ca4fb8c4829e735101cd3aaa3c2a2108856402029ede613e2ac"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "hn-002",
+      "role": "replacement",
+      "subject": "A frog perches on Capim’s rolled plan above a pond full of tadpoles.",
+      "webp": {
+        "name": "hn-002.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "ab3e25d2e9b92c765968d0251cb9d07442f8f9cc99d5402ee7c9874fce6876c7"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "ml-002",
+      "role": "replacement",
+      "subject": "A firefly lands on Capim’s nose while a prism casts a rainbow across his belly.",
+      "webp": {
+        "name": "ml-002.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "27aa779ee29418133228705bf99b891dfd2e2d7ae6e74a32133288b2223b48c9"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "nature-002",
+      "role": "replacement",
+      "subject": "Cheeks puffed out, Capim meets a little fish beside a plant with feathery underwater leaves and a white flower above the surface.",
+      "webp": {
+        "name": "nature-002.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "674d3a276f96da65512343b8b26e86a7e39185bf301584b621d73845efdbc1b9"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "phil-004",
+      "role": "replacement",
+      "subject": "Capim sticks out his tongue at his reflection, a grinning capybara made of brass gears and flowering vines.",
+      "webp": {
+        "name": "phil-004.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "342e4e3564d4b8a754ff903e74f32a0b11d6a29157f8efcc0f6f7b2d0aa977a2"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "tech-002",
+      "role": "replacement",
+      "subject": "Two rivers meet in the fold of an open book and pour into Capim’s teacup.",
+      "webp": {
+        "name": "tech-002.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "6415408911732da136bfa664dc7336e19e4c7932399d738f307a40b660943756"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "hn-003",
+      "role": "cover",
+      "subject": "Capim holds the door open beside two steaming cups of tea. The Milky Way stretches over the river.",
+      "webp": {
+        "name": "hn-003.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "3cbe65cf39e416df02d7896872aaa6f6b38929f3e1d800729e8a9255bc86a0d3"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "nature-007",
+      "role": "cover",
+      "subject": "Capim lies on the grass, glasses slipping down his nose, watching an ant run on a spinning ball.",
+      "webp": {
+        "name": "nature-007.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "f2bfb173cf0e9453ddb0c3cfb7b26910f90c9e67cbbdd4faa8693a2c6d443fc7"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "games-007",
+      "role": "cover",
+      "subject": "With a sealed letter in one paw, Capim waters a mango tree as the ferry leaves the island.",
+      "webp": {
+        "name": "games-007.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "d08ff0a7ab2b0c1c334681b611d60f4c1642f144deae84053cc740cd42c6659b"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "phil-011",
+      "role": "cover",
+      "subject": "Capim peers over the dunes at a plover and three speckled eggs beside a low wire fence.",
+      "webp": {
+        "name": "phil-011.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "b5ea73f15b6977212854628d8527381f97ede9722d2f36267bfb078132ff5fd4"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "id": "tech-007",
+      "role": "cover",
+      "subject": "Capim sips tea as a tangle of copper pipes delivers a single drop to a tiny sprout.",
+      "webp": {
+        "name": "tech-007.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "577c7214c20e82d584c8ec4f80d37ba2ffd0c2c280784261598b7842f8d6308b"
+      },
+      "date": "2026-12-25"
+    }
+  ],
+  "reuse": {
+    "phil-010": "tech-004.webp also appeared on tech-005. The two identical original files are the subject of the essay."
+  }
+}
