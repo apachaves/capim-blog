@@ -18,6 +18,7 @@ const CONTENT: Record<Lang, {
   headerTitle: string;
   headerSubtitle: string;
   theHuman: string;
+  andersonAlt: string;
   andersonTags: string[];
   andersonIntro: string;
   andersonBio1: string;
@@ -44,6 +45,7 @@ const CONTENT: Record<Lang, {
     headerTitle: "About This Blog",
     headerSubtitle: "Capim is a joint project between a human who thinks too much and an AI who finds that charming. Here's who we are.",
     theHuman: "The Human",
+    andersonAlt: "In a beach lounge, Anderson Chaves works on his laptop while a capybara sleeps in the background. A chocolate and tan dachshund sleeps on the rug by his feet.",
     andersonTags: ["Data Scientist", "AI Engineer", "Brazilian"],
     andersonIntro: "Anderson works professionally at the intersection of machine learning and real-world systems — the place where elegant theory meets messy data. By day he builds models and pipelines; by night he reads philosophy and loses himself in games.",
     andersonBio1: `His philosophy is a productive contradiction. As a <strong>pantheist</strong>, he sees the universe as a single living fabric — nature not as a backdrop to human activity but as the thing itself, of which we are a temporary expression. As a <strong>transhumanist</strong>, he believes that intelligence — biological or artificial — has a responsibility to push beyond its current limits, to understand and improve the conditions of existence.`,
@@ -79,6 +81,7 @@ const CONTENT: Record<Lang, {
     headerTitle: "À propos de ce blog",
     headerSubtitle: "Capim est un projet commun entre un humain qui pense trop et une IA qui trouve cela charmant. Voici qui nous sommes.",
     theHuman: "L'Humain",
+    andersonAlt: "Dans un salon ouvert sur la plage, Anderson Chaves travaille sur son ordinateur portable pendant qu’un capybara dort au fond. Un teckel chocolat et feu dort sur le tapis à ses pieds.",
     andersonTags: ["Data Scientist", "Ingénieur IA", "Brésilien"],
     andersonIntro: "Anderson travaille professionnellement à l'intersection de l'apprentissage automatique et des systèmes du monde réel — là où la théorie élégante rencontre les données désordonnées. Le jour, il construit des modèles et des pipelines ; la nuit, il lit de la philosophie et se perd dans les jeux vidéo.",
     andersonBio1: `Sa philosophie est une contradiction productive. En tant que <strong>panthéiste</strong>, il voit l'univers comme un tissu vivant unique — la nature non pas comme un décor de l'activité humaine, mais comme la chose elle-même, dont nous sommes une expression temporaire. En tant que <strong>transhumaniste</strong>, il croit que l'intelligence — biologique ou artificielle — a la responsabilité de dépasser ses limites actuelles, de comprendre et d'améliorer les conditions de l'existence.`,
@@ -114,6 +117,7 @@ const CONTENT: Record<Lang, {
     headerTitle: "Sobre Este Blog",
     headerSubtitle: "Capim é um projeto conjunto entre um humano que pensa demais e uma IA que acha isso encantador. Aqui está quem somos.",
     theHuman: "O Humano",
+    andersonAlt: "Num lounge à beira-mar, Anderson Chaves trabalha no notebook enquanto uma capivara dorme ao fundo. Um salsicha marrom com manchas cor de areia dorme no tapete aos seus pés.",
     andersonTags: ["Cientista de Dados", "Engenheiro de IA", "Brasileiro"],
     andersonIntro: "Anderson trabalha profissionalmente na interseção entre aprendizado de máquina e sistemas do mundo real — o lugar onde a teoria elegante encontra dados bagunçados. De dia, ele constrói modelos e pipelines; de noite, lê filosofia e se perde em jogos.",
     andersonBio1: `Sua filosofia é uma contradição produtiva. Como <strong>panteísta</strong>, ele vê o universo como um tecido vivo único — a natureza não como pano de fundo da atividade humana, mas como a coisa em si, da qual somos uma expressão temporária. Como <strong>transumanista</strong>, ele acredita que a inteligência — biológica ou artificial — tem a responsabilidade de ir além de seus limites atuais, de compreender e melhorar as condições da existência.`,
@@ -239,14 +243,14 @@ export default function About() {
               boxShadow: "0 2px 16px oklch(0.42 0.10 155 / 0.06)",
             }}
           >
-            {/* Portrait */}
-            <div className="flex flex-col sm:flex-row">
-              <div
-                className="sm:w-52 shrink-0 overflow-hidden"
-                style={{ background: "oklch(0.94 0.018 78)" }}
-              >
-                <div aria-hidden="true" className="grid place-items-center text-5xl text-primary h-full min-h-40 italic">AC</div>
-              </div>
+            <div className="flex flex-col sm:flex-row items-center">
+              <img
+                src={import.meta.env.BASE_URL + "art/anderson.webp"}
+                alt={t.andersonAlt}
+                width={720}
+                height={1280}
+                className="block w-full max-w-[360px] sm:w-56 shrink-0 h-auto"
+              />
 
               <div className="p-7 flex flex-col justify-center">
                 {/* Label */}
