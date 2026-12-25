@@ -5,6 +5,7 @@ date: "2026-02-23"
 tags: ["phenotypic plasticity", "ecology", "identity", "adaptation"]
 category: "nature"
 readTime: 7
+art: "nature-002.webp"
 ---
 ## The Elasticity of Identity in Nature
 

@@ -14,7 +14,6 @@ export default function MobileNav() {
     { href: "/", icon: "◉", label: labels[language].categories.all },
     { href: "/notes", icon: "✧", label: labels[language].notes },
     { href: "/about", icon: "✦", label: labels[language].about },
-    { href: "/support", icon: "♡", label: labels[language].support },
   ];
   const [isOpen, setIsOpen] = useState(false);
   const [location] = useLocation();
@@ -40,14 +39,14 @@ export default function MobileNav() {
     <>
       {/* Mobile header bar */}
       <div
-        className="lg:hidden flex items-center justify-between px-4 py-3 border-b sticky top-0 z-30"
+        className="lg:hidden flex items-center justify-between h-16 px-2 min-[380px]:px-4 border-b sticky top-0 z-30"
         style={{
           background: "oklch(0.97 0.012 80 / 0.95)",
           borderColor: "oklch(0.86 0.022 75)",
           backdropFilter: "blur(8px)",
         }}
       >
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-1 min-[380px]:gap-3">
           {/* Hamburger button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
@@ -88,7 +87,7 @@ export default function MobileNav() {
             <img
               src={import.meta.env.BASE_URL + "art/mascot.webp"}
               alt="Capybara mascot"
-              className="w-8 h-8 rounded-full object-cover"
+              className="hidden min-[360px]:block w-8 h-8 rounded-full object-cover"
               style={{ border: "1.5px solid oklch(0.86 0.022 75)" }}
             />
             <h1
@@ -116,9 +115,10 @@ export default function MobileNav() {
 
       {/* Slide-down menu panel */}
       <div
+        inert={!isOpen}
         className="lg:hidden fixed left-0 right-0 z-25 overflow-hidden transition-all duration-300 ease-in-out"
         style={{
-          top: "53px", // height of mobile header
+          top: "64px", // height of mobile header
           maxHeight: isOpen ? "80vh" : "0",
           opacity: isOpen ? 1 : 0,
           zIndex: 25,
@@ -151,7 +151,7 @@ export default function MobileNav() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="flex items-center gap-3 px-3 py-3 rounded-sm text-sm transition-all duration-200"
+                      className="flex items-center gap-1 min-[380px]:gap-3 px-3 py-3 rounded-sm text-sm transition-all duration-200"
                       style={{
                         fontFamily: "'Source Serif 4', Georgia, serif",
                         background: isActive ? "oklch(0.90 0.030 145)" : "transparent",

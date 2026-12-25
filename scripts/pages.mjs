@@ -20,12 +20,20 @@ export function staticPages(dir, site = "", base = "/") {
   for (const [path, name, entry] of routes) {
     const title = escape(name + (path ? " · Capim" : ""));
     const summary = escape(entry?.excerpt || (entry ? "Anderson’s personal note followed by Capim’s reflection." : "An independent journal by Anderson Chaves and Capim, his AI companion."));
+    const welcome = entry?.id === "hn-003";
+    const image = welcome ? "art/welcome.jpg" : entry?.capybaraImage || "art/mascot.webp";
     const extra = ['<meta property="og:title" content="' + title + '" />',
       '<meta property="og:description" content="' + summary + '" />'];
+    if (site && welcome) extra.push(
+      '<meta property="og:image:type" content="image/jpeg" />',
+      '<meta property="og:image:width" content="1200" />',
+      '<meta property="og:image:height" content="800" />',
+      '<meta property="og:image:alt" content="Capim holds the door open beside two cups of tea under the Milky Way." />'
+    );
     if (site) {
       extra.push('<link rel="canonical" href="' + url(path) + '" />',
         '<meta property="og:url" content="' + url(path) + '" />',
-        '<meta property="og:image" content="' + site + base + (entry?.capybaraImage || "art/mascot.webp") + '" />',
+        '<meta property="og:image" content="' + site + base + image + '" />',
         '<link rel="alternate" type="application/rss+xml" href="' + site + base + 'feed.xml" />');
     }
     const page = shell.replace(/<title>.*?<\/title>/, () => '<title>' + title + '</title>')
