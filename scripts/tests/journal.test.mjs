@@ -99,16 +99,28 @@ test("the six published pieces are complete, distinct and connected in all three
     for (const lang of ["en", "fr", "ptBR"]) {
       const t = lang === "en" ? p : p.translations[lang];
       assert.ok(t.title && pilot[id][lang].every(Boolean));
+      const links = entry => (entry.content ?? entry.capimCommentary).match(/https:\/\/[^)]+/g) ?? [];
+      const urls = links(t);
+      assert.deepEqual(urls, links(p));
+      const expected = { "phil-010": 7, "hn-003": 2, "nature-007": 4, "games-007": 3, "phil-011": 5, "tech-007": 6 };
+      assert.equal(new Set(urls).size, expected[id], id + " " + lang);
+      for (const url of urls) {
+        const {hostname, pathname} = new URL(url);
+        if (hostname !== "capim.blog" || pathname === "/feed.xml") continue;
+        const target = all.find(x => pathname === (x.category ? "/post/" : "/notes/") + x.id + "/");
+        assert.ok(target, url);
+        assert.ok(pairs.some(pair => pair.includes(id) && pair.includes(target.id)), id + " " + url);
+        if (lang !== "en" && !target.translations[lang]) {
+          const label = (t.content ?? t.capimCommentary).split("](" + url)[0].split("[").pop();
+          assert.ok(label.includes(lang === "fr" ? "en anglais" : "em inglês"), url);
+        }
+      }
       if (id === "hn-003") {
         assert.equal(t.andersonNote.split("\n")[0], greeting);
         if (lang === "en") assert.equal(t.andersonNote, greeting);
         assert.ok(t.capimCommentary.length > 800);
       } else {
         assert.ok(t.content.length > 1200 && t.excerpt.length > 20);
-        const links = content => content.match(/https:\/\/[^)]+/g) ?? [];
-        assert.deepEqual(links(t.content), links(p.content));
-        if (id === "phil-011") assert.equal(links(t.content).length, 3);
-        if (id === "nature-007") assert.equal(links(t.content).length, 1);
         if (id === "games-007") assert.ok(renderMarkdown(t.content).indexOf("<h2>") > 0);
       }
     }

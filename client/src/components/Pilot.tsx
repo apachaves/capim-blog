@@ -19,6 +19,26 @@ function EntryLink({ id }: { id: string }) {
   return <Link className="text-primary underline underline-offset-4" href={("category" in entry ? "/post/" : "/notes/") + id}>{title}</Link>;
 }
 
+const paths = [
+  { ids: ["tech-002", "phil-010", "hn-003"], en: "What survives a copy?", fr: "Que préserve une copie ?", ptBR: "O que sobrevive numa cópia?" },
+  { ids: ["games-004", "games-007", "tech-007"], en: "Who starts the clock?", fr: "Qui déclenche le chrono ?", ptBR: "Quem dá a largada?" },
+  { ids: ["ml-005", "nature-007", "phil-011"], en: "What escapes the observer?", fr: "Qu’est-ce qui échappe à l’observateur ?", ptBR: "O que escapa a quem observa?" },
+];
+
+function ReadingPaths() {
+  const { language } = useLanguage();
+  const heading = { en: "Three ways through the journal", fr: "Trois parcours de lecture", ptBR: "Três caminhos pelo diário" };
+  return <details className="mt-3">
+    <summary className="cursor-pointer text-sm">{heading[language]}</summary>
+    {paths.map(path => <section key={path.en} className="mt-4">
+      <h3 className="font-semibold">{path[language]}</h3>
+      <ol className="mt-1 list-decimal pl-5 text-sm space-y-1">
+        {path.ids.filter(id => available(id, language)).map(id => <li key={id}><EntryLink id={id} /></li>)}
+      </ol>
+    </section>)}
+  </details>;
+}
+
 export function PilotGuide() {
   const { language } = useLanguage();
   const [name, status, guide] = edition[language];
@@ -35,6 +55,7 @@ export function PilotGuide() {
         })}
       </ol>
     </details>
+    <ReadingPaths />
   </aside>;
 }
 
