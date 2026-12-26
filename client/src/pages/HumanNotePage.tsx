@@ -1,3 +1,4 @@
+import { tagLabel } from "@/lib/tagLabel";
 import { describeArt, replacementLabel, replacements } from "@/lib/artwork";
 import { PilotLabel, FurtherReading } from "@/components/Pilot";
 import { Conversation } from "@/components/Conversation";
@@ -314,7 +315,7 @@ export default function HumanNotePage() {
                 border: "1px solid oklch(0.86 0.022 75)",
               }}
             >
-              #{tag}
+              #{tagLabel(tag, language)}
             </span>
           ))}
         </div>

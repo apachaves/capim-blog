@@ -6,12 +6,16 @@ import { edition, pairs, pilot } from "@/lib/pilot";
 
 const entries = [...blogPosts, ...humanNotes];
 const order = Object.keys(pilot);
+function available(id: string, language: keyof typeof edition) {
+  return entries.some(item => item.id === id && (language === "en" || item.translations?.[language]));
+}
 
 function EntryLink({ id }: { id: string }) {
   const { language } = useLanguage();
   const entry = entries.find(item => item.id === id);
   if (!entry) return null;
-  const title = language === "en" ? entry.title : entry.translations?.[language]?.title ?? entry.title;
+  const title = language === "en" ? entry.title : entry.translations?.[language]?.title;
+  if (!title) return null;
   return <Link className="text-primary underline underline-offset-4" href={("category" in entry ? "/post/" : "/notes/") + id}>{title}</Link>;
 }
 
@@ -46,7 +50,7 @@ export function FurtherReading({ id }: { id: string }) {
   const { language } = useLanguage();
   const position = order.indexOf(id);
   const next = position < 0 ? undefined : order[position + 1];
-  const related = pairs.filter(pair => pair.includes(id)).flat().filter(item => item !== id && item !== next);
+  const related = pairs.filter(pair => pair.includes(id)).flat().filter(item => item !== id && item !== next && available(item, language));
   if (!next && !related.length) return null;
   return <aside className="mt-8 border-t pt-5 space-y-3">
     {next && <p>{edition[language][4]} · <EntryLink id={next} /></p>}

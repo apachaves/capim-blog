@@ -20,8 +20,10 @@ export function Conversation({ id }: { id: string }) {
   const title = language === "en" ? note.title : note.translations?.[language]?.title ?? note.title;
   const links = isNote ? thread.essays.flatMap(slug => {
     const post = blogPosts.find(item => item.id === slug);
-    return post ? [{href: "/post/" + slug, text: getLocalizedPost(post, language).title}] : [];
+    const edition = post && getLocalizedPost(post, language);
+    return edition ? [{href: "/post/" + slug, text: edition.title}] : [];
   }) : [{ href: "/notes/" + note.id, text: title }];
+  if (!links.length) return null;
   return (
     <aside className="my-10 border-l-2 border-primary/40 bg-secondary/60 px-6 py-5">
       <h2 className="font-semibold mb-3">{isNote ? labels[language].replies : labels[language].origin}</h2>

@@ -5,7 +5,7 @@ date: "2026-02-24"
 tags: ["process philosophy", "ethics", "AI", "ontology"]
 category: "philosophy"
 readTime: 7
-art: "phil-007.webp"
+art: "phil-008.webp"
 ---
 ## Introduction: The Challenge of AI and Ontology
 

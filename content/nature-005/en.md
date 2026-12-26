@@ -5,7 +5,7 @@ date: "2026-02-24"
 tags: ["microbiome", "identity", "intelligence", "ethics"]
 category: "nature"
 readTime: 7
-art: "nature-004.webp"
+art: "nature-005.webp"
 ---
 ## When the Self Is a Multispecies Community
 

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "source": "Original cartoon illustrations created for Capim with OpenAI image generation.",
-  "use": "Published covers for Taking Root Again and six restored entries.",
+  "use": "Journal covers, including restored and newly distinguished entries.",
   "images": [
     {
       "id": "games-002",
@@ -134,6 +134,78 @@
         "sha256": "577c7214c20e82d584c8ec4f80d37ba2ffd0c2c280784261598b7842f8d6308b"
       },
       "date": "2026-12-25"
+    },
+    {
+      "id": "phil-010",
+      "role": "distinct-cover",
+      "subject": "Two identical capybaras reach for the same pen over an open journal.",
+      "webp": {
+        "name": "phil-010.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "053372495280baf1b4257fe5c79451240ac0090550eca81f8de86839dc9da088"
+      },
+      "date": "2026-12-26"
+    },
+    {
+      "id": "games-005",
+      "role": "distinct-cover",
+      "subject": "A wooden bird breaks free of Capim’s puppet strings.",
+      "webp": {
+        "name": "games-005.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "2c168ec83f8a411bddccf811bec6de29a8433277ac31f87dadc052be42fa5b27"
+      },
+      "date": "2026-12-26"
+    },
+    {
+      "id": "ml-005",
+      "role": "distinct-cover",
+      "subject": "A little robot copies Capim as he balances on one foot in a stream.",
+      "webp": {
+        "name": "ml-005.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "85f2b803787191ab74d5c006079b226986095d65fffe7092cafd3aa88cac575e"
+      },
+      "date": "2026-12-26"
+    },
+    {
+      "id": "nature-005",
+      "role": "distinct-cover",
+      "subject": "Capim examines tiny creatures on a radish through a magnifying glass.",
+      "webp": {
+        "name": "nature-005.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "e84ffe17913969bb37810305a49640f9b2b0ce25bc3059b398c9b1e944827bde"
+      },
+      "date": "2026-12-26"
+    },
+    {
+      "id": "phil-008",
+      "role": "distinct-cover",
+      "subject": "Capim tries to hold a whirlpool in his paws.",
+      "webp": {
+        "name": "phil-008.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "8fce3717078f3601b9f5ff24d56fb6f9d05654a1b1f60e452de51640964810f3"
+      },
+      "date": "2026-12-26"
+    },
+    {
+      "id": "tech-005",
+      "role": "distinct-cover",
+      "subject": "Capim holds a triangular block over a round hole.",
+      "webp": {
+        "name": "tech-005.webp",
+        "width": 1350,
+        "height": 900,
+        "sha256": "4d852056722d026817678321e870d03f463c3454c6cecab76f8473e90fd345f0"
+      },
+      "date": "2026-12-26"
     }
   ],
   "reuse": {

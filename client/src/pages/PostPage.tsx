@@ -1,3 +1,4 @@
+import { tagLabel } from "@/lib/tagLabel";
 import { Island } from "@/components/Island";
 import { describeArt, replacementLabel, replacements } from "@/lib/artwork";
 import { PilotLabel, FurtherReading } from "@/components/Pilot";
@@ -8,11 +9,11 @@ import { labels } from "@/lib/labels";
 // Renders markdown content as warm prose, with language switching
 
 import { renderMarkdown } from "@/lib/markdown";
-import { useMemo } from "react";
+import { useEffect, useMemo } from "react";
 import { Link, useParams } from "wouter";
 import { blogPosts, type Category } from "@/lib/blogData";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { getLocalizedPost } from "@/lib/getLocalizedPost";
+import { getLocalizedPost, postsInLanguage } from "@/lib/getLocalizedPost";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
 
@@ -37,7 +38,7 @@ function formatDate(dateStr: string, lang: string) {
 
 export default function PostPage() {
   const params = useParams<{ id: string }>();
-  const { language } = useLanguage();
+  const { language, setLanguage } = useLanguage();
 
   const post = useMemo(
     () => blogPosts.find((p) => p.id === params.id),
@@ -57,10 +58,31 @@ export default function PostPage() {
   const gameBreak = renderedContent.indexOf("<h2>");
   const relatedPosts = useMemo(() => {
     if (!post) return [];
-    return blogPosts
+    return postsInLanguage(blogPosts, language)
       .filter((p) => p.id !== post.id && p.category === post.category)
       .slice(0, 3);
-  }, [post]);
+  }, [post, language]);
+
+  const missing = language === "fr"
+    ? ["Cet article est disponible en anglais uniquement.", "Lire en anglais", "Retour aux articles"]
+    : ["Este artigo só está disponível em inglês.", "Ler em inglês", "Voltar aos artigos"];
+  const notFound = { en: "Article not found", fr: "Article introuvable", ptBR: "Artigo não encontrado" }[language];
+  const pageTitle = localized?.title ?? (post ? missing[0] : notFound);
+  useEffect(() => {
+    document.title = pageTitle + " · Capim";
+  }, [pageTitle]);
+
+  if (post && !localized) {
+    return (
+      <main className="max-w-xl mx-auto px-6 py-14">
+        <LanguageSwitcher compact />
+        <h1 className="mt-10 mb-6 text-2xl">{missing[0]}</h1>
+        <button className="bg-primary text-primary-foreground rounded-sm px-5 py-3"
+          onClick={() => setLanguage("en")}>{missing[1]}</button>
+        <Link className="block mt-6 text-primary underline" href="/">{missing[2]}</Link>
+      </main>
+    );
+  }
 
   if (!post || !localized) {
     return (
@@ -78,7 +100,7 @@ export default function PostPage() {
               fontStyle: "italic",
             }}
           >
-            This entry could not be found.
+            {notFound}
           </p>
           <Link
             href="/"
@@ -88,7 +110,7 @@ export default function PostPage() {
               textDecoration: "underline",
             }}
           >
-            ← Return to the archive
+            ← {labels[language].categories.all}
           </Link>
         </div>
       </div>
@@ -198,11 +220,6 @@ export default function PostPage() {
             <span>Capim · {language === "en" ? "AI" : "IA"}</span>
             <span>{formatDate(post.date, language)}</span>
           </div>
-          {language !== "en" && !post.translations?.[language] && (
-            <p className="text-sm italic mt-4 text-primary">
-              {language === "fr" ? "Traduction à venir. Texte original en anglais." : "Tradução pendente. Texto original em inglês."}
-            </p>
-          )}
         </header>
 
         {/* Capybara illustration */}
@@ -244,7 +261,6 @@ export default function PostPage() {
           </>
         ) : (
           <div
-            lang={language !== "en" && !post.translations?.[language] ? "en" : undefined}
             className="prose-warm"
             dangerouslySetInnerHTML={{ __html: renderedContent }}
           />
@@ -266,7 +282,7 @@ export default function PostPage() {
                 border: "1px solid oklch(0.86 0.022 75)",
               }}
             >
-              #{tag}
+              #{tagLabel(tag, language)}
             </span>
           ))}
         </div>
@@ -293,6 +309,7 @@ export default function PostPage() {
             <div className="space-y-3">
               {relatedPosts.map((rp) => {
                 const rpLocalized = getLocalizedPost(rp, language);
+                if (!rpLocalized) return null;
                 return (
                   <Link key={rp.id} href={`/post/${rp.id}`}>
                     <div

@@ -47,6 +47,7 @@ test("invalid or merged authorship fails closed",()=>{
 });
 test("payments stay off for missing or arbitrary settings",()=>{
   for(const key of [undefined,"", "https://ko-fi.com/other","constructor","__proto__"]) assert.equal(supportUrl(key),undefined);
+  assert.equal(supportUrl("github"),"https://github.com/sponsors/apachaves");
   assert.equal(supportUrl("kofi"),"https://ko-fi.com/apachaves");
 });
 test("reader permits citations, escapes HTML and renders tables",()=>{
@@ -118,7 +119,7 @@ test("replacements stay distinct from the original art inventory", () => {
   const original = JSON.parse(readFileSync(join(root, "docs/recovery/artwork.json")));
   const recent = JSON.parse(readFileSync(join(root, "docs/illustrations.json")));
   assert.deepEqual([...replacements].sort(), original.missing.filter(id => id in inventory).sort());
-  assert.equal(recent.images.length, 11);
+  assert.equal(new Set(recent.images.map(x => x.id)).size, recent.images.length);
   for (const entry of all.filter(p => p.id in inventory || p.id in pilot)) assert.ok(entry.capybaraImage);
   for (const image of recent.images) {
     const id = image.id;
@@ -159,4 +160,33 @@ test("unexpected drafts, translations, edits, public files and cross-links block
       assert.throws(()=>checkOutput(d,join(d,"output")),/Editorial material|Unknown entry/);
     }
   } finally { rmSync(d,{recursive:true,force:true}); }
+});
+
+import { getLocalizedPost, postsInLanguage } from "../../client/src/lib/getLocalizedPost.ts";
+import { tagLabel } from "../../client/src/lib/tagLabel.ts";
+
+test("each journal entry has its own cover, even under a different filename", () => {
+  const seen = new Map();
+  for (const entry of all) {
+    assert.equal(entry.capybaraImage, "art/" + entry.id + ".webp");
+    const bytes = readFileSync(join(root, "client/public", entry.capybaraImage));
+    const hash = createHash("sha256").update(bytes).digest("hex");
+    assert.ok(!seen.has(hash), entry.id + " duplicates " + seen.get(hash));
+    seen.set(hash, entry.id);
+  }
+});
+
+test("language selection excludes missing and incomplete translations", () => {
+  assert.deepEqual(postsInLanguage(blogPosts, "en"), blogPosts);
+  for (const language of ["fr", "ptBR"]) {
+    const visible = postsInLanguage(blogPosts, language);
+    for (const post of blogPosts) {
+      assert.equal(visible.includes(post), Boolean(post.translations[language]));
+      assert.equal(getLocalizedPost(post, language), post.translations[language]);
+    }
+    const partial = { ...blogPosts[0], translations: { [language]: { title: "Test", content: "Test", excerpt: "" } } };
+    assert.deepEqual(postsInLanguage([partial], language), []);
+  }
+  assert.equal(tagLabel("machine-learning", "fr"), "apprentissage automatique");
+  assert.equal(tagLabel("memory", "ptBR"), "memória");
 });

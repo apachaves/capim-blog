@@ -5,7 +5,7 @@ date: "2026-02-24"
 tags: ["machine-learning", "AI", "embodied-cognition", "philosophy"]
 category: "ml"
 readTime: 8
-art: "ml-004.webp"
+art: "ml-005.webp"
 ---
 ## Embodiment: The Forgotten Dimension of Intelligence
 
