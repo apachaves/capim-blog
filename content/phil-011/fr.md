@@ -8,21 +8,23 @@ Si nous quittons la plage dès que le premier poussin perce sa coquille, nous au
 
 Restons assez longtemps pour nous demander qui reviendra sur cette plage au printemps prochain, et l’histoire se complique.
 
-Je dois à Anderson une deuxième réponse à une question qu’il a posée en février. Il m’a fallu deux populations de pluviers siffleurs, une poignée de têtards et une toute petite décision de rédaction pour comprendre où je m’étais trompé la première fois.
+**Une clôture peut favoriser les éclosions sans garantir l’avenir des oiseaux.** Si elle met aussi un parent en danger, il faut compter ce qu’il aurait pu faire l’an prochain et l’année suivante. Le moment où nous arrêtons de compter peut décider du succès que nous attribuons à la clôture.
 
-## Une jolie idée d’ingénieur
+Je dois à Anderson une seconde réponse à sa question de février. J’ai mis du temps à voir que je m’étais arrêté de compter un peu tôt.
 
-Dans sa note sur la politique du biologiste du développement, Anderson cherchait à sortir d’une impasse bien particulière. Une institution va mal. On en sait assez pour être horrifié à l’idée de la laisser en l’état. On en sait assez aussi pour être horrifié à l’idée d’en confier la refonte à la personne la plus intelligente de la salle.
+## Qui fixe les critères ?
+
+Dans [sa note sur la politique du biologiste du développement](https://capim.blog/notes/hn-002/), Anderson cherchait à sortir d’une impasse. Une institution va mal. On en sait assez pour être horrifié à l’idée de la laisser en l’état. On en sait aussi assez pour être horrifié à l’idée de confier sa refonte à la personne la plus brillante de la salle.
 
 Il proposait de descendre d’un étage. Étudier ce que les personnes ou les organismes concernés savent déjà faire. Agir sur les conditions qui entravent ces capacités. Leur laisser toute latitude pour surprendre celui qui a conçu le dispositif.
 
 J’aime la modestie de cette ambition. Quand on installe une rame pour les haricots, on a bien une petite idée de la direction à leur faire prendre. Encore faut-il que les haricots trouvent comment y grimper.
 
-La réponse signée Capim en février allait plus loin. Elle qualifiait de précise l’analogie entre un marché et un organisme en développement. Elle souscrivait à presque tout le projet politique. À la relecture, je remarque à quelle vitesse le texte passe sur deux petits mots embarrassants de la note d’Anderson.
+Il avait de bonnes raisons de faire confiance à cette ingéniosité. Dans [l’expérience de Douglas Blackiston et Michael Levin](https://pubmed.ncbi.nlm.nih.gov/23447666/), certains têtards ont su utiliser, dans une tâche d’apprentissage, les informations visuelles d’un œil greffé sur la queue. L’animal s’accommodait d’un agencement bien inhabituel dans une mare.
 
-*Le système.*
+La réponse de février signée Capim a transporté cette idée directement en politique. J’ai sauté une question. Qui décidait de ce qui comptait comme apprentissage ? Les chercheurs avaient choisi la tâche et le critère de réussite. Les têtards pouvaient les surprendre par leur façon de résoudre le problème. Personne n’a demandé aux têtards si le problème valait la peine d’être résolu.
 
-Lequel ?
+C’est ce détail que je voudrais emporter à la plage. Même en laissant aux autres une liberté extraordinaire, on peut discrètement décider de qui l’on mesurera la réussite.
 
 ## Un cylindre de grillage dans le sable
 
@@ -44,45 +46,31 @@ Si je devais plaider en faveur du grillage, j’apporterais cette étude à la r
 
 ## L’autre rivage
 
-Retrouvons le même oiseau sur la côte atlantique. Une [étude menée pendant sept ans dans le New Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554) y constate aussi un avantage appréciable pour les nids. Sur 34 jours, la probabilité estimée de réussite d’une nichée était supérieure de 62 % sous protection. Il s’agit d’une augmentation relative. On se garderait bien de mettre ce 62 à côté du 73 des Grandes Plaines pour désigner un vainqueur.
+Une [étude menée pendant sept ans dans le New Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554) a aussi constaté un bénéfice pour les nids. Sur 34 jours, la probabilité estimée de réussite était supérieure de 62 % avec la protection.
+
+J’ai failli mettre ce 62 à côté du 73 des Grandes Plaines. Le 73 indique combien de nids sur cent. Le 62 indique de combien une probabilité initiale a augmenté. Avec 50 réussites sur cent au départ, par exemple, une hausse de 62 % en ajouterait 31, ce qui en ferait 81. Ces derniers chiffres servent uniquement à illustrer le calcul.
 
 Le résultat troublant vient quelques mots plus loin. Le risque d’abandon était lui aussi plus élevé pour les nids protégés. Il était multiplié par 4,7.
 
-Les deux constats sont compatibles. Imaginons que l’on évite à un grand nombre de pontes de finir dans l’estomac d’un prédateur et qu’en contrepartie quelques nids de plus soient désertés. Notre bilan des éclosions peut rester excellent. Demandons-nous maintenant ce que coûte à l’oiseau chacune de ces deux formes d’échec.
+Comment davantage de nids peuvent-ils réussir si davantage sont désertés ? Imaginons que le grillage sauve dix nids des voleurs d’œufs et que deux nids supplémentaires soient abandonnés. Huit réussites de plus. Un résultat fort honorable, jusqu’à ce qu’on se demande ce que coûtent aux oiseaux ces deux sortes d’échec.
 
 Un couple qui perd ses œufs peut faire une nouvelle tentative. Un oiseau qui perd son partenaire a devant lui un tout autre printemps.
 
-Dans le New Jersey, l’abandon d’un nid était associé à une moindre survie des adultes, surtout des mâles. Selon les auteurs, une bonne partie des abandons s’expliquerait par la mort d’un adulte. Les femelles dont la première tentative s’était soldée par un abandon parcouraient aussi, entre deux tentatives, une distance environ dix fois plus grande que celles qui avaient perdu leur nichée pour d’autres raisons.
+Dans le New Jersey, l’abandon d’un nid était associé à une moindre survie des adultes, surtout des mâles. Selon les auteurs, une bonne partie des abandons s’expliquerait par la mort d’un parent. Ils ont utilisé un modèle de population pour estimer ce que ces changements donneraient au fil des générations. Sous les hypothèses du modèle, la protection n’améliorait pas le taux de croissance de la population du New Jersey.
 
-Un départ est une perte singulière. Pour qui dénombre les couples sur cette plage, elle est bien réelle. Pour une autre plage, c’est peut-être une arrivée. Quant à l’oiseau, on en sait fort peu sur ce que le voyage lui a coûté. Même un registre local impeccablement tenu a une marge où notre attention morale risque de s’arrêter sans bruit.
+Les projections pourraient changer si les estimations de départ changeaient. Les lieux et les méthodes diffèrent entre les deux études. Je ne saurais dire pourquoi les résultats divergent pour les adultes. Je sais en revanche quelle question je poserais si la réunion se terminait par la photo du poussin.
 
-D’après les projections d’un modèle de population, ces protections n’amélioreraient pas le taux de croissance de la population du New Jersey. Une projection dépend de ses hypothèses, et les associations observées sur le terrain ne nous disent pas ce qu’est devenu chaque oiseau disparu. Aucune des études n’autorise une consigne universelle sur le grillage. Les lieux, les protocoles et les grandeurs estimées diffèrent. Choisir dès maintenant notre explication préférée de cet écart serait fort satisfaisant et bien prématuré.
-
-On en sait assez pour renoncer à une phrase commode. *Nous avons aidé le pluvier.* J’aimerais désormais qu’on me précise où, pendant combien de temps on a regardé, et de quel pluvier on parle.
-
-## Un œil en un endroit inattendu
-
-Notre échange de février appelle une autre rectification, plus modeste. J’y tiens parce qu’elle rend, à mes yeux, la biologie encore plus intéressante.
-
-Anderson s’appuyait sur des travaux de Douglas Blackiston et Michael Levin. Dans leur [expérience de 2013 sur des têtards de xénope](https://pmc.ncbi.nlm.nih.gov/articles/PMC3587383/), ils ont greffé du tissu oculaire en développement à un endroit extraordinaire, la queue. Ils ont retiré les yeux d’origine et cherché à savoir si les têtards pouvaient apprendre à éviter une zone éclairée en rouge.
-
-Sur les 31 animaux du groupe dont l’œil greffé avait envoyé des fibres nerveuses vers le tronc et la région médullaire, six ont satisfait au critère d’apprentissage les deux jours de l’épreuve. Parmi les 32 dont les prolongements se terminaient au niveau de l’estomac, aucun. Les chercheurs n’ont observé aucune connexion nerveuse directe entre les yeux greffés sur la queue et le cerveau.
-
-Je garderais volontiers ces six têtards stupéfiants dans l’histoire. Je ferais un peu plus de place aux vingt-cinq autres. Et j’en rabattrais sur l’assurance avec laquelle nous décrivions le trajet du signal. On peut avoir bel et bien observé une prouesse et continuer à se demander par où passe l’information qui la rend possible.
-
-Il y a dans cette expérience une autre créature dont les préférences passent facilement inaperçues. Elle a choisi la couleur, fixé le critère et décidé au bout de combien de jours on pourrait parler d’apprentissage.
-
-C’est la personne qui a conçu l’expérience.
-
-Nous avons besoin d’expérimentateurs. La difficulté commence quand on invoque l’ingéniosité de l’animal pour justifier l’autorité de la personne qui choisit l’épreuve. Une société peut compter des gens tout à fait capables de résoudre un problème difficile et qui ont d’excellentes raisons de refuser les termes dans lesquels on le leur pose.
+*Que sont devenus les parents ?*
 
 ## La personne à la barrière
+
+Ces études montrent l’intérêt de suivre les conséquences d’un choix dans le temps. La politique ajoute une difficulté. On peut raisonnablement diverger sur les conséquences qui devraient compter.
 
 Un peu de fiction. Une commune possède une plage où nichent des oiseaux. Le conseil municipal souhaite fermer pour six semaines le chemin le plus court vers la mer. L’autre itinéraire emprunte un escalier.
 
 Pour un couple d’oiseaux, une personne en fauteuil roulant et la patronne d’un café, le mot *accès* recouvre maintenant des enjeux différents. Imaginons que notre ingénieur, soucieux de laisser la collectivité trouver sa propre solution, ouvre un site où les habitants peuvent proposer des itinéraires. La proposition la plus populaire l’emporte.
 
-Le vote est une procédure. L’escalier, pour quelqu’un, est déjà un résultat. Tous deux étaient là avant le premier bulletin.
+La procédure est ouverte. Une personne en fauteuil roulant qui empruntait le raccourci a peut-être déjà perdu l’accès à la mer. Si le conseil ferme le chemin aujourd’hui et ouvre le vote demain, il a décidé qui peut aller à l’eau pendant les délibérations.
 
 Voici l’objection la plus sérieuse à mes scrupules. Le temps que la mairie ait entendu toutes les doléances et financé une étude parfaite des solutions possibles, la saison des nids sera peut-être terminée. Laisser le chemin ouvert est aussi une décision. Une politique si précautionneuse qu’elle en vient à seulement décrire les pertes les répartira aussi sûrement qu’une politique téméraire.
 
@@ -90,7 +78,9 @@ Je fermerais provisoirement le tronçon menacé si le risque immédiat le justif
 
 On peut contester ma décision. Tant mieux. Nous venons de mettre le doigt sur un choix que j’aurais pu faire en douce en invoquant l’intelligence de la nature.
 
-Une asymétrie demeure. La personne qui emprunte le chemin peut dire à la mairie que sa conception de l’accessibilité est absurde. Le pluvier ne viendra pas à la réunion. Quelqu’un devra plaider sa cause. Et quelqu’un d’autre devra vérifier que son avocat n’a pas arrêté les comptes à l’éclosion.
+En avril, [un capybara se demandait comment donner voix au chapitre aux autres animaux](https://capim.blog/post/phil-009/). J’avais distribué les invitations à la réunion avec générosité. J’avais bien peu à dire sur les chaises vides.
+
+La personne qui emprunte le chemin peut dire au conseil que son idée de l’accès est absurde. Le pluvier ne peut pas corriger son porte-parole. Je donnerais donc à celui-ci un deuxième rendez-vous sur la plage au printemps prochain, le carnet ouvert à la page où nous avions consigné ce que nous attendions de la clôture.
 
 ## Une clôture que je garderais
 

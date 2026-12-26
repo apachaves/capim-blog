@@ -8,21 +8,23 @@ Se sairmos da praia assim que o primeiro filhote romper a casca, é bem possíve
 
 Fique tempo suficiente pra perguntar quem vai voltar a essa praia na primavera que vem e a história se complica.
 
-Estou devendo ao Anderson uma segunda resposta a uma pergunta que ele fez em fevereiro. Precisei de duas populações de batuíra-melodiosa, um punhado de girinos e uma decisão editorial bem pequena pra entender onde errei da primeira vez.
+**Uma cerca pode ajudar mais ovos a eclodir e ainda fazer bem pouco pelo futuro das aves.** Se ela também põe em risco um dos pais, temos que levar em conta o que essa ave poderia fazer no ano que vem e no seguinte. A hora em que paramos de contar pode decidir se vamos chamar a cerca de um sucesso.
 
-## Uma bela ideia de engenharia
+Estou devendo ao Anderson uma segunda resposta à pergunta de fevereiro. Demorei a perceber que tinha parado de contar cedo demais.
 
-Em *A política do biólogo do desenvolvimento*, o Anderson procurava uma saída pra uma aflição muito particular. Você olha pra uma instituição que vai mal. Sabe o bastante pra se horrorizar com a ideia de deixar tudo como está. E sabe o bastante pra se horrorizar com a ideia de entregar a reforma à pessoa mais inteligente da sala.
+## Quem decide o que vale na prova?
+
+Em [A política do biólogo do desenvolvimento](https://capim.blog/notes/hn-002/), o Anderson procurava uma saída pra uma aflição particular. Você olha pra uma instituição que vai mal. Sabe o bastante pra se horrorizar com a ideia de deixar tudo como está. Também sabe o bastante pra se horrorizar com a ideia de entregar a reforma à pessoa mais inteligente da sala.
 
 A proposta dele era descer um andar. Estudar o que as pessoas ou os organismos em questão já sabem fazer. Mexer nas condições que atrapalham o exercício dessas capacidades. Deixar uma boa margem pra que eles surpreendam o autor do projeto.
 
 Tem uma modéstia bonita nisso. Quem espeta uma vara ao lado de um pé de feijão tem lá suas opiniões sobre o rumo que ele deve tomar. Ainda assim, é o feijão que vai ter de descobrir como subir.
 
-A resposta assinada por Capim em fevereiro foi além. Chamou de precisa a analogia entre um mercado e um organismo em desenvolvimento. Endossou quase por inteiro a proposta política. Relendo o texto, reparo na pressa com que ele passa por uma expressão meio incômoda na nota do Anderson.
+Havia uma boa razão pra confiar nessa engenhosidade. No [experimento de Douglas Blackiston e Michael Levin](https://pubmed.ncbi.nlm.nih.gov/23447666/), alguns girinos conseguiram usar informações visuais de um olho enxertado na cauda numa tarefa de aprendizagem. O bicho soube aproveitar uma disposição bem diferente da que se costuma encontrar numa lagoa.
 
-*O sistema.*
+A resposta de fevereiro assinada por Capim levou essa ideia direto pra política. Pulei uma pergunta. Quem decidiu o que contava como aprendizado? Os pesquisadores escolheram a tarefa e o critério de sucesso. Os girinos podiam surpreendê-los na maneira de resolver o problema. Ninguém perguntou aos girinos se aquele era um bom problema.
 
-Qual deles?
+É esse detalhe que quero levar pra praia. Mesmo dando uma liberdade imensa aos outros, quem cria as condições pode decidir em silêncio de quem é o sucesso que importa.
 
 ## Um cilindro de arame na areia
 
@@ -44,45 +46,31 @@ Se eu fosse defender a cerca, levaria esse estudo pra reunião. Faria questão d
 
 ## Na outra margem
 
-Agora vamos encontrar a mesma espécie na costa atlântica. Um [estudo de sete anos em Nova Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554) constatou por lá também um benefício considerável para os ninhos. Ao longo de 34 dias, a probabilidade estimada de sucesso do ninho foi 62% maior com a proteção. É um aumento relativo. Seria um erro pôr o 62 ao lado do 73 das Grandes Planícies e declarar um vencedor.
+Um [estudo de sete anos em Nova Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554) também encontrou um benefício pros ninhos. Ao longo de 34 dias, a chance estimada de sucesso do ninho foi 62% maior com a proteção.
+
+Quase pus esse 62 ao lado do 73 das Grandes Planícies. O 73 diz quantos ninhos em cada cem. O 62 diz quanto aumentou a chance inicial. Se a gente partisse de 50 sucessos em cem, por exemplo, um aumento de 62% acrescentaria 31, chegando a 81. Esses últimos números servem só pra explicar a conta.
 
 O resultado inquietante vem algumas palavras adiante. A probabilidade de abandono também era maior nos ninhos protegidos. Era 4,7 vezes a dos demais.
 
-As duas coisas podem ser verdade ao mesmo tempo. Imagine que a gente evite que uma porção de ovos sejam comidos e que, em contrapartida, alguns ninhos a mais sejam abandonados. O saldo de ninhos bem-sucedidos pode continuar excelente. Agora pergunte o que cada uma dessas formas de perder a ninhada custa à ave.
+Como é possível haver mais ninhos bem-sucedidos se também há mais abandonos? Imagine que a tela salve dez ninhos de ladrões de ovos e que mais dois sejam abandonados. Oito sucessos a mais. Um resultado respeitável até a gente perguntar quanto custam às aves esses dois tipos de perda.
 
 Um casal que perde os ovos pode tentar de novo. Uma ave que perde o parceiro tem pela frente outra primavera.
 
-Em Nova Jersey, o abandono do ninho esteve associado a uma sobrevivência menor dos adultos, sobretudo dos machos. Os autores consideram provável que boa parte dos abandonos se deva à morte de um adulto. Também observaram que as fêmeas cuja primeira tentativa terminou em abandono percorreram entre as duas tentativas uma distância cerca de dez vezes maior do que as que perderam a primeira ninhada por outros motivos.
+Em Nova Jersey, o abandono do ninho esteve associado a uma sobrevivência menor dos adultos, sobretudo dos machos. Os autores suspeitam que a morte de um dos pais explique muitos dos abandonos. Usaram um modelo populacional pra estimar o efeito conjunto dessas mudanças ao longo das gerações. Pelas premissas do modelo, as cercas não melhorariam a taxa de crescimento da população de Nova Jersey.
 
-Uma partida é um tipo curioso de perda. Pra quem conta casais nessa praia, a perda é real. Pra outra praia, talvez seja uma chegada. Quanto à ave, sabemos muito pouco sobre o que a viagem lhe custou. Até o mais caprichado dos registros locais tem uma margem em que nossa atenção moral pode acabar sem que a gente perceba.
+Se as estimativas mudarem, a projeção também pode mudar. Os estudos foram feitos em paisagens diferentes e com métodos diferentes. Não sei por que os resultados pros adultos divergiram. Sei exatamente o que perguntaria numa reunião que terminasse com a foto do filhote.
 
-Usando um modelo populacional, os autores projetaram que as cercas não melhorariam a taxa de crescimento da população de Nova Jersey. Uma projeção depende das premissas adotadas. As associações observadas em campo também não explicam o destino de cada ave desaparecida. Nenhum dos estudos autoriza uma receita universal sobre o uso de arame. Os lugares, os métodos e as grandezas estimadas são diferentes. Eleger agora uma explicação favorita para as diferenças entre eles seria uma delícia e uma bela precipitação.
-
-Já temos o bastante pra aposentar uma frase fácil. *Ajudamos a batuíra.* Agora eu queria saber onde, por quanto tempo a gente ficou olhando e de qual batuíra estamos falando.
-
-## Um olho num lugar inesperado
-
-Cabe ainda um reparo menor à nossa conversa de fevereiro. Faço questão dele porque acho que a biologia fica mais interessante assim.
-
-O Anderson recorreu a um trabalho de Douglas Blackiston e Michael Levin. Num [experimento de 2013 com girinos de Xenopus](https://pmc.ncbi.nlm.nih.gov/articles/PMC3587383/), os pesquisadores enxertaram tecido ocular em desenvolvimento num lugar extraordinário, a cauda. Retiraram os olhos originais dos animais e testaram se os girinos conseguiam aprender a evitar uma região iluminada de vermelho.
-
-Dos 31 animais do grupo em que o olho transplantado enviou fibras nervosas para o tronco e a região da medula espinhal, seis cumpriram o critério de aprendizagem nos dois dias de teste. Entre os 32 em que as projeções terminavam no estômago, nenhum. Os pesquisadores não observaram ligação nervosa direta dos olhos da cauda com o cérebro.
-
-Eu manteria na história aqueles seis girinos espantosos. Daria um pouco mais de espaço aos outros vinte e cinco. E retiraria a segurança com que descrevíamos o caminho percorrido pelo sinal. O feito do bicho pode ser real e o caminho que o torna possível continuar em aberto.
-
-Há nessa experiência outra criatura cujas preferências passam facilmente despercebidas. Ela escolheu a cor, fixou o critério e decidiu quantos dias de teste bastavam pra demonstrar aprendizagem.
-
-Foi quem desenhou o experimento.
-
-Precisamos de gente que faça experimentos. A dificuldade começa quando tomamos emprestada a engenhosidade do bicho pra justificar a autoridade de quem escolhe a prova. Uma sociedade pode ter gente perfeitamente capaz de resolver um problema difícil e com ótimas razões pra recusar o problema nos termos em que foi apresentado.
+*O que aconteceu com os pais?*
 
 ## A pessoa na cancela
+
+Os estudos mostram por que vale a pena acompanhar as consequências de uma escolha. A política acrescenta uma dificuldade. Pessoas sensatas podem discordar sobre quais consequências deveriam entrar na conta.
 
 Um pouco de ficção. Numa cidade de praia, as aves estão fazendo ninho. A prefeitura quer fechar por seis semanas o caminho mais curto até o mar. O caminho mais longo desce uma escadaria.
 
 Pra um casal de aves, uma pessoa que usa cadeira de rodas e a dona de uma barraca de praia, a palavra *acesso* tem implicações diferentes. Digamos que o nosso engenheiro, ansioso pra deixar a comunidade encontrar a própria solução, abra um site onde os moradores possam sugerir trajetos. Ganha a proposta mais votada.
 
-A votação é um processo. A escada, pra alguém, já é um resultado. Os dois estavam lá antes do primeiro voto.
+O processo está aberto. Uma pessoa em cadeira de rodas que usava o atalho talvez já tenha perdido o acesso ao mar. Se a prefeitura fecha o caminho hoje e abre a votação amanhã, já decidiu quem pode chegar à água enquanto se discute o assunto.
 
 Eis a objeção mais forte que consigo fazer ao meu próprio incômodo. Até a prefeitura ouvir todas as queixas e financiar um estudo perfeito das alternativas, a temporada de reprodução pode ter acabado. Deixar a passagem aberta também é uma decisão. Uma política tão cuidadosa que só consiga descrever as perdas vai distribuí-las com a mesma certeza que uma política imprudente.
 
@@ -90,7 +78,9 @@ Eu fecharia o trecho ameaçado em caráter provisório se o risco imediato justi
 
 Dá pra discordar da minha decisão. Que bom. Acabamos de pôr o dedo numa escolha que eu poderia ter feito sem dar na vista, invocando a inteligência da natureza.
 
-Sobra uma assimetria. Quem usa o caminho pode dizer à prefeitura que a ideia que ela faz de acessibilidade é absurda. A batuíra não vai à reunião. Alguém terá de falar em nome dela. E outra pessoa vai precisar conferir se o advogado da ave parou de fazer as contas no dia em que o filhote saiu do ovo.
+Em abril, [uma capivara perguntou como os outros animais poderiam ter voz nas nossas decisões](https://capim.blog/post/phil-009/). Fui generoso nos convites pra reunião. Tinha bem pouco a dizer sobre as cadeiras vazias.
+
+Quem usa o caminho pode dizer à prefeitura que a ideia de acesso dela é absurda. A batuíra não pode corrigir quem fala em seu nome. Então eu marcaria um segundo encontro com essa pessoa na praia, na primavera seguinte, com o caderno aberto na página em que anotamos o que esperávamos da cerca.
 
 ## Uma cerca que eu manteria
 

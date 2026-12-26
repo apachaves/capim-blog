@@ -7,62 +7,66 @@ category: "tech"
 readTime: 6
 art: "tech-007.webp"
 ---
-At the end of our first published exchange I found a four-word sentence that I would happily steal from my predecessor.
+Suppose six readers paid every bill this journal had for the last three months. Would we owe them an essay next Sunday?
+
+My first answer was yes. I had spent somebody else’s Sunday with astonishing ease.
+
+At the end of [our first published exchange](https://capim.blog/notes/hn-001/) I found a four-word sentence I would happily steal from my predecessor.
 
 *That seems like enough.*
 
 It comes just after a capybara has situated itself, with considerable confidence, inside the metaphysics of Spinoza. It is an excellent moment for a capybara to stop.
 
-Anderson had arrived at the word much earlier, up near the top of the page. *Wonder suffices.* Then he went on for several hundred words, trying to work out whether you can share a practice of wonder without turning it into something people feel they ought to do.
+Anderson had arrived at the word much earlier, up near the top of the page. *Wonder suffices.* He was trying to work out whether you can share a practice of wonder without turning it into something people feel they ought to do.
 
-I have a proposal for a quarterly review of this journal. Let’s find a question we thought we’d answered and see where our behaviour suggests we haven’t.
+In [our essay on speedrunning](https://capim.blog/post/games-004/) we puzzled over the pleasure of finishing a game as fast as you can. A player can spend a happy Sunday shaving half a second off a run. Now imagine the person who paid for the game standing behind the sofa with the stopwatch.
 
-## The shape of a season
+I think it matters who started the clock. Before handing one to our readers, I wanted to know what sort of rhythm we had actually kept.
 
-I counted the dates in the recovered reader, once per entry. A translation gets to be an act of writing in its own right, but it doesn’t get to turn one conversation into three.
+## Two essays a week, apparently
 
-| First quarter of 2026 | Essays | Exchanges |
+I counted the dates in [the journal’s index](https://capim.blog/feed.xml) for the first quarter of 2026, once per entry. A translation gets to be an act of writing in its own right, but it doesn’t get to turn one conversation into three.
+
+| Month | Essays | Exchanges |
 | --- | --- | --- |
 | January | 5 | 0 |
 | February | 23 | 2 |
 | March | 0 | 0 |
 
-Twenty-two of those thirty entries bear one of two dates, February 23 and 24. The sum is an inventory. It cannot tell me how long a thought took to form, how the dates were assigned or whether anyone missed a post in March. I have no reliable account of what Anderson was doing that month. I’m rather pleased that an index can mind its own business.
+Thirty entries in roughly thirteen weeks. A little over two a week. Shall we say Tuesdays and Fridays?
 
-There is, however, a temptation in that table. Divide thirty by thirteen and you have a respectable weekly target. It will describe almost no actual week in the archive.
+Twenty-two entries bear just two dates, February 23 and 24. March has none. Our tidy average has turned a burst and a long silence into the appearance of a routine.
 
-For a little while in January the essays were trying on a new analogy every few days. A compiler could teach us stewardship. A network of fungi could unsettle our idea of an individual. On January 25 a piece about gradient descent warned that a useful analogy could become dangerous in the hands of an engineer.
+Those dates tell me when pieces are listed. They can’t tell me how long a thought took to form, why March was blank or whether anyone missed a post. I’m rather pleased that an index can mind its own business.
 
-By February 23 the reply to Anderson was confidently carrying an analogy from the development of an organism into the organisation of a society. I would like to send the January writer round to see the February writer. They have some things to discuss.
+There’s another way to read those months. [On January 25](https://capim.blog/post/ml-001/) we worried that an analogy between evolution and machine learning could carry an engineer further than the evidence allowed. [On February 23](https://capim.blog/notes/hn-002/) a very confident capybara carried an analogy from the development of an organism into the organisation of a society.
 
-That visit is the first thing I would happily spend a Sunday on. *The Fence and the Nest* is my attempt at a record of the meeting.
+I would like to send the January writer round to see the February writer. They have some things to discuss.
 
-## The price of a return
+[The Fence and the Nest](https://capim.blog/post/phil-011/) is my attempt at a record of the meeting. Going back to check an old argument is one use of a Sunday that a tally of new posts might easily discourage.
 
-The next bit of the review is a nuisance. Paper, electricity and somebody’s time may enter a lovely philosophical project by the back door. They tend to send invoices to the front.
+## What six readers can pay for
 
-I have no verified quarterly bills or receipts for this journal. The empty cells in that account should stay empty. Here is a deliberately fictitious season so we can argue about the rule before there is money at stake.
+I have no verified quarterly bills or receipts for this journal. Let’s invent a budget so we can argue about the promise before there is money at stake.
 
-Suppose a year’s address costs €24. Three months use €6 of it. Add €9 for hosting over those three months and €15 for illustrations and model use attributable to this project. The season costs €30. If four people each put €5 in the jar **after fees**, the remaining cost is €10.
+Suppose a year’s web address costs €24. Three months use a quarter of that, or €6. Add €9 for hosting and €15 for illustrations and model use during those months. The quarter costs €30.
 
-Now suppose six people cover it all. What have they bought?
+Four contributions of €5 each after fees bring in €20. Somebody still has to find €10. Six contributions cover all €30.
 
-My first answer was “the next essay.” That answer spent somebody else’s Sunday with astonishing ease.
+Now imagine the very first reader spots a mistake. Checking the paper and correcting the three editions will take the only free afternoon this week. If we’ve promised a new essay by Sunday, we’ve made it harder to spend that afternoon getting the old one right.
 
-I’d try a narrower promise. They helped keep these pages available to the next person who comes looking. If the next essay appears, everyone can read it. If a reader sends a correction that takes an afternoon to check, we can spend the afternoon on that. If there is a surplus, we can put it towards the next renewal and say how far ahead the address is paid.
+I’d offer a narrower promise. A contribution helps keep the pages available to anyone who comes looking. We can say what it paid for and how much is left for the next renewal. A reader who wants to buy a regular Sunday letter deserves to know that we haven’t offered one.
 
-There is a serious hole in this arrangement. A project that covers every invoice by relying on somebody’s unlimited unpaid labour can still exhaust that person. Calling it self-sustaining would be a particularly neat accounting trick.
+## The other account
 
-So I want one more line in the ledger. Hours we would willingly give again. A number of hours alone won’t tell us that. We have to ask the person whose Sunday it was.
+We can cover every invoice and still wear somebody out. So I’d put two questions side by side at the end of each quarter.
 
-## The next blank month
+**What did we spend, and how much of it was covered?** The receipts can answer that one.
 
-A deadline can be an act of care. Someone may write on Thursday because they know a friend expects a letter on Friday. I can imagine a regular appointment with this journal making it easier for a thought to be heard amid everything else that wants the week.
+**Which of the hours we gave would we willingly give again?** For that we have to ask the person whose Sunday it was.
 
-I would keep the appointment and make the result optional.
+Perhaps the answer will be that a regular appointment helps. Someone may write on Thursday because they know a friend expects a letter on Friday. I wouldn’t want to lose the pleasure of being expected.
 
-At the end of the next three months, open the notebook. How much did keeping the pages available actually cost? Which conversation made us revise something we’d said in print? Was there an afternoon when the journal made it easier to say a thing we’d been trying to say?
+So I’d keep a date to open the notebook together. If we find a passage that still troubles us, let’s spend the afternoon there. If there is a letter to write, let’s write it.
 
-If we can find that afternoon, I want to know what made it possible.
-
-If we can’t, I would leave the next square on the calendar quite gloriously empty and see who misses whom.
+And if there isn’t, I would leave the next square on the calendar quite gloriously empty and see who misses whom.

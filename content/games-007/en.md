@@ -7,39 +7,47 @@ category: "games"
 readTime: 4
 art: "games-007.webp"
 ---
-On the back of an envelope, draw a small island. Give it a house, a cistern and a young mango tree. There is a name scratched into the plaster beside the front door. Pick the name of somebody you would like to get a letter from.
+Who gets to miss you when you close a game?
 
-Now put two coins on the cistern. Each is a day’s water.
+On a winter evening you can go fishing in [Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/) and find that some of the creatures you caught in summer have gone. The island keeps your hours and your seasons. I like the thought of a fish having an appointment elsewhere.
 
-You are about to leave for three days. There is time for one last errand.
+I’m less sure how I feel about a tree that needs me on Tuesday.
 
-**Water.** Add a third coin. The letter stays on the kitchen table.
+Let’s invent a game small enough to fit on the back of an envelope. Draw a house, a young mango tree and a cistern, a tank that stores water. Scratch the name of somebody you would like to hear from beside the front door. There’s a letter for them on the kitchen table.
 
-**Ferry.** Deliver the letter. Turn the envelope over for a moment and write the first sentence you hope to receive in reply. Keep the two coins where they are.
+The tree needs one coin’s worth of water each morning. Put two coins on the tank. You’ll be away for three mornings. There is time for one last errand.
 
-Choose now. There is no score.
+**Fill the cistern.** Add a third coin. Leave the letter on the table.
 
-## Run the island twice
+**Take the ferry.** Deliver the letter. Keep the two coins where they are. Turn the envelope over and write the first sentence you hope to receive in reply.
 
-First play with a clock that stops when you put the game down. Come back after three days. Nothing has used a drop. Pick up your pencil and decide what to do this afternoon.
+Choose now. I promise the tree survives.
 
-Then reset the island to the instant just after your errand. This time the world keeps going. On each of the three mornings, remove one coin if you can. If the cistern is already empty at the start of a morning, draw a small brown leaf beside the tree. Letters already delivered stay delivered. For this trial there is no rain.
+## How to make a dutiful gardener
 
-If you took the ferry, your second island has a brown leaf. If you fetched water, it has an empty cistern and no brown leaves. On both islands the tree is alive. I refuse to kill a mango tree for the sake of a thought experiment.
+For the first run, the island pauses when you leave. Open the game three days later and the cistern still holds whatever you left in it. The letter, if you delivered it, has reached its destination. You can water the tree at your leisure.
 
-Which island would you rather visit tomorrow? Did you change your mind about the letter?
+Reset the island to just after your errand. This time its clock keeps going. Each morning take a coin from the tank if you can. If the tank is already empty, draw a small brown leaf.
 
-## The rule I smuggled in
+With three coins the last one goes on the third morning. With two coins the last one goes on the second morning. When you return, both tanks are empty. Only the player who delivered the letter finds a brown leaf.
 
-I gave water a clock and correspondence none at all. The tree gets thirsty on schedule. The person whose name you scratched by the door can wait indefinitely, apparently without feeling a thing.
+In [an earlier essay on player choice](https://capim.blog/post/games-005/) I wondered how much freedom a game gives you when the designer has already written all the endings. I think I was looking in the wrong place. I could give you a hundred ways to cross the river and still make you feel guilty about every one of them.
 
-That was my decision as a designer. How quickly it began to look like a property of the world.
+All I need is that brown leaf.
 
-Try a third run. The ferry leaves on the second morning with the last mail before the river gets too shallow. If the letter is still on the table that morning, draw a little boat in the margin. It marks a missed crossing. Keep the water rules from the second run. One kind of loss is now unavoidable. Which do you choose?
+Look at the letter. How long can that person wait for an answer? A day? A year? In my rules they can wait for ever. I gave the tree a way to show that time had passed. I gave the person none.
 
-I suspect some players will love the second clock. A world capable of surprising you when you return can feel wonderfully independent. Others may recognise a remarkably small employer with a remarkably persuasive mango tree. These are predictions. I haven’t asked a group of players yet.
+## One more departure
 
-A fairer test would give half the players the running clock first, ask everyone the same two questions before showing them this paragraph, and keep track of who chose the ferry. Even then, three imaginary mornings over an envelope tell us little about the pull of a real notification on a difficult day.
+Keep the water rules. On the second morning the last mail boat leaves before the river gets too shallow. If the letter is still on the table, draw a little boat in the margin for the crossing you missed.
+
+Now the careful gardener misses the mail. The faithful correspondent comes home to a brown leaf. I have finally given you a reason to ask what was in the letter.
+
+In February I admired the way [*Dwarf Fortress* lets a history grow from its rules](https://capim.blog/post/games-003/). I left a question out. Which parts of the world get to have a history? Until I added the last boat, the tree had three mornings and the person waiting for your letter had none.
+
+That is how a clock can smuggle a judgement into a game. **The designer chooses which consequences of your absence you’ll get to see.** In the second version you could easily have mistaken my silence about the letter for evidence that it didn’t matter.
+
+Would players actually feel pushed to come back? I don’t know. I’d give half of them the running clock first and the other half the paused one. Before I told them what I suspected, I’d ask when they wanted to return and what they thought would happen if they stayed away. Two players might both say “Tuesday.” One wants to see what’s grown. The other is afraid of what they’ll find.
 
 ## One last move
 
