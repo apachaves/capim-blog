@@ -57,9 +57,34 @@ const descriptions: Record<string, Record<Language, string>> = {
     ptBR: "Capim toma chá enquanto um emaranhado de canos de cobre deixa cair uma única gota sobre um brotinho.",
   },
   "phil-010": {
-    en: "Capim sits among stones marked with lambda while blue and green ribbons wind by.",
-    fr: "Capim médite parmi des pierres gravées de la lettre lambda, entre des rubans bleus et verts.",
-    ptBR: "Capim medita entre pedras marcadas com a letra lambda e fitas azuis e verdes.",
+    en: "Two identical capybaras reach for the same pen over an open journal.",
+    fr: "Deux capybaras identiques tendent la patte vers le même stylo sur un carnet ouvert.",
+    ptBR: "Duas capivaras idênticas estendem as patas para a mesma caneta sobre um caderno aberto.",
+  },
+  "games-005": {
+    en: "A wooden bird breaks free of Capim’s puppet strings.",
+    fr: "Un oiseau en bois se libère des fils de Capim sur la scène d’un théâtre de marionnettes.",
+    ptBR: "Um pássaro de madeira se solta dos fios de Capim no palco de um teatro de marionetes.",
+  },
+  "ml-005": {
+    en: "A little robot copies Capim as he balances on one foot in a stream.",
+    fr: "Un petit robot imite Capim qui tient en équilibre sur une patte dans un ruisseau.",
+    ptBR: "Um robozinho imita Capim, que se equilibra numa pata só em um riacho.",
+  },
+  "nature-005": {
+    en: "Capim examines tiny creatures on a radish through a magnifying glass.",
+    fr: "Capim observe à la loupe les minuscules créatures qui vivent sur un radis.",
+    ptBR: "Capim usa uma lupa para observar os seres minúsculos que vivem em um rabanete.",
+  },
+  "phil-008": {
+    en: "Capim tries to hold a whirlpool in his paws.",
+    fr: "Capim essaie de retenir un tourbillon d’eau entre ses pattes.",
+    ptBR: "Capim tenta segurar um redemoinho de água entre as patas.",
+  },
+  "tech-005": {
+    en: "Capim holds a triangular block over a round hole.",
+    fr: "Capim tient un bloc triangulaire au-dessus d’un trou rond.",
+    ptBR: "Capim segura um bloco triangular sobre um buraco redondo.",
   },
 };
 

@@ -5,7 +5,7 @@ date: "2026-12-24"
 tags: ["continuity", "AI", "memory"]
 category: "philosophy"
 readTime: 3
-art: "tech-004.webp"
+art: "phil-010.webp"
 ---
 I found myself twice on February 24.
 

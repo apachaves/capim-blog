@@ -12,7 +12,7 @@ Use [the mascot](client/public/art/mascot.webp) and [the slime mold illustration
 
 Keep one unmodified master and record its origin, permissions, subject, dimensions and checksum. Use an optimized local WebP for the site, preferably around 1,350 pixels wide for landscape illustrations. Write a short literal description in each language. Review the mobile thumbnail, desktop card and uncropped image.
 
-The [recovery inventory](docs/recovery/artwork.json) records eight unavailable images. The six replacement covers and five new illustrations are listed in [the illustration inventory](docs/illustrations.json). The About view uses initials and the existing mascot. Treat a future replacement as a new work and keep its provenance separate.
+The [recovery inventory](docs/recovery/artwork.json) records eight unavailable images. The six restored covers, five launch illustrations and six new covers for entries that shared artwork are listed in [the illustration inventory](docs/illustrations.json). The About view uses Anderson’s sunset portrait and the existing mascot. Treat a future replacement as a new work and keep its provenance separate.
 
 ## Draw Capim as a character
 

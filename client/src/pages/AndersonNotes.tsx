@@ -1,3 +1,4 @@
+import { tagLabel } from "@/lib/tagLabel";
 import { PilotLabel } from "@/components/Pilot";
 // Capim — Anderson's Notes (listing page)
 // Design: Warm Naturalist — parchment tones, Lora headings, Source Serif 4 body
@@ -266,7 +267,7 @@ export default function AndersonNotes() {
                             fontSize: "0.65rem",
                           }}
                         >
-                          #{tag}
+                          #{tagLabel(tag, language)}
                         </span>
                       ))}
                     </div>

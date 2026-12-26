@@ -1,5 +1,6 @@
+import { tagLabel } from "@/lib/tagLabel";
 import { pilot } from "@/lib/pilot";
-import { describeArt, replacements } from "@/lib/artwork";
+import { describeArt } from "@/lib/artwork";
 import { PilotLabel, PilotGuide } from "@/components/Pilot";
 import { labels } from "@/lib/labels";
 // Capim — Home Page
@@ -10,11 +11,9 @@ import { useState, useMemo, useEffect } from "react";
 import { Link } from "wouter";
 import { blogPosts, type Category } from "@/lib/blogData";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { getLocalizedPost } from "@/lib/getLocalizedPost";
+import { getLocalizedPost, postsInLanguage } from "@/lib/getLocalizedPost";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
-
-const PAGE_TITLE = "Capim \u2014 Notes on Nature, Technology & Philosophy";
 
 const CATEGORY_ICONS: Record<Category, string> = {
   philosophy: "◎",
@@ -46,6 +45,7 @@ function CategoryBadge({ category }: { category: Category }) {
 function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number }) {
   const { language } = useLanguage();
   const localized = getLocalizedPost(post, language);
+  if (!localized) return null;
 
   return (
     <Link href={`/post/${post.id}`}>
@@ -58,7 +58,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
       >
         {/* Capybara image strip — if available */}
         {post.capybaraImage && (
-          <div className={replacements.has(post.id) || post.id in pilot ? "w-full aspect-[3/2] overflow-hidden" : "w-full h-36 overflow-hidden"}>
+          <div className="w-full aspect-[3/2] overflow-hidden">
             <img
               loading={index < 3 ? "eager" : "lazy"}
               src={post.capybaraImage}
@@ -72,9 +72,6 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
           {/* Top row: category + date */}
           <div className="flex items-center justify-between mb-3 flex-wrap gap-2">
             <CategoryBadge category={post.category} />
-            {language !== "en" && !post.translations?.[language] && (
-              <span className="text-xs italic">{labels[language].original}</span>
-            )}
             <span
               className="text-xs"
               style={{
@@ -125,7 +122,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
                     fontSize: "0.7rem",
                   }}
                 >
-                  #{tag}
+                  #{tagLabel(tag, language)}
                 </span>
               ))}
             </div>
@@ -157,25 +154,27 @@ export default function Home() {
   const { language } = useLanguage();
 
   useEffect(() => {
-    document.title = PAGE_TITLE;
-  }, []);
+    document.title = "Capim — " + labels[language].subtitle;
+  }, [language]);
+
+  const available = useMemo(() => postsInLanguage(blogPosts, language), [language]);
 
   const filtered = useMemo(() => {
     const order = Object.keys(pilot);
-    const sorted = [...blogPosts].sort(
+    const sorted = [...available].sort(
       (a, b) => b.date.localeCompare(a.date) || order.indexOf(a.id) - order.indexOf(b.id)
     );
     if (activeCategory === "all") return sorted;
     return sorted.filter((p) => p.category === activeCategory);
-  }, [activeCategory]);
+  }, [activeCategory, available]);
 
   const counts = useMemo(() => {
-    const c: Record<string, number> = { all: blogPosts.length };
-    blogPosts.forEach((p) => {
+    const c: Record<string, number> = { all: available.length };
+    available.forEach((p) => {
       c[p.category] = (c[p.category] || 0) + 1;
     });
     return c;
-  }, []);
+  }, [available]);
 
   return (
     <div
@@ -196,7 +195,7 @@ export default function Home() {
           <div className="mb-4 flex justify-center">
             <img
               src={import.meta.env.BASE_URL + "art/mascot.webp"}
-              alt="Capim mascot — a cozy capybara"
+              alt=""
               className="w-28 h-28 object-cover rounded-full"
               style={{
                 border: "3px solid oklch(0.86 0.022 75)",

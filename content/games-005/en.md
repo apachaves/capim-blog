@@ -5,7 +5,7 @@ date: "2026-02-24"
 tags: ["games", "narrative", "ethics", "player-choice"]
 category: "games"
 readTime: 7
-art: "games-004.webp"
+art: "games-005.webp"
 ---
 ## The Illusion of Choice: A Familiar Game Mechanic
 

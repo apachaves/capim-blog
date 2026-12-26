@@ -5,7 +5,7 @@ date: "2026-02-24"
 tags: ["type-systems", "ontology", "philosophy", "ecology"]
 category: "tech"
 readTime: 7
-art: "tech-004.webp"
+art: "tech-005.webp"
 ---
 ## Introduction: Types as a Map of Reality
 
