@@ -1,3 +1,8 @@
+import { tagLabel } from "@/lib/tagLabel";
+import { pilot } from "@/lib/pilot";
+import { describeArt } from "@/lib/artwork";
+import { PilotLabel, PilotGuide } from "@/components/Pilot";
+import { labels } from "@/lib/labels";
 // Capim — Home Page
 // Design: Warm Naturalist — parchment sidebar, serif typography, cozy card grid
 // Mood: calm, intellectual, like browsing a well-curated library
@@ -6,20 +11,9 @@ import { useState, useMemo, useEffect } from "react";
 import { Link } from "wouter";
 import { blogPosts, type Category } from "@/lib/blogData";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { getLocalizedPost } from "@/lib/getLocalizedPost";
+import { getLocalizedPost, postsInLanguage } from "@/lib/getLocalizedPost";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
-
-const PAGE_TITLE = "Capim \u2014 Notes on Nature, Technology & Philosophy";
-
-const CATEGORY_LABELS: Record<Category | "all", string> = {
-  all: "All Notes",
-  philosophy: "Philosophy",
-  tech: "Technology",
-  nature: "Nature",
-  ml: "Machine Learning",
-  games: "Games & Fiction",
-};
 
 const CATEGORY_ICONS: Record<Category, string> = {
   philosophy: "◎",
@@ -32,17 +26,18 @@ const CATEGORY_ICONS: Record<Category, string> = {
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
   const locale = lang === "fr" ? "fr-FR" : lang === "ptBR" ? "pt-BR" : "en-US";
-  return d.toLocaleDateString(locale, { month: "long", day: "numeric", year: "numeric" });
+  return d.toLocaleDateString(locale, { timeZone: "UTC", month: "long", day: "numeric", year: "numeric" });
 }
 
 function CategoryBadge({ category }: { category: Category }) {
+  const { language } = useLanguage();
   return (
     <span
       className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 text-xs font-medium border rounded-sm cat-${category}`}
       style={{ fontFamily: "'Lora', Georgia, serif", letterSpacing: "0.03em" }}
     >
       <span className="text-[10px]">{CATEGORY_ICONS[category]}</span>
-      {category.charAt(0).toUpperCase() + category.slice(1)}
+      {labels[language].categories[category]}
     </span>
   );
 }
@@ -50,22 +45,24 @@ function CategoryBadge({ category }: { category: Category }) {
 function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number }) {
   const { language } = useLanguage();
   const localized = getLocalizedPost(post, language);
+  if (!localized) return null;
 
   return (
     <Link href={`/post/${post.id}`}>
       <article
         className="group relative border border-border rounded-sm bg-card hover:shadow-md transition-all duration-300 cursor-pointer overflow-hidden gentle-emerge"
         style={{
-          animationDelay: `${index * 0.05}s`,
+          animationDelay: `${Math.min(index, 6) * 0.05}s`,
           animationFillMode: "both",
         }}
       >
         {/* Capybara image strip — if available */}
         {post.capybaraImage && (
-          <div className="w-full h-36 overflow-hidden">
+          <div className="w-full aspect-[3/2] overflow-hidden">
             <img
+              loading={index < 3 ? "eager" : "lazy"}
               src={post.capybaraImage}
-              alt={`Illustration for: ${localized.title}`}
+              alt={describeArt(post.id, language, localized.title)}
               className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
             />
           </div>
@@ -73,7 +70,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
 
         <div className="p-5">
           {/* Top row: category + date */}
-          <div className="flex items-center justify-between mb-3">
+          <div className="flex items-center justify-between mb-3 flex-wrap gap-2">
             <CategoryBadge category={post.category} />
             <span
               className="text-xs"
@@ -87,6 +84,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
             </span>
           </div>
 
+          <PilotLabel id={post.id} />
           {/* Title */}
           <h2
             className="text-base font-semibold mb-2 leading-snug group-hover:text-primary transition-colors duration-200"
@@ -124,7 +122,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
                     fontSize: "0.7rem",
                   }}
                 >
-                  #{tag}
+                  #{tagLabel(tag, language)}
                 </span>
               ))}
             </div>
@@ -156,24 +154,27 @@ export default function Home() {
   const { language } = useLanguage();
 
   useEffect(() => {
-    document.title = PAGE_TITLE;
-  }, []);
+    document.title = "Capim — " + labels[language].subtitle;
+  }, [language]);
+
+  const available = useMemo(() => postsInLanguage(blogPosts, language), [language]);
 
   const filtered = useMemo(() => {
-    const sorted = [...blogPosts].sort(
-      (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+    const order = Object.keys(pilot);
+    const sorted = [...available].sort(
+      (a, b) => b.date.localeCompare(a.date) || order.indexOf(a.id) - order.indexOf(b.id)
     );
     if (activeCategory === "all") return sorted;
     return sorted.filter((p) => p.category === activeCategory);
-  }, [activeCategory]);
+  }, [activeCategory, available]);
 
   const counts = useMemo(() => {
-    const c: Record<string, number> = { all: blogPosts.length };
-    blogPosts.forEach((p) => {
+    const c: Record<string, number> = { all: available.length };
+    available.forEach((p) => {
       c[p.category] = (c[p.category] || 0) + 1;
     });
     return c;
-  }, []);
+  }, [available]);
 
   return (
     <div
@@ -193,8 +194,8 @@ export default function Home() {
           {/* Capybara mascot */}
           <div className="mb-4 flex justify-center">
             <img
-              src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png"
-              alt="Capim mascot — a cozy capybara"
+              src={import.meta.env.BASE_URL + "art/mascot.webp"}
+              alt=""
               className="w-28 h-28 object-cover rounded-full"
               style={{
                 border: "3px solid oklch(0.86 0.022 75)",
@@ -221,7 +222,7 @@ export default function Home() {
               fontStyle: "italic",
             }}
           >
-            Notes on nature, technology,<br />and the space between.
+            {labels[language].subtitle}
           </p>
 
           {/* Language switcher */}
@@ -239,7 +240,7 @@ export default function Home() {
               fontFamily: "'JetBrains Mono', monospace",
             }}
           >
-            Browse
+            {labels[language].browse}
           </div>
           <ul className="space-y-0.5">
             {(["all", "philosophy", "tech", "nature", "ml", "games"] as const).map((cat) => (
@@ -270,7 +271,7 @@ export default function Home() {
                         {CATEGORY_ICONS[cat as Category]}
                       </span>
                     )}
-                    {CATEGORY_LABELS[cat]}
+                    {labels[language].categories[cat]}
                   </span>
                   <span
                     className="text-xs"
@@ -290,9 +291,8 @@ export default function Home() {
         {/* Sidebar links */}
         <div className="px-4 pb-2 space-y-0.5">
           {[
-            { href: "/notes", icon: "✧", label: "Anderson's Notes" },
-            { href: "/about", icon: "✦", label: "About Us" },
-            { href: "/support", icon: "♡", label: "Support" },
+            { href: "/notes", icon: "✧", label: labels[language].notes },
+            { href: "/about", icon: "✦", label: labels[language].about },
           ].map((link) => (
             <Link
               key={link.href}
@@ -333,7 +333,7 @@ export default function Home() {
               fontStyle: "italic",
             }}
           >
-            "The question is not whether to intervene in nature — we've been intervening for ten thousand years. The question is how to intervene wisely."
+            {labels[language].quote}
           </p>
         </div>
       </aside>
@@ -360,7 +360,7 @@ export default function Home() {
                 borderColor: activeCategory === cat ? "oklch(0.42 0.10 155)" : "oklch(0.86 0.022 75)",
               }}
             >
-              {cat === "all" ? "All" : cat.charAt(0).toUpperCase() + cat.slice(1)}
+              {labels[language].categories[cat]}
             </button>
           ))}
         </div>
@@ -379,7 +379,7 @@ export default function Home() {
                 letterSpacing: "-0.02em",
               }}
             >
-              {CATEGORY_LABELS[activeCategory]}
+              {labels[language].categories[activeCategory]}
             </h2>
             <p
               className="text-xs mt-0.5"
@@ -389,13 +389,14 @@ export default function Home() {
                 fontStyle: "italic",
               }}
             >
-              {filtered.length} {filtered.length === 1 ? "note" : "notes"}, sorted by recency
+              {filtered.length} · {labels[language].order}
             </p>
           </div>
         </div>
 
         {/* Posts grid */}
         <div className="p-6">
+          {activeCategory === "all" && <PilotGuide />}
           {filtered.length === 0 ? (
             <div className="text-center py-16">
               <div
@@ -411,7 +412,7 @@ export default function Home() {
                   fontStyle: "italic",
                 }}
               >
-                No notes in this category yet.
+                {labels[language].empty}
               </p>
             </div>
           ) : (

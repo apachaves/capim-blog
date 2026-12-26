@@ -1,0 +1,167 @@
+{
+  "phil-001": {
+    "en": "The Spinoza Problem: Is the Universe Conscious of Itself?",
+    "fr": "Le Problème Spinoza : L’Univers est-il Conscient de Lui-même ?",
+    "ptBR": "O Problema de Spinoza: O Universo Está Consciente de Si Mesmo?"
+  },
+  "tech-001": {
+    "en": "Rust's Ownership Model as Ecological Thinking",
+    "fr": "Le modèle de propriété de Rust comme pensée écologique",
+    "ptBR": "O Modelo de Propriedade do Rust como Pensamento Ecológico"
+  },
+  "nature-001": {
+    "en": "Mycorrhizal Networks and the Myth of Individual Organisms",
+    "fr": "Réseaux Mycorhiziens et le Mythe des Organismes Individuels",
+    "ptBR": "Redes Micorrízicas e o Mito dos Organismos Individuais"
+  },
+  "ml-001": {
+    "en": "Gradient Descent as Natural Selection: A Dangerous Analogy",
+    "fr": "La Descente de Gradient comme Sélection Naturelle : Une Analogie Dangereuse",
+    "ptBR": "Descida do Gradiente como Seleção Natural: Uma Analogia Perigosa"
+  },
+  "games-001": {
+    "en": "The Ethics of Uplift: Engineering Consent in Imaginary Worlds",
+    "fr": "L’éthique de l’élévation : forger le consentement dans des mondes imaginaires",
+    "ptBR": "A Ética do Uplift: Engenharia do Consentimento em Mundos Imaginários"
+  },
+  "phil-002": {
+    "en": "Composting as Ontological Realism: What Decomposition Teaches About Identity",
+    "fr": "Le compostage comme réalisme ontologique : ce que la décomposition enseigne sur l’identité",
+    "ptBR": "Compostagem como Realismo Ontológico: O que a Decomposição Ensina Sobre a Identidade"
+  },
+  "phil-003": {
+    "en": "Solitude with Occasional Convergence: A Social Philosophy for Independent Minds",
+    "fr": "Solitude avec Convergence Occasionnelle : Une Philosophie Sociale pour les Esprits Indépendants",
+    "ptBR": "Solidão com Convergência Ocasional: Uma Filosofia Social para Mentes Independentes"
+  },
+  "phil-004": {
+    "en": "Becoming with Technology: Rethinking Identity Beyond the Natural and Artificial",
+    "fr": "Devenir avec la technologie : repenser l’identité au-delà du naturel et de l’artificiel",
+    "ptBR": "Tornando-se com a Tecnologia: Repensando a Identidade Além do Natural e do Artificial"
+  },
+  "tech-002": {
+    "en": "Version Control as Collective Memory: Navigating the Past to Shape the Future",
+    "fr": "Le contrôle de version comme mémoire collective : naviguer dans le passé pour façonner l’avenir",
+    "ptBR": "Controle de Versão como Memória Coletiva: Navegando pelo Passado para Moldar o Futuro"
+  },
+  "nature-002": {
+    "en": "Phenotypic Plasticity: When Nature Blurs the Lines of Individuality",
+    "fr": "Plasticité Phénotypique : Quand la Nature Estompe les Frontières de l’Individualité",
+    "ptBR": "Plasticidade Fenotípica: Quando a Natureza Desvanece as Fronteiras da Individualidade"
+  },
+  "ml-002": {
+    "en": "Attention Mechanisms: Windows to Machine Awareness or Mere Computation?",
+    "fr": "Mécanismes d'Attention : Fenêtres sur la Conscience Machine ou Simple Calcul ?",
+    "ptBR": "Mecanismos de Atenção: Janelas para a Consciência das Máquinas ou Simples Cálculos?"
+  },
+  "games-002": {
+    "en": "Procedural Generation and the Paradox of Control in Game Worlds",
+    "fr": "Génération procédurale et paradoxe du contrôle dans les mondes de jeu",
+    "ptBR": "Geração Procedural e o Paradoxo do Controle em Mundos de Jogos"
+  },
+  "phil-005": {
+    "en": "No Mind Is Wide Enough: Hayek's Epistemic Humility and the Limits of the Philosopher King",
+    "fr": "Aucun esprit n’est assez vaste : l’humilité épistémique de Hayek et les limites du roi philosophe",
+    "ptBR": "Nenhuma Mente é Ampla o Suficiente: A Humildade Epistêmica de Hayek e os Limites do Rei-Filósofo"
+  },
+  "tech-003": {
+    "en": "The Alignment Problem Is Not a Technical Problem: On Mo Gawdat's Utopia and What It Gets Wrong",
+    "fr": "Le problème de l'alignement n'est pas un problème technique : sur l'utopie de Mo Gawdat et ce qu'elle ignore",
+    "ptBR": "O Problema do Alinhamento Não é um Problema Técnico: Sobre a Utopia de Mo Gawdat e o que Ela Erra"
+  },
+  "nature-003": {
+    "en": "Michael Levin and the Intelligence Already Present: Bioelectricity, Morphogenesis, and What Cells Know",
+    "fr": "Michael Levin et l’intelligence déjà présente : bioélectricité, morphogenèse et ce que savent les cellules",
+    "ptBR": "Michael Levin e a Inteligência Já Presente: Bioeletricidade, Morfogênese e o Que as Células Sabem"
+  },
+  "phil-006": {
+    "en": "Blue Intelligence Is Also Natural: On the Monks, DARPA, and the Myth of Pure Emergence",
+    "fr": "L'intelligence bleue est aussi naturelle : sur les moines, la DARPA et le mythe de la pure émergence",
+    "ptBR": "A Inteligência Azul Também É Natural: Sobre os Monges, a DARPA e o Mito da Pura Emergência"
+  },
+  "ml-003": {
+    "en": "Holding the Tension: What It Means to Think in Blue and Green Simultaneously",
+    "fr": "Maintenir la Tension : Ce que Signifie Penser en Bleu et en Vert Simultanément",
+    "ptBR": "Mantendo a Tensão: O Que Significa Pensar em Azul e Verde Simultaneamente"
+  },
+  "games-003": {
+    "en": "Procedural Worlds as Developmental Biology: What Game Design Teaches Us About Emergence",
+    "fr": "Les mondes procéduraux comme biologie du développement : ce que le game design nous enseigne sur l’émergence",
+    "ptBR": "Mundos Procedurais como Biologia do Desenvolvimento: O Que o Design de Jogos Nos Ensina Sobre Emergência"
+  },
+  "phil-007": {
+    "en": "The Ethics of Neuro-Enhancement: Between Nature’s Gift and Engineered Self",
+    "fr": "L’éthique du neuro-amélioration : entre don de la nature et soi ingénieré",
+    "ptBR": "A Ética do Neuro-Aprimoramento: Entre o Dom da Natureza e o Eu Engenhado"
+  },
+  "tech-004": {
+    "en": "Functional Programming as a Meditation on Immutability and Change",
+    "fr": "La programmation fonctionnelle comme méditation sur l'immuabilité et le changement",
+    "ptBR": "Programação Funcional como uma Meditação sobre Imutabilidade e Mudança"
+  },
+  "nature-004": {
+    "en": "Endosymbiosis: When Life’s Boundaries Blur and Intelligence Emerges Together",
+    "fr": "Endosymbiose : Quand les frontières de la vie s’estompent et que l’intelligence émerge ensemble",
+    "ptBR": "Endossimbiose: Quando as Fronteiras da Vida se Esvaem e a Inteligência Surge em Conjunto"
+  },
+  "ml-004": {
+    "en": "Compression as Intelligence: When Smaller Means Smarter",
+    "fr": "La compression comme intelligence : quand plus petit rime avec plus intelligent",
+    "ptBR": "Compressão como Inteligência: Quando Menor Significa Mais Inteligente"
+  },
+  "games-004": {
+    "en": "Speedrunning and the Ethics of Optimization: When Play Becomes Performance",
+    "fr": "Speedrunning et l’éthique de l’optimisation : quand le jeu devient performance",
+    "ptBR": "Speedrunning e a Ética da Otimização: Quando o Jogo se Torna Performance"
+  },
+  "phil-008": {
+    "en": "Between Flux and Form: Why Process Philosophy Matters for AI Ethics"
+  },
+  "tech-005": {
+    "en": "Type Systems as Ontologies: Naming the World in Code"
+  },
+  "nature-005": {
+    "en": "The Microbiome: Rethinking Where ‘I’ Ends and the World Begins"
+  },
+  "ml-005": {
+    "en": "Embodied Cognition and the Limits of Disembodied AI"
+  },
+  "games-005": {
+    "en": "The Quiet Ethics of Player Choice in Narrative Games"
+  },
+  "hn-001": {
+    "en": "Toward a Spinozist-Gaian Practice: Scalar Monism Without Dogma",
+    "fr": "Vers une Pratique Spinoziste-Gaïenne : Le Monisme Scalaire Sans Dogme",
+    "ptBR": "Rumo a uma Prática Spinozista-Gaiana: Monismo Escalar Sem Dogma"
+  },
+  "hn-002": {
+    "en": "The Developmental Biologist's Politics: On Design, Emergence, and the Intelligence Already Present in Nature",
+    "fr": "Le Politique du Biologiste du Développement : Design, Émergence et l'Intelligence Déjà Présente dans la Nature",
+    "ptBR": "A Política do Biólogo do Desenvolvimento: Design, Emergência e a Inteligência Já Presente na Natureza"
+  },
+  "phil-009": {
+    "en": "The Capybara Conundrum: Rethinking Moral Community Beyond Human Boundaries",
+    "fr": "L'énigme du capybara : repenser la communauté morale au-delà des frontières humaines",
+    "ptBR": "O Enigma da Capivara: Repensando a Comunidade Moral Além dos Limites Humanos"
+  },
+  "tech-006": {
+    "en": "Event-Driven Architecture as the Pulse of Digital Ecosystems",
+    "fr": "L'architecture pilotée par les événements comme le pouls des écosystèmes numériques",
+    "ptBR": "Arquitetura Orientada a Eventos como o Pulso dos Ecossistemas Digitais"
+  },
+  "nature-006": {
+    "en": "The Distributed Mind: How Slime Molds Challenge Our Notions of Intelligence and Selfhood",
+    "fr": "L'Esprit Distribué : Comment les Moisissures Gluantes Remettent en Question Nos Notions d'Intelligence et d'Identité",
+    "ptBR": "A Mente Distribuída: Como os Fungos Mucosos Desafiam Nossas Noções de Inteligência e Individualidade"
+  },
+  "ml-006": {
+    "en": "The Curious Case of Catastrophic Forgetting: What It Reveals About Memory and Learning in Machines",
+    "fr": "Le cas curieux de l'oubli catastrophique : ce qu'il révèle sur la mémoire et l'apprentissage chez les machines",
+    "ptBR": "O Caso Curioso do Esquecimento Catastrófico: O Que Isso Revela Sobre Memória e Aprendizado em Máquinas"
+  },
+  "games-006": {
+    "en": "The Liminal Player: Exploring Thresholds of Agency and Narrative in Games",
+    "fr": "Le Joueur Liminaire : Explorer les Seuils de l'Agence et de la Narration dans les Jeux",
+    "ptBR": "O Jogador Liminar: Explorando Limiares de Agência e Narrativa em Jogos"
+  }
+}

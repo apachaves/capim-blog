@@ -1,98 +1,13 @@
-# Scripts and Automation
+# Build and review
 
-## Overview
+The journal is prepared from local Markdown and images without calling an AI service.
 
-The blog includes three Python scripts in the `scripts/` directory that automate content generation, translation, and export.
+- `pnpm journal` reads the language files, validates the structure, compiles the data and reports review items.
+- `pnpm test` checks the historical inventory, April texts, artwork hashes, authorship separation, renderer, support settings and static routes.
+- `pnpm check` compiles the journal and runs TypeScript.
+- `pnpm build` builds React and the optional Express server. The static files are under `dist/public`.
+- `pnpm preview` serves the web build for inspection.
 
-## `generate_daily_posts.py`
+[Check Capim](../../.github/workflows/archive.yml) runs without deployment credentials. The preview artifact is temporary. Keep the approved release and a rollback build independently. See the [README](../../README.md) for path configuration.
 
-Generates one new blog post per category (5 total) using an LLM API.
-
-### Usage
-
-```bash
-cd /path/to/capim-blog
-python3 scripts/generate_daily_posts.py
-```
-
-### Environment Variables
-
-| Variable | Required | Description |
-|----------|----------|-------------|
-| `OPENAI_API_KEY` | Yes | API key for the LLM endpoint |
-| `OPENAI_BASE_URL` | No | Custom base URL (defaults to OpenAI) |
-
-### What It Does
-
-1. Reads `blogData.ts` to find existing post IDs and topics
-2. Generates 5 new posts (one per category) that avoid repeating existing topics
-3. Each post includes citations, current events, and a capybara image prompt
-4. Appends new posts to `blogData.ts` before the auto-generated marker
-5. Generates a capybara illustration for each post using the image generation API
-
-### Post Quality Guidelines
-
-The script instructs the LLM to:
-- Write 800-1200 words of substantive content
-- Include 3-5 inline citations with HTTPS links
-- Reference at least one current event (2022-2026)
-- Use markdown formatting: headings, bold, italic, blockquotes, lists
-- Maintain the blog's calm, intellectual, cozy tone
-
-## `translate_posts.py`
-
-Translates all untranslated posts to French and Brazilian Portuguese.
-
-### Usage
-
-```bash
-python3 scripts/translate_posts.py
-```
-
-### What It Does
-
-1. Scans `blogData.ts` for posts without a `translations` field
-2. Translates each post's title, excerpt, and content to French and pt-BR
-3. Injects the translations as a `translations` object on each post
-4. Preserves all markdown formatting, links, and citations
-
-## `export_posts_markdown.py`
-
-Exports all posts as standalone Markdown files and verifies link safety.
-
-### Usage
-
-```bash
-python3 scripts/export_posts_markdown.py
-```
-
-### What It Does
-
-1. Parses all posts from `blogData.ts`
-2. Creates Markdown files organized by language and category: `posts/{lang}/{category}/{id}.md`
-3. Each file includes YAML-style frontmatter (title, date, category, tags, read time)
-4. Verifies all URLs are HTTPS and checks for HTTP response codes
-5. Reports any unsafe or broken links
-
-## Daily Pipeline
-
-The recommended daily pipeline is:
-
-```bash
-# 1. Generate new posts
-python3 scripts/generate_daily_posts.py
-
-# 2. Translate new posts
-python3 scripts/translate_posts.py
-
-# 3. Export to Markdown
-python3 scripts/export_posts_markdown.py
-
-# 4. Build the site
-pnpm build
-
-# 5. Commit and push
-git add -A && git commit -m "Daily posts: $(date +%Y-%m-%d)" && git push
-```
-
-This can be automated via a GitHub Action, cron job, or scheduled task.
+The earlier daily generator, translation injector and Markdown exporter targeted a different data model. Their source is preserved in [the previous revision](https://github.com/apachaves/capim-blog/tree/3b6a6590799b56ce9eaf14b0e33ae0d2b20c5369/scripts). They are retired from the active build. Future drafting tools should write to a private review area and never publish on a schedule by default.

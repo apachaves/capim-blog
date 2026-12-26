@@ -1,7 +1,12 @@
+import { tagLabel } from "@/lib/tagLabel";
+import { describeArt, replacementLabel, replacements } from "@/lib/artwork";
+import { PilotLabel, FurtherReading } from "@/components/Pilot";
+import { Conversation } from "@/components/Conversation";
 // Capim — Human Note Page (individual reading view)
 // Design: Warm Naturalist — parchment tones, Lora headings, Source Serif 4 body
 // Shows Anderson's shared note followed by Capim's commentary
 
+import { renderMarkdown } from "@/lib/markdown";
 import { useMemo } from "react";
 import { Link, useParams } from "wouter";
 import { humanNotes } from "@/lib/humanNotes";
@@ -9,8 +14,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
 
-const CAPIM_IMG =
-  "https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png";
+const CAPIM_IMG = import.meta.env.BASE_URL + "art/mascot.webp";
 
 const LABELS = {
   en: {
@@ -36,65 +40,12 @@ const LABELS = {
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
   const locale = lang === "fr" ? "fr-FR" : lang === "ptBR" ? "pt-BR" : "en-US";
-  return d.toLocaleDateString(locale, {
+  return d.toLocaleDateString(locale, { timeZone: "UTC",
     weekday: "long",
     month: "long",
     day: "numeric",
     year: "numeric",
   });
-}
-
-// Markdown renderer (same as PostPage)
-function renderMarkdown(md: string): string {
-  let html = md
-    .replace(/```(\w*)\n([\s\S]*?)```/g, (_m, _lang, code) => {
-      const escaped = code.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-      return `<pre><code>${escaped}</code></pre>`;
-    })
-    .replace(/`([^`]+)`/g, "<code>$1</code>")
-    .replace(/^## (.+)$/gm, "<h2>$1</h2>")
-    .replace(/^### (.+)$/gm, "<h3>$1</h3>")
-    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-    .replace(/\*([^*\n]+?)\*/g, "<em>$1</em>")
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
-    .replace(/^> (.+)$/gm, "<blockquote>$1</blockquote>")
-    .replace(/^- (.+)$/gm, "<li>$1</li>")
-    .replace(/(<li>.*<\/li>\n?)+/g, (m) => `<ul>${m}</ul>`);
-
-  // Tables
-  html = html.replace(
-    /\|(.+)\|\n\|[-| :]+\|\n((?:\|.+\|\n?)*)/g,
-    (_match, headerRow, bodyRows) => {
-      const headers = headerRow.split("|").map((h: string) => h.trim()).filter(Boolean);
-      const headerHtml = headers.map((h: string) => `<th>${h}</th>`).join("");
-      const rows = bodyRows.trim().split("\n").map((row: string) => {
-        const cells = row.split("|").map((c: string) => c.trim()).filter(Boolean);
-        return `<tr>${cells.map((c: string) => `<td>${c}</td>`).join("")}</tr>`;
-      }).join("");
-      return `<table><thead><tr>${headerHtml}</tr></thead><tbody>${rows}</tbody></table>`;
-    }
-  );
-
-  html = html
-    .split(/\n\n+/)
-    .map((block) => {
-      const trimmed = block.trim();
-      if (!trimmed) return "";
-      if (
-        trimmed.startsWith("<h2>") ||
-        trimmed.startsWith("<h3>") ||
-        trimmed.startsWith("<pre>") ||
-        trimmed.startsWith("<blockquote>") ||
-        trimmed.startsWith("<ul>") ||
-        trimmed.startsWith("<table>")
-      ) {
-        return trimmed;
-      }
-      return `<p>${trimmed.replace(/\n/g, " ")}</p>`;
-    })
-    .join("\n");
-
-  return html;
 }
 
 export default function HumanNotePage() {
@@ -217,7 +168,7 @@ export default function HumanNotePage() {
         <LanguageSwitcher compact />
       </nav>
 
-      <article className="max-w-2xl mx-auto px-6 py-12">
+      <article className="max-w-2xl md:max-w-3xl lg:max-w-[52rem] mx-auto px-6 py-12">
         {/* Header */}
         <header className="mb-10">
           <div className="flex items-center gap-3 mb-4">
@@ -234,6 +185,7 @@ export default function HumanNotePage() {
             </span>
           </div>
 
+          <PilotLabel id={note.id} />
           <h1
             className="text-2xl sm:text-3xl font-bold mb-4 leading-tight"
             style={{
@@ -269,10 +221,13 @@ export default function HumanNotePage() {
           >
             <img
               src={note.capybaraImage}
-              alt={`Illustration for: ${localized.title}`}
+              alt={describeArt(note.id, language, localized.title)}
               className="w-full"
               style={{ display: "block" }}
             />
+            {replacements.has(note.id) && (
+              <p className="text-center italic text-xs py-2">{replacementLabel[language]}</p>
+            )}
           </div>
         )}
 
@@ -328,7 +283,7 @@ export default function HumanNotePage() {
                 fontFamily: "'JetBrains Mono', monospace",
               }}
             >
-              {t.capimReflection}
+              {t.capimReflection} · {language === "en" ? "AI" : "IA"}
             </span>
           </div>
           <div
@@ -340,6 +295,9 @@ export default function HumanNotePage() {
             dangerouslySetInnerHTML={{ __html: renderedCapim }}
           />
         </section>
+
+        <Conversation id={note.id} />
+        <FurtherReading id={note.id} />
 
         {/* Tags */}
         <div
@@ -357,7 +315,7 @@ export default function HumanNotePage() {
                 border: "1px solid oklch(0.86 0.022 75)",
               }}
             >
-              #{tag}
+              #{tagLabel(tag, language)}
             </span>
           ))}
         </div>

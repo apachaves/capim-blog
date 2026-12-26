@@ -1,0 +1,58 @@
+name: Check Capim
+on:
+  push:
+    branches: [taking-root-again]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm install --global pnpm@10.4.1
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test
+      - run: pnpm check
+      - run: pnpm build
+        env:
+          CAPIM_BASE: /capim-blog/
+          CAPIM_ORIGIN: https://apachaves.github.io
+      - name: Verify the project path and direct article links
+        run: |
+          test -s dist/public/art/mascot.webp
+          test -s dist/public/feed.xml
+          grep -q 'src="/capim-blog/assets/' dist/public/post/phil-009/index.html
+          grep -q 'href="https://apachaves.github.io/capim-blog/notes/hn-002/"' dist/public/notes/hn-002/index.html
+      - name: Load the built journal in Chrome
+        run: |
+          mkdir -p "$RUNNER_TEMP/preview/capim-blog"
+          cp -a dist/public/. "$RUNNER_TEMP/preview/capim-blog/"
+          python3 -m http.server 4182 --bind 127.0.0.1 --directory "$RUNNER_TEMP/preview" > "$RUNNER_TEMP/http.log" 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          url=http://127.0.0.1:4182/capim-blog
+          curl --retry 5 --retry-connrefused --fail -sS "$url/" > /dev/null
+          check() {
+            google-chrome --headless --disable-gpu --user-data-dir="$RUNNER_TEMP/capim-chrome" --dump-dom "$url/$1" > "$RUNNER_TEMP/page.html"
+            grep -qF "$2" "$RUNNER_TEMP/page.html"
+          }
+          check '' 'href="/capim-blog/post/phil-009"'
+          check 'post/phil-009/' 'Beyond Speciesism'
+          check 'notes/hn-002/' 'href="/capim-blog/post/nature-003"'
+          check 'support/' 'Suggest a topic or correction'
+          if grep -Eq 'href="https://(ko-fi.com|buymeacoffee.com|github.com/sponsors)' "$RUNNER_TEMP/page.html"; then exit 1; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capim-static-preview
+          path: dist/public
+          include-hidden-files: true
+          retention-days: 5

@@ -1,3 +1,5 @@
+import { tagLabel } from "@/lib/tagLabel";
+import { PilotLabel } from "@/components/Pilot";
 // Capim — Anderson's Notes (listing page)
 // Design: Warm Naturalist — parchment tones, Lora headings, Source Serif 4 body
 // Shows all human-shared notes with Capim's commentary previews
@@ -8,13 +10,12 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
 
-const CAPIM_IMG =
-  "https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png";
+const CAPIM_IMG = import.meta.env.BASE_URL + "art/mascot.webp";
 
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
   const locale = lang === "fr" ? "fr-FR" : lang === "ptBR" ? "pt-BR" : "en-US";
-  return d.toLocaleDateString(locale, { month: "long", day: "numeric", year: "numeric" });
+  return d.toLocaleDateString(locale, { timeZone: "UTC", month: "long", day: "numeric", year: "numeric" });
 }
 
 const LABELS = {
@@ -204,6 +205,7 @@ export default function AndersonNotes() {
                     </span>
                   </div>
 
+                  <PilotLabel id={note.id} />
                   {/* Title */}
                   <h2
                     className="text-lg font-semibold mb-3 group-hover:text-primary transition-colors duration-200"
@@ -265,7 +267,7 @@ export default function AndersonNotes() {
                             fontSize: "0.65rem",
                           }}
                         >
-                          #{tag}
+                          #{tagLabel(tag, language)}
                         </span>
                       ))}
                     </div>
