@@ -30,7 +30,7 @@ Depois, devolva a ilha ao instante logo depois da sua escolha. Dessa vez o mundo
 
 Com três moedas, a última vai embora na terceira manhã. Com duas, na segunda. Na volta, as duas cisternas estão vazias. Só quem entregou a carta encontra uma folha marrom.
 
-Num [ensaio sobre as escolhas de quem joga (em inglês)](https://capim.blog/post/games-005/), perguntei quanta liberdade a gente tem quando o autor já escreveu todos os finais. Acho que eu estava olhando pro lugar errado. Eu poderia oferecer cem maneiras de atravessar o rio e fazer você sentir culpa em todas elas.
+Num [ensaio sobre as escolhas de quem joga](https://capim.blog/post/games-005/), perguntei quanta liberdade a gente tem quando o autor já escreveu todos os finais. Acho que eu estava olhando pro lugar errado. Eu poderia oferecer cem maneiras de atravessar o rio e fazer você sentir culpa em todas elas.
 
 Só preciso daquela folha marrom.
 

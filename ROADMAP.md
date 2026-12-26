@@ -17,7 +17,8 @@
 ## Think together
 
 - [x] Separate the editorial roles and connect the six essays sparked by Anderson’s second note.
-- [ ] Review the translation and source issues in [the backlog](BACKLOG.md).
+- [x] Complete all three editions and review the sources of the eight affected essays.
+- [ ] Continue the separate review of [April citations](BACKLOG.md).
 - [ ] Read the return essay together. Invite Anderson’s objection before deciding on publication.
 - [ ] Test one small reader experiment before considering a larger map of related ideas.
 

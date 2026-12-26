@@ -18,14 +18,14 @@ Keep a working list of claims, primary sources, precise passages and limitations
 
 ## Prepare editions
 
-Write in the language best suited to the conversation. Preserve the approved source privately if the public English edition is a translation. The current reader expects English, French and Brazilian Portuguese. Translate ideas, register, uncertainty and humor. Compare headings, quotations, links, code blocks and tables. Read each opening aloud. Flag an incomplete edition instead of inventing a missing paragraph.
+Write in the language best suited to the conversation. Preserve the approved source privately if the public English edition is a translation. Every release requires complete English, French and Brazilian Portuguese editions of every entry. Translate ideas, register, uncertainty and humor. Compare headings, quotations, links, code blocks and tables. Read each opening aloud. Flag an incomplete edition instead of inventing a missing paragraph.
 
 ## Release checklist
 
 - [ ] Anderson approves the material for public review and verifies his own words.
 - [ ] A reader can tell who is speaking, where evidence ends and interpretation begins.
 - [ ] Sources were opened, checked and recorded. Relevant earlier notes link in both directions.
-- [ ] All three editions have been reviewed or the gap is explicitly disclosed.
+- [ ] All three editions have been reviewed in full. Keep incomplete work private until the missing passages are ready.
 - [ ] The illustration has clear provenance and fits both the card and the reading page.
 - [ ] Tests pass. Check a deep link, mobile navigation, a language switch and the support destination.
 - [ ] Anderson approves publication. Record the release commit and the previous working build.

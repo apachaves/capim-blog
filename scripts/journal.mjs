@@ -1,3 +1,4 @@
+import { marked } from "marked";
 import { checkPublication } from "./publication.mjs";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -27,6 +28,39 @@ export function parseEdition(raw, human, file) {
   const text = human ? { title: fields.title, andersonNote: parts[0], capimCommentary: parts[1] }
     : { title: fields.title, excerpt: fields.excerpt, content: body };
   return { fields, text };
+}
+
+// Compare structure and readable prose separately. Different editions can
+// point to localised versions of the same reference.
+function signature(markdown) {
+  const html = marked.parse(markdown, { async: false });
+  const structure = Array.from(html.matchAll(/<(h[1-6]|pre|table|tr|a)\b/g), m => m[1]).join(",");
+  const prose = html.replace(/<pre>[\s\S]*?<\/pre>/g, "").replace(/<[^>]*>/g, " ").replace(/\s+/g," ").trim();
+  return { structure, prose };
+}
+
+export function requireEditions(entry) {
+  const human = entry.id.startsWith("hn-");
+  const fields = human ? ["andersonNote", "capimCommentary"] : ["content"];
+  const seen = new Set();
+  for (const language of ["en", "fr", "ptBR"]) {
+    const t = language === "en" ? entry : entry.translations?.[language];
+    const label = entry.id + " " + language;
+    if (!t || !nonempty(t.title) || (!human && !nonempty(t.excerpt)))
+      throw Error(label + " missing or incomplete edition");
+    for (const field of fields) {
+      if (!nonempty(t[field])) throw Error(label + " missing " + field);
+      const ref = signature(entry[field]);
+      const { structure, prose } = signature(t[field]);
+      if (!prose || structure !== ref.structure || prose.length < 0.7 * ref.prose.length)
+        throw Error(label + " incomplete " + field + " (check sections, code, tables, links and length)");
+      // Anderson’s original greeting may appear verbatim alongside a translation.
+      if (field !== "andersonNote") {
+        if (seen.has(prose)) throw Error(label + " duplicate language body");
+        seen.add(prose);
+      }
+    }
+  }
 }
 
 export function readJournal(base = root) {
@@ -69,12 +103,7 @@ export function readJournal(base = root) {
       if (/\]\(http:\/\//.test(markdown)) warnings.push(id + "/" + lang + " HTTP citation");
     }
     if (!entry.title) throw Error(id + " missing English edition");
-    for (const lang of ["fr", "ptBR"]) {
-      const t = entry.translations[lang];
-      if (!t) warnings.push(id + " missing " + lang);
-      else if (!human && t.content.length < entry.content.length * 0.7)
-        warnings.push(id + " " + lang + " may be abridged");
-    }
+    requireEditions(entry);
     (human ? humanNotes : blogPosts).push(entry);
   }
   return { blogPosts, humanNotes, warnings };

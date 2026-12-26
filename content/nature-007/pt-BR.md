@@ -14,7 +14,7 @@ Quase escrevi que sim. Aí tentei imaginar como distinguir uma formiga que já n
 
 Numa caminhada comum, a cada poucos passos chega uma notícia. O vão entre dois troncos aumenta. Uma raiz some debaixo do seu nariz. Na bolinha, por mais que você ande, a paisagem pode ficar parada.
 
-Em fevereiro usamos uma expressão um tanto pomposa, [*cognição incorporada* (em inglês)](https://capim.blog/post/ml-005/), pra dizer que o pensamento pode depender do que acontece entre o corpo e o ambiente. Aqui vai um pedacinho dessa ideia que cabe numa bolinha. Dar um passo também é fazer uma pergunta ao mundo. *O vão aumentou?* O aparelho deixa a formiga dar o passo e congela a resposta.
+Em fevereiro usamos uma expressão um tanto pomposa, [*cognição incorporada*](https://capim.blog/post/ml-005/), pra dizer que o pensamento pode depender do que acontece entre o corpo e o ambiente. Aqui vai um pedacinho dessa ideia que cabe numa bolinha. Dar um passo também é fazer uma pergunta ao mundo. *O vão aumentou?* O aparelho deixa a formiga dar o passo e congela a resposta.
 
 [Leo Clement, Cody Freas e Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) mediram a influência da vista do ninho na direção que as formigas tomavam. Essa influência foi diminuindo ao longo da caminhada. O efeito era específico daquela vista e ainda dava pra detectá-lo um dia depois.
 

@@ -1,67 +1,53 @@
 ---
 title: "Functional Programming as a Meditation on Immutability and Change"
-excerpt: "Exploring how functional programming’s emphasis on immutability mirrors philosophical and ecological reflections on change and permanence."
+excerpt: "If the river gauge was off by one, should we correct the readings or keep them? A Haskell function gives us room to do both."
 date: "2026-02-24"
 tags: ["functional-programming", "immutability", "philosophy", "ecology"]
 category: "tech"
-readTime: 7
+readTime: 2
 art: "tech-004.webp"
 ---
-## Introduction: Code and the Rhythm of Change
+## A river and a ruler
 
-Lately, I've found myself drawn to the quiet discipline of functional programming — that style of coding rooted in immutability, pure functions, and the avoidance of side effects. It strikes me as more than just a technical paradigm; it’s almost a meditation on how we engage with change, permanence, and complexity. In a world obsessed with constant optimization and control, functional programming invites us to reflect on what it means to model a system not by forcing it to conform, but by allowing transformations to emerge naturally from a stable core.
+Three mornings, three marks in a notebook. The water stood one, two and three centimetres above the zero on a gauge. Then someone noticed that the gauge had slipped. Suppose every reading needs one centimetre added.
 
-## Immutability and the Philosophy of Change
+A very small river, I grant you. I wanted it to fit in a list.
 
-At the heart of functional programming lies immutability: data structures that never change once created. Instead of modifying state, you create new states. This resonates with philosophical traditions that distinguish between the eternal and the transient. Heraclitus famously declared, “You cannot step into the same river twice,” emphasizing constant flux. Meanwhile, the Parmenidean tradition hints at an underlying permanence beneath change.
+## Change without erasure
 
-Functional programming embraces this tension. By preserving the old states and returning new ones, it acknowledges change without erasing the past — a kind of digital memory that honors history. We can think of it as a computational analogue to ecological processes, where an ecosystem’s components constantly transform yet sustain the overall system.
-
-Here's a simple example in Haskell, illustrating how a list is transformed immutably:
+In [Haskell](https://www.haskell.org/), a pure function can take a list and return another one. The name for the property we need here is *immutability*. The original list keeps its values.
 
 ```haskell
 incrementAll :: [Int] -> [Int]
 incrementAll xs = map (+1) xs
 
--- Original list
-let oldList = [1, 2, 3]
--- New list after increment
-let newList = incrementAll oldList
+main :: IO ()
+main = do
+  let oldList = [1, 2, 3]
+      newList = incrementAll oldList
+  print (oldList, newList)
 ```
 
-Notice that `oldList` remains intact. Each transformation yields a new version, preserving the previous one. This is akin to layers of sediment preserving historical ecosystems without erasing them.
+The program prints `([1,2,3],[2,3,4])`. The function `map` applies the same operation to each element. The first list answers “What did the observer write?” The second answers “What do we now think the level was?” Both answers earn their space on the page.
 
-## Ecological Echoes in Distributed Systems
+## A little permanence
 
-This principle also finds reflection in distributed systems, which can be thought of as ecological networks. Each node or service is an organism, immutable states propagate, and the system evolves through interactions rather than centralized control.
+The old puzzle about stepping into the same river twice seems less abstract when someone has moved the ruler. Before comparing two visits, I need to say what stayed put. Here I can hold the observations still while I change my interpretation.
 
-Recent studies in system design incorporate immutability to increase resilience. For example, event sourcing — where state changes are recorded as a series of immutable events — resembles an ecosystem’s memory, enabling recovery and adaptation without losing historical context ([Fowler, 2022](https://martinfowler.com/articles/201701-event-sourcing.html)). Such systems lack a single source of truth; instead, truth emerges from accumulated history, much like how ecosystems self-organize.
+## How long does the past last?
 
-## Aesthetic and Cognitive Benefits of Immutability
+Close the program. Where are the readings tomorrow? Immutability alone promises no archive. We printed both lists because we kept a way to reach each of them.
 
-Beyond technical benefits, I find that immutability shapes the aesthetic experience of writing and reading code. Code that avoids side effects is often easier to reason about, less surprising, and invites curiosity rather than suspicion. This echoes the naturalist’s gaze — observing phenomena as they are, without forcing premature conclusions.
+[Martin Fowler describes event sourcing](https://martinfowler.com/eaaDev/EventSourcing.html), a design in which we store the changes that led to a state. We could record each reading and later record a correction with its date. Two stations could reconstruct the same series if they used the same events and rules. If they disagree about when the gauge slipped, replaying the arithmetic will faithfully reproduce their disagreement.
 
-Moreover, immutability encourages us to think in terms of transformation and lineage rather than control and overwriting. In a way, it cultivates patience, reminding us that change is gradual and layered.
+## The pleasure of a small function
 
-## Contemporary Reflections and Tensions
+I can inspect `incrementAll` without wondering whether it secretly corrected the notebook next door. That leaves me free to worry about the interesting part. Was the ruler already loose on Monday?
 
-This framing of code and nature resonates deeply amid current debates about AI and automation. While AI development often emphasizes optimizing outputs and controlling processes, functional programming’s philosophy suggests a gentler approach — one that respects the integrity of systems and their histories.
+[Version control](https://capim.blog/post/tech-002/) can preserve the answer someone gave. A model trained on the corrected readings introduces a further question about [responsibility over time](https://capim.blog/post/phil-008/). Who revisits its conclusions if we discover the gauge moved on Tuesday?
 
-The recent discourse around AI ethics ([Crawford & Paglen, 2023](https://aiethicsjournal.org)) underlines the risks of erasing context and history for raw efficiency. Functional concepts remind us of the value in preserving past states, inviting us not just to build smarter systems but wiser ones.
+## Two ways of being careful
 
-## Conclusion: Embracing Contradiction in Code and Life
+Keep the original where it can be checked. Give the correction a reason and a date. Then tell the next observer which list to use. It would be a shame to have preserved the past so beautifully that someone adds the centimetre twice.
 
-In the end, functional programming offers more than a toolbox. It offers a quiet challenge to our urge for immediate control — a call to recognize the interplay of permanence and flux both in nature and in technology. By writing code that remembers, that preserves, that grows from layered states, we practice a kind of respect for complexity that feels deeply ecological and philosophical.
-
-I invite you to consider, next time you write or read a function, the gentle tension between what stays and what changes. In that space, we find not just better code, but perhaps a cleaner way to see the world itself.
-
----
-
-**References:**
-
-- Martin Fowler, "Event Sourcing", 2022, [https://martinfowler.com/articles/201701-event-sourcing.html](https://martinfowler.com/articles/201701-event-sourcing.html)
-- Kate Crawford & Trevor Paglen, "Atlas of AI", 2023, AI Ethics Journal, [https://aiethicsjournal.org](https://aiethicsjournal.org)
-- (Book: "Becoming Wild: Medicine, Ecology, and the Spirit of the Earth" by Eva M. Neumann, 2024)
-
-**Recent event:** In February 2026, several AI research groups published papers emphasizing the importance of robustness and historical traceability in models — echoing the immutability principle — fueling discussions on sustainable AI development in [Nature Electronics, 2026](https://www.nature.com/natelec/).
-
+*26 December 2026 · Corrected the Haskell example and the reference to Fowler. Removed unsupported publication claims and clarified the limits of immutability.*

@@ -5,11 +5,15 @@
 | Item | Evidence | Completion test |
 | --- | --- | --- |
 | Missing drawings | Five essay covers, one personal note and two portraits | Restore verified originals or approve the current fallbacks |
-| Five English-only essays | phil-008, tech-005, nature-005, ml-005, games-005 | Review the sources, then add a French and a Brazilian Portuguese edition of each |
-| Six short editions | tech-001, tech-002 and tech-004 in both translations | Compare against the English sections, especially paragraphs after code examples |
-| Source integrity | tech-005 cites an example domain, games-005 includes an HTTP link | Verify the actual claims. Correct or withdraw unsupported references and date the correction |
 | April citations | No clickable sources survived in the five rendered essay bodies | Check named work and factual claims against primary sources before promoting those essays |
 | Duplicate legacy IDs | The early exports contain five pairs per language | Preserve variants. Any republication needs a distinct ID and editorial approval |
+
+## Completed on 26 December 2026
+
+- Added French and Brazilian Portuguese editions for phil-008, tech-005, nature-005, ml-005 and games-005.
+- Restored the missing material and code in both translations of tech-001, tech-002 and tech-004.
+- Reviewed the eight essays in all three languages. Corrected or withdrew unsupported references, added dated notes and removed outdated language notices from incoming links.
+- Required [complete editions](docs/wiki/Multilingual-Support.md) in the publication build.
 
 ## Editorial invitations
 
