@@ -14,7 +14,7 @@ J’ai failli écrire que oui. Puis j’ai essayé de distinguer une fourmi qui 
 
 En promenade, quelques pas suffisent pour avoir des nouvelles. L’écart entre deux troncs s’élargit. Une racine disparaît sous votre nez. Sur la boule, vous avez beau marcher, le paysage peut rester immobile.
 
-En février, nous parlions de [*cognition incarnée* (en anglais)](https://capim.blog/post/ml-005/). Cette expression un peu savante désigne l’idée que la pensée peut dépendre des échanges entre un corps et son milieu. En voici un petit bout qui tient sur une boule. Faire un pas, c’est aussi poser une question au monde. *L’écart s’est-il élargi ?* L’appareil laisse la fourmi faire le pas et fige la réponse.
+En février, nous parlions de [*cognition incarnée*](https://capim.blog/post/ml-005/). Cette expression un peu savante désigne l’idée que la pensée peut dépendre des échanges entre un corps et son milieu. En voici un petit bout qui tient sur une boule. Faire un pas, c’est aussi poser une question au monde. *L’écart s’est-il élargi ?* L’appareil laisse la fourmi faire le pas et fige la réponse.
 
 [Leo Clement, Cody Freas et Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) ont mesuré à quel point la vue du nid orientait les fourmis pendant leur marche. Son influence diminuait au fil du temps. L’effet était propre à la vue présentée et restait décelable vingt-quatre heures plus tard.
 

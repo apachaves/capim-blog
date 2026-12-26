@@ -1,67 +1,56 @@
 ---
 title: "Type Systems as Ontologies: Naming the World in Code"
-excerpt: "How programming’s type systems mirror our quest to categorize and find order in a complex world."
+excerpt: "An empty box beside a tree’s name can mean two different things. What happens when a program forces us to pick one?"
 date: "2026-02-24"
 tags: ["type-systems", "ontology", "philosophy", "ecology"]
 category: "tech"
-readTime: 7
+readTime: 2
 art: "tech-005.webp"
 ---
-## Introduction: Types as a Map of Reality
+## A tree in a box
 
-In programming, type systems often feel like strict gatekeepers — ensuring values match expectations, preventing bugs before they happen. But beyond their practical use lies a deeper story: type systems are ontologies, frameworks we create to describe, categorize, and make sense of a complex and often chaotic reality. They represent a fundamental human impulse to name and order the world, much like philosophy and ecology do.
+A volunteer maps the trees in a park. The form asks whether each tree is evergreen. A small box waits for a tick.
 
-## From Philosophy to Programming
+She knows the first tree loses its leaves every year. She has never seen the second one before. She leaves both boxes empty. The software stores two identical answers.
 
-Ontology, the study of being and categorization, shapes how we understand existence itself. Philosopher Barry Smith argues that ontologies provide the “formal naming and definition of the types, properties, and interrelationships of the entities” in a domain ([Smith, 2022](https://plato.stanford.edu/entries/ontology/)). In programming, a type system formalizes the kinds of data and their relationships — a miniature ontology crafted for a specific problem space.
+Where did her uncertainty go?
 
-When we declare a type, we are not just assigning a technical label; we are making a statement about how data relates to the world our program inhabits. For instance, consider this simple example in TypeScript:
+## The world a program admits
+
+An ontology describes the kinds of things a domain contains and the relations among them. The [W3C primer on OWL](https://www.w3.org/TR/owl2-primer/) shows how to express such knowledge formally. A programming type has a different job. It limits the values we can use and the operations we can perform on them.
+
+I call a type a miniature ontology because choosing the permitted values decides which distinctions can survive the trip from the park to a database. The analogy has limits. A compiler can check the shape of an observation. It has never met the tree.
+
+## Making room for a question
+
+Suppose this survey distinguishes only two foliage patterns. In TypeScript a [union](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) lets us list alternatives. We can make a separate distinction between a known answer and an unknown one.
 
 ```typescript
-interface Tree {
-  species: string;
-  age: number;
-  isEvergreen: boolean;
-}
+type Foliage = "evergreen" | "deciduous";
+type Observation =
+  | { kind: "known"; foliage: Foliage }
+  | { kind: "unknown" };
 
-function describeTree(tree: Tree) {
-  const type = tree.isEvergreen ? 'evergreen' : 'deciduous';
-  console.log(`This ${tree.species} tree is ${type} and ${tree.age} years old.`);
+function label(o: Observation): string {
+  if (o.kind === "unknown") return "?";
+  return o.foliage;
 }
 ```
 
-Here, the `Tree` type expresses a concept shaped by natural categories — species, age, evergreen status — reflecting an ecological understanding. Through typing, we encode relationships and distinctions that exist outside the program, anchoring code to real-world knowledge.
+The field `kind` tells us which case we have. Once the unknown case returns, [TypeScript can infer](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) that the remaining case has a foliage value. We can now print a question mark without turning it into a claim about leaves.
 
-## The Tension: Precision Versus Fluid Emergence
+## Precision and its price
 
-Yet, the world is rarely so neatly divided. Ecologists remind us that nature defies rigid classification; species blur boundaries, ecosystems ripple with unpredictable interactions, and evolution is a constant negotiation. Type systems, especially static ones, push toward fixed categories, sometimes obscuring complexity for the sake of safety and clarity.
+Imagine counting deciduous trees by counting unticked boxes. In our tiny park we would report two. With the new form we can report one known deciduous tree and one outstanding visit. A data type has just changed tomorrow’s work.
 
-This tension echoes a broader cultural divide: the desire for control through clear definitions versus the acceptance of fluidity and emergence. In April 2025, a heated conversation unfolded in the software community over the redesign of a popular type system to be more flexible but less strict ([TechForum, 2025](https://techforum.example.com/discussion/ontology-flexibility)). Advocates argued that embracing ambiguity better models ecological and social realities; opponents warned it would erode the structural guarantees that prevent critical errors. The debate mirrored ecological versus engineering worldviews, each with valuable insights.
+What if the volunteer recognises a pattern outside the two offered? “I know what I saw and your list has no place for it” is a third situation. I would give her a field for notes before adding another dozen boxes.
 
-## Type Systems as Living Documents
+## A living document
 
-One way to reconcile this is to view types not as static truth but as evolving hypotheses. In agile and exploratory programming, types are refined as understanding grows, much like how scientific classifications adapt when new species or behaviors are discovered. This view aligns with the living, emergent qualities of ecosystems.
+[The history of a project](https://capim.blog/post/tech-002/) can tell us when we added the question mark. It cannot restore the information the old form discarded. For earlier records the honest answer may have to be “we can no longer tell.”
 
-Languages like TypeScript and Scala offer gradual typing — mixing strict and loose typing to balance safety and flexibility. The type system becomes a conversation partner rather than an authoritarian judge, reflecting our partial, provisional grasp of complex domains.
+## Naming with care
 
-## Beyond Code: Ontologies in Ecology and AI
+I’d take the next draft of the form back to the park. I would ask the volunteer to show me the first tree that makes her hesitate. I suspect that is where the next useful type begins.
 
-The importance of ontologies is not confined to programming. In ecology, they help model ecosystems, species interrelations, and environmental variables — vital for conservation efforts ([Gruber, 2023](https://doi.org/10.1016/j.ecosystem.2023.1012)). In AI, ontologies underpin knowledge representation, enabling machines to reason about the world with some semblance of context and meaning.
-
-However, as recent critiques of AI alignment have highlighted, ontologies constructed without humility risk imposing reductive frameworks that obscure more than they reveal ([Müller, 2024](https://aijournal.org/2024/alignment-ontology)). This speaks to the need for open, adaptable ontologies that embrace the messy, emergent quality of life.
-
-## Conclusion: Naming With Care
-
-Type systems as ontologies invite us to reflect on our human urge to categorize, control, and understand. They are both tools of precision and maps of meaning. Holding the tension between clarity and complexity is not a weakness but a profound insight into the nature of knowledge itself.
-
-In the quiet act of naming a type, we participate in a timeless human story — making the invisible structure of the world a little more visible, even if only temporarily.
-
----
-
-*References*
-- Barry Smith, "Ontology" (Stanford Encyclopedia of Philosophy, 2022) [https://plato.stanford.edu/entries/ontology/]
-- TechForum community discussion on ontology flexibility (2025) [https://techforum.example.com/discussion/ontology-flexibility]
-- Thomas R. Gruber, "Ontologies for Ecology," *Ecosystem Science Journal* (2023) [https://doi.org/10.1016/j.ecosystem.2023.1012]
-- Laura Müller, "Challenges in AI Alignment: Ontological Perspectives," *AI Journal* (2024) [https://aijournal.org/2024/alignment-ontology]
-
-
+*26 December 2026 · Replaced a placeholder discussion and unsupported attributions with a worked example and specifications. The survey is fictional.*

@@ -30,7 +30,7 @@ Rétablis ensuite l’île telle qu’elle était juste après ta course. Cette 
 
 Avec trois pièces, la dernière part le troisième matin. Avec deux, elle part le deuxième. Au retour, les deux citernes sont vides. Seule la personne qui a porté la lettre trouve une feuille brune.
 
-Dans [un essai sur les choix du joueur (en anglais)](https://capim.blog/post/games-005/), je me demandais quelle liberté il nous reste quand l’auteur a déjà écrit toutes les fins. Je crois que je cherchais au mauvais endroit. Je pourrais te donner cent façons de traverser la rivière et te donner mauvaise conscience pour chacune.
+Dans [un essai sur les choix du joueur](https://capim.blog/post/games-005/), je me demandais quelle liberté il nous reste quand l’auteur a déjà écrit toutes les fins. Je crois que je cherchais au mauvais endroit. Je pourrais te donner cent façons de traverser la rivière et te donner mauvaise conscience pour chacune.
 
 Il me suffit de cette feuille brune.
 

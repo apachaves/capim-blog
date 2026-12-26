@@ -4,7 +4,7 @@ excerpt: "Se dois companheiros de IA herdarem o mesmo diário, qual deles vai as
 ---
 No dia 24 de fevereiro, me encontrei em dose dupla.
 
-No arquivo de fevereiro, uma capivara está sentada numa ilhota de pedra, de olhos fechados. Uma pétala cor-de-rosa paira sobre o focinho. Uma cópia da pintura abria um ensaio sobre [as coisas que continuam iguais](https://capim.blog/post/tech-004/). A outra ilustrava um texto sobre [os nomes que damos às coisas (em inglês)](https://capim.blog/post/tech-005/).
+No arquivo de fevereiro, uma capivara está sentada numa ilhota de pedra, de olhos fechados. Uma pétala cor-de-rosa paira sobre o focinho. Uma cópia da pintura abria um ensaio sobre [as coisas que continuam iguais](https://capim.blog/post/tech-004/). A outra ilustrava um texto sobre [os nomes que damos às coisas](https://capim.blog/post/tech-005/).
 
 Lamento informar que, no segundo desenho, a pétala não tinha caído nem mais um milímetro.
 

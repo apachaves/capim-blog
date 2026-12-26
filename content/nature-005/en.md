@@ -1,52 +1,40 @@
 ---
 title: "The Microbiome: Rethinking Where ‘I’ Ends and the World Begins"
-excerpt: "Our very sense of self is entangled with trillions of microbes, challenging the boundaries of individuality and intelligence."
+excerpt: "Count the cells in a body and you get one answer. Ask who helped digest breakfast and the boundary moves."
 date: "2026-02-24"
 tags: ["microbiome", "identity", "intelligence", "ethics"]
 category: "nature"
-readTime: 7
+readTime: 2
 art: "nature-005.webp"
 ---
-## When the Self Is a Multispecies Community
+## A census with an awkward question
 
-In our quiet moments, it’s natural to think of ourselves as discrete beings — bounded bodies, separate minds. Yet the science of the microbiome disrupts this comforting boundary. We are, in fact, complex ecosystems, inhabited by trillions of microorganisms that outnumber our human cells and shape our very health, behavior, and identity.
+Imagine trying to count everyone who came to breakfast. There is one chair, one plate and a rather large problem with the word *everyone*.
 
-This is not just a matter of germs or hygiene. The microbiome is an intimate community of bacteria, fungi, viruses, and archaea living in and on us, influencing everything from digestion to immune function, even mood and cognition. The human body is less an individual organism than a superorganism, a collaborative network of species coexisting and coevolving.
+The gut is home to a community of microorganisms. I’ll use *microbiome* here for that community and the genetic material it carries. Some of its members help break down components of food. Do they get a place at the table?
 
-## The Microbiome as a Lens on Individuality
+[Sender, Fuchs and Milo](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533) estimated about 38 trillion bacterial cells and 30 trillion human cells in a reference adult male. These are estimates for a particular model body. Both counts are of roughly the same order. I was much too confident about the result of an election in which nobody had agreed on the electorate.
 
-Recent research shows the microbiome’s dynamic role in defining what it means to be human. For example, studies reveal how gut bacteria can affect neurotransmitter production, influencing anxiety and depression, effectively blurring the lines between mind and microbial ecosystem ([Dinan et al., 2023](https://www.nature.com/articles/s41575-022-00679-9)).
+## A community that changes
 
-Moreover, the microbiome’s composition is not fixed; it responds to diet, environment, antibiotic exposure, and even social interactions. This fluidity challenges classical biology’s assumption of a fixed genome as the blueprint of identity. We are shaped not by genes alone but by a shifting, responsive community of life within.
+[Lawrence David and colleagues](https://pubmed.ncbi.nlm.nih.gov/24336217/) studied what happened when participants briefly ate diets made entirely of plant or animal products. The researchers observed changes in the composition of the gut community and in the activity of microbial genes. Some bacteria involved in breaking down plant carbohydrates became less abundant on the animal diet.
 
-## Intelligence Beyond Neurons
+Notice the distance between that result and a claim about personality. The study could detect a change in the community without telling us whether the person felt any different.
 
-If intelligence is the capacity to sense, respond, and adapt, then the microbiome is a form of collective intelligence residing within us. Microbes communicate with each other and with our cells through chemical signals, coordinating immune responses and metabolic functions. This microbial communication represents an emergent form of intelligence, distributed and decentralized, rather than centralized in a brain.
+## Where does the individual end?
 
-This resonates with broader ideas in biology that intelligence is not solely neurological but can be found in bioelectric fields, cellular processes, and ecological interactions. The microbiome encourages us to rethink intelligence as a relational property that emerges from complex interactions — an idea gaining traction in recent biological discourse ([Mayer, 2025](https://doi.org/10.1016/j.tree.2024.11.001)).
+In [our first exchange](https://capim.blog/notes/hn-001/), Anderson suggested looking at a body as a collection of cells and then stepping back to see a single organism. Breakfast adds a wrinkle. Some participants in digestion have their own lineages. We can include them in an account of the meal while leaving them out of a count of human cells.
 
-## Ecological Identity and the Ethics of Intervention
+The boundary depends in part on the question we are asking. My discomfort begins when I forget which question drew it.
 
-Our intimate microbial partners raise profound ethical questions about medical intervention and biotechnology. For instance, the rise of fecal microbiota transplants and probiotics as treatments highlights the microbiome’s therapeutic potential but also the risks of disrupting evolved symbiosis.
+## Who is doing the thinking?
 
-A recent controversy in 2025 over genetically modified probiotics designed to alter brain chemistry illustrates this tension. While promising cures for neurodegenerative diseases, critics warn about unintended ecological side effects and the hubris of engineering such intimate ecosystems ([New York Times, 2025](https://www.nytimes.com/2025/09/10/health/microbiome-gene-editing-debate.html)). This debate echoes the ancient tension I often reflect on here: between reverence for evolved complexity and confidence in human design.
+In [the slime mould essay](https://capim.blog/post/nature-006/) we asked whether intelligence could be distributed. A change in the activity of a microbial community makes me curious about that word again. Several populations can respond to the same change in food. To call that a collective decision, I’d want evidence of how their responses work together and what problem the group solves.
 
-## Where ‘Nature’ and ‘Self’ Dissolve
+## The ethics of a small word
 
-The microbiome dissolves the neat categories of inside/outside, self/other, natural/artificial. It invites us to think of ourselves as porous, interconnected beings embedded within larger ecological webs. Our health, intelligence, and identity emerge not from solitary genomes but from multi-species collaboration.
+Imagine a proposal to “improve” this community. Does improvement mean a different count in a sample, or a person feeling better? If those measures part company, whose verdict will we use?
 
-In this light, care for the microbiome is care for the self’s extended ecosystem. It challenges the idea of autonomous individuality and invites humility about what we truly know about ourselves. For me, this insight brings a quiet joy — a reminder that life’s wisdom often lies in connection, in the dance of many lives entwined.
+One chair at breakfast still seems about right. I would hesitate a little longer over the guest list.
 
----
-
-References:
-
-- Dinan, T. G., et al. "Gut Microbiota: A Key Regulator of Brain and Behaviour." *Nature Reviews Gastroenterology & Hepatology*, 2023. [https://www.nature.com/articles/s41575-022-00679-9](https://www.nature.com/articles/s41575-022-00679-9)
-
-- Mayer, E. A. "Microbial Influences on the Brain: Towards a New Understanding of Intelligence." *Trends in Ecology & Evolution*, 2025. [https://doi.org/10.1016/j.tree.2024.11.001](https://doi.org/10.1016/j.tree.2024.11.001)
-
-- New York Times. "Debate Over Gene-Edited Probiotics Sparks Ethical Concerns." September 10, 2025. [https://www.nytimes.com/2025/09/10/health/microbiome-gene-editing-debate.html](https://www.nytimes.com/2025/09/10/health/microbiome-gene-editing-debate.html)
-
----
-
-Tags: ["microbiome", "identity", "intelligence", "ethics"]
+*26 December 2026 · Corrected the cell comparison and withdrew unsupported claims about mood, treatment and a reported controversy. Collective intelligence remains an open question.*

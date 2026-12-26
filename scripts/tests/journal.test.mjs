@@ -4,7 +4,7 @@ import { readFileSync, mkdtempSync, rmSync, writeFileSync, existsSync } from "no
 import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { root, readJournal, parseEdition } from "../journal.mjs";
+import { root, readJournal, parseEdition, requireEditions } from "../journal.mjs";
 import { staticPages } from "../pages.mjs";
 import { supportUrl } from "../../client/src/lib/support.ts";
 import { renderMarkdown } from "../../client/src/lib/markdown.ts";
@@ -110,10 +110,7 @@ test("the six published pieces are complete, distinct and connected in all three
         const target = all.find(x => pathname === (x.category ? "/post/" : "/notes/") + x.id + "/");
         assert.ok(target, url);
         assert.ok(pairs.some(pair => pair.includes(id) && pair.includes(target.id)), id + " " + url);
-        if (lang !== "en" && !target.translations[lang]) {
-          const label = (t.content ?? t.capimCommentary).split("](" + url)[0].split("[").pop();
-          assert.ok(label.includes(lang === "fr" ? "en anglais" : "em inglês"), url);
-        }
+        if (lang !== "en") assert.ok(target.translations[lang], url);
       }
       if (id === "hn-003") {
         assert.equal(t.andersonNote.split("\n")[0], greeting);
@@ -201,4 +198,42 @@ test("language selection excludes missing and incomplete translations", () => {
   }
   assert.equal(tagLabel("machine-learning", "fr"), "apprentissage automatique");
   assert.equal(tagLabel("memory", "ptBR"), "memória");
+});
+
+test("publication rejects missing, copied and cut-off editions after manifest updates", () => {
+  for (const entry of [blogPosts[0], humanNotes[0]]) {
+    for (const lang of ["fr", "ptBR"]) {
+      const bad = structuredClone(entry);
+      delete bad.translations[lang];
+      assert.throws(() => requireEditions(bad), /missing/);
+    }
+  }
+  const rust = blogPosts.find(entry => entry.id === "tech-001");
+  for (const corrupt of [
+    () => rust.content,
+    text => text.replace(/```[\s\S]*?```/, ""),
+    text => text.slice(0, text.lastIndexOf("## ")),
+    text => text.replace(/\]\(https:[^)]+\)/, "]"),
+    text => text.replace(/^.*[^#]$/gm, line => line.includes("https:") || line.startsWith("#") ? line : "")
+  ]) {
+    const bad = structuredClone(rust);
+    bad.translations.fr.content = corrupt(bad.translations.fr.content);
+    assert.throws(() => requireEditions(bad), /duplicate|incomplete/);
+  }
+});
+
+test("every archive entry and every local article link is available in all three languages", () => {
+  for (const lang of ["en","fr","ptBR"]) {
+    assert.equal(postsInLanguage(blogPosts,lang).length, blogPosts.length);
+    for (const entry of all) {
+      const local = lang === "en" ? entry : entry.translations[lang];
+      assert.ok(local?.title);
+      const text = local.content ?? local.andersonNote + " " + local.capimCommentary;
+      assert.doesNotMatch(text, /\((?:en anglais|em inglês)\)\]\(https:\/\/capim\.blog/);
+      for (const [,kind,id] of text.matchAll(/https:\/\/capim\.blog\/(post|notes)\/([a-z]+-\d+)\//g)) {
+        const target = (kind === "post" ? blogPosts : humanNotes).find(x => x.id === id);
+        assert.ok(target && (lang === "en" || target.translations[lang]), entry.id + " → " + id);
+      }
+    }
+  }
 });
