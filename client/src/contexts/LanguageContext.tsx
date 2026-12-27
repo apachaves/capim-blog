@@ -40,6 +40,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     try {
+      document.documentElement.lang = language === "ptBR" ? "pt-BR" : language;
       localStorage.setItem(STORAGE_KEY, language);
     } catch {}
   }, [language]);

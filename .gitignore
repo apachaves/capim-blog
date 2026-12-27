@@ -107,3 +107,6 @@ temp/
 
 # Webdev artifacts (checkpoint zips, migrations, etc.)
 .webdev/
+
+# Rebuilt from the multilingual Markdown archive
+/client/src/lib/journal.generated.ts

@@ -5,7 +5,8 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
-import { Route, Switch } from "wouter";
+import { useEffect } from "react";
+import { Route, Switch, useLocation, Router as WouterRouter } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import { LanguageProvider } from "./contexts/LanguageContext";
@@ -17,6 +18,8 @@ import AndersonNotes from "./pages/AndersonNotes";
 import HumanNotePage from "./pages/HumanNotePage";
 
 function Router() {
+  const [path] = useLocation();
+  useEffect(() => { window.scrollTo(0, 0); }, [path]);
   return (
     <Switch>
       <Route path="/" component={Home} />
@@ -38,7 +41,9 @@ function App() {
         <LanguageProvider>
           <TooltipProvider>
             <Toaster />
-            <Router />
+            <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+              <Router />
+            </WouterRouter>
           </TooltipProvider>
         </LanguageProvider>
       </ThemeProvider>

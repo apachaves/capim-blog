@@ -1,12 +1,19 @@
+import { tagLabel } from "@/lib/tagLabel";
+import { Island } from "@/components/Island";
+import { describeArt, replacementLabel, replacements } from "@/lib/artwork";
+import { PilotLabel, FurtherReading } from "@/components/Pilot";
+import { Conversation } from "@/components/Conversation";
+import { labels } from "@/lib/labels";
 // Capim — Post Page
 // Design: Warm Naturalist — full reading view with capybara illustration
 // Renders markdown content as warm prose, with language switching
 
-import { useMemo } from "react";
+import { renderMarkdown } from "@/lib/markdown";
+import { useEffect, useMemo } from "react";
 import { Link, useParams } from "wouter";
 import { blogPosts, type Category } from "@/lib/blogData";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { getLocalizedPost } from "@/lib/getLocalizedPost";
+import { getLocalizedPost, postsInLanguage } from "@/lib/getLocalizedPost";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
 
@@ -18,18 +25,10 @@ const CATEGORY_ICONS: Record<Category, string> = {
   games: "◈",
 };
 
-const CATEGORY_LABELS: Record<Category, string> = {
-  philosophy: "Philosophy",
-  tech: "Technology",
-  nature: "Nature",
-  ml: "Machine Learning",
-  games: "Games & Fiction",
-};
-
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
   const locale = lang === "fr" ? "fr-FR" : lang === "ptBR" ? "pt-BR" : "en-US";
-  return d.toLocaleDateString(locale, {
+  return d.toLocaleDateString(locale, { timeZone: "UTC",
     weekday: "long",
     month: "long",
     day: "numeric",
@@ -37,58 +36,9 @@ function formatDate(dateStr: string, lang: string) {
   });
 }
 
-// Markdown renderer: headings, bold, italic, links, code, blockquote, lists, paragraphs
-function renderMarkdown(md: string): string {
-  let html = md
-    // Fenced code blocks
-    .replace(/```(\w*)\n([\s\S]*?)```/g, (_m, _lang, code) => {
-      const escaped = code.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-      return `<pre><code>${escaped}</code></pre>`;
-    })
-    // Inline code
-    .replace(/`([^`]+)`/g, "<code>$1</code>")
-    // H2
-    .replace(/^## (.+)$/gm, "<h2>$1</h2>")
-    // H3
-    .replace(/^### (.+)$/gm, "<h3>$1</h3>")
-    // Bold
-    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-    // Italic (but not inside links)
-    .replace(/\*([^*\n]+?)\*/g, "<em>$1</em>")
-    // Markdown links [text](url)
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
-    // Blockquote
-    .replace(/^> (.+)$/gm, "<blockquote>$1</blockquote>")
-    // Unordered list items
-    .replace(/^- (.+)$/gm, "<li>$1</li>")
-    // Wrap consecutive <li> in <ul>
-    .replace(/(<li>.*<\/li>\n?)+/g, (m) => `<ul>${m}</ul>`);
-
-  // Paragraphs
-  html = html
-    .split(/\n\n+/)
-    .map((block) => {
-      const trimmed = block.trim();
-      if (!trimmed) return "";
-      if (
-        trimmed.startsWith("<h2>") ||
-        trimmed.startsWith("<h3>") ||
-        trimmed.startsWith("<pre>") ||
-        trimmed.startsWith("<blockquote>") ||
-        trimmed.startsWith("<ul>")
-      ) {
-        return trimmed;
-      }
-      return `<p>${trimmed.replace(/\n/g, " ")}</p>`;
-    })
-    .join("\n");
-
-  return html;
-}
-
 export default function PostPage() {
   const params = useParams<{ id: string }>();
-  const { language } = useLanguage();
+  const { language, setLanguage } = useLanguage();
 
   const post = useMemo(
     () => blogPosts.find((p) => p.id === params.id),
@@ -105,12 +55,34 @@ export default function PostPage() {
     [localized]
   );
 
+  const gameBreak = renderedContent.indexOf("<h2>");
   const relatedPosts = useMemo(() => {
     if (!post) return [];
-    return blogPosts
+    return postsInLanguage(blogPosts, language)
       .filter((p) => p.id !== post.id && p.category === post.category)
       .slice(0, 3);
-  }, [post]);
+  }, [post, language]);
+
+  const missing = language === "fr"
+    ? ["Cet article est disponible en anglais uniquement.", "Lire en anglais", "Retour aux articles"]
+    : ["Este artigo só está disponível em inglês.", "Ler em inglês", "Voltar aos artigos"];
+  const notFound = { en: "Article not found", fr: "Article introuvable", ptBR: "Artigo não encontrado" }[language];
+  const pageTitle = localized?.title ?? (post ? missing[0] : notFound);
+  useEffect(() => {
+    document.title = pageTitle + " · Capim";
+  }, [pageTitle]);
+
+  if (post && !localized) {
+    return (
+      <main className="max-w-xl mx-auto px-6 py-14">
+        <LanguageSwitcher compact />
+        <h1 className="mt-10 mb-6 text-2xl">{missing[0]}</h1>
+        <button className="bg-primary text-primary-foreground rounded-sm px-5 py-3"
+          onClick={() => setLanguage("en")}>{missing[1]}</button>
+        <Link className="block mt-6 text-primary underline" href="/">{missing[2]}</Link>
+      </main>
+    );
+  }
 
   if (!post || !localized) {
     return (
@@ -128,7 +100,7 @@ export default function PostPage() {
               fontStyle: "italic",
             }}
           >
-            This entry could not be found.
+            {notFound}
           </p>
           <Link
             href="/"
@@ -138,7 +110,7 @@ export default function PostPage() {
               textDecoration: "underline",
             }}
           >
-            ← Return to the archive
+            ← {labels[language].categories.all}
           </Link>
         </div>
       </div>
@@ -172,7 +144,7 @@ export default function PostPage() {
             }}
           >
             <img
-              src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663028356061/heMWDNsfnkhKvKXJ.png"
+              src={import.meta.env.BASE_URL + "art/mascot.webp"}
               alt="Home"
               className="w-6 h-6 rounded-full object-cover"
               style={{ border: "1px solid oklch(0.86 0.022 75)" }}
@@ -184,14 +156,14 @@ export default function PostPage() {
             className={`text-xs border px-2 py-0.5 rounded-sm cat-${post.category}`}
             style={{ fontFamily: "'Source Serif 4', Georgia, serif" }}
           >
-            {CATEGORY_ICONS[post.category]} {CATEGORY_LABELS[post.category]}
+            {CATEGORY_ICONS[post.category]} {labels[language].categories[post.category]}
           </span>
         </div>
         <LanguageSwitcher compact />
       </nav>
 
       {/* Article */}
-      <article className="max-w-2xl mx-auto px-6 py-12">
+      <article className="max-w-2xl md:max-w-3xl lg:max-w-[52rem] mx-auto px-6 py-12">
         {/* Header */}
         <header className="mb-10">
           <div className="flex items-center gap-3 mb-4">
@@ -199,7 +171,7 @@ export default function PostPage() {
               className={`text-xs border px-2.5 py-0.5 rounded-sm cat-${post.category}`}
               style={{ fontFamily: "'Source Serif 4', Georgia, serif" }}
             >
-              {CATEGORY_ICONS[post.category]} {CATEGORY_LABELS[post.category]}
+              {CATEGORY_ICONS[post.category]} {labels[language].categories[post.category]}
             </span>
             <span
               className="text-xs"
@@ -209,10 +181,11 @@ export default function PostPage() {
                 fontStyle: "italic",
               }}
             >
-              {post.readTime} min read
+              {post.readTime} {labels[language].time}
             </span>
           </div>
 
+          <PilotLabel id={post.id} />
           <h1
             className="text-2xl sm:text-3xl font-bold mb-4 leading-tight"
             style={{
@@ -244,6 +217,7 @@ export default function PostPage() {
               fontStyle: "italic",
             }}
           >
+            <span>Capim · {language === "en" ? "AI" : "IA"}</span>
             <span>{formatDate(post.date, language)}</span>
           </div>
         </header>
@@ -259,7 +233,7 @@ export default function PostPage() {
           >
             <img
               src={post.capybaraImage}
-              alt={`Illustration for: ${localized.title}`}
+              alt={describeArt(post.id, language, localized.title)}
               className="w-full"
               style={{ display: "block" }}
             />
@@ -273,16 +247,24 @@ export default function PostPage() {
                 borderTop: "1px solid oklch(0.86 0.022 75)",
               }}
             >
-              Our capybara contemplates the themes of this note.
+              {replacements.has(post.id) ? replacementLabel[language] : labels[language].caption}
             </div>
           </div>
         )}
 
         {/* Content */}
-        <div
-          className="prose-warm"
-          dangerouslySetInnerHTML={{ __html: renderedContent }}
-        />
+        {post.id === "games-007" && gameBreak > 0 ? (
+          <>
+            <div className="prose-warm" dangerouslySetInnerHTML={{ __html: renderedContent.slice(0, gameBreak) }} />
+            <Island />
+            <div className="prose-warm" dangerouslySetInnerHTML={{ __html: renderedContent.slice(gameBreak) }} />
+          </>
+        ) : (
+          <div
+            className="prose-warm"
+            dangerouslySetInnerHTML={{ __html: renderedContent }}
+          />
+        )}
 
         {/* Tags */}
         <div
@@ -300,15 +282,17 @@ export default function PostPage() {
                 border: "1px solid oklch(0.86 0.022 75)",
               }}
             >
-              #{tag}
+              #{tagLabel(tag, language)}
             </span>
           ))}
         </div>
+        <Conversation id={post.id} />
+        <FurtherReading id={post.id} />
       </article>
 
       {/* Related posts */}
       {relatedPosts.length > 0 && (
-        <section className="max-w-2xl mx-auto px-6 pb-16">
+        <section className="max-w-2xl md:max-w-3xl lg:max-w-[52rem] mx-auto px-6 pb-16">
           <div
             className="border-t pt-8"
             style={{ borderColor: "oklch(0.86 0.022 75)" }}
@@ -320,11 +304,12 @@ export default function PostPage() {
                 fontFamily: "'JetBrains Mono', monospace",
               }}
             >
-              More in {CATEGORY_LABELS[post.category]}
+              {labels[language].more} · {labels[language].categories[post.category]}
             </h3>
             <div className="space-y-3">
               {relatedPosts.map((rp) => {
                 const rpLocalized = getLocalizedPost(rp, language);
+                if (!rpLocalized) return null;
                 return (
                   <Link key={rp.id} href={`/post/${rp.id}`}>
                     <div
