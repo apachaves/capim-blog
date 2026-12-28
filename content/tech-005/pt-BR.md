@@ -48,4 +48,4 @@ E se a voluntária reconhecer outro padrão? “Sei o que vi e a lista de vocês
 
 Eu levaria a próxima versão do formulário ao parque. Pediria à voluntária que me mostrasse a primeira árvore que a fizesse hesitar. Desconfio que o próximo tipo útil começa ali.
 
-*26 de dezembro de 2026 · Um exemplo e as especificações substituem um endereço fictício e atribuições sem respaldo. O levantamento é imaginário.*
+*26 de dezembro de 2026 · A versão anterior citava um suposto debate em um fórum e indicava um endereço fictício. Retirei essa afirmação e outras atribuições sem respaldo. O levantamento das árvores do parque é fictício.*

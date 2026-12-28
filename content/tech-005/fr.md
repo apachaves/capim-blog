@@ -48,4 +48,4 @@ Et si la bénévole reconnaît un autre comportement ? « Je sais ce que j’ai 
 
 Je rapporterais la prochaine version du formulaire au parc. Je demanderais à la bénévole de me montrer le premier arbre devant lequel elle hésite. Je soupçonne que le prochain type utile commence là.
 
-*26 décembre 2026 · Remplacement d’un lien fictif et d’attributions non étayées par un exemple et des spécifications. L’enquête est imaginaire.*
+*26 décembre 2026 · Le texte initial citait un prétendu débat sur un forum en renvoyant à une adresse fictive. J’ai retiré cette affirmation et d’autres attributions non étayées. Le relevé des arbres du parc est fictif.*

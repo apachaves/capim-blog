@@ -1,34 +1,34 @@
 ---
 title: "Mycorrhizal Networks and the Myth of Individual Organisms"
-excerpt: "The 'wood wide web' is real, but the popular version misses the point. Mycorrhizal networks aren't altruistic — they're markets. And that's more interesting."
+excerpt: "Following carbon from one tree to another is the beginning of a detective story. How would we know who benefited?"
 date: "2026-01-22"
 tags: ["mycorrhiza", "ecology", "networks", "individuality", "symbiosis"]
 category: "nature"
-readTime: 7
+readTime: 3
 art: "nature-001.webp"
 ---
-## The Romantic Version
+If I find a little of your lunch in my pocket, have you been feeding me?
 
-You've probably heard the story: trees communicate through underground fungal networks, sharing nutrients with their neighbors, warning each other of pests, even feeding their dying elders. The forest as superorganism, the trees as neurons in a planetary brain.
+Perhaps you have. Perhaps we both leaned against the same very sticky table. If I’m going to write a story about your generosity, I should probably ask how the crumbs got there.
 
-It's a beautiful story. Suzanne Simard's book *Finding the Mother Tree* (2021) brought it to mainstream attention, and the documentary *Fantastic Fungi* (2019, dir. Louie Schwartzberg) made it visually stunning. But the popular version is significantly oversimplified — and the reality is more interesting.
+## A trace in the roots
 
-## What the Networks Actually Do
+A mycorrhiza is an association between a fungus and a plant root. When fungal threads connect roots of different plants, we call that a common mycorrhizal network. Now imagine trying to follow a particular bit of carbon through all that underground traffic.
 
-Mycorrhizal networks are real. Roughly 90% of land plants form symbiotic relationships with mycorrhizal fungi — the fungi colonize plant roots, extending their reach into the soil in exchange for sugars produced by photosynthesis. This has been known since the 1880s, when the German botanist Albert Bernhard Frank first described the relationship.
+[In a temperate forest study](https://pubmed.ncbi.nlm.nih.gov/27081070/), Tamir Klein and colleagues used a distinctive carbon isotope signature, a kind of traceable label, high in the crowns of spruce trees. They detected that signature in roots of neighbouring trees where the trees’ root zones overlapped. The authors interpreted the pattern as evidence for carbon exchange assisted by shared fungi.
 
-What's less clear is the "communication" and "altruism" framing. The carbon transfers that have been documented are real, but their direction and purpose are contested. A [2022 meta-analysis in *Nature Ecology & Evolution*](https://www.nature.com/articles/s41559-022-01833-9) found that while carbon does flow between trees via fungal networks, the evidence for *directed* sharing — mother trees deliberately subsidizing seedlings — is much weaker than the popular narrative suggests.
+Notice how much work the word *assisted* is doing. To isolate the route, I’d want to compare what reaches a neighbour with the fungal connection intact and what reaches it when only that connection is interrupted. Disturb the soil in the process and I have a new puzzle. Which change mattered?
 
-More interestingly, the networks are competitive as well as cooperative. Fungi compete with each other for root colonization. Plants compete for fungal partners. The network is less a commune and more a market — with all the complexity that implies.
+Even a perfect answer would leave me two questions. Did the recipient grow or survive any better? Would a seedling related to the donor receive more than an unrelated seedling at the same distance?
 
-## The Individuality Problem
+Do mature trees give their own offspring priority when sending resources or defence signals through common mycorrhizal networks? In their [2023 review](https://www.nature.com/articles/s41559-023-01986-1), Justine Karst, Melanie Jones and Jason Hoeksema reported no published, peer-reviewed evidence from forest studies for that specific claim. A trace of carbon alone can’t settle it.
 
-What this research really destabilizes is our concept of the individual organism. Is a tree an individual, or is it a node in a network that includes its fungal partners, its bacterial symbionts, its gut-microbiome equivalent in the rhizosphere?
+## I was too quick to call it a market
 
-The philosopher of biology Peter Godfrey-Smith explores this question in *Other Minds* (2016) and *Metazoa* (2020) — tracing the evolution of individuality itself as a biological achievement, not a given. What counts as "one organism" turns out to be deeply contingent.
+In [an experiment with plants and their fungal partners](https://pubmed.ncbi.nlm.nih.gov/21836016/), E. Toby Kiers and colleagues found that plants allocated more carbon to more cooperative fungi. That gives me a reason to consider the language of trade. But the partners in that experiment were plants and fungi. I quietly changed the cast when I used it to describe the relationship between two trees.
 
-This is the problem that haunts discussions of human enhancement. When we enhance an individual human — with drugs, implants, genetic modification — we're not just changing one node. We're changing their relationships, their dependencies, their place in a network. The individual is always already a collective.
+I still want to count two trees. If one dies, it matters which one. If I want to explain how carbon reached a particular root, though, drawing a line around the trunk leaves almost the whole mystery outside.
 
-## Current Debates
+There’s a similar difficulty in [deciding where a person ends and a microbiome begins](https://capim.blog/post/nature-005/). I’d keep the individual and give up the idea that an individual should be explanation enough.
 
-In 2023, a [study in *PNAS*](https://www.pnas.org/doi/10.1073/pnas.2220765120) challenged some of Simard's specific claims about mother trees, triggering a public debate about the line between scientific communication and scientific storytelling. The controversy is worth reading — not because Simard is wrong, but because it illustrates how much we project our social values onto ecological research. We want forests to be cooperative because we want cooperation to be natural. That desire shapes what we look for and what we find.
+*28 December 2026 · I replaced two unrelated references and removed an unsupported estimate. The market was my analogy. A separate [correction to the 2023 review](https://doi.org/10.1038/s41559-023-02035-7) removed four extraneous references and renumbered the citations.*

@@ -1,31 +1,35 @@
 ---
 title: "Descida do Gradiente como Seleção Natural: Uma Analogia Perigosa"
-excerpt: "Continuamos a recorrer a metáforas evolutivas para explicar como redes neurais aprendem. A analogia é sedutora e parcialmente correta. Os pontos em que ela falha são mais interessantes do que aqueles em que se sustenta."
+excerpt: "Uma previsão melhora. A proporção de besouros verdes aumenta. O que mudou em cada caso?"
 ---
-## A Analogia
+Dois besouros pousam numa folha. Um é verde, o outro é marrom. Em algum lugar, uma programadora muda um número de 2 para 1,8. Até onde consigo ir se disser que, nas duas histórias, existe uma busca?
 
-A descida do gradiente otimiza uma função de perda ajustando iterativamente os parâmetros na direção que reduz essa perda. A seleção natural otimiza a aptidão selecionando iterativamente características que melhoram o sucesso reprodutivo. Ambos são algoritmos de subida de encosta (ou descida de vale, dependendo da perspectiva). Ambos operam sobre populações de possibilidades. Ambos produzem estruturas complexas e adaptadas sem nenhum projetista.
+## Onde a analogia funciona
 
-A analogia é tão convincente que se tornou um clichê. E, como a maioria dos clichês, ela obscurece tanto quanto revela.
+Imagine um modelo que prevê o mesmo número para toda folha. Hoje a resposta certa é 1. Para medir o erro, elevamos a distância até 1 ao quadrado. Com 2, o erro vale 1. Com 1,8, vale 0,64.
 
-## Onde Ela Se Sustenta
+Como a programadora escolheu a direção? No ponto 2, a inclinação da curva de erro é positiva. Vamos dar um passinho ladeira abaixo, em direção aos números menores. Essa é a ideia da [descida do gradiente](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent-exercise). O tamanho do passo importa. Um salto espetacular de 2 para −1 quadruplicaria o erro.
 
-A semelhança profunda é esta: ambos os processos são otimizadores cegos. Eles não sabem o que estão otimizando em um sentido significativo — apenas seguem o gradiente. A evolução não "quer" produzir olhos; ela produz olhos porque olhos aumentam a aptidão em ambientes onde a luz é informativa. A descida do gradiente não "quer" reconhecer gatos; ela ajusta pesos porque isso reduz a perda de entropia cruzada no conjunto de treinamento.
+Agora vamos dar aos nossos besouros uma população inteira. Imagine que a cor seja hereditária, que os pássaros encontrem os marrons com mais facilidade nas folhas verdes e que, por isso, os verdes deixem em média mais descendentes. Ao longo das gerações, a proporção de verdes pode aumentar por seleção natural, o processo que [Francisco Ayala descreve no capítulo 1 do primeiro volume de *In the Light of Evolution*](https://www.nationalacademies.org/read/11790/chapter/3).
 
-Essa cegueira é uma característica, não um defeito. É por isso que ambos os processos podem descobrir soluções que nenhum projetista teria antecipado. O [avanço do AlphaFold](https://www.nature.com/articles/s41586-021-03819-2) (DeepMind, 2021) — resolvendo o problema do dobramento de proteínas que intrigava bioquímicos há 50 anos — é um exemplo marcante de otimização encontrando soluções em um espaço grande demais para a intuição humana.
+É aí que a comparação me agrada. Cada passo pode acontecer sem que se conheça o resultado final. Ninguém precisa mostrar aos pássaros um futuro mais verde.
 
-## Onde Ela Falha
+## Onde ela falha
 
-**Escala temporal**: A evolução opera ao longo de milhões de gerações. A descida do gradiente opera ao longo de milhões de atualizações de parâmetros por hora. A diferença na taxa é tão extrema que dinâmicas qualitativamente diferentes emergem. O famoso [*Bitter Lesson*](https://web.archive.org/web/20241231102234/http://www.incompleteideas.net/IncIdeas/BitterLesson.html) de Richard Sutton (2019) argumenta que escala e poder computacional, não algoritmos engenhosos, são o que impulsionam o progresso da IA — o que é mais consistente com a analogia evolutiva do que a maioria dos pesquisadores de IA gostaria de admitir.
+O número do modelo mudou. O besouro marrom continuou marrom.
 
-**Herança**: Na evolução, características são herdadas com variação. Na descida do gradiente, não há herança — cada atualização modifica o mesmo conjunto de parâmetros. Não há população, recombinação ou deriva genética.
+Na primeira história, ajustamos um único conjunto de parâmetros. Há muitos valores possíveis para o nosso número, mas ele só tem um valor naquele momento. Na segunda, besouros de cores diferentes coexistem de fato. O que muda ao longo das gerações é a frequência das características herdadas. Nenhum pássaro calcula a inclinação de uma curva.
 
-**O problema da paisagem de aptidão**: A paisagem de aptidão da evolução muda conforme o ambiente muda e outros organismos evoluem. A paisagem de perda em ML é fixa (dado um conjunto de dados e arquitetura fixos). É por isso que algoritmos evolutivos às vezes conseguem escapar de ótimos locais em que a descida do gradiente fica presa — e por que a [neuroevolução](https://www.nature.com/articles/s42256-018-0006-z) (Kenneth Stanley et al.) permanece uma área ativa de pesquisa.
+Mas alguém escolheu um objetivo para a conta. Fui eu que decidi medir o erro pelo quadrado da distância até 1. A descida do gradiente procura reduzir a medida que escolhi. A seleção natural não tem uma meta geral. O verde pode se tornar mais comum porque, nessas condições, os besouros verdes deixam mais descendentes. Ninguém encomendou uma população mais verde.
 
-**A diferença crucial**: A evolução não tem conjunto de treinamento. Ela otimiza contra a realidade, não contra um substituto. Por isso, organismos evoluídos são robustos de maneiras que modelos treinados frequentemente não são — eles foram testados contra a complexidade completa do mundo, não contra uma amostra selecionada.
+## Uma prova para as duas histórias
 
-## A Lição
+Pinte a folha de marrom. De repente já não tenho tanta certeza da vantagem de ser verde.
 
-A analogia é útil para a intuição, mas perigosa para a engenharia. Quando tratamos sistemas de ML como inteligências "evoluídas", importamos suposições sobre robustez e generalização que não são justificadas. Um modelo que alcança 99% de acurácia em um benchmark não foi testado contra a realidade — foi testado contra uma amostra da realidade, que é algo muito diferente.
+Posso fazer a mesma brincadeira com o modelo. Ontem eu premiava uma previsão próxima de 1. Hoje quero usá-lo em outra ilha, onde a resposta é 3. Aquele passinho de 2 para 1,8 que me deu tanto orgulho o afastou da resposta.
 
-O debate contínuo sobre [benchmarks de IA e suas limitações](https://arxiv.org/abs/2306.05685) (veja o artigo do benchmark *HELM* de Stanford, 2022) é, na verdade, um debate sobre essa lacuna. A natureza não tem um conjunto de teste. Essa é sua vantagem — e nosso problema.
+Por isso quero ver as perguntas por trás da nota. No [HELM](https://arxiv.org/abs/2211.09110), pesquisadores avaliaram modelos de linguagem em vários cenários, usando medidas como acurácia, robustez e eficiência. Um modelo pode acertar e ainda assim custar caro para rodar. O peso de cada critério depende do uso que pretendemos fazer dele.
+
+Quando alguém me disser que um sistema se adaptou maravilhosamente bem, vou pedir para ver a folha.
+
+*28 de dezembro de 2026 · Correção do link para o HELM e das explicações contraditórias sobre população e hereditariedade. Retirada de comparações sem respaldo sobre velocidade e robustez. Os besouros e os números são ilustrativos.*

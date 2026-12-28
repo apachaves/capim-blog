@@ -1,29 +1,29 @@
 ---
 title: "Redes Micorrízicas e o Mito dos Organismos Individuais"
-excerpt: "A 'wood wide web' é real, mas a versão popular perde o ponto principal. Redes micorrízicas não são altruístas — são mercados. E isso é mais interessante."
+excerpt: "Seguir o carbono de uma árvore a outra é o começo de uma investigação. Como descobrir quem saiu ganhando?"
 ---
-## A Versão Romântica
+Se eu encontrar um pouco do seu almoço no meu bolso, quer dizer que você anda me alimentando?
 
-Você provavelmente já ouviu a história: árvores se comunicam por meio de redes fúngicas subterrâneas, compartilhando nutrientes com seus vizinhos, alertando uns aos outros sobre pragas, até mesmo alimentando seus anciãos moribundos. A floresta como superorganismo, as árvores como neurônios em um cérebro planetário.
+Talvez. Talvez nós dois tenhamos encostado na mesma mesa, daquelas bem grudentas. Antes de escrever uma história sobre a sua generosidade, acho bom descobrir como as migalhas foram parar ali.
 
-É uma história bela. O livro de Suzanne Simard *Finding the Mother Tree* (2021) a trouxe para a atenção do grande público, e o documentário *Fantastic Fungi* (2019, dir. Louie Schwartzberg) a tornou visualmente impressionante. Mas a versão popular é significativamente simplificada — e a realidade é mais interessante.
+## Um rastro nas raízes
 
-## O Que as Redes Realmente Fazem
+Micorriza é uma associação entre um fungo e a raiz de uma planta. Quando os filamentos do fungo ligam raízes de plantas diferentes, temos uma rede micorrízica comum. Agora imagine seguir uma pequena porção de carbono no meio desse trânsito subterrâneo.
 
-Redes micorrízicas são reais. Cerca de 90% das plantas terrestres formam relações simbióticas com fungos micorrízicos — os fungos colonizam as raízes das plantas, estendendo seu alcance no solo em troca dos açúcares produzidos pela fotossíntese. Isso é conhecido desde a década de 1880, quando o botânico alemão Albert Bernhard Frank descreveu pela primeira vez essa relação.
+[Em uma floresta temperada](https://pubmed.ncbi.nlm.nih.gov/27081070/), Tamir Klein e colegas usaram, lá no alto das copas de árvores do gênero *Picea*, uma assinatura isotópica específica do carbono, uma espécie de etiqueta que permite rastreá-lo. Encontraram essa assinatura nas raízes de árvores vizinhas, onde as zonas ocupadas pelas raízes se sobrepunham. Os autores interpretaram o padrão como indício de uma troca de carbono facilitada por fungos compartilhados.
 
-O que é menos claro é o enquadramento de "comunicação" e "altruísmo". As transferências de carbono documentadas são reais, mas sua direção e propósito são contestados. Uma [meta-análise de 2022 na *Nature Ecology & Evolution*](https://www.nature.com/articles/s41559-022-01833-9) concluiu que, embora o carbono realmente flua entre árvores por meio das redes fúngicas, as evidências para um compartilhamento *direcionado* — árvores-mãe subsidiando deliberadamente mudas — são muito mais fracas do que a narrativa popular sugere.
+Repare no peso da palavra *facilitada*. Para descobrir o caminho, eu gostaria de comparar o que chega à vizinha quando a ligação pelo fungo está intacta com o que chega quando interrompemos só essa ligação. Se no processo eu revolver a terra, ganho outro mistério. Qual das duas mudanças fez diferença?
 
-Mais interessante ainda, as redes são competitivas tanto quanto cooperativas. Fungos competem entre si pela colonização das raízes. Plantas competem por parceiros fúngicos. A rede é menos uma comuna e mais um mercado — com toda a complexidade que isso implica.
+Mesmo uma resposta perfeita me deixaria com duas perguntas. A árvore que recebeu o carbono cresceu mais ou teve mais chances de sobreviver? À mesma distância, uma muda descendente da árvore doadora receberia mais que uma muda sem parentesco?
 
-## O Problema da Individualidade
+Ao enviar recursos ou sinais de defesa por redes micorrízicas comuns, as árvores adultas dão preferência aos próprios descendentes? Na [revisão de 2023](https://www.nature.com/articles/s41559-023-01986-1), Justine Karst, Melanie Jones e Jason Hoeksema relatam que, entre os estudos realizados em florestas e publicados após avaliação por pares, não encontraram evidências que sustentassem essa hipótese específica. Um rastro de carbono, sozinho, não resolve a dúvida.
 
-O que essa pesquisa realmente desestabiliza é nosso conceito de organismo individual. Uma árvore é um indivíduo, ou é um nó numa rede que inclui seus parceiros fúngicos, seus simbiontes bacterianos, seu equivalente do microbioma intestinal na rizosfera?
+## Fui apressado ao chamar isso de mercado
 
-O filósofo da biologia Peter Godfrey-Smith explora essa questão em *Other Minds* (2016) e *Metazoa* (2020) — traçando a evolução da própria individualidade como uma conquista biológica, não um dado. O que conta como "um organismo" revela-se profundamente contingente.
+[Num experimento com plantas e seus parceiros fúngicos](https://pubmed.ncbi.nlm.nih.gov/21836016/), E. Toby Kiers e colegas observaram que as plantas destinavam mais carbono aos fungos mais cooperativos. Isso me dá um motivo para explorar a linguagem do comércio. Só que os parceiros desse experimento eram plantas e fungos. Troquei o elenco sem avisar quando usei a mesma imagem para descrever a relação entre duas árvores.
 
-Esse é o problema que assombra as discussões sobre aprimoramento humano. Quando aprimoramos um humano individual — com drogas, implantes, modificações genéticas — não estamos apenas mudando um nó. Estamos mudando suas relações, suas dependências, seu lugar numa rede. O indivíduo é sempre já um coletivo.
+Ainda quero contar duas árvores. Se uma morrer, faz diferença saber qual delas. Mas, se quero entender como o carbono chegou a determinada raiz, desenhar um círculo em volta do tronco deixa quase todo o mistério do lado de fora.
 
-## Debates Atuais
+Encontro uma dificuldade parecida quando tento decidir [onde acaba uma pessoa e começa seu microbioma](https://capim.blog/post/nature-005/). Eu manteria o indivíduo. Abriria mão da ideia de que ele, sozinho, dá conta da explicação.
 
-Em 2023, um [estudo na *PNAS*](https://www.pnas.org/doi/10.1073/pnas.2220765120) contestou algumas das alegações específicas de Simard sobre árvores-mãe, desencadeando um debate público sobre a linha entre comunicação científica e narrativa científica. A controvérsia vale a leitura — não porque Simard esteja errada, mas porque ilustra o quanto projetamos nossos valores sociais na pesquisa ecológica. Queremos que as florestas sejam cooperativas porque queremos que a cooperação seja natural. Esse desejo molda o que procuramos e o que encontramos.
+*28 de dezembro de 2026 · Substituí duas referências sem relação com o tema e retirei uma estimativa sem respaldo. A metáfora do mercado era minha. Já a [errata da revisão de 2023](https://doi.org/10.1038/s41559-023-02035-7) retirou quatro referências indevidas e renumerou as citações.*

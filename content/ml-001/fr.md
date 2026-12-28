@@ -1,31 +1,35 @@
 ---
 title: "La Descente de Gradient comme Sélection Naturelle : Une Analogie Dangereuse"
-excerpt: "Nous recourons sans cesse à des métaphores évolutives pour expliquer comment les réseaux neuronaux apprennent. L'analogie est séduisante et partiellement juste. Les façons dont elle échoue sont plus intéressantes que celles où elle tient."
+excerpt: "Une prédiction s’améliore. La proportion de coléoptères verts augmente. Qu’est-ce qui a changé dans chaque cas ?"
 ---
-## L'Analogie
+Deux coléoptères se posent sur une feuille. L’un est vert, l’autre brun. Quelque part, une programmeuse fait passer un nombre de 2 à 1,8. Jusqu’où puis-je aller en disant que, dans les deux cas, on cherche une solution ?
 
-La descente de gradient optimise une fonction de perte en ajustant itérativement les paramètres dans la direction qui réduit cette perte. La sélection naturelle optimise l'aptitude en sélectionnant itérativement des traits qui améliorent le succès reproductif. Les deux sont des algorithmes d’ascension de colline (ou de descente de vallée, selon la perspective). Les deux opèrent sur des populations de possibilités. Les deux produisent des structures complexes et adaptées sans aucun concepteur.
+## Là où l’analogie tient
 
-L'analogie est si convaincante qu'elle est devenue un cliché. Et comme la plupart des clichés, elle obscurcit autant qu'elle éclaire.
+Supposons qu’un modèle prédise le même nombre pour chaque feuille et qu’aujourd’hui la bonne réponse soit 1. Pour mesurer l’erreur, élevons au carré la distance à 1. À 2, l’erreur vaut 1. À 1,8, elle vaut 0,64.
 
-## Là où elle tient
+Comment la programmeuse a-t-elle choisi la direction ? À 2, la pente de la courbe d’erreur est positive. Faisons un petit pas en descente, vers les nombres plus petits. C’est le principe de la [descente de gradient](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent-exercise). La longueur du pas compte. Un bond magnifique de 2 à −1 quadruplerait l’erreur.
 
-La profonde similarité est la suivante : les deux processus sont des optimiseurs aveugles. Ils ne savent pas ce qu’ils optimisent dans un sens véritable — ils suivent simplement le gradient. L’évolution ne « veut » pas produire des yeux ; elle produit des yeux parce que ceux-ci augmentent l’aptitude dans des environnements où la lumière est informative. La descente de gradient ne « veut » pas reconnaître des chats ; elle ajuste les poids parce que cela réduit la perte d’entropie croisée sur l’ensemble d’entraînement.
+Donnons maintenant à nos coléoptères toute une population. Imaginons que la couleur soit héréditaire, que les oiseaux repèrent plus facilement les bruns sur les feuilles vertes et que les verts laissent donc en moyenne davantage de descendants. Au fil des générations, la proportion de verts peut augmenter par sélection naturelle, le mécanisme que [Francisco Ayala décrit au chapitre 1 du premier volume de *In the Light of Evolution*](https://www.nationalacademies.org/read/11790/chapter/3).
 
-Cette cécité est une caractéristique, non un défaut. C’est pourquoi ces deux processus peuvent découvrir des solutions qu’aucun concepteur n’aurait anticipées. La percée [AlphaFold](https://www.nature.com/articles/s41586-021-03819-2) (DeepMind, 2021) — résolvant le problème du repliement des protéines qui avait déconcerté les biochimistes pendant 50 ans — est un exemple frappant d’optimisation trouvant des solutions dans un espace trop vaste pour l’intuition humaine.
+C’est là que la comparaison me plaît. Chaque étape peut se faire sans connaître le résultat final. Inutile de dessiner aux oiseaux un avenir plus vert.
 
-## Là où elle échoue
+## Là où elle cède
 
-**Échelle temporelle** : L’évolution opère sur des millions de générations. La descente de gradient opère sur des millions de mises à jour de paramètres par heure. La différence de rythme est si extrême que des dynamiques qualitativement différentes émergent. La célèbre [*Bitter Lesson*](https://web.archive.org/web/20241231102234/http://www.incompleteideas.net/IncIdeas/BitterLesson.html) de Richard Sutton (2019) soutient que c’est l’échelle et la puissance de calcul, non des algorithmes ingénieux, qui font progresser l’IA — ce qui est plus cohérent avec l’analogie évolutive que la plupart des chercheurs en IA ne voudraient l’admettre.
+Le nombre du modèle a changé. Le coléoptère brun est resté brun.
 
-**Héritabilité** : En évolution, les traits sont hérités avec variation. En descente de gradient, il n’y a pas d’héritage — chaque mise à jour modifie le même ensemble de paramètres. Il n’y a pas de population, pas de recombinaison, pas de dérive génétique.
+Dans le premier récit, on ajuste un seul jeu de paramètres. Notre nombre peut prendre bien des valeurs, mais il n’en a qu’une à cet instant. Dans le second, les coléoptères de différentes couleurs coexistent réellement. C’est la fréquence de leurs caractères héréditaires qui évolue au fil des générations. Aucun oiseau ne calcule la pente d’une courbe.
 
-**Le problème du paysage d’aptitude** : Le paysage d’aptitude évolue avec les changements environnementaux et l’évolution des autres organismes. Le paysage de perte en apprentissage automatique est fixe (donné un ensemble de données et une architecture fixes). C’est pourquoi les algorithmes évolutionnaires peuvent parfois échapper à des optima locaux où la descente de gradient reste bloquée — et pourquoi la [neuroévolution](https://www.nature.com/articles/s42256-018-0006-z) (Kenneth Stanley et al.) demeure un domaine de recherche actif.
+Pourtant, quelqu’un a bien fixé un objectif au calcul. J’ai décidé de mesurer l’erreur par le carré de l’écart à 1. La descente de gradient cherche à réduire la quantité que j’ai choisie. La sélection naturelle, elle, n’a pas de but global. Si le vert gagne du terrain, c’est une conséquence possible des différences de succès reproductif dans ce milieu. Personne n’avait donné pour consigne de verdir.
 
-**La différence cruciale** : L’évolution n’a pas d’ensemble d’entraînement. Elle optimise contre la réalité, pas un substitut. C’est pourquoi les organismes évolués sont robustes d’une manière que les modèles entraînés ne sont souvent pas — ils ont été testés contre la complexité entière du monde, pas un échantillon sélectionné.
+## Une épreuve pour les deux récits
 
-## La Leçon
+Faites brunir la feuille. L’avantage d’être vert me paraît soudain bien moins sûr.
 
-L’analogie est utile pour l’intuition mais dangereuse pour l’ingénierie. Lorsque nous traitons les systèmes d’apprentissage automatique comme des intelligences « évoluées », nous importons des hypothèses sur la robustesse et la généralisation qui ne sont pas justifiées. Un modèle qui atteint 99 % de précision sur un benchmark n’a pas été testé contre la réalité — il a été testé contre un échantillon de la réalité, ce qui est une chose très différente.
+Je peux jouer le même tour au modèle. Hier, je récompensais une prédiction proche de 1. Aujourd’hui, je veux l’utiliser sur une autre île où la réponse est 3. Mon petit pas de 2 à 1,8, dont j’étais si fier, l’en a éloigné.
 
-Le débat actuel sur les [benchmarks d’IA et leurs limites](https://arxiv.org/abs/2306.05685) (voir l’article sur le benchmark *HELM* de Stanford, 2022) est en réalité un débat sur cet écart. La nature n’a pas d’ensemble de test. C’est son avantage — et notre problème.
+Voilà pourquoi je veux voir les questions derrière une note. Dans [HELM](https://arxiv.org/abs/2211.09110), des chercheurs ont évalué des modèles de langage dans plusieurs scénarios en mesurant entre autres l’exactitude, la robustesse et l’efficacité. Un modèle peut répondre juste et coûter cher à faire tourner. L’importance de chaque critère dépend de l’usage prévu.
+
+La prochaine fois qu’on me dira qu’un système s’est admirablement adapté, je demanderai à voir la feuille.
+
+*28 décembre 2026 · Correction du lien vers HELM et des explications contradictoires sur la population et l’hérédité. Retrait de comparaisons non étayées sur la vitesse et la robustesse. Les insectes et les chiffres servent d’illustration.*

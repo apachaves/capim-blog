@@ -45,3 +45,11 @@ pnpm test && pnpm check && pnpm build
 ```
 
 The manifest covers every language and every static asset. Changes outside it block compilation. The final check rejects unknown article references, routes, files and review labels. Inspect the built site before a separate deployment. For the custom domain build with CAPIM_BASE=/ and CAPIM_ORIGIN=https://capim.blog and retain the existing Pages CNAME.
+
+## Evidence and release record
+
+For each material claim, keep a private row with the source commit, entry and language, passage, source URL and locator, what the evidence establishes, what remains an interpretation, status (confirmed, suspected or unverified), reviewer, review date and Anderson’s decision. A title match establishes identity only. Check the actual claim against the passage. Keep hypothetical characters and personal recollections distinct. An unresolved question can be a successful ending.
+
+A changed citation in the six corrected essays requires checking all three editions and updating the expected destinations in the editorial test. Do not copy a new list from the draft without checking it. Compare the revised argument with the earlier text. Ask a reader to explain it independently. Record misunderstandings privately, with consent. Preserve the author’s own wording in exchanges.
+
+For a material correction, keep the old commit, date a note explaining what changed in each language, and approve the three versions together. Keep the approved source on main and the compiled site on gh-pages. Record both commits and the previous build. Recheck the public paths and language switch after deployment. If a piece is retired, keep its history and provide an explanation and a working redirect.

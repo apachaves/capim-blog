@@ -46,7 +46,7 @@ export const pairs = [
   ["nature-007", "ml-006"], ["games-007", "games-006"],
   ["phil-011", "hn-002"], ["phil-011", "tech-007"],
   ["phil-010", "tech-002"], ["phil-010", "hn-002"], ["phil-010", "phil-011"],
-  ["hn-003", "phil-003"], ["nature-007", "ml-005"],
+  ["hn-003", "hn-001"], ["hn-003", "phil-003"], ["hn-003", "phil-011"], ["nature-007", "ml-005"],
   ["games-007", "games-005"], ["games-007", "games-003"],
   ["phil-011", "phil-009"], ["tech-007", "games-004"], ["tech-007", "hn-002"],
   ["tech-007", "hn-001"], ["tech-007", "ml-001"],
