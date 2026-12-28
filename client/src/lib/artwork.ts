@@ -1,6 +1,31 @@
 import type { Language } from "@/contexts/LanguageContext";
 
 const descriptions: Record<string, Record<Language, string>> = {
+  "games-008": {
+    en: "Capim follows a trail of footprints to a white rook in a garden.",
+    fr: "Capim suit des traces de pas jusqu’à une tour blanche dans un jardin.",
+    ptBR: "Capim segue pegadas até uma torre branca num jardim.",
+  },
+  "tech-008": {
+    en: "Capim waits under a yellow umbrella as a train pulls into the station.",
+    fr: "Sous un parapluie jaune, Capim regarde un train entrer en gare.",
+    ptBR: "Sob um guarda-chuva amarelo, Capim vê um trem chegar à estação.",
+  },
+  "nature-008": {
+    en: "Capim examines two flatworms in a dish with a magnifying glass.",
+    fr: "Capim observe à la loupe deux vers plats dans une boîte de Pétri.",
+    ptBR: "Capim examina com uma lupa dois vermes achatados numa placa de Petri.",
+  },
+  "ml-007": {
+    en: "Capim holds up a chess knight for a mechanical owl.",
+    fr: "Capim montre un cavalier à une chouette mécanique.",
+    ptBR: "Capim mostra uma peça de xadrez, um cavalo, a uma coruja mecânica.",
+  },
+  "phil-012": {
+    en: "By lamplight, Capim holds an envelope sealed with red wax.",
+    fr: "À la lueur d’une lampe, Capim tient une enveloppe cachetée de cire rouge.",
+    ptBR: "À luz de uma luminária, Capim segura um envelope lacrado com cera vermelha.",
+  },
   "tech-006": {
     en: "Bands of light weave through bare trees around a capybara.",
     fr: "Des rubans de lumière serpentent entre les arbres dénudés autour d’un capybara.",

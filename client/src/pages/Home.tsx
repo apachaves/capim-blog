@@ -1,3 +1,4 @@
+import { PictureGuide, pictureIds } from "@/components/Picture";
 import { tagLabel } from "@/lib/tagLabel";
 import { pilot } from "@/lib/pilot";
 import { describeArt } from "@/lib/artwork";
@@ -160,7 +161,7 @@ export default function Home() {
   const available = useMemo(() => postsInLanguage(blogPosts, language), [language]);
 
   const filtered = useMemo(() => {
-    const order = Object.keys(pilot);
+    const order = [...pictureIds, ...Object.keys(pilot)];
     const sorted = [...available].sort(
       (a, b) => b.date.localeCompare(a.date) || order.indexOf(a.id) - order.indexOf(b.id)
     );
@@ -396,7 +397,7 @@ export default function Home() {
 
         {/* Posts grid */}
         <div className="p-6">
-          {activeCategory === "all" && <PilotGuide />}
+          {activeCategory === "all" && <><PictureGuide /><details className="mb-5 text-sm"><summary className="cursor-pointer text-primary">{({en:"Previous edition",fr:"Édition précédente",ptBR:"Edição anterior"})[language]} · 25.12.2026</summary><PilotGuide /></details></>}
           {filtered.length === 0 ? (
             <div className="text-center py-16">
               <div
