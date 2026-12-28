@@ -206,6 +206,71 @@
         "sha256": "4d852056722d026817678321e870d03f463c3454c6cecab76f8473e90fd345f0"
       },
       "date": "2026-12-26"
+    },
+    {
+      "id": "games-008",
+      "role": "distinct-cover",
+      "subject": "Capim follows a trail of footprints to a white rook in a garden.",
+      "webp": {
+        "name": "games-008.webp",
+        "width": 762,
+        "height": 350,
+        "sha256": "8162f143a20d75d0d92739d46392bfa62d43fde8c631be09baac77995a435683"
+      },
+      "date": "2026-12-28",
+      "masterSheetSha256": "eab79d9683307f966cd329e92ac8367f5b26cbfea3bd5552e11014102469695c"
+    },
+    {
+      "id": "tech-008",
+      "role": "distinct-cover",
+      "subject": "Capim waits under a yellow umbrella as a train pulls into the station.",
+      "webp": {
+        "name": "tech-008.webp",
+        "width": 762,
+        "height": 334,
+        "sha256": "f5dcc5616c768c4a84c1de51ff372baaa35c8ee1c507f746e5a69cfd839aa10f"
+      },
+      "date": "2026-12-28",
+      "masterSheetSha256": "eab79d9683307f966cd329e92ac8367f5b26cbfea3bd5552e11014102469695c"
+    },
+    {
+      "id": "nature-008",
+      "role": "distinct-cover",
+      "subject": "Capim examines two flatworms in a dish with a magnifying glass.",
+      "webp": {
+        "name": "nature-008.webp",
+        "width": 762,
+        "height": 320,
+        "sha256": "90490e8afedc0a81a7303c6a7844a4aba75b9baccee34e34954b650f8f7ee3b4"
+      },
+      "date": "2026-12-28",
+      "masterSheetSha256": "eab79d9683307f966cd329e92ac8367f5b26cbfea3bd5552e11014102469695c"
+    },
+    {
+      "id": "ml-007",
+      "role": "distinct-cover",
+      "subject": "Capim holds up a chess knight for a mechanical owl.",
+      "webp": {
+        "name": "ml-007.webp",
+        "width": 762,
+        "height": 320,
+        "sha256": "510b63e5efa41ded9c061abe3b6f15337631b0af360727039a44ee899283a3da"
+      },
+      "date": "2026-12-28",
+      "masterSheetSha256": "eab79d9683307f966cd329e92ac8367f5b26cbfea3bd5552e11014102469695c"
+    },
+    {
+      "id": "phil-012",
+      "role": "distinct-cover",
+      "subject": "By lamplight, Capim holds an envelope sealed with red wax.",
+      "webp": {
+        "name": "phil-012.webp",
+        "width": 762,
+        "height": 334,
+        "sha256": "7d1fe3d263035e977d1ce596168eb86a244a435a772dad01506982384ed63fe5"
+      },
+      "date": "2026-12-28",
+      "masterSheetSha256": "eab79d9683307f966cd329e92ac8367f5b26cbfea3bd5552e11014102469695c"
     }
   ],
   "reuse": {

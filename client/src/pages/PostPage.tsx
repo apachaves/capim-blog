@@ -1,3 +1,4 @@
+import { Picture, pictureIds, PictureGuide } from "@/components/Picture";
 import { tagLabel } from "@/lib/tagLabel";
 import { Island } from "@/components/Island";
 import { describeArt, replacementLabel, replacements } from "@/lib/artwork";
@@ -253,10 +254,10 @@ export default function PostPage() {
         )}
 
         {/* Content */}
-        {post.id === "games-007" && gameBreak > 0 ? (
+        {(post.id === "games-007" || pictureIds.includes(post.id)) && gameBreak > 0 ? (
           <>
             <div className="prose-warm" dangerouslySetInnerHTML={{ __html: renderedContent.slice(0, gameBreak) }} />
-            <Island />
+            {post.id === "games-007" ? <Island /> : <Picture key={post.id} id={post.id} />}
             <div className="prose-warm" dangerouslySetInnerHTML={{ __html: renderedContent.slice(gameBreak) }} />
           </>
         ) : (
@@ -265,6 +266,8 @@ export default function PostPage() {
             dangerouslySetInnerHTML={{ __html: renderedContent }}
           />
         )}
+
+        {pictureIds.includes(post.id) && <PictureGuide current={post.id} />}
 
         {/* Tags */}
         <div
