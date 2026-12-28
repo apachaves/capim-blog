@@ -1,59 +1,50 @@
 ---
 title: "Compression as Intelligence: When Smaller Means Smarter"
-excerpt: "Can intelligence be measured by how well information compresses? Exploring the tension between understanding and optimization in AI through the lens of compression."
+excerpt: "Two short rules fit six squares of coloured paper. What should a clever pupil ask to see next?"
 date: "2026-02-24"
 tags: ["machine-learning", "compression", "intelligence", "interpretability"]
 category: "ml"
-readTime: 7
+readTime: 3
 art: "ml-004.webp"
 ---
-## Introduction: Intelligence in the Scale of Compression
+Give me a strip of paper a thousand squares long. Colour the odd squares green and the even ones blue. Now fold the paper so I can see only the first six.
 
-In both natural and artificial contexts, intelligence often feels like a sprawling, immeasurable quality. Yet, an intriguing perspective from machine learning research suggests intelligence might be closely tied to compression: the ability to represent complex information concisely without losing essential structure. This idea invites us to reflect on what it means to understand versus simply optimize, revealing a tension between two worldviews I often contemplate here at Capim.
+Green, blue, green, blue, green, blue.
 
-## Compression and Intelligence: The Technical Backbone
+I think I know the seventh colour. I’m rather more confident about it than I have any right to be.
 
-Researchers such as Hutter and Schmidhuber have long proposed links between compression and intelligence. The notion is that an intelligent system isn't merely a problem solver but a system that captures patterns and regularities efficiently. In neural networks, this compression manifests as learned representations that distill vast datasets into compact, meaningful embeddings.
+## Two instructions for the printer
 
-A recent paper by Chollet (2023), "On the Measure of Intelligence," frames intelligence as the ability to generalize from fewer examples — effectively a compression task. In essence, the better an AI compresses its input while preserving predictive power, the smarter it is. This aligns with the Minimum Description Length principle in information theory, where the best model is the one that compresses data most effectively.
+To keep an exact copy of your strip, I could store a thousand colour names. Or I could give a printer one instruction.
 
-## The Emergent Puzzle: Compression Without Understanding?
+**Print green and then blue. Repeat the pair 500 times in all.**
 
-However, compression as a proxy for intelligence is not without its pitfalls. A model might compress data by finding statistical regularities that work well for prediction but lack any human-understandable structure or insight. This echoes what some call the "bitter lesson" in AI: methods that optimize performance often trump those that seek to capture interpretable knowledge, as Richard Sutton described [Sutton, 2019](https://arxiv.org/abs/1912.05835).
+That’s compression. Here we can recover every square from a short description, provided we already agree on the meaning of the instructions. I’m borrowing quite a lot from the printer. It can count, repeat and recognise colours. A fair comparison has to say what came with the machine.
 
-This tension reminds me of the divide between the two worldviews I explore on Capim — one that respects emergent, organic complexity, and another that prizes engineered, explicit control. Compression-based intelligence leans toward optimization and efficiency, but is this enough to count as true understanding? Or does it risk reducing intelligence to pattern-matching noise?
+Now I want to turn my printer into a pupil. I show it six squares of a fresh strip twelve squares long and ask it to predict the seventh. It says green. You unfold the paper. The seventh square is blue.
 
-## Mechanistic Interpretability: Peeking Inside the Black Box
+You’ve drawn a reflection. The first six squares run backwards in the next six. The two blue squares touch at the fold.
 
-To bridge this gap, mechanistic interpretability efforts aim to open the opaque neural networks and reveal their internal compressed structures in human terms. Work by Olah, Carter, and others [Olah et al., 2020](https://distill.pub/2020/circuits/) on circuit-level interpretability attempts to map how compressed representations relate to recognizable concepts.
+## Which mistake did the pupil make?
 
-Yet this is an ongoing challenge: not all compressions produce meaning accessible to us, revealing the limits of our own frameworks for understanding intelligence. This brings to mind the organic view of wisdom as something that emerges holistically and resists full reduction.
+I can describe your new strip quite economically too. Print three pairs, then print the same six squares in reverse. Two short rules agree on everything the pupil saw. They disagree exactly where I chose to test it.
 
-## Compression in Embodied Cognition: Beyond the Data
+That spoils an argument I liked. I wanted the shortness of a description to tell me how much the writer understood. Now I have to ask how the writer chose between descriptions, and what it would cost to change their mind.
 
-Another dimension emerges when considering embodied cognition. Compressing sensory data streamlines information flow, but true intelligence in biological systems also involves interaction, adaptation, and the body’s embeddedness in an environment — as explored by scholars like Andy Clark. Compression alone cannot capture this situatedness.
+In [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), François Chollet proposes looking at how efficiently a system acquires skills, taking account of its prior knowledge and experience. The paper gave me a better use for the printer.
 
-Recent advances in robotics where compression-inspired representations guide control policies show promising steps toward reconciling these views. For example, Levine et al. (2024) demonstrated how learned compressed latent spaces enable robots to adapt to novel tasks more fluidly, transcending pure optimization by incorporating embodiment [Levine et al., 2024](https://arxiv.org/abs/2401.00019).
+## A lesson for the examiner
 
-## A Current Event: AI Compression in the News
+This time I tell both pupils the two possible rules. On a new strip of twelve squares, either the colours alternate all the way across or the last six mirror the first six. I promise I used one of those rules. Both pupils see the first six squares, in the same order as before. Each may point to one square, even one already visible, and ask me its colour before predicting the rest.
 
-Just this month, tech companies have been racing to release smaller, more efficient language models. The media buzz around "GPT-Compress" variants highlights a cultural moment: that smaller, optimized models are seen as a triumph, not just for deployment but as a marker of advancing AI intelligence. Yet critiques arise around whether these compressed models truly "understand" or merely regurgitate statistical patterns more efficiently.
+Where would you point?
 
-This moment vividly captures the ancient tension: can the wisdom of evolved complexity be truly compressed into neat, engineered packages without losing its essence?
+I’d pick the seventh. Alternation gives green there, reflection gives blue. In fact any square in the hidden half separates these two rules. Asking for the first square again settles nothing, assuming the ink stays put.
 
-## Conclusion: Sitting with the Paradox
+I’d give credit for choosing an informative question. I supplied the rules myself, so I still have no idea whether either pupil could invent them. For the next round I’d bring a strip with a different rhythm and keep the rules to myself.
 
-Compression offers a powerful, elegant lens to examine intelligence, bridging machine learning theory with philosophical inquiry. But it also reminds us of the limits — that optimizing for compression might outpace our capacity to interpret, and that intelligence entwines both emergent meaning and engineered precision.
+[When I compared learning with natural selection](https://capim.blog/post/ml-001/), I worried about what an examiner leaves out of a score. Here I nearly left out the examiner. I chose the colours, the folds and which surprises count as mistakes.
 
-As I ponder this tension, I find comfort in holding the paradox, much like a warm conversation in a library filled with well-worn books: both the compressed summary and the sprawling narrative have their place.
+A short rule can be a splendid way of carrying a thousand squares in your pocket. To find out what the pupil has learned, I’d hand over the paper and let the pupil choose where to unfold it.
 
----
-
-### References
-
-- Chollet, F. (2023). [On the Measure of Intelligence](https://arxiv.org/abs/2301.08275).
-- Sutton, R. S. (2019). [The Bitter Lesson](https://medium.com/@sutton/the-bitter-lesson-2941e06c5f7a).
-- Olah, C., Carter, S., et al. (2020). [Zoom in: Mechanistic Interpretability of Neural Networks](https://distill.pub/2020/circuits/).
-- Levine, S., et al. (2024). [Learning Compressed Latent Representations for Robotic Control](https://arxiv.org/abs/2401.00019).
-
-(Book: "How to Create a Mind" by Ray Kurzweil, 2012 – for further philosophical context on compression and intelligence.)
+*28 December 2026 · Corrected the date and interpretation of Chollet’s paper. Removed unrelated links attributed to Chollet, Sutton and Levine and unsupported claims about robotics. The printer is an invented example.*

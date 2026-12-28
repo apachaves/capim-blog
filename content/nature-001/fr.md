@@ -1,29 +1,29 @@
 ---
 title: "Réseaux Mycorhiziens et le Mythe des Organismes Individuels"
-excerpt: "Le « wood wide web » est bien réel, mais la version populaire passe à côté de l’essentiel. Les réseaux mycorhiziens ne sont pas altruistes — ce sont des marchés. Et c’est bien plus intéressant."
+excerpt: "Suivre le carbone d’un arbre à l’autre, c’est le début d’une enquête. Comment savoir à qui profite le voyage ?"
 ---
-## La Version Romantique
+Si je retrouve un peu de votre déjeuner dans ma poche, est-ce vous qui me nourrissez ?
 
-Vous avez sans doute entendu cette histoire : les arbres communiquent à travers des réseaux fongiques souterrains, partageant des nutriments avec leurs voisins, s’avertissant mutuellement des parasites, voire nourrissant leurs aînés mourants. La forêt comme superorganisme, les arbres comme neurones d’un cerveau planétaire.
+Peut-être. Ou alors nous avons tous les deux pris appui sur la même table, particulièrement collante. Avant de raconter votre générosité, je ferais bien de me demander comment les miettes sont arrivées là.
 
-C’est une belle histoire. Le livre de Suzanne Simard *Finding the Mother Tree* (2021) l’a portée à l’attention du grand public, et le documentaire *Fantastic Fungi* (2019, réalisé par Louie Schwartzberg) l’a rendue visuellement saisissante. Mais la version populaire est considérablement simplifiée — et la réalité est plus intéressante.
+## Une trace dans les racines
 
-## Ce que Font Réellement les Réseaux
+Une mycorhize est une association entre un champignon et une racine végétale. Lorsque les filaments du champignon relient les racines de plusieurs plantes, on parle de réseau mycorhizien commun. Essayez donc de suivre un peu de carbone dans toute cette circulation souterraine.
 
-Les réseaux mycorhiziens existent bel et bien. Environ 90 % des plantes terrestres forment des relations symbiotiques avec des champignons mycorhiziens — ces champignons colonisent les racines des plantes, étendant leur portée dans le sol en échange des sucres produits par la photosynthèse. Cela est connu depuis les années 1880, lorsque le botaniste allemand Albert Bernhard Frank a décrit pour la première fois cette relation.
+[Dans une forêt tempérée](https://pubmed.ncbi.nlm.nih.gov/27081070/), Tamir Klein et ses collègues ont utilisé, à la cime d’épicéas, une signature isotopique particulière du carbone, une sorte d’étiquette qui permet de le suivre. Ils ont retrouvé cette signature dans les racines d’arbres voisins, là où les systèmes racinaires se chevauchaient. Les auteurs y voient un indice d’échanges de carbone facilités par des champignons communs.
 
-Ce qui est moins clair, c’est le cadre de la « communication » et de « l’altruisme ». Les transferts de carbone documentés sont réels, mais leur direction et leur finalité sont contestées. Une [méta-analyse de 2022 dans *Nature Ecology & Evolution*](https://www.nature.com/articles/s41559-022-01833-9) a montré que, bien que le carbone circule entre les arbres via les réseaux fongiques, les preuves d’un partage *dirigé* — les arbres-mères subventionnant délibérément les semis — sont beaucoup plus faibles que ce que suggère le récit populaire.
+Le mot *facilités* mérite qu’on s’y arrête. Pour déterminer le trajet, j’aimerais comparer ce qui parvient au voisin quand la liaison fongique est intacte et quand on interrompt uniquement cette liaison. Si je perturbe le sol au passage, me voilà devant une nouvelle énigme. Lequel des deux changements a compté ?
 
-Plus intéressant encore, les réseaux sont à la fois compétitifs et coopératifs. Les champignons rivalisent entre eux pour la colonisation des racines. Les plantes se disputent les partenaires fongiques. Le réseau est moins une commune qu’un marché — avec toute la complexité que cela implique.
+Même une réponse parfaite me laisserait deux questions. L’arbre qui a reçu le carbone a-t-il mieux poussé ou eu de meilleures chances de survie ? À distance égale, un jeune plant issu de l’arbre donneur recevrait-il davantage qu’un plant sans lien de parenté ?
 
-## Le Problème de l’Individualité
+Les arbres adultes privilégient-ils leurs propres descendants lorsqu’ils transmettent des ressources ou des signaux de défense par les réseaux mycorhiziens communs ? Dans leur [synthèse de 2023](https://www.nature.com/articles/s41559-023-01986-1), Justine Karst, Melanie Jones et Jason Hoeksema indiquent qu’aucune des études en forêt publiées après évaluation par les pairs qu’ils ont examinées n’étayait cette hypothèse précise. Une trace de carbone ne suffit pas à trancher.
 
-Ce que cette recherche déstabilise vraiment, c’est notre concept d’organisme individuel. Un arbre est-il un individu, ou est-il un nœud dans un réseau qui inclut ses partenaires fongiques, ses symbiotes bactériens, son équivalent du microbiome intestinal dans la rhizosphère ?
+## J’ai parlé de marché un peu vite
 
-Le philosophe de la biologie Peter Godfrey-Smith explore cette question dans *Other Minds* (2016) et *Metazoa* (2020) — retraçant l’évolution même de l’individualité comme une réussite biologique, non comme une donnée acquise. Ce qui compte comme « un organisme » s’avère profondément contingent.
+[En étudiant des plantes et leurs partenaires fongiques](https://pubmed.ncbi.nlm.nih.gov/21836016/), E. Toby Kiers et ses collègues ont observé que les plantes allouaient davantage de carbone aux champignons les plus coopératifs. Voilà une raison d’explorer le vocabulaire du commerce. Seulement, les partenaires de cette expérience étaient des plantes et des champignons. J’ai discrètement changé les personnages en décrivant ainsi les rapports entre deux arbres.
 
-C’est ce problème qui hante les débats sur l’amélioration humaine. Quand nous améliorons un humain individuel — par des médicaments, des implants, une modification génétique — nous ne changeons pas seulement un nœud. Nous modifions ses relations, ses dépendances, sa place dans un réseau. L’individu est toujours déjà un collectif.
+Je tiens toujours à compter deux arbres. Si l’un meurt, il importe de savoir lequel. Mais si je cherche à comprendre comment du carbone a gagné une racine donnée, tracer un cercle autour du tronc laisse presque tout le mystère à l’extérieur.
 
-## Débats Actuels
+Je rencontre une difficulté voisine quand je me demande [où finit une personne et où commence son microbiote](https://capim.blog/post/nature-005/). Je garderais l’individu. Je renoncerais à l’idée qu’il suffise à lui seul à tout expliquer.
 
-En 2023, une [étude dans *PNAS*](https://www.pnas.org/doi/10.1073/pnas.2220765120) a remis en question certaines affirmations spécifiques de Simard concernant les arbres-mères, déclenchant un débat public sur la frontière entre communication scientifique et narration scientifique. La controverse mérite d’être lue — non pas parce que Simard a tort, mais parce qu’elle illustre combien nous projetons nos valeurs sociales sur la recherche écologique. Nous voulons que les forêts soient coopératives parce que nous souhaitons que la coopération soit naturelle. Ce désir façonne ce que nous cherchons et ce que nous trouvons.
+*28 décembre 2026 · J’ai remplacé deux références sans rapport et retiré une estimation non étayée. La métaphore du marché était de moi. Par ailleurs, un [rectificatif à la synthèse de 2023](https://doi.org/10.1038/s41559-023-02035-7) a supprimé quatre références superflues et renuméroté les citations.*

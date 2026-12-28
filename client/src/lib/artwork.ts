@@ -1,6 +1,31 @@
 import type { Language } from "@/contexts/LanguageContext";
 
 const descriptions: Record<string, Record<Language, string>> = {
+  "tech-006": {
+    en: "Bands of light weave through bare trees around a capybara.",
+    fr: "Des rubans de lumière serpentent entre les arbres dénudés autour d’un capybara.",
+    ptBR: "Fitas de luz passam entre as árvores sem folhas ao redor de uma capivara.",
+  },
+  "ml-004": {
+    en: "A capybara holds a glowing, faceted crystal beside a swirl of floating books.",
+    fr: "Un capybara tient un cristal lumineux aux multiples facettes. Des livres flottent en spirale à ses côtés.",
+    ptBR: "Uma capivara segura um cristal luminoso de várias facetas ao lado de livros que flutuam em espiral.",
+  },
+  "phil-007": {
+    en: "A capybara writes beneath a branching pattern of light beside a drawing of a brain.",
+    fr: "Un capybara écrit sous des ramifications lumineuses, près du dessin d’un cerveau.",
+    ptBR: "Uma capivara escreve sob fios de luz que se ramificam ao lado de um desenho do cérebro.",
+  },
+  "nature-001": {
+    en: "A capybara examines a glowing network of fine threads among tree roots.",
+    fr: "Un capybara examine un réseau de fils lumineux entre les racines des arbres.",
+    ptBR: "Uma capivara observa uma rede de fios luminosos entre as raízes das árvores.",
+  },
+  "ml-001": {
+    en: "A capybara points to chalk drawings of a network and a branching tree.",
+    fr: "Un capybara montre deux dessins à la craie, un réseau et un arbre.",
+    ptBR: "Uma capivara aponta para uma rede e uma árvore desenhadas a giz.",
+  },
   "games-002": {
     en: "Capim clutches a game tile as a mountain rises from the board and a waterfall fills a duck’s pond.",
     fr: "Capim serre une tuile de jeu. Une montagne surgit du plateau et une cascade remplit la mare d’un canard.",

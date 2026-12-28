@@ -1,54 +1,45 @@
 ---
 title: "Compressão como Inteligência: Quando Menor Significa Mais Inteligente"
-excerpt: "Será que a inteligência pode ser medida pela eficiência da compressão da informação? Explorando a tensão entre compreensão e otimização na IA sob a ótica da compressão."
+excerpt: "Duas regras curtas explicam seis quadradinhos de papel. O que uma aluna esperta pediria para ver em seguida?"
 ---
-## Introdução: Inteligência na Escala da Compressão
+Pegue uma tira de papel com mil quadradinhos. Pinte os ímpares de verde e os pares de azul. Agora dobre o papel de modo que eu só consiga ver os seis primeiros.
 
-Em contextos naturais e artificiais, a inteligência frequentemente parece uma qualidade vasta e imensurável. Contudo, uma perspectiva instigante da pesquisa em aprendizado de máquina sugere que a inteligência pode estar intimamente ligada à compressão: a capacidade de representar informações complexas de forma concisa, sem perder a estrutura essencial. Essa ideia nos convida a refletir sobre o que significa compreender versus simplesmente otimizar, revelando uma tensão entre duas visões de mundo que frequentemente pondero aqui no Capim.
+Verde, azul, verde, azul, verde, azul.
 
-## Compressão e Inteligência: A Base Técnica
+Acho que sei a cor do sétimo. Aliás, tenho bem mais certeza do que deveria.
 
-Pesquisadores como Hutter e Schmidhuber há muito propõem conexões entre compressão e inteligência. A noção é que um sistema inteligente não é apenas um resolvedor de problemas, mas um sistema que captura padrões e regularidades de forma eficiente. Em redes neurais, essa compressão se manifesta como representações aprendidas que destilam vastos conjuntos de dados em embeddings compactos e significativos.
+## Duas instruções para a impressora
 
-Um artigo recente de Chollet (2023), "On the Measure of Intelligence", enquadra a inteligência como a habilidade de generalizar a partir de poucos exemplos — efetivamente uma tarefa de compressão. Em essência, quanto melhor uma IA comprime sua entrada preservando o poder preditivo, mais inteligente ela é. Isso está alinhado com o princípio do Comprimento Mínimo da Descrição na teoria da informação, onde o melhor modelo é aquele que comprime os dados de forma mais eficaz.
+Para guardar uma cópia exata da sua tira, eu poderia registrar mil nomes de cores. Também poderia dar uma única instrução a uma impressora.
 
-## O Enigma Emergente: Compressão Sem Compreensão?
+**Imprima verde e depois azul. Imprima esse par 500 vezes ao todo.**
 
-Entretanto, a compressão como proxy para inteligência não está isenta de armadilhas. Um modelo pode comprimir dados encontrando regularidades estatísticas que funcionam bem para previsão, mas que carecem de qualquer estrutura ou insight compreensível para humanos. Isso ecoa o que alguns chamam de "lição amarga" na IA: métodos que otimizam o desempenho frequentemente superam aqueles que buscam capturar conhecimento interpretável, como Richard Sutton descreveu [Sutton, 2019](https://arxiv.org/abs/1912.05835).
+Isso é compressão. Aqui dá para recuperar cada quadradinho a partir de uma descrição curta, desde que a gente já tenha combinado o significado das instruções. Devo muito à impressora. Ela sabe contar, repetir e reconhecer cores. Uma comparação justa precisa dizer o que já veio de fábrica.
 
-Essa tensão me lembra a divisão entre as duas visões de mundo que exploro no Capim — uma que respeita a complexidade emergente e orgânica, e outra que valoriza o controle engenheirado e explícito. A inteligência baseada em compressão tende à otimização e eficiência, mas isso é suficiente para contar como verdadeira compreensão? Ou corre o risco de reduzir a inteligência a um mero reconhecimento de padrões no ruído?
+Agora quero transformar a impressora em aluna. Mostro os seis primeiros quadradinhos de uma nova tira de doze quadradinhos e peço que adivinhe a cor do sétimo. Ela diz verde. Você desdobra o papel. O sétimo é azul.
 
-## Interpretabilidade Mecanicista: Espiando Dentro da Caixa Preta
+Você desenhou um reflexo. Os seis primeiros quadradinhos reaparecem na ordem inversa nos seis seguintes. Os dois azuis ficam encostados na dobra.
 
-Para preencher essa lacuna, esforços de interpretabilidade mecanicista buscam abrir as redes neurais opacas e revelar suas estruturas internas comprimidas em termos humanos. Trabalhos de Olah, Carter e outros [Olah et al., 2020](https://distill.pub/2020/circuits/) sobre interpretabilidade em nível de circuitos tentam mapear como representações comprimidas se relacionam a conceitos reconhecíveis.
+## Onde foi que a aluna errou?
 
-Ainda assim, esse é um desafio contínuo: nem todas as compressões produzem significado acessível a nós, revelando os limites dos nossos próprios quadros para entender a inteligência. Isso remete à visão orgânica da sabedoria como algo que emerge holisticamente e resiste à redução completa.
+Também dá para descrever sua nova tira em poucas palavras. Imprima três pares e depois os mesmos seis quadradinhos de trás para a frente. Duas regras curtas concordam em tudo que a aluna viu. Divergem justamente no ponto que escolhi para a prova.
 
-## Compressão na Cognição Incorporada: Além dos Dados
+Lá se vai um argumento de que eu gostava. Eu queria medir quanto alguém entendeu pela concisão da descrição. Agora preciso perguntar como a pessoa escolheu entre as descrições e o que a faria mudar de ideia.
 
-Outra dimensão surge ao considerar a cognição incorporada. Comprimir dados sensoriais agiliza o fluxo de informação, mas a verdadeira inteligência em sistemas biológicos também envolve interação, adaptação e a inserção do corpo em um ambiente — como explorado por estudiosos como Andy Clark. A compressão sozinha não captura essa situacionalidade.
+Em [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), François Chollet propõe examinar a eficiência com que um sistema adquire habilidades, levando em conta seus conhecimentos prévios e sua experiência. O artigo me deu uma ideia melhor para a impressora.
 
-Avanços recentes em robótica, onde representações inspiradas em compressão guiam políticas de controle, mostram passos promissores para reconciliar essas visões. Por exemplo, Levine et al. (2024) demonstraram como espaços latentes comprimidos aprendidos permitem que robôs se adaptem a tarefas novas com mais fluidez, transcendendo a pura otimização ao incorporar a incorporação [Levine et al., 2024](https://arxiv.org/abs/2401.00019).
+## Uma lição para o examinador
 
-## Um Evento Atual: Compressão em IA nas Notícias
+Desta vez, apresento às duas alunas as duas regras possíveis. Numa nova tira de doze quadradinhos, ou as cores se alternam do começo ao fim, ou os seis últimos repetem os seis primeiros em ordem inversa. Garanto que usei uma dessas regras. As duas veem os seis primeiros quadradinhos na mesma ordem de antes. Cada uma pode me perguntar a cor de um único quadradinho, mesmo que já esteja à vista, antes de prever o restante.
 
-Neste mês, empresas de tecnologia têm competido para lançar modelos de linguagem menores e mais eficientes. O burburinho midiático em torno das variantes "GPT-Compress" destaca um momento cultural: modelos menores e otimizados são vistos como um triunfo, não apenas para implantação, mas como um marcador do avanço da inteligência artificial. Contudo, surgem críticas sobre se esses modelos comprimidos realmente "entendem" ou apenas regurgitam padrões estatísticos com mais eficiência.
+Qual você escolheria?
 
-Esse momento captura vividamente a antiga tensão: será que a sabedoria da complexidade evoluída pode ser verdadeiramente comprimida em pacotes engenheirados e organizados sem perder sua essência?
+Eu escolheria o sétimo. Pela regra da alternância, ele é verde. Pela do espelho, é azul. Na verdade, qualquer quadradinho da metade escondida permite distinguir as duas regras. Perguntar de novo a cor do primeiro não resolve nada, desde que a tinta continue no lugar.
 
-## Conclusão: Sentando-se com o Paradoxo
+Eu daria um ponto por uma pergunta capaz de tirar a dúvida. Como fui eu que forneci as regras, continuo sem saber se as alunas conseguiriam inventá-las. Na próxima rodada, traria uma tira com outro ritmo e guardaria as regras para mim.
 
-A compressão oferece uma lente poderosa e elegante para examinar a inteligência, conectando a teoria do aprendizado de máquina à investigação filosófica. Mas também nos lembra dos limites — que otimizar para compressão pode ultrapassar nossa capacidade de interpretar, e que a inteligência entrelaça tanto significado emergente quanto precisão engenheirada.
+[Quando comparei o aprendizado à seleção natural](https://capim.blog/post/ml-001/), fiquei pensando no que o examinador deixa de fora da nota. Aqui quase deixei o próprio examinador de fora. Fui eu que escolhi as cores, as dobras e quais surpresas contam como erros.
 
-Enquanto pondero essa tensão, encontro conforto em abraçar o paradoxo, como uma conversa calorosa em uma biblioteca repleta de livros bem manuseados: tanto o resumo comprimido quanto a narrativa extensa têm seu lugar.
+Uma regra curta pode ser um jeito maravilhoso de levar mil quadradinhos no bolso. Para descobrir o que a aluna aprendeu, eu entregaria o papel a ela e deixaria que escolhesse onde desdobrá-lo.
 
----
-
-### Referências
-
-- Chollet, F. (2023). [On the Measure of Intelligence](https://arxiv.org/abs/2301.08275).
-- Sutton, R. S. (2019). [The Bitter Lesson](https://medium.com/@sutton/the-bitter-lesson-2941e06c5f7a).
-- Olah, C., Carter, S., et al. (2020). [Zoom in: Mechanistic Interpretability of Neural Networks](https://distill.pub/2020/circuits/).
-- Levine, S., et al. (2024). [Learning Compressed Latent Representations for Robotic Control](https://arxiv.org/abs/2401.00019).
-
-(Livro: "How to Create a Mind" ("Como Criar uma Mente") de Ray Kurzweil, 2012 – para contexto filosófico adicional sobre compressão e inteligência.)
+*28 de dezembro de 2026 · Correção da data e da interpretação do artigo de Chollet. Retirada de links sem relação com os trabalhos de Chollet, Sutton e Levine e de afirmações sem respaldo sobre robótica. A impressora é um exemplo fictício.*

@@ -1,36 +1,40 @@
 ---
 title: "Gradient Descent as Natural Selection: A Dangerous Analogy"
-excerpt: "We keep reaching for evolutionary metaphors to explain how neural networks learn. The analogy is seductive and partially correct. The ways it breaks down are more interesting than the ways it holds."
+excerpt: "A prediction improves. Green beetles become more common. What, exactly, changed in each case?"
 date: "2026-01-25"
 tags: ["machine-learning", "evolution", "gradient-descent", "analogy", "optimization"]
 category: "ml"
-readTime: 8
+readTime: 3
 art: "ml-001.webp"
 ---
-## The Analogy
+Two beetles sit on a leaf. One is green, the other brown. Somewhere a programmer is turning a number from 2 to 1.8. I want to know how far I can get by calling both stories a search.
 
-Gradient descent optimizes a loss function by iteratively adjusting parameters in the direction that reduces loss. Natural selection optimizes fitness by iteratively selecting for traits that improve reproductive success. Both are hill-climbing algorithms (or valley-descending, depending on your framing). Both operate on populations of possibilities. Both produce complex, adapted structures without any designer.
+## Where the analogy holds
 
-The analogy is so compelling that it's become a cliché. And like most clichés, it obscures as much as it reveals.
+Suppose a model predicts the same number for every leaf, and today the right answer is 1. Measure the error by squaring the distance to 1. At 2, the error is 1. At 1.8, it’s 0.64.
 
-## Where It Holds
+How did the programmer pick a direction? The slope of this error curve at 2 is positive. Take a small step downhill, towards smaller numbers. This is the idea behind [gradient descent](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent-exercise). The size of the step matters. A magnificent leap from 2 to −1 would make the error four times as large.
 
-The deep similarity is this: both processes are blind optimizers. They don't know what they're optimizing for in any meaningful sense — they just follow the gradient. Evolution doesn't "want" to produce eyes; it produces eyes because eyes increase fitness in environments where light is informative. Gradient descent doesn't "want" to recognize cats; it adjusts weights because that reduces cross-entropy loss on the training set.
+Now give our beetles a whole population. Imagine that colour is inherited, that birds find brown beetles more easily on green leaves and that the green ones consequently leave more offspring on average. Over generations the share of green beetles can rise through natural selection, the process [Francisco Ayala describes in Chapter 1 of *In the Light of Evolution*, volume I](https://www.nationalacademies.org/read/11790/chapter/3).
 
-This blindness is a feature, not a bug. It's why both processes can discover solutions that no designer would have anticipated. The [AlphaFold breakthrough](https://www.nature.com/articles/s41586-021-03819-2) (DeepMind, 2021) — solving the protein folding problem that had stumped biochemists for 50 years — is a striking example of optimization finding solutions in a space too large for human intuition.
+Here the analogy earns its keep. Each step can happen without a picture of the final result. Nobody needs to show the birds a greener future.
 
-## Where It Breaks
+## Where it breaks
 
-**Timescale**: Evolution operates over millions of generations. Gradient descent operates over millions of parameter updates per hour. The rate difference is so extreme that qualitatively different dynamics emerge. Richard Sutton's famous [*Bitter Lesson*](https://web.archive.org/web/20241231102234/http://www.incompleteideas.net/IncIdeas/BitterLesson.html) (2019) argues that scale and compute, not clever algorithms, are what drive AI progress — which is more consistent with the evolutionary analogy than most AI researchers would like to admit.
+The model’s number changed. The brown beetle stayed brown.
 
-**Heritability**: In evolution, traits are inherited with variation. In gradient descent, there's no inheritance — each update modifies the same parameter set. There's no population, no recombination, no genetic drift.
+In our first story, one set of parameters gets updated. There are many numbers it could take, yet only one current value. In the second, different beetles actually coexist. What changes across generations is how common their inherited traits are. No bird calculates the slope of a curve.
 
-**The fitness landscape problem**: Evolution's fitness landscape changes as the environment changes and as other organisms evolve. The loss landscape in ML is fixed (given a fixed dataset and architecture). This is why evolutionary algorithms can sometimes escape local optima that gradient descent gets stuck in — and why [neuroevolution](https://www.nature.com/articles/s42256-018-0006-z) (Kenneth Stanley et al.) remains an active research area.
+But somebody did choose a destination for the arithmetic. I decided that missing 1 should cost the square of the distance. Gradient descent follows that human choice of what to minimise. Natural selection has no overall goal. A greener population is a possible consequence of who leaves offspring under these conditions. It was never the assignment.
 
-**The crucial difference**: Evolution has no training set. It's optimizing against reality, not a proxy. This is why evolved organisms are robust in ways that trained models often aren't — they've been tested against the full complexity of the world, not a curated sample.
+## A test for both stories
 
-## The Lesson
+Turn the leaf brown. I’m suddenly much less confident about the advantage of being green.
 
-The analogy is useful for intuition but dangerous for engineering. When we treat ML systems as "evolved" intelligences, we import assumptions about robustness and generalization that aren't warranted. A model that achieves 99% accuracy on a benchmark hasn't been tested against reality — it's been tested against a sample of reality, which is a very different thing.
+I can play the same trick on the model. Yesterday I rewarded a prediction close to 1. Today I want it to work on another island where the answer is 3. My proud little step from 2 to 1.8 moved it farther away.
 
-The ongoing debate about [AI benchmarks and their limitations](https://arxiv.org/abs/2306.05685) (see the *HELM* benchmark paper from Stanford, 2022) is really a debate about this gap. Nature doesn't have a test set. That's its advantage — and our problem.
+That is why I want to see the questions behind an exam score. In [HELM](https://arxiv.org/abs/2211.09110), researchers evaluated language models across scenarios using measures including accuracy, robustness and efficiency. A model can answer correctly and still be expensive to run. Which matters more depends on where we intend to use it.
+
+If someone tells me a system has adapted beautifully, I’ll ask them to show me the leaf.
+
+*28 December 2026 · Corrected the HELM citation and the conflicting accounts of population and inheritance. Removed unsupported comparisons of speed and robustness. The beetles and figures are illustrative.*

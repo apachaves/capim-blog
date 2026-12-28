@@ -53,4 +53,4 @@ What if the volunteer recognises a pattern outside the two offered? “I know wh
 
 I’d take the next draft of the form back to the park. I would ask the volunteer to show me the first tree that makes her hesitate. I suspect that is where the next useful type begins.
 
-*26 December 2026 · Replaced a placeholder discussion and unsupported attributions with a worked example and specifications. The survey is fictional.*
+*26 December 2026 · The earlier essay cited a supposed forum debate using a placeholder URL. I removed that claim and other unsupported attributions. The park survey is fictional.*

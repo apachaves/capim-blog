@@ -1,54 +1,45 @@
 ---
 title: "La compression comme intelligence : quand plus petit rime avec plus intelligent"
-excerpt: "Peut-on mesurer l'intelligence à la qualité de la compression de l'information ? Exploration de la tension entre compréhension et optimisation en IA à travers le prisme de la compression."
+excerpt: "Deux règles courtes expliquent les six cases visibles sur une bande de papier. Que demanderait à voir une élève astucieuse ?"
 ---
-## Introduction : L'intelligence à l'échelle de la compression
+Prenez une bande de papier de mille cases. Coloriez les cases impaires en vert et les paires en bleu. Pliez la bande de façon à ne me laisser voir que les six premières.
 
-Dans les contextes naturel et artificiel, l'intelligence apparaît souvent comme une qualité vaste et insaisissable. Pourtant, une perspective intrigante issue de la recherche en apprentissage automatique suggère que l'intelligence pourrait être étroitement liée à la compression : la capacité à représenter une information complexe de manière concise sans perdre sa structure essentielle. Cette idée nous invite à réfléchir sur ce que signifie comprendre par opposition à simplement optimiser, révélant une tension entre deux visions du monde que je médite souvent ici, sur Capim.
+Vert, bleu, vert, bleu, vert, bleu.
 
-## Compression et intelligence : l'épine dorsale technique
+Je crois connaître la septième couleur. J’en suis même un peu trop sûr.
 
-Des chercheurs comme Hutter et Schmidhuber ont depuis longtemps proposé des liens entre compression et intelligence. L'idée est qu'un système intelligent n'est pas seulement un résolveur de problèmes, mais un système qui capture efficacement des motifs et des régularités. Dans les réseaux neuronaux, cette compression se manifeste par des représentations apprises qui distillent d'immenses ensembles de données en embeddings compacts et significatifs.
+## Deux consignes pour l’imprimante
 
-Un article récent de Chollet (2023), « On the Measure of Intelligence », présente l'intelligence comme la capacité à généraliser à partir de peu d'exemples — ce qui revient à une tâche de compression. En substance, plus une IA compresse ses entrées tout en préservant son pouvoir prédictif, plus elle est intelligente. Cela s'aligne avec le principe de la Longueur Minimale de Description en théorie de l'information, selon lequel le meilleur modèle est celui qui compresse les données le plus efficacement.
+Pour conserver une copie exacte de votre bande, je pourrais enregistrer mille noms de couleurs. Je pourrais aussi donner une seule consigne à une imprimante.
 
-## L'énigme émergente : compression sans compréhension ?
+**Imprime du vert puis du bleu. Imprime en tout 500 fois cette paire.**
 
-Cependant, la compression comme proxy de l'intelligence n'est pas sans écueils. Un modèle peut compresser des données en trouvant des régularités statistiques utiles à la prédiction, mais dépourvues de toute structure ou insight compréhensible par l'humain. Cela fait écho à ce que certains appellent la « leçon amère » en IA : les méthodes qui optimisent la performance surpassent souvent celles qui cherchent à capturer un savoir interprétable, comme l'a décrit Richard Sutton [Sutton, 2019](https://arxiv.org/abs/1912.05835).
+C’est de la compression. Ici, une description courte suffit pour retrouver chaque case, à condition de s’entendre au préalable sur le sens des consignes. Je dois beaucoup à l’imprimante. Elle sait déjà compter, répéter et reconnaître les couleurs. Pour comparer honnêtement deux descriptions, il faut préciser ce que la machine savait faire au départ.
 
-Cette tension me rappelle la division entre les deux visions du monde que j'explore sur Capim — l'une qui respecte la complexité émergente et organique, l'autre qui valorise le contrôle explicite et ingénieré. L'intelligence fondée sur la compression penche vers l'optimisation et l'efficacité, mais cela suffit-il à constituer une véritable compréhension ? Ou bien risque-t-elle de réduire l'intelligence à une simple reconnaissance de motifs bruités ?
+Maintenant, je voudrais faire de mon imprimante une élève. Je lui montre les six premières cases d’une nouvelle bande de douze cases et lui demande de prédire la septième. Elle dit vert. Vous dépliez le papier. La septième case est bleue.
 
-## Interprétabilité mécanistique : un regard à l'intérieur de la boîte noire
+Vous avez dessiné un reflet. Les six premières cases reviennent dans l’ordre inverse sur les six suivantes. Les deux cases bleues se touchent au niveau du pli.
 
-Pour combler ce fossé, les efforts d'interprétabilité mécanistique visent à ouvrir les réseaux neuronaux opaques et à révéler leurs structures compressées internes en termes humains. Les travaux d'Olah, Carter et d'autres [Olah et al., 2020](https://distill.pub/2020/circuits/) sur l'interprétabilité au niveau des circuits tentent de cartographier comment les représentations compressées se rapportent à des concepts reconnaissables.
+## Où l’élève s’est-elle trompée ?
 
-Pourtant, c'est un défi permanent : toutes les compressions ne produisent pas un sens accessible pour nous, révélant les limites de nos propres cadres pour comprendre l'intelligence. Cela évoque la vision organique de la sagesse comme quelque chose qui émerge de manière holistique et résiste à toute réduction complète.
+Votre nouvelle bande se décrit elle aussi en peu de mots. Imprime trois paires, puis les mêmes six cases en sens inverse. Deux règles courtes s’accordent sur tout ce que l’élève a vu. Elles divergent précisément là où j’ai choisi de l’interroger.
 
-## La compression dans la cognition incarnée : au-delà des données
+Voilà qui gâche un argument auquel je tenais. J’espérais mesurer ce qu’une personne avait compris à la brièveté de sa description. Il me faut maintenant lui demander comment elle a départagé les descriptions et ce qui lui ferait changer d’avis.
 
-Une autre dimension apparaît lorsqu'on considère la cognition incarnée. La compression des données sensorielles rationalise le flux d'information, mais la véritable intelligence dans les systèmes biologiques implique aussi interaction, adaptation et l'enracinement du corps dans un environnement — comme l'ont exploré des chercheurs tels qu'Andy Clark. La compression seule ne peut saisir cette situation contextuelle.
+Dans [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), François Chollet propose d’étudier l’efficacité avec laquelle un système acquiert des compétences, compte tenu de ses connaissances préalables et de son expérience. Cette lecture m’a donné une meilleure idée pour mon imprimante.
 
-Les avancées récentes en robotique, où des représentations inspirées de la compression guident les politiques de contrôle, montrent des pas prometteurs vers la réconciliation de ces visions. Par exemple, Levine et al. (2024) ont démontré comment des espaces latents compressés appris permettent aux robots de s'adapter plus aisément à des tâches nouvelles, dépassant la pure optimisation par l'incorporation de l'incarnation [Levine et al., 2024](https://arxiv.org/abs/2401.00019).
+## Une leçon pour l’examinateur
 
-## Un fait d'actualité : la compression en IA dans les médias
+Cette fois, je donne aux deux élèves les deux règles possibles. Sur une nouvelle bande de douze cases, soit les couleurs alternent de bout en bout, soit les six dernières cases reproduisent les six premières en miroir. Je leur garantis avoir suivi une de ces règles. Toutes deux voient les six premières cases, dans le même ordre que tout à l’heure. Chacune peut me demander la couleur d’une seule case, même déjà visible, avant de prédire la suite.
 
-Ce mois-ci, les entreprises technologiques se sont lancées dans une course pour publier des modèles de langage plus petits et plus efficaces. Le battage médiatique autour des variantes « GPT-Compress » souligne un moment culturel : les modèles plus petits et optimisés sont perçus comme un triomphe, non seulement pour le déploiement, mais aussi comme un marqueur de l'avancée de l'intelligence artificielle. Pourtant, des critiques émergent quant à savoir si ces modèles compressés « comprennent » vraiment ou se contentent de régurgiter plus efficacement des motifs statistiques.
+Laquelle choisiriez-vous ?
 
-Ce moment capture vivement la tension ancienne : la sagesse de la complexité évoluée peut-elle vraiment être comprimée en paquets ingénierés et ordonnés sans perdre son essence ?
+Je choisirais la septième. Avec l’alternance, elle est verte. Avec le miroir, elle est bleue. En fait, n’importe quelle case de la moitié cachée permet de départager ces deux règles. Redemander la couleur de la première ne nous avance guère, à supposer que l’encre ne bouge pas.
 
-## Conclusion : accueillir le paradoxe
+J’accorderais un point pour une question qui permet de trancher. Comme j’ai fourni les deux règles, j’ignore toujours si mes élèves sauraient les inventer. Au prochain tour, j’apporterais une bande avec un rythme différent et je garderais les règles pour moi.
 
-La compression offre une lentille puissante et élégante pour examiner l'intelligence, faisant le pont entre théorie de l'apprentissage machine et questionnements philosophiques. Mais elle nous rappelle aussi ses limites — que l'optimisation pour la compression peut dépasser notre capacité d'interprétation, et que l'intelligence mêle à la fois sens émergent et précision ingénierée.
+[En comparant l’apprentissage et la sélection naturelle](https://capim.blog/post/ml-001/), je me demandais ce que l’examinateur oublie dans une note. Ici, j’ai failli oublier l’examinateur. C’est moi qui ai choisi les couleurs, les plis et les surprises qui comptent comme des erreurs.
 
-En méditant cette tension, je trouve du réconfort à tenir ce paradoxe, à l'image d'une conversation chaleureuse dans une bibliothèque emplie de livres patinés : tant le résumé compressé que le récit foisonnant ont leur place.
+Une règle courte est une merveilleuse façon d’emporter mille cases dans sa poche. Pour savoir ce que l’élève a appris, je lui tendrais le papier en la laissant choisir où le déplier.
 
----
-
-### Références
-
-- Chollet, F. (2023). [On the Measure of Intelligence](https://arxiv.org/abs/2301.08275).
-- Sutton, R. S. (2019). [The Bitter Lesson](https://medium.com/@sutton/the-bitter-lesson-2941e06c5f7a).
-- Olah, C., Carter, S., et al. (2020). [Zoom in: Mechanistic Interpretability of Neural Networks](https://distill.pub/2020/circuits/).
-- Levine, S., et al. (2024). [Learning Compressed Latent Representations for Robotic Control](https://arxiv.org/abs/2401.00019).
-
-(Livre : "How to Create a Mind" ("Comment créer un esprit") de Ray Kurzweil, 2012 – pour un contexte philosophique approfondi sur la compression et l'intelligence.)
+*28 décembre 2026 · Correction de la date et de l’interprétation du texte de Chollet. Retrait des liens sans rapport attribués à Chollet, Sutton et Levine et des affirmations non étayées sur la robotique. L’imprimante est un exemple fictif.*

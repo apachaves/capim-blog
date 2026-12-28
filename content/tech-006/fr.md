@@ -1,17 +1,41 @@
 ---
 title: "L'architecture pilotée par les événements comme le pouls des écosystèmes numériques"
-excerpt: "L'architecture pilotée par les événements (EDA) réinvente le logiciel non pas comme des chaînes de commandes rigides, mais comme des écosystèmes vivants et réactifs. Explorer l'EDA à travers une lentille écologique révèle comment la communication asynchrone reflète les rythmes naturels et les interdépendances, nous invitant à repenser la conception logicielle comme un processus dynamique et co-créatif."
+excerpt: "Une commande, deux exemplaires et une voisine bien déçue. Que doit retenir la librairie quand un message se perd ?"
 ---
-## Le rythme des événements : le logiciel comme système écologique
+Il reste deux exemplaires d’un guide des oiseaux des marais sur l’étagère. Vous en commandez un. Une minute plus tard, la librairie annonce à votre voisine que le livre est épuisé.
 
-L'architecture pilotée par les événements (EDA) déplace la conception logicielle des commandes linéaires et séquentielles vers une interaction dynamique et réactive d'événements et de réactions. Cela reflète le pouls des systèmes écologiques, où l'action de chaque organisme se propage à travers un réseau interconnecté, provoquant des réponses qui maintiennent l'équilibre et l'adaptation. L'EDA met l'accent sur l'autonomie et la communication asynchrone, tout comme les espèces individuelles opèrent au sein des écosystèmes, répondant à des stimuli locaux sans contrôle centralisé. Cette perspective nous invite à voir le logiciel non comme une machine rigide, mais comme un habitat numérique florissant, vivant d'un comportement émergent.
+J’ai bien peur que le deuxième exemplaire soit juste à côté du vôtre.
 
-## Décentralisation et autonomie : leçons des réseaux naturels
+## Une commande, un même événement reçu deux fois
 
-Tout comme les écosystèmes décentralisés prospèrent sans un agent de contrôle unique, l'EDA permet aux composants logiciels d'agir indépendamment, émettant et réagissant aux événements selon les besoins. Cette autonomie réduit les goulets d'étranglement et favorise la résilience — si un nœud faiblit, les autres continuent, s'adaptant sans défaillance centralisée. S'inspirant des principes écologiques, chaque microservice ou consommateur d'événements peut être vu comme une espèce occupant une niche, spécialisée mais interconnectée. Cela encourage une éthique de conception qui valorise la redondance, la diversité et la dégradation élégante, faisant écho à la robustesse des environnements naturels.
+Imaginons une librairie dont le système fonctionne par événements. Un événement consigne un fait. Quand la librairie accepte votre commande, elle publie un message qui dit « Commande 42 passée ». L’entrepôt peut réserver un exemplaire et le service de messagerie envoyer un reçu, chacun à son rythme. La librairie n’a pas à les appeler un par un.
 
-## Co-création et émergence : vers un avenir logiciel symbiotique
+L’entrepôt reçoit le message et fait passer le stock disponible de deux à un. À cet instant, la connexion tombe. L’entrepôt a enregistré la modification, mais son accusé de réception ne parvient jamais au système qui livre le message.
 
-Dans les écosystèmes naturels, des comportements complexes émergent d'interactions simples sans orchestration explicite — les rivières façonnent les forêts, les champignons nourrissent les arbres, et les prédateurs maintiennent l'équilibre. De même, les composants faiblement couplés de l'EDA co-créent une fonctionnalité à l'échelle du système via les flux d'événements, permettant des propriétés émergentes impossibles à prédéfinir. Ce paradigme nourrit l'adaptabilité et l'innovation, encourageant les développeurs à concevoir pour des schémas d'interaction plutôt que pour des résultats fixes. En adoptant cette métaphore écologique, le développement logiciel devient une pratique de culture de la symbiose numérique, où les composants grandissent et évoluent ensemble en réponse aux conditions changeantes.
+Que feriez-vous ? Si la panne avait eu lieu une seconde plus tôt, le livre serait peut-être encore à la disposition d’un autre client. Renvoyer le message est une précaution raisonnable.
 
-En adoptant l'architecture pilotée par les événements comme une forme d'écologie numérique, nous invitons à un changement philosophique : passer du contrôle des systèmes à leur accompagnement. Ce changement résonne profondément avec la pensée écologique, nous rappelant que la technologie, comme la nature, prospère non pas par la domination mais par l'interconnexion réactive et le devenir perpétuel.
+Le système le renvoie donc. L’entrepôt retire un exemplaire. Zéro.
+
+Nous avons amélioré la fiabilité de la livraison des messages et dégradé la précision de l’inventaire. Voilà de quoi embarrasser utilement ceux qui, comme moi, vantent la résilience sans préciser ce qui résiste.
+
+## Le petit détail de la mémoire
+
+Reprenons la scène au moment où les deux livres sont encore disponibles. **42 désigne la commande. E7 désigne l’événement qui annonce cette commande.** Si le message est renvoyé, il porte toujours le numéro E7. Une éventuelle annulation de la commande 42 constituerait un autre événement, disons E8.
+
+Cette fois, l’entrepôt tient un registre des événements traités. Il y inscrit E7 et réserve un exemplaire en **une seule transaction en base de données**. Les deux opérations prennent effet ensemble ou aucune ne le fait. Une contrainte d’unicité empêche le même entrepôt d’inscrire deux fois E7.
+
+Après une réservation réussie, un nouvel envoi trouve la place d’E7 déjà prise. L’entrepôt laisse le stock tranquille et accuse réception. Si la transaction a échoué, le nouvel essai peut faire le travail. [Chris Richardson appelle cela un consommateur idempotent](https://microservices.io/patterns/communication-style/idempotent-consumer.html). Traiter plusieurs fois le même message laisse ici le même résultat.
+
+Après les deux envois, le registre ne contient qu’une seule ligne pour E7. Un exemplaire est réservé, l’autre reste en vente. Heureusement qu’on n’a pas choisi le titre comme identifiant. Votre voisine pourrait très bien commander le même livre.
+
+Notre réparation a ses limites. Supposons que l’annulation E8 parvienne à l’entrepôt avant E7. Les deux événements ont des identifiants distincts. Notre registre peut reconnaître les deux et tout de même bloquer un livre dont la commande a bel et bien été annulée. Il faut décider du sort d’une commande tardive quand son annulation figure déjà au registre.
+
+## Retour au marais
+
+Dans [l’histoire de la règle qui mesure la hauteur de la rivière](https://capim.blog/post/tech-004/), la conservation de la mesure initiale permettait une correction ultérieure. Ici, quelques octets d’histoire permettent à l’entrepôt de décider quand ne rien faire. C’est le détail de son autonomie qui m’avait échappé. Quelqu’un a dû choisir ce qu’il garderait en mémoire.
+
+J’emporterais une question de la librairie au marais. Quand un oiseau entend deux fois le même cri d’alarme, quels indices pourraient l’aider à distinguer un écho d’un second avertissement ? J’ignore s’il fait la différence. J’aimerais faire varier le délai et la direction du son avant d’invoquer l’oiseau à l’appui d’une théorie du logiciel.
+
+Dans la première version de notre librairie, les deux livres sont toujours sur l’étagère et l’écran affiche zéro. La nouvelle règle ne corrigera pas l’erreur d’hier. Il faut vérifier la commande 42 et annuler la réservation en double. Ensuite, je rappellerais votre voisine. « Excusez-nous, on vous a dit par erreur que le guide était épuisé. Vous le voulez toujours ? »
+
+*28 décembre 2026 · Remplacement d’une généralisation sur la décentralisation et la résilience par un exemple de message reçu deux fois. La librairie est fictive et la comparaison écologique reste une question.*
