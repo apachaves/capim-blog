@@ -1,5 +1,5 @@
 ---
-title: "Redes Micorrízicas e o Mito dos Organismos Individuais"
+title: "Quem alimentou a árvore?"
 excerpt: "Seguir o carbono de uma árvore a outra é o começo de uma investigação. Como descobrir quem saiu ganhando?"
 ---
 Se eu encontrar um pouco do seu almoço no meu bolso, quer dizer que você anda me alimentando?

@@ -1,5 +1,5 @@
 ---
-title: "Mecanismos de Atenção: Janelas para a Consciência das Máquinas ou Simples Cálculos?"
+title: "Quem queria ver Saturno?"
 excerpt: "Uma linha brilhante liga duas palavras no diagrama. Tenho três apostas e evidência suficiente para uma só."
 ---
 “Lina emprestou um telescópio a Alice porque ela queria ver Saturno.”

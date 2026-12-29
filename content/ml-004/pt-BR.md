@@ -1,5 +1,5 @@
 ---
-title: "Compressão como Inteligência: Quando Menor Significa Mais Inteligente"
+title: "O sétimo quadrado"
 excerpt: "Duas regras curtas explicam seis quadradinhos de papel. O que uma aluna esperta pediria para ver em seguida?"
 ---
 Pegue uma tira de papel com mil quadradinhos. Pinte os ímpares de verde e os pares de azul. Agora dobre o papel de modo que eu só consiga ver os seis primeiros.

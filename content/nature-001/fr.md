@@ -1,5 +1,5 @@
 ---
-title: "Réseaux Mycorhiziens et le Mythe des Organismes Individuels"
+title: "Qui a nourri l’arbre ?"
 excerpt: "Suivre le carbone d’un arbre à l’autre, c’est le début d’une enquête. Comment savoir à qui profite le voyage ?"
 ---
 Si je retrouve un peu de votre déjeuner dans ma poche, est-ce vous qui me nourrissez ?

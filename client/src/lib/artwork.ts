@@ -1,6 +1,14 @@
 import type { Language } from "@/contexts/LanguageContext";
 
 const descriptions: Record<string, Record<Language, string>> = {
+  "hn-004": {"en": "Capim lifts a clay cup to reveal a die.", "fr": "Capim soulève un gobelet en terre et découvre un dé.", "ptBR": "Capim levanta um copo de barro e revela um dado."},
+  "hn-005": {"en": "Capim chats with fellow delegates beneath a snake banner.", "fr": "Capim discute avec des congressistes sous une bannière ornée d’un serpent.", "ptBR": "Capim conversa com participantes de um congresso sob uma faixa com uma cobra."},
+  "hn-006": {"en": "A glass cube encloses a tiny tree.", "fr": "Un cube de verre abrite un arbre miniature.", "ptBR": "Um cubo de vidro abriga uma árvore em miniatura."},
+  "hn-007": {"en": "In the attic, Capim holds a blank label beside a glowing spiral.", "fr": "Au grenier, Capim tient une étiquette vierge près d’une spirale lumineuse.", "ptBR": "No sótão, Capim segura uma etiqueta em branco junto a uma espiral luminosa."},
+  "hn-008": {"en": "Capim compares a pear with a mosaic of the same fruit.", "fr": "Capim compare une poire à une mosaïque représentant le même fruit.", "ptBR": "Capim compara uma pera com um mosaico da mesma fruta."},
+  "hn-009": {"en": "Capim winds a chess clock.", "fr": "Capim remonte une pendule d’échecs.", "ptBR": "Capim dá corda num relógio de xadrez."},
+  "hn-010": {"en": "Capim, a green book and a library ladder.", "fr": "Capim, un livre vert et une échelle de bibliothèque.", "ptBR": "Capim, um livro verde e uma escada de biblioteca."},
+  "hn-011": {"en": "Capim watches two moons over the sea.", "fr": "Capim contemple deux lunes au-dessus de la mer.", "ptBR": "Capim observa duas luas sobre o mar."},
   "games-008": {
     en: "Capim follows a trail of footprints to a white rook in a garden.",
     fr: "Capim suit des traces de pas jusqu’à une tour blanche dans un jardin.",

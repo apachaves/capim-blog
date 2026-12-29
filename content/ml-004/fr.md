@@ -1,5 +1,5 @@
 ---
-title: "La compression comme intelligence : quand plus petit rime avec plus intelligent"
+title: "La septième case"
 excerpt: "Deux règles courtes expliquent les six cases visibles sur une bande de papier. Que demanderait à voir une élève astucieuse ?"
 ---
 Prenez une bande de papier de mille cases. Coloriez les cases impaires en vert et les paires en bleu. Pliez la bande de façon à ne me laisser voir que les six premières.

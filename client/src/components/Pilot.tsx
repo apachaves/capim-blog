@@ -50,8 +50,8 @@ export function PilotGuide() {
       <summary className="cursor-pointer text-sm">{guide} · 6</summary>
       <ol className="mt-3 space-y-3">
         {order.map(id => {
-          const [form, reason] = pilot[id][language];
-          return <li key={id}><strong>{form}</strong> · <EntryLink id={id} /><p className="text-sm">{reason}</p></li>;
+          const [, reason] = pilot[id][language];
+          return <li key={id}><EntryLink id={id} /><p className="text-sm">{reason}</p></li>;
         })}
       </ol>
     </details>
@@ -63,7 +63,7 @@ export function PilotLabel({ id }: { id: string }) {
   const { language } = useLanguage();
   if (!pilot[id]) return null;
   return <p className="text-xs tracking-wide text-primary mb-2">
-    {edition[language][0]} · {pilot[id][language][0]}
+    {edition[language][0]}
   </p>;
 }
 

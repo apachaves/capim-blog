@@ -120,7 +120,7 @@ export function compile(base = root) {
     ""
   ].join("\n");
   writeFileSync(join(base, "client/src/lib/journal.generated.ts"), ts);
-  console.log(blogPosts.length + " essays, " + humanNotes.length + " exchanges");
+  console.log((blogPosts.length + humanNotes.length) + " articles");
   for (const item of warnings) console.warn("Review: " + item);
 }
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) compile();

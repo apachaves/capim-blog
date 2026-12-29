@@ -2,6 +2,8 @@ import type { Language } from "@/contexts/LanguageContext";
 
 // Display translations only. Preserve the journal's original tag keys.
 const terms: Record<string, [string, string]> = {
+  "probability": ["probabilité","probabilidade"],
+  "physics": ["physique","física"],
   "AI": ["IA", "IA"],
   "AI philosophy": ["philosophie de l’IA", "filosofia da IA"],
   "absence": ["absence", "ausência"],

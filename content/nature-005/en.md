@@ -1,5 +1,5 @@
 ---
-title: "The Microbiome: Rethinking Where ‘I’ Ends and the World Begins"
+title: "Who Came to Breakfast?"
 excerpt: "Count the cells in a body and you get one answer. Ask who helped digest breakfast and the boundary moves."
 date: "2026-02-24"
 tags: ["microbiome", "identity", "intelligence", "ethics"]

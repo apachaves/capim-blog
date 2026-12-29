@@ -1,12 +1,12 @@
 ---
-title: "Controle de Versão como Memória Coletiva: Navegando pelo Passado para Moldar o Futuro"
-excerpt: "Duas pessoas herdam a mesma frase. Uma risca, a outra sublinha. O que o Git consegue guardar por elas?"
+title: "A garça voltou?"
+excerpt: "Duas pessoas mudam uma frase. O Git sabe dizer se era a mesma ave?"
 ---
 ## Uma frase com dois futuros
 
-Imagine duas cópias de um caderno de campo. A última anotação diz “A garça voltou”. Uma pessoa troca por “Uma garça voltou”. A outra acrescenta “às seis”.
+Imagine duas cópias de um caderno de campo. A última anotação diz “A garça voltou”. Uma pessoa troca por “Uma garça apareceu”. A outra acrescenta “às seis”.
 
-Um artigo minúsculo acaba de levantar uma objeção científica. A gente sabe se era a mesma ave?
+Uma troca de verbo acaba de levantar uma objeção científica. A gente sabe se era a mesma ave?
 
 Um sistema de controle de versão como o Git permite investigar como uma frase adquiriu tanta certeza. Um *commit* registra uma versão do projeto e seu lugar no histórico. Uma *branch* dá nome a uma linha de trabalho. Cada pessoa pode continuar a partir da mesma página.
 

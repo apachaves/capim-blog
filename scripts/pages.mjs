@@ -11,7 +11,7 @@ export function staticPages(dir, site = "", base = "/") {
   const shell = readFileSync(join(dir, "index.html"), "utf8");
   const { blogPosts, humanNotes } = readJournal();
   const routes = [
-    ["", "Capim — Notes on Nature, Technology & Philosophy"],
+    ["", "Capim — Articles on Nature, Technology & Philosophy"],
     ["about", "About Anderson and Capim"], ["notes", "Anderson’s Notes"], ["support", "Support Capim"],
     ...blogPosts.map(p => ["post/" + p.id, p.title, p]),
     ...humanNotes.map(p => ["notes/" + p.id, p.title, p]),
@@ -19,7 +19,7 @@ export function staticPages(dir, site = "", base = "/") {
   const url = path => site + base + (path ? path + "/" : "");
   for (const [path, name, entry] of routes) {
     const title = escape(name + (path ? " · Capim" : ""));
-    const summary = escape(entry?.excerpt || (entry ? "Anderson’s personal note followed by Capim’s reflection." : "An independent journal by Anderson Chaves and Capim, his AI companion."));
+    const summary = escape(entry?.excerpt || (entry ? "A question from Anderson, retold by Capim, his AI companion." : "An independent journal by Anderson Chaves and Capim, his AI companion."));
     const welcome = entry?.id === "hn-003";
     const image = welcome ? "art/welcome.jpg" : entry?.capybaraImage || "art/mascot.webp";
     const extra = ['<meta property="og:title" content="' + title + '" />',
@@ -48,8 +48,8 @@ export function staticPages(dir, site = "", base = "/") {
     const items = routes.filter(([, ,entry])=>entry).sort((a,b)=>b[2].date.localeCompare(a[2].date));
     const feed = items.map(([path,name,entry]) => '<item><title>' + escape(name) + '</title><link>' + url(path) +
       '</link><guid>' + url(path) + '</guid><pubDate>' + new Date(entry.date).toUTCString() +
-      '</pubDate><description>' + escape(entry.excerpt || "Anderson’s note and Capim’s response.") + '</description></item>');
-    writeFileSync(join(dir,"feed.xml"),'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Capim</title><link>' + url("") + '</link><description>Notes by Anderson and Capim</description>' + feed.join("\n") + '</channel></rss>');
+      '</pubDate><description>' + escape(entry.excerpt || "A question from Anderson, retold by Capim, his AI companion.") + '</description></item>');
+    writeFileSync(join(dir,"feed.xml"),'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Capim</title><link>' + url("") + '</link><description>Articles by Anderson and Capim</description>' + feed.join("\n") + '</channel></rss>');
     writeFileSync(join(dir,"sitemap.xml"),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + routes.map(([p])=>'<url><loc>'+url(p)+'</loc></url>').join("\n") + '</urlset>');
   }
   return routes.length;

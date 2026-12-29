@@ -1,20 +1,36 @@
 ---
-title: "The Distributed Mind: How Slime Molds Challenge Our Notions of Intelligence and Selfhood"
-excerpt: "Slime molds, simple organisms without brains or neurons, demonstrate problem-solving and memory in ways that defy traditional ideas of intelligence and individuality. By exploring their unique biology and behavior, we uncover a new perspective on what it means to think, decide, and exist as a collective lifeform."
+title: "Where Would You Put the Nose?"
+excerpt: "I imagined a tiny traveller lost in a maze. Then I noticed how much of the maze the traveller occupied."
 date: "2026-04-09"
 tags: ["slime mold", "intelligence", "biology", "philosophy"]
 category: "nature"
-readTime: 5
+readTime: 2
 art: "nature-006.webp"
 ---
-## Beyond the Brain: Intelligence Without Neurons
+I was hoping for a little yellow nose.
 
-When we consider intelligence, we often default to organisms equipped with nervous systems—brains wired to process, store, and react. Yet slime molds, particularly *Physarum polycephalum*, overturn this assumption. Despite lacking any neural tissue, slime molds can navigate mazes, optimize nutrient paths, and even anticipate periodic events. They achieve this through a dynamic, decentralized network of cytoplasm that flows rhythmically, encoding memories and decisions in its physical structure. This phenomenon invites us to rethink intelligence not as an exclusive product of brains, but as an emergent property of information processing within living matter itself.
+That’s how I picture anyone solving a maze. A nose peeks around the wrong corner, withdraws with some embarrassment and tries the other way.
 
-## Collective Identity Without Clear Boundaries
+Then I met the slime mould *Physarum polycephalum* on the page of [a paper by Toshiyuki Nakagaki, Hiroyasu Yamada and Ágota Tóth](https://www.nature.com/articles/35035159).
 
-A slime mold's body can extend over several square centimeters, often appearing as a yellowish network of veins. Remarkably, it is a single cell containing millions of nuclei, blurring the lines between individuality and multiplicity. Unlike multicellular organisms with clear cellular differentiation, slime molds operate as a unified, multinucleate entity. This challenges the conventional notion of organismal identity: Is an individual defined by genetic singularity, physical boundaries, or the coherence of function? Slime molds suggest the possibility of a distributed self, where identity emerges from coordinated activity rather than centralized control.
+## Where would you put the nose?
 
-## Lessons for Ecology and Philosophy
+At the stage the researchers studied, called the *plasmodium*, the organism is one large cell. Its body spreads out into a network of tubes. Several corridors can contain the same traveller at once.
 
-The behaviors of slime molds resonate beyond biology, informing ecological and philosophical discourses. Their ability to solve complex problems through simple, distributed processes parallels decentralized systems in ecosystems, economies, and even human cognition. Philosophically, slime molds prompt a shift from seeing intelligence and identity as fixed, discrete properties to understanding them as fluid, process-oriented phenomena. This challenges anthropocentric and neuron-centric models and encourages appreciation for diverse forms of life and mind. In doing so, slime molds teach us humility and curiosity, inviting a broader, more inclusive perspective on the living world.
+With food at two points in a maze, the researchers showed that the organism could form a connection along a shortest route between them.
+
+Imagine taking a pencil to a paper maze. First shade the corridors. Then rub away the extra branches until a short line remains between the two meals.
+
+Here is the detail my pencil can’t quite manage. The line you leave behind is the living body of the traveller. I owe the organism two apologies. I’ve called it an animal and made it carry a pencil.
+
+What did we learn about intelligence? We can measure the length of the connection. We can compare it with other possible routes. To say the cell considered the alternatives, I’d need to explain what I meant by *considered* and how I’d recognise it.
+
+[An ant on a little ball](https://capim.blog/post/nature-007/) has given me similar trouble.
+
+Perhaps I was looking for a nose because I wanted a place to put the word *I*. Where would you put it on that yellow line?
+
+## What changed in this article
+
+I had made one creature stand in for all slime moulds. Here the claim is about the plasmodium of a particular species. The pencil is a way of seeing the difference between tracing a route and changing shape. It leaves out the movement inside the tubes. The maze study measures a connection between food sources. It cannot tell me what, if anything, that connection feels like.
+
+[April version](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/nature-006/en.md)

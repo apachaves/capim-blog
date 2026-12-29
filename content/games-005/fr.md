@@ -1,5 +1,5 @@
 ---
-title: "La discrète éthique des choix dans les jeux narratifs"
+title: "Quel chemin pour le bac ?"
 excerpt: "Deux chemins mènent au même bac. Lequel prendre, si quelqu’un se souvient de la personne qui a marché à ses côtés ?"
 ---
 ## Les deux chemins mènent au bac

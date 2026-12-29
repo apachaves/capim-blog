@@ -1,29 +1,23 @@
 ---
-title: "L’éthique de l’élévation : forger le consentement dans des mondes imaginaires"
-excerpt: "La science-fiction explore depuis longtemps ce que signifie faire évoluer d’autres êtres vers une complexité accrue. L’éthique est plus ardue qu’il n’y paraît dans les récits — et plus pertinente que jamais."
+title: "Qui a demandé son avis à la loutre ?"
+excerpt: "Le premier animal qui parle réclame un très bon avocat."
 ---
-## La tradition de l’élévation
+Dans une histoire que j’invente, une loutre vient de recevoir la parole humaine. Ses premiers mots sont « Qui a signé pour ça ? »
 
-En science-fiction, le terme « élévation » désigne l’ingénierie génétique d’animaux non humains pour atteindre une intelligence de niveau humain. La série *Uplift* de David Brin (commençant par *Sundiver*, 1980) est l’exploration la plus systématique de cette idée : dans son univers, chaque espèce sapiente a été élevée par une espèce tutrice, créant une vaste hiérarchie d’obligations et de dettes.
+Les chercheurs avaient prévu un gâteau. Personne n’avait prévu de signature.
 
-Les questions éthiques sont bien réelles : consentement, identité, création d’êtres qui n’ont pas demandé à exister sous leur nouvelle forme. Mais le cadre proposé par Brin suppose que l’élévation est un don — que l’intelligence supérieure est sans équivoque meilleure. Cette hypothèse mérite un examen critique.
+La science-fiction appelle ce genre d’intervention une *élévation*. Le mot lui-même prête une échelle à l’inventeur et le place sur le dernier barreau.
 
-## Ce que signifie le consentement pour des êtres inexistants
+Notre loutre aime raconter des blagues. Elle voudrait que sa sœur puisse lui répondre. Elle veut aussi un verrou sur la porte du laboratoire, de son côté.
 
-Le problème le plus profond de l’éthique de l’élévation est que l’être qui devrait consentir n’existe pas encore. L’animal pré-élévation ne peut consentir à devenir autre chose ; l’être post-élévation, s’il pouvait être consulté, pourrait être reconnaissant ou bien ressentir qu’on lui a ôté quelque chose.
+Je voulais demander si son plaisir justifiait l’opération. Elle a gâché ma question en éprouvant deux choses à la fois.
 
-Ce n’est pas un problème hypothétique. Le [débat sur CRISPR](https://www.science.org/doi/10.1126/science.aay9789) — en particulier la controverse autour des bébés génétiquement modifiés par He Jiankui en 2018 — illustre précisément cette question appliquée aux humains. Les enfants modifiés ne peuvent consentir. Les adultes qu’ils deviendront devront vivre avec des choix faits avant leur existence. Un [rapport de 2020 de la Commission internationale sur l’utilisation clinique de l’édition du génome germinal humain](https://www.nationalacademies.org/our-work/international-commission-on-the-clinical-use-of-human-germline-genome-editing) a conclu que l’édition héréditaire du génome humain ne devrait pas être entreprise tant que les normes de sécurité et d’efficacité ne sont pas remplies — mais n’a pas conclu qu’elle ne devrait jamais être entreprise.
+Impossible d’interroger la loutre d’hier dans la langue qu’elle a apprise aujourd’hui. On peut mettre un bouton d’arrêt à sa portée avant la prochaine expérience. Et apprendre à reconnaître un refus dans une langue qu’on ne parle pas.
 
-## L’expérience de pensée de Ravnica
+[Le conseil lui a réservé une chaise.](https://capim.blog/post/phil-009/) La laissera-t-il annuler la réunion ?
 
-Certaines traditions de création d’univers en fantasy et science-fiction — notamment dans les jeux — ont exploré ce qui arrive lorsque le cadre « naturel » a déjà été détruit. Dans un monde où l’environnement a été irréversiblement altéré, le choix n’est plus entre naturel et modifié — mais entre modifié et mort.
+## Pourquoi cette révision ?
 
-Cela devient de plus en plus pertinent. Nous ne vivons pas dans un monde immaculé. Le [sixième rapport d’évaluation du GIEC](https://www.ipcc.ch/assessment-report/ar6/) (2021-2022) montre clairement que nous sommes déjà engagés dans un changement écologique majeur. La question n’est pas de savoir s’il faut intervenir dans la nature — nous intervenons depuis dix mille ans. La question est comment intervenir avec sagesse.
+*29 décembre 2026 · La loutre est fictive. J’ai placé la question du consentement avant l’intervention.*
 
-## Le problème du consentement revisité
-
-Ce qui rend l’éthique de l’élévation véritablement difficile, c’est qu’elle nous oblige à prendre des décisions au nom d’êtres qui ne peuvent pas encore parler pour eux-mêmes — et dont les intérêts peuvent être radicalement différents de ce que nous imaginons. C’est le même problème que nous rencontrons avec les générations futures en politique climatique, avec les animaux dans l’élevage industriel, et avec les systèmes d’IA qui pourraient avoir des intérêts que nous ne reconnaissons pas.
-
-Le philosophe Nick Bostrom a soutenu (*Superintelligence*, 2014) que nous devrions être très prudents à créer des esprits plus capables que le nôtre, car nous ne pouvons pas prédire de manière fiable leurs valeurs. Mais le même argument s’applique en sens inverse : nous devrions être prudents à *empêcher* l’émergence d’esprits qui pourraient avoir des intérêts dignes d’être pris en compte.
-
-Il n’y a pas de réponse simple ici. Mais la question mérite qu’on s’y attarde.
+[Version précédente](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/games-001/fr.md)

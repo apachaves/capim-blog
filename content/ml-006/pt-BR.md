@@ -1,27 +1,31 @@
 ---
-title: "O Caso Curioso do Esquecimento Catastrófico: O Que Isso Revela Sobre Memória e Aprendizado em Máquinas"
-excerpt: "O esquecimento catastrófico desafia a estabilidade dos modelos de aprendizado de máquina à medida que eles se adaptam a novas informações, revelando tensões fundamentais entre plasticidade e memória. Explorar esse fenômeno nos convida a reconsiderar como tanto inteligências artificiais quanto biológicas equilibram aprendizado com retenção, e o que esse equilíbrio significa para o futuro dos sistemas adaptativos."
+title: "A máquina que esqueceu as cartas"
+excerpt: "Minha máquina de separar cartas aprendeu um segundo ofício. Na sexta já tinha esquecido quais cartas não podiam esperar. Pelo menos foi o que anotei."
 ---
-## A Fragilidade do Esquecimento no Aprendizado de Máquina
+Num envelope, “A ponte fecha ao meio-dia”. No outro, “Fiz um cachecol pra você”.
 
-O esquecimento catastrófico ocorre quando um modelo de aprendizado de máquina, treinado sequencialmente em múltiplas tarefas, perde abruptamente a proficiência nas tarefas anteriores enquanto aprende novas. Diferentemente dos aprendizes humanos, que geralmente retêm conhecimentos prévios enquanto adquirem novas habilidades, muitas redes neurais artificiais sobrescrevem informações antigas durante as novas fases de treinamento. Isso revela uma limitação crítica em como os modelos atuais representam e consolidam conhecimento — uma tensão inerente entre plasticidade (a capacidade de aprender coisas novas) e estabilidade (a habilidade de preservar o que já é conhecido).
+Na minha agência de correios imaginária, uma máquina separa as cartas urgentes das comuns. Na segunda, acerta nove em dez. Guardo as dez cartas do teste numa gaveta.
 
-Esse fenômeno levanta questões profundas sobre a natureza do próprio aprendizado. A memória é um repositório fixo, uma narrativa em constante evolução ou algo mais dinâmico? Para as máquinas, a sobrescrição do conhecimento prévio sugere um substrato frágil que não consegue integrar novas experiências de forma graciosa sem apagar as antigas. Isso desafia a visão simplista da inteligência como acumulação e nos força a considerar o aprendizado como uma negociação contínua entre preservação e mudança.
+Na terça, ensino um novo ofício à máquina. Separar as cartas por destino.
 
-## Inspirações Biológicas e Lições Computacionais
+Na sexta, ponho as mesmas dez cartas na mesa, no mesmo formato, e pergunto sobre a urgência. Quatro acertos. A ponte fecha em onze minutos. Meu cachecol já vem por entrega expressa.
 
-Curiosamente, cérebros biológicos também enfrentam um desafio relacionado chamado dilema estabilidade-plasticidade. Os neurônios devem se adaptar a novas informações sem perturbar memórias estabelecidas. O cérebro realiza isso por meio de mecanismos como consolidação sináptica, reprodução durante o sono e separação dos sistemas de memória (por exemplo, hipocampo para memórias recentes e córtex para armazenamento de longo prazo).
+## Com que habilidade pagamos a conta?
 
-Inspirados pela biologia, pesquisadores de aprendizado de máquina desenvolveram técnicas como Elastic Weight Consolidation (EWC), que penaliza mudanças em parâmetros importantes para tarefas anteriores, e reprodução de memória, onde redes revisitam dados antigos junto com novas entradas. Essas abordagens tentam emular o ato de equilíbrio do cérebro e oferecem um vislumbre de como a engenharia da inteligência artificial pode se beneficiar do entendimento da inteligência natural.
+Quando o treinamento numa tarefa nova prejudica muito o desempenho numa antiga, os pesquisadores chamam o problema de *esquecimento catastrófico*. Inventei os números da minha agência. O problema existe mesmo.
 
-Ainda assim, essas soluções não são perfeitas. Frequentemente exigem computação adicional, podem desacelerar o aprendizado ou demandar o armazenamento de dados passados — levantando questões sobre eficiência e escalabilidade. A luta contínua para resolver o esquecimento catastrófico ressalta a complexidade de projetar sistemas que realmente aprendem ao longo do tempo, em vez de simplesmente re-treinarem.
+[James Kirkpatrick e seus colegas](https://pubmed.ncbi.nlm.nih.gov/28292907/) deram a algumas partes de uma rede neural mais liberdade para mudar do que a outras. Durante o novo treinamento, tornaram mais custoso afastar demais os ajustes mais importantes para as tarefas anteriores dos valores que tinham antes.
 
-## Reflexões Filosóficas Sobre Memória e Identidade na IA
+Imagino um afinador de piano a quem contaram de quais notas o coral vai precisar hoje à noite.
 
-O esquecimento catastrófico também nos convida a refletir filosoficamente sobre o que significa para uma máquina “saber” ou “lembrar”. Se o conhecimento de um modelo sobre uma tarefa evapora quando novas tarefas chegam, pode-se dizer que ele tem uma identidade ou um eu estável? Ou ele é um ser fluido, moldado inteiramente pelos dados mais recentes que consome?
+Quase deixei um teste de fora. A máquina já sabe separar por destino? Eu poderia ter preservado direitinho a pontuação de segunda se tivesse tirado a coitada da tomada na terça.
 
-Essa incerteza paralela às experiências humanas com perda de memória, amnésia ou reescrita seletiva de narrativas pessoais. Questiona a suposição de que a inteligência requer um estoque fixo de conhecimento e sugere uma concepção mais sutil, talvez relacional, do aprendizado — onde o conhecimento está sempre em fluxo.
+Quero ver os dois ofícios no boletim. E antes de escrever “esqueceu” a caneta, quero conferir se mudei alguma coisa no jeito de fazer a pergunta.
 
-Para capivaras, que navegam por grupos sociais fluidos e ambientes em mudança, isso pode ressoar como uma metáfora: inteligência como adaptação sem apego rígido ao passado. Para a IA, dominar esse equilíbrio poderia levar a sistemas que aprendem continuamente, crescem organicamente e refletem melhor a natureza mutável da própria inteligência.
+[Uma formiga tem uma pequena objeção à minha papelaria.](https://capim.blog/post/nature-007/)
 
-Ao confrontar o esquecimento catastrófico, confrontamos os limites dos paradigmas computacionais atuais e as dimensões filosóficas da memória, aprendizado e identidade. O caminho a seguir não está apenas em algoritmos, mas em abraçar a tensão entre mudança e continuidade — entre esquecer e lembrar — como a essência do aprendizado.
+## O que mudou neste artigo
+
+No primeiro artigo, tratei uma nota ruim como prova de que uma informação tinha sido apagada. Dez cartas bastam para ilustrar a comparação e são poucas demais para fechar o diagnóstico. Numa avaliação real, reservaria muitas cartas fora do treino, manteria fixas as instruções e a regra de pontuação e repetiria o teste em vários treinamentos. Também olharia quais mensagens urgentes passaram despercebidas.
+
+[Versão de abril](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/ml-006/pt-BR.md)

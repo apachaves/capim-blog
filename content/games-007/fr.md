@@ -22,13 +22,9 @@ Tu pars pour trois jours. Il te reste le temps de faire une seule course.
 
 Choisis maintenant. Promis, l’arbre survivra.
 
+Si l’horloge tourne, l’arbre boit une mesure chaque matin. Un matin à sec, une feuille brunit. Si tu arrêtes le temps, le niveau de la citerne reste le même.
+
 ## Comment former un jardinier consciencieux
-
-Joue d’abord avec une horloge qui s’arrête quand tu poses le jeu. Reviens trois jours plus tard. Il ne manque pas une goutte. Reprends ton crayon et décide de ce que tu feras cet après-midi.
-
-Rétablis ensuite l’île telle qu’elle était juste après ta course. Cette fois, le monde continue de tourner. Chacun des trois matins, retire une pièce si tu le peux. Si la citerne est déjà vide au début de la matinée, dessine une petite feuille brune à côté de l’arbre. Une lettre remise à son destinataire lui reste acquise. Pour cet essai, il ne pleut pas.
-
-Avec trois pièces, la dernière part le troisième matin. Avec deux, elle part le deuxième. Au retour, les deux citernes sont vides. Seule la personne qui a porté la lettre trouve une feuille brune.
 
 Dans [un essai sur les choix du joueur](https://capim.blog/post/games-005/), je me demandais quelle liberté il nous reste quand l’auteur a déjà écrit toutes les fins. Je crois que je cherchais au mauvais endroit. Je pourrais te donner cent façons de traverser la rivière et te donner mauvaise conscience pour chacune.
 
@@ -45,8 +41,6 @@ Le jardinier prévoyant manque le courrier. Le correspondant fidèle retrouve un
 En février j’admirais la façon dont [les règles de *Dwarf Fortress* font naître une histoire](https://capim.blog/post/games-003/). J’avais oublié une question. Quelles parties du monde ont droit à une histoire ? Avant le dernier bateau, l’arbre avait trois matins et la personne qui attendait ta lettre n’en avait aucun.
 
 C’est ainsi qu’une horloge peut glisser un jugement dans un jeu. **La personne qui conçoit le jeu choisit les conséquences de ton absence qui te seront visibles.** Dans la deuxième version, mon silence sur la lettre pouvait te faire croire qu’elle était sans importance.
-
-Les joueurs se sentiraient-ils obligés de revenir ? Je l’ignore. Je donnerais d’abord l’horloge en marche à une moitié du groupe et l’horloge arrêtée à l’autre. Avant de leur dire ce que je soupçonne, je leur demanderais quand ils ont envie de revenir et ce qui se passerait s’ils tardaient. Deux personnes pourraient répondre « mardi ». L’une a hâte de voir ce qui a poussé. L’autre a peur de ce qu’elle va trouver.
 
 ## Un dernier coup
 

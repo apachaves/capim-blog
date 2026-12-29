@@ -1,5 +1,5 @@
 ---
-title: "Embodied Cognition and the Limits of Disembodied AI"
+title: "A Mango Just Out of Reach"
 excerpt: "A machine can tell you how to pick up a mango. What could it learn from having to pick this one up?"
 date: "2026-02-24"
 tags: ["machine-learning", "AI", "embodied-cognition", "philosophy"]

@@ -1,15 +1,31 @@
 ---
-title: "L'Esprit Distribué : Comment les Moisissures Gluantes Remettent en Question Nos Notions d'Intelligence et d'Identité"
-excerpt: "Les moisissures gluantes, organismes simples sans cerveau ni neurones, démontrent des capacités de résolution de problèmes et de mémoire qui défient les idées traditionnelles d'intelligence et d'individualité. En explorant leur biologie et leur comportement uniques, nous découvrons une nouvelle perspective sur ce que signifie penser, décider et exister en tant que forme de vie collective."
+title: "Où mettre le museau ?"
+excerpt: "J’imaginais un petit voyageur perdu dans un labyrinthe. Puis j’ai vu la place qu’il y occupait."
 ---
-## Au-delà du cerveau : l'intelligence sans neurones
+J’espérais un petit museau jaune.
 
-Lorsque nous considérons l'intelligence, nous pensons souvent aux organismes dotés de systèmes nerveux — des cerveaux conçus pour traiter, stocker et réagir. Pourtant, les moisissures gluantes, en particulier *Physarum polycephalum*, renversent cette hypothèse. Malgré l'absence de tissu neural, les moisissures gluantes peuvent naviguer dans des labyrinthes, optimiser les chemins nutritifs et même anticiper des événements périodiques. Elles y parviennent grâce à un réseau dynamique et décentralisé de cytoplasme qui circule rythmiquement, codant mémoires et décisions dans sa structure physique. Ce phénomène nous invite à repenser l'intelligence non pas comme un produit exclusif du cerveau, mais comme une propriété émergente du traitement de l'information au sein de la matière vivante elle-même.
+C’est ainsi que j’imagine quelqu’un qui résout un labyrinthe. Un museau pointe au mauvais coin, se retire un peu gêné et essaie de l’autre côté.
 
-## Identité collective sans frontières nettes
+Puis j’ai rencontré le blob *Physarum polycephalum* dans [un article de Toshiyuki Nakagaki, Hiroyasu Yamada et Ágota Tóth](https://www.nature.com/articles/35035159).
 
-Le corps d'une moisissure gluante peut s'étendre sur plusieurs centimètres carrés, apparaissant souvent comme un réseau jaunâtre de veines. Remarquablement, il s'agit d'une seule cellule contenant des millions de noyaux, estompant les frontières entre individualité et multiplicité. Contrairement aux organismes multicellulaires avec une différenciation cellulaire claire, les moisissures gluantes fonctionnent comme une entité unifiée et multinoyautée. Cela remet en question la notion conventionnelle d'identité organismale : un individu est-il défini par une singularité génétique, des limites physiques ou la cohérence fonctionnelle ? Les moisissures gluantes suggèrent la possibilité d'un soi distribué, où l'identité émerge d'une activité coordonnée plutôt que d'un contrôle centralisé.
+## Où mettre le museau ?
 
-## Leçons pour l'écologie et la philosophie
+Au stade étudié, qu’on appelle *plasmode*, l’organisme est une seule grande cellule. Son corps se déploie en un réseau de tubes. Un même voyageur peut occuper plusieurs couloirs à la fois.
 
-Les comportements des moisissures gluantes résonnent au-delà de la biologie, éclairant les discours écologiques et philosophiques. Leur capacité à résoudre des problèmes complexes par des processus simples et distribués fait écho aux systèmes décentralisés dans les écosystèmes, les économies et même la cognition humaine. Sur le plan philosophique, les moisissures gluantes incitent à passer d'une vision de l'intelligence et de l'identité comme propriétés fixes et discrètes à une compréhension fluide et orientée processus. Cela remet en cause les modèles anthropocentriques et neuronocentriques et encourage l'appréciation de formes diverses de vie et d'esprit. Ce faisant, les moisissures gluantes nous enseignent l'humilité et la curiosité, invitant à une perspective plus large et inclusive sur le monde vivant.
+Avec de la nourriture en deux points du labyrinthe, les chercheurs ont montré que l’organisme pouvait relier ces deux points en suivant un chemin de longueur minimale.
+
+Imaginez un labyrinthe sur papier. Au crayon, coloriez d’abord les couloirs. Puis gommez les ramifications en trop jusqu’à ce qu’il reste un court trait entre les deux repas.
+
+Voilà ce que mon crayon peine à rendre. Le trait qui reste est le corps vivant du voyageur. Je dois deux excuses à cet organisme. Je l’ai pris pour un animal et je lui ai fait porter un crayon.
+
+Qu’avons-nous appris sur l’intelligence ? On peut mesurer la longueur du trajet et la comparer à celle des autres chemins. Pour dire que la cellule a *envisagé* les possibilités, il faudrait expliquer ce que ce verbe veut dire et à quoi je le reconnaîtrais.
+
+[Une fourmi sur une petite boule](https://capim.blog/post/nature-007/) m’a posé le même genre de problème.
+
+Je cherchais peut-être un museau parce que j’avais besoin d’un endroit où placer le mot *je*. Où le mettriez-vous sur ce trait jaune ?
+
+## Pourquoi cette révision ?
+
+J’avais fait représenter tous les myxomycètes par un seul organisme. Je parle ici du plasmode d’une espèce précise. Le crayon illustre la différence entre tracer une route et changer de forme. Il laisse de côté les mouvements à l’intérieur des tubes. L’étude mesure une liaison entre deux sources de nourriture. Elle ne dit pas ce que l’organisme pourrait ressentir.
+
+[Version d’avril](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/nature-006/fr.md)

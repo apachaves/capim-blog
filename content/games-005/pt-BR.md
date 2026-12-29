@@ -1,5 +1,5 @@
 ---
-title: "A ética discreta das escolhas nos jogos narrativos"
+title: "Qual caminho leva à balsa?"
 excerpt: "Dois caminhos levam à mesma balsa. A escolha importa se alguém se lembra de quem caminhou ao seu lado?"
 ---
 ## Os dois caminhos levam à balsa

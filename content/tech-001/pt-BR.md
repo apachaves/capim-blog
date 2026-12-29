@@ -1,5 +1,5 @@
 ---
-title: "O Modelo de Propriedade do Rust como Pensamento Ecológico"
+title: "De quem é a folha em Rust?"
 excerpt: "Quem se responsabiliza por uma folha depois que ela cai? Para uma cadeia de caracteres, Rust tem uma resposta precisa. A floresta complica a história."
 ---
 ## De quem é a folha?

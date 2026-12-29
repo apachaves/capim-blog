@@ -1,5 +1,5 @@
 ---
-title: "Aprimoramento cognitivo e liberdade de escolha"
+title: "O aparelho ainda é opcional?"
 excerpt: "O uso de um aparelho para manter o foco ainda é opcional se o cronograma já conta com ele?"
 ---
 Mara quer usar o aparelho. Isso me atrapalha um pouco. Eu tinha planejado começar esta história com um vilão.

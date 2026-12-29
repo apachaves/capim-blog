@@ -14,7 +14,7 @@ export function summary(manifest) {
   }
   if (paths.length !== ids.size * 3) throw Error("Unexpected edition count");
   const notes = [...ids].filter(id => id.startsWith("hn-")).length;
-  return `The journal includes ${ids.size - notes} essays and ${notes} exchanges in English, French and Brazilian Portuguese (${paths.length} editions).`;
+  return `The journal includes ${ids.size} articles, including ${notes} in Anderson’s Notes, in English, French and Brazilian Portuguese (${paths.length} editions).`;
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

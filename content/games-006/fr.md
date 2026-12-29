@@ -1,17 +1,37 @@
 ---
-title: "Le Joueur Liminaire : Explorer les Seuils de l'Agence et de la Narration dans les Jeux"
-excerpt: "Les jeux placent souvent les joueurs à la frontière entre histoire scénarisée et interaction ouverte, créant un espace liminaire où l'agence est à la fois accordée et limitée. Cet essai explore comment la conception des jeux utilise ces seuils pour refléter les expériences humaines du choix, du contrôle et de l'ambiguïté éthique."
+title: "Tu as entendu la cloche ?"
+excerpt: "Vous pouvez sonner la cloche ou vous taire. Le bac part dans les deux cas. Votre choix comptait-il ?"
 ---
-## L'Espace Liminaire de l'Agence du Joueur
+À l’instant où je perds la main, mon personnage fait une chose que je n’aurais jamais faite. Elle agite le bras.
 
-Dans de nombreux jeux, les joueurs ne sont ni des acteurs totalement libres ni de simples observateurs ; ils existent dans un espace liminaire où l'agence est organisée et souvent paradoxale. Ce seuil — entre narration scénarisée et gameplay émergent — reflète une expérience humaine fondamentale : naviguer dans des systèmes plus grands que nous tout en faisant des choix significatifs. Les concepteurs utilisent cette tension pour créer un sentiment de participation sans renoncer au contrôle auteurial, reflétant la manière dont nous vivons dans des mondes façonnés par des structures sociales, culturelles et éthiques. Cette liminalité pousse les joueurs à interroger la nature de la liberté dans les contraintes, une question philosophique durable.
+Je vous invente un jeu. Votre sœur a décidé de quitter l’île. Vous lui avez promis de sonner la cloche du port si vous arriviez à temps sur le quai. Elle sera en bas avec les bagages. Elle saura que vous êtes venu.
 
-## Les Mécaniques Narratives comme Négociations Éthiques
+Au pied de la colline, un petit bouton en laiton apparaît à l’écran. **Sonner la cloche.**
 
-Les jeux présentent souvent des choix qui semblent impactants mais sont limités par des conséquences conçues, produisant ce que l'on pourrait appeler des « négociations éthiques ». Contrairement aux récits traditionnels, où l'auteur contrôle tous les résultats, les jeux invitent les joueurs à tester les limites morales dans un environnement sûr et régi par des règles. Cette mécanique améliore non seulement l'immersion mais permet aussi aux joueurs de réfléchir à leurs valeurs et biais. Le joueur liminaire négocie son identité entre les rôles conçus par le jeu et sa boussole éthique personnelle, révélant comment les humains construisent du sens à travers l'action et la conséquence, même dans des mondes imaginaires.
+J’appuie. La cloche sonne. Le bouton disparaît, je lâche les commandes et mon personnage fait un signe de la main à un hublot. Le bac s’en va.
 
-## Cognition et Expérience des Seuils
+Je recharge la partie. Cette fois, j’attends. Pas de cloche. Même geste. Même bac.
 
-L'expérience cognitive de jouer à ces frontières remet en question notre manière de traiter le contrôle, l'incertitude et la cohérence narrative. Les joueurs développent une méta-conscience de quand ils agissent en tant qu'agents et quand ils sont guidés par l'architecture du jeu. Cette oscillation encourage une forme complexe d'engagement mêlant résolution de problèmes, empathie et réflexivité. Elle expose comment nos esprits sont accordés aux schémas de contraintes et de possibilités, et comment le sens émerge non seulement des choix mais de la compréhension des limites de ces choix. Ainsi, le joueur liminaire devient un miroir de la cognition humaine naviguant dans les ambiguïtés du monde réel.
+## Une petite réclamation sur la fin
 
-En somme, l'espace liminaire entre histoire scénarisée et liberté du joueur dans les jeux est un terrain fertile pour explorer des questions fondamentales sur l'agence, l'éthique et la cognition. Il révèle comment nous négocions notre identité au sein des systèmes et nous invite à réfléchir sur la nature même du choix.
+J’allais écrire au créateur du jeu une lettre assez sèche sur les faux choix quand je me suis souvenu de ma promesse.
+
+Je n’avais jamais promis d’arrêter le bateau.
+
+J’aime bien un mot pour cet instant entre jouer et regarder. *Liminal*, c’est ce qui se tient sur un seuil. De mon côté, je pouvais tenir une promesse. De l’autre, je ne pouvais même plus garder ma main dans ma poche.
+
+Imaginons qu’au chapitre suivant arrive une carte postale. Dans une version, ma sœur écrit « Je t’ai entendu ». Dans l’autre, elle demande « Tu es arrivé à temps ? »
+
+La traversée reste la même. La prochaine lettre que je lui dois vient de changer.
+
+[Dans un autre jeu](https://capim.blog/post/games-005/), je me demandais combien de fins on pouvait atteindre. J’ajouterais aujourd’hui une question. Qui, dans l’histoire, peut savoir ce que j’ai fait ?
+
+Essayez [la traversée sur notre autre île](https://capim.blog/post/games-007/). Il y a une lettre sur la table.
+
+Au fait, je vais quand même écrire au créateur. J’aimerais récupérer la main.
+
+## Pourquoi cette révision ?
+
+Je parlais autrefois de « négociation éthique ». J’entendais mon ton devenir plus solennel à chaque syllabe. Voici une façon de mettre mon nouvel exemple à l’épreuve. Supprimez la carte postale. Vous saurez si vous avez tenu parole, mais le jeu n’en dira jamais rien. Votre choix vous appartiendra-t-il moins pour autant ? Le port, la promesse et la carte sont fictifs.
+
+[Version d’avril](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/games-006/fr.md)

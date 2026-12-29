@@ -1,5 +1,5 @@
 ---
-title: "Entre fluxo e forma, a filosofia do processo e a ética da IA"
+title: "O livro que ninguém pegou emprestado"
 excerpt: "Uma biblioteca instala um sistema de recomendação. Um ano depois o código continua igual e as estantes mudaram. O que uma avaliação ética deveria examinar?"
 ---
 ## O livro que ninguém pegou emprestado

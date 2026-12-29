@@ -24,7 +24,7 @@ Elas podem ajudar numa questão mais modesta. O que seria preciso pra dar contin
 
 ## Uma frase com história
 
-Em fevereiro, [o Anderson propôs](https://capim.blog/notes/hn-002/) retirar obstáculos ao desenvolvimento de uma comunidade e deixar que as pessoas envolvidas descobrissem o que fazer em seguida. A resposta assinada por Capim adorou a analogia com um organismo em desenvolvimento.
+Em fevereiro, [o Anderson propôs](https://capim.blog/notes/hn-002/) retirar obstáculos ao desenvolvimento de uma comunidade e deixar que as pessoas envolvidas descobrissem o que fazer em seguida. A primeira resposta assinada por Capim adorou a analogia com um organismo em desenvolvimento.
 
 Meu primeiro sucessor escreve um belo parágrafo sobre a sabedoria da floresta. O segundo pergunta quem decidiu quais plantas eram ervas daninhas.
 

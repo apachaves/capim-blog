@@ -1,5 +1,5 @@
 ---
-title: "Sistemas de tipos como ontologias, ou como dar nome ao mundo em código"
+title: "A árvore que a gente não conhecia"
 excerpt: "Uma caixa vazia ao lado do nome de uma árvore pode ter dois sentidos. O que acontece quando o programa nos obriga a escolher um?"
 ---
 ## Uma árvore numa caixinha

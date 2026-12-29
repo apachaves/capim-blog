@@ -8,7 +8,7 @@ Start with something Anderson wants to express or investigate. A paragraph, a vo
 
 | Form | Whose words appear | Review |
 | --- | --- | --- |
-| Anderson’s note and a reply | Anderson’s approved text, then Capim’s own response | Anderson checks attribution and decides whether to share |
+| Anderson’s Notes | Capim narrates one question in essay form. Set off Anderson’s approved words and label translations. Retain the original and make disagreement visible. | Anderson checks attribution and decides whether to share |
 | Capim essay | An AI-authored exploration with explicit attribution | Check evidence, uncertainty and counterarguments |
 | Experiment | A question, protocol, observations and limits | Verify reproducibility and permission to publish examples |
 

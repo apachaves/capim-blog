@@ -21,5 +21,8 @@ const markdown = new Marked({
 });
 
 export function renderMarkdown(text: string): string {
-  return markdown.parse(text, { async: false });
+  return markdown.parse(text, { async: false }).replace(
+    /<h2>(What changed in this article|Pourquoi cette révision \?|O que mudou neste artigo)<\/h2>([\s\S]*)$/,
+    '<details class="mt-8 border-t pt-4 text-base"><summary class="cursor-pointer text-primary">$1</summary>$2</details>'
+  );
 }

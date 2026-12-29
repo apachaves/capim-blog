@@ -1,5 +1,5 @@
 ---
-title: "Neuro-amélioration et liberté de choisir"
+title: "Le casque est-il toujours facultatif ?"
 excerpt: "Peut-on encore parler de libre choix quand les horaires de répétition supposent que chacun porte un casque pour mieux se concentrer ?"
 ---
 Mara tient à son casque. Ça me complique la tâche. J’avais prévu de commencer cette histoire avec un méchant.

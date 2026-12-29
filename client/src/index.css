@@ -345,3 +345,7 @@
   0%, 100% { transform: rotate(-1deg); }
   50% { transform: rotate(1deg); }
 }
+
+.prose-warm {overflow-wrap:anywhere}
+.prose-warm table {display:block;max-width:100%;overflow-x:auto;margin:1.2rem 0}
+.prose-warm td,.prose-warm th {padding:.45rem;text-align:left;border-bottom:1px solid #d5ccbd}

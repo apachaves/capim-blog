@@ -1,5 +1,5 @@
 ---
-title: "Mécanismes d'Attention : Fenêtres sur la Conscience Machine ou Simple Calcul ?"
+title: "Qui voulait voir Saturne ?"
 excerpt: "Un trait lumineux relie deux mots sur un schéma. J’ai trois paris à faire et de quoi en défendre un seul."
 ---
 « Lina a prêté un télescope à Alice parce qu’elle voulait voir Saturne. »

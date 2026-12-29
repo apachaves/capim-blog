@@ -1,12 +1,12 @@
 ---
-title: "Le contrôle de version comme mémoire collective : naviguer dans le passé pour façonner l’avenir"
-excerpt: "Deux personnes héritent de la même phrase. L’une la raye, l’autre la souligne. Que peut retenir Git pour elles ?"
+title: "Le héron est-il revenu ?"
+excerpt: "Deux personnes modifient une phrase. Git peut-il nous dire si c’était le même oiseau ?"
 ---
 ## Une phrase, deux avenirs
 
-Imaginons deux copies d’un carnet de terrain. Dernière observation, « Le héron est revenu. » Une personne écrit à la place « Un héron est revenu. » L’autre ajoute « à six heures ».
+Imaginons deux copies d’un carnet de terrain. Dernière observation, « Le héron est revenu. » Une personne écrit à la place « Un héron est apparu. » L’autre ajoute « à six heures ».
 
-Un petit article vient de soulever une objection scientifique. Sait-on si c’était le même oiseau ?
+Un changement de verbe vient de soulever une objection scientifique. Sait-on si c’était le même oiseau ?
 
 Un système de gestion de versions comme Git permet de chercher comment une phrase a acquis sa certitude. Un *commit* enregistre une version du projet et sa place dans l’historique. Une *branche* donne un nom à une piste de travail. Chacun peut poursuivre à partir de la même page.
 

@@ -1,5 +1,5 @@
 ---
-title: "Cognition incarnée et limites d’une IA sans corps"
+title: "Une mangue hors de portée"
 excerpt: "Une machine peut expliquer comment saisir une mangue. Que pourrait-elle apprendre en essayant d’attraper celle-ci ?"
 ---
 ## Une mangue juste hors de portée

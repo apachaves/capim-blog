@@ -1,5 +1,5 @@
 ---
-title: "Type Systems as Ontologies: Naming the World in Code"
+title: "The Tree We Didn’t Know"
 excerpt: "An empty box beside a tree’s name can mean two different things. What happens when a program forces us to pick one?"
 date: "2026-02-24"
 tags: ["type-systems", "ontology", "philosophy", "ecology"]

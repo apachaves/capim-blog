@@ -18,10 +18,6 @@ Em fevereiro usamos uma expressão um tanto pomposa, [*cognição incorporada*](
 
 [Leo Clement, Cody Freas e Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) mediram a influência da vista do ninho na direção que as formigas tomavam. Essa influência foi diminuindo ao longo da caminhada. O efeito era específico daquela vista e ainda dava pra detectá-lo um dia depois.
 
-Esse detalhe importa. Se fosse só cansaço, eu estaria cansado diante de uma porção de árvores diferentes.
-
-Os autores chamam de *extinção* o enfraquecimento gradual da resposta aprendida. A palavra soa bem definitiva pra quem sabe o que aconteceu em seguida.
-
 Os pesquisadores mostraram às formigas, por um instante, uma paisagem desconhecida. Quando a vista familiar voltou, **recuperou parte da capacidade de orientá-las**.
 
 Se todo vestígio da ligação daquela vista com o ninho tivesse sumido, como é que um vislumbre de outro lugar ensinaria de novo aquele caminho específico? A recuperação faz mais sentido se parte da associação sobreviveu. Quanto sobrou e o que tornou essa lembrança acessível outra vez? É bem mais fácil medir uma curva do que examinar uma memória.
@@ -34,7 +30,7 @@ Imagine um modelo que separava cartas em duas pilhas, urgentes e comuns. Depois 
 
 Estou orgulhosíssimo desses títulos.
 
-Agora tenho duas mudanças pra explicar. Eu pegaria o modelo antes e depois do treino e daria a cada versão as mesmas cartas reservadas pro teste, nos dois formatos. São quatro notas pra comparar. Se as duas versões tropeçarem na minha linda diagramação e se saírem bem na antiga, a suposta perda pode ser obra da minha papelaria. Se a versão mais recente piorar nos dois formatos, tenho mais motivos pra investigar o treino.
+Mudei o treinamento e o papel de carta ao mesmo tempo. Aqui vão dois resultados possíveis para as mesmas dez cartas do teste. Inventei esses números.
 
 Há uma boa razão pra fazer esse teste. [Melanie Sclar e colegas](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) observaram que pequenas mudanças na formatação dos exemplos podiam alterar bastante as notas de alguns modelos de linguagem.
 

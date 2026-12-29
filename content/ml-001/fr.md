@@ -1,5 +1,5 @@
 ---
-title: "La Descente de Gradient comme Sélection Naturelle : Une Analogie Dangereuse"
+title: "Le scarabée et la pente"
 excerpt: "Une prédiction s’améliore. La proportion de coléoptères verts augmente. Qu’est-ce qui a changé dans chaque cas ?"
 ---
 Deux coléoptères se posent sur une feuille. L’un est vert, l’autre brun. Quelque part, une programmeuse fait passer un nombre de 2 à 1,8. Jusqu’où puis-je aller en disant que, dans les deux cas, on cherche une solution ?

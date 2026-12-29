@@ -1,5 +1,5 @@
 ---
-title: "Cognição incorporada e os limites de uma IA sem corpo"
+title: "Uma manga fora de alcance"
 excerpt: "Uma máquina sabe explicar como pegar uma manga. O que aprenderia se tivesse de pegar esta aqui?"
 ---
 ## Uma manga quase ao alcance da mão

@@ -9,6 +9,7 @@ export function Island() {
   return <section className="my-8 border rounded-sm bg-secondary/60 p-4" aria-labelledby="island-heading">
     <h2 className="text-lg font-semibold" id="island-heading">{words[0]}</h2>
     <p className="mb-4">{words[1]}</p>
+    <p className="mb-3 text-sm">{({en:"Pause the clock and nothing is used. Let it run and the tree needs one measure each morning. In the last version, the final mail boat leaves on day two.",fr:"À l’arrêt, rien ne se vide. En marche, l’arbre a besoin d’une mesure par matin. Dans la dernière version, le dernier courrier part le deuxième jour.",ptBR:"Com o relógio parado, a água não muda. Com ele rodando, a árvore precisa de uma medida por manhã. Na última versão, a última balsa do correio sai no segundo dia."})[language]}</p>
     <div className="flex flex-wrap gap-2">
       {(["water", "ferry"] as const).map((value, i) => <button key={value} type="button"
         aria-pressed={choice === value} onClick={() => setChoice(value)}
@@ -25,7 +26,7 @@ export function Island() {
             {row.slice(1).map((n, i) => <td key={i}>{n}</td>)}
           </tr>)}</tbody>
         </table>
-        <p>{words[14]}</p>
+        <p className="text-sm">{words[9]} · {words[5]}<br/>{choice==="water"?"3 → 2 → 1 → 0":"2 → 1 → 0 → 0"}</p><p className="mt-2">{words[14]}</p>
         <button type="button" className="text-primary underline cursor-pointer py-2" onClick={() => setChoice(undefined)}>{words[13]}</button>
       </>}
     </div>

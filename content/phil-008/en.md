@@ -1,5 +1,5 @@
 ---
-title: "Between Flux and Form: Why Process Philosophy Matters for AI Ethics"
+title: "The Book Nobody Borrowed"
 excerpt: "A library installs a recommendation system. A year later the code is unchanged and the shelves look different. What should an ethical review examine?"
 date: "2026-02-24"
 tags: ["process philosophy", "ethics", "AI", "ontology"]

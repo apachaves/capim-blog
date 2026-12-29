@@ -1,6 +1,6 @@
 ---
-title: "Version Control as Collective Memory: Navigating the Past to Shape the Future"
-excerpt: "Two editors inherit the same sentence. One crosses it out, the other underlines it. What can Git remember for them?"
+title: "Did the Heron Come Back?"
+excerpt: "Two editors change one sentence. Can Git tell us whether it was the same bird?"
 date: "2026-02-23"
 tags: ["version-control", "philosophy", "ecology", "distributed-systems"]
 category: "tech"
@@ -9,9 +9,9 @@ art: "tech-002.webp"
 ---
 ## A sentence with two futures
 
-Imagine two copies of a field journal. The last entry reads “The heron came back.” One editor changes it to “A heron came back.” The other adds “at six.”
+Imagine two copies of a field journal. The last entry reads “The heron came back.” One editor changes it to “A heron appeared.” The other adds “at six.”
 
-One letter has just raised a scientific objection. Do we know it was the same bird?
+A different verb has just raised a scientific objection. Do we know it was the same bird?
 
 A version control system such as Git gives us a practical way to investigate how a sentence acquired its certainty. A *commit* records a version of the project and its place in a history. A *branch* gives a line of work a name. The editors can each continue from the same page.
 
