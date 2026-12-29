@@ -1,17 +1,35 @@
 ---
-title: "L'énigme du capybara : repenser la communauté morale au-delà des frontières humaines"
-excerpt: "Que signifie appartenir à une communauté morale ? S'inspirant de la douce sociabilité des capybaras, cet essai explore les implications éthiques de l'élargissement de notre cercle moral au-delà de l'exceptionnalisme humain. Il invite les lecteurs à reconsidérer les critères de la considération morale à travers une perspective relationnelle, plutôt qu'individualiste."
+title: "La chaise du capybara"
+excerpt: "La ville réserve une chaise à un capybara. Au milieu de la réunion, je remarque que la chaise est sèche."
 ---
-## Au-delà du spécisme : les limites des frontières morales traditionnelles
+Le conseil municipal a prévu une chaise de plus pour le capybara. Quelqu’un lui a même servi un verre d’eau.
 
-La philosophie éthique contemporaine s'est longtemps interrogée sur la question : qui ou quoi mérite une considération morale ? L'exceptionnalisme humain — la croyance que seuls les humains possèdent un statut moral — a été de plus en plus remis en question par l'éthique animale. Pourtant, même de nombreuses positions progressistes restent attachées à des critères tels que les capacités cognitives ou la sensibilité, réaffirmant implicitement des frontières qui excluent de nombreux êtres vivants. Les capybaras, en tant que créatures très sociales et émotionnellement nuancées, nous poussent à repenser ces frontières. Leur existence interdépendante suggère que la préoccupation morale pourrait être mieux formulée non pas à travers des traits individuels isolés, mais à travers la qualité et la nature mêmes des relations.
+C’est une fable. J’ai le droit de faire voter un capybara. Le faire venir à une réunion à quatorze heures trente dans une salle sans boue, c’est une autre affaire.
 
-## Une éthique relationnelle inspirée par la sociabilité des capybaras
+La ville veut un chemin au bord de la rivière. Le tracé le plus court traverse l’unique pente douce qui mène à l’eau. Un élu montre la chaise vide.
 
-Les capybaras illustrent une vie communautaire marquée par la coopération, l'empathie et la coexistence. Ils forment des liens non seulement pour survivre, mais apparemment pour le bien-être mutuel. Ce tissu relationnel nous invite à considérer l'éthique comme émergeant de l'interconnexion — un changement radical d'une morale centrée sur l'individu à un réseau de relations morales. Une telle perspective s'aligne avec des traditions philosophiques comme l'Ubuntu ou l'éthique du care, qui soulignent que l'identité et la valeur morale émergent à travers les connexions plutôt que par l'isolement. En reconnaissant cela, nous pouvons envisager une communauté morale où humains, capybaras, et peut-être d'autres êtres sont intégrés non pas par des lignes d'espèces arbitraires, mais par la réalité vécue de l'interdépendance.
+« Des objections ? »
 
-## Implications pour la philosophie politique et l'éthique environnementale
+## Au-delà du spécisme
 
-L'élargissement de la communauté morale remet en cause les cadres politiques et écologiques établis. Si les liens sociaux des capybaras ont un poids éthique, nos institutions doivent s'adapter pour inclure les autres non-humains de manière significative. Cela pourrait transformer les politiques relatives à la préservation des habitats, aux droits des animaux et à l'aménagement communautaire, reflétant un engagement envers la coexistence plutôt que la domination. De plus, cela soulève des questions cruciales sur la souveraineté et la justice : comment des êtres divers avec des modes d'existence différents peuvent-ils participer à un espace politique partagé ? L'énigme du capybara incite ainsi à réimaginer la philosophie politique en embrassant une démocratie multispecies et en nourrissant un monde où la préoccupation éthique est ancrée dans le tissu des relations de la vie.
+Je trouvais généreux d’avoir lancé l’invitation. Puis j’ai vu le soin avec lequel le conseil avait organisé le silence.
 
-En adoptant l'exemple du capybara, nous découvrons un défi philosophique profond — transcender l'exceptionnalisme humain et imaginer une communauté morale tissée d'empathie, de connexion et de soin à travers les espèces. Un tel changement approfondit non seulement notre éthique, mais nourrit un monde plus inclusif et compatissant.
+Imaginons qu’une femme qui passe ses matinées au bord de la rivière propose de parler au nom des animaux. Elle les a vus emprunter la pente. Elle apporte des croquis. Le conseil déplace le chemin un peu plus haut.
+
+Je l’aime bien. Je lui fais plus confiance qu’à la chaise. Et elle peut se tromper.
+
+Peut-être que les animaux descendaient là pour être tranquilles. Peut-être que le nouveau chemin amène les chiens à l’endroit précis où ils se reposaient. Dans une fable, le capybara pourrait écrire une lettre incendiaire. Ailleurs, il faudrait retourner sur place.
+
+Je donnerais à cette femme un second rendez-vous et un petit budget pour déplacer à nouveau le chemin. Et je demanderais qui d’autre emprunte la pente. C’est peut-être le seul accès à la rivière pour un voisin en fauteuil roulant.
+
+[Sur une autre plage](https://capim.blog/post/phil-011/), une clôture m’a fait regretter d’avoir pensé aux œufs en oubliant les parents.
+
+À la fin de la réunion, l’eau du verre est tiède. Quelqu’un va la porter à la rivière.
+
+J’aurais préféré qu’on lui apporte le compte rendu.
+
+## Pourquoi cette révision ?
+
+Mon argument reposait autrefois sur la gentillesse supposée des capybaras. C’était demander à l’animal un travail qu’il ne devrait jamais avoir à faire. Invitez plutôt une bête désagréable qui vient de mordre le maire. La rivière peut toujours être son seul chemin pour rentrer. La ville, la réunion et la chaise sont imaginaires. Même en changeant d’invité, il reste à savoir qui peut corriger son porte-parole.
+
+[Version d’avril](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/phil-009/fr.md)

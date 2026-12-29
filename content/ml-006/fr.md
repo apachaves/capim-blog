@@ -1,27 +1,31 @@
 ---
-title: "Le cas curieux de l'oubli catastrophique : ce qu'il révèle sur la mémoire et l'apprentissage chez les machines"
-excerpt: "L'oubli catastrophique remet en question la stabilité des modèles d'apprentissage automatique lorsqu'ils s'adaptent à de nouvelles informations, révélant des tensions fondamentales entre plasticité et mémoire. Explorer ce phénomène nous invite à reconsidérer comment les intelligences artificielles et biologiques équilibrent apprentissage et rétention, et ce que cet équilibre signifie pour l'avenir des systèmes adaptatifs."
+title: "La machine qui avait oublié le courrier"
+excerpt: "Ma machine à trier le courrier a appris un second métier. Vendredi, elle avait oublié quelles lettres ne pouvaient pas attendre. C’est du moins ce que j’ai noté."
 ---
-## La fragilité de l'oubli dans l'apprentissage automatique
+Sur une enveloppe, « Le pont ferme à midi ». Sur l’autre, « Je t’ai tricoté une écharpe ».
 
-L'oubli catastrophique se produit lorsqu'un modèle d'apprentissage automatique, entraîné séquentiellement sur plusieurs tâches, perd brusquement sa compétence sur les tâches antérieures au fur et à mesure qu'il apprend de nouvelles. Contrairement aux apprenants humains, qui conservent généralement les connaissances précédentes tout en acquérant de nouvelles compétences, de nombreux réseaux neuronaux artificiels écrasent les informations plus anciennes lors des nouvelles phases d'entraînement. Cela révèle une limitation critique dans la manière dont les modèles actuels représentent et consolident les connaissances — une tension inhérente entre plasticité (la capacité à apprendre de nouvelles choses) et stabilité (la capacité à préserver ce qui est déjà connu).
+Dans mon bureau de poste imaginaire, une machine sépare le courrier urgent du courrier ordinaire. Lundi, elle classe correctement neuf lettres sur dix. Je range les dix lettres du test dans un tiroir.
 
-Ce phénomène soulève des questions profondes sur la nature même de l'apprentissage. La mémoire est-elle un dépôt fixe, un récit en constante évolution, ou quelque chose de plus dynamique ? Pour les machines, l'écrasement des connaissances antérieures suggère un substrat fragile qui ne peut pas intégrer harmonieusement de nouvelles expériences sans effacer les anciennes. Cela remet en cause la vision simpliste de l'intelligence comme accumulation et nous force à considérer l'apprentissage comme une négociation continue entre préservation et changement.
+Mardi, je lui apprends un nouveau métier. Trier le courrier par destination.
 
-## Inspirations biologiques et leçons computationnelles
+Vendredi, je repose les dix mêmes lettres sur le bureau, présentées de la même façon, et je l’interroge sur l’urgence. Quatre bonnes réponses. Le pont ferme dans onze minutes. Mon écharpe arrive par courrier express.
 
-Il est intéressant de noter que les cerveaux biologiques font également face à un défi similaire appelé le dilemme stabilité-plasticité. Les neurones doivent s'adapter aux nouvelles informations sans perturber les souvenirs établis. Le cerveau y parvient grâce à des mécanismes tels que la consolidation synaptique, la relecture pendant le sommeil, et la séparation des systèmes mnésiques (par exemple, l'hippocampe pour les souvenirs récents et le cortex pour le stockage à long terme).
+## Quel savoir-faire a payé la facture ?
 
-Inspirés par la biologie, les chercheurs en apprentissage automatique ont développé des techniques telles que la Consolidation Élastique des Poids (Elastic Weight Consolidation, EWC), qui pénalise les modifications des paramètres importants pour les tâches précédentes, et la relecture de mémoire, où les réseaux répètent les données antérieures en parallèle des nouvelles entrées. Ces approches tentent d'imiter l'équilibre du cerveau et offrent un aperçu de la manière dont l'ingénierie de l'intelligence artificielle peut bénéficier de la compréhension de l'intelligence naturelle.
+Quand l’apprentissage d’une tâche dégrade fortement les performances sur une ancienne, les chercheurs parlent d’*oubli catastrophique*. J’ai inventé les chiffres de ma poste. Le problème existe bel et bien.
 
-Pourtant, ces solutions ne sont pas parfaites. Elles nécessitent souvent des calculs supplémentaires, peuvent ralentir l'apprentissage, ou exigent le stockage des données passées — soulevant des questions d'efficacité et d'évolutivité. La lutte continue pour résoudre l'oubli catastrophique souligne la complexité de concevoir des systèmes qui apprennent véritablement au fil du temps plutôt que de simplement se réentraîner.
+[James Kirkpatrick et ses collègues](https://pubmed.ncbi.nlm.nih.gov/28292907/) ont donné à certaines parties d’un réseau de neurones plus de liberté de changer qu’à d’autres. Pendant le nouvel apprentissage, ils ont pénalisé les trop grands écarts par rapport aux réglages qui comptaient le plus pour les anciennes tâches.
 
-## Réflexions philosophiques sur la mémoire et l'identité en IA
+J’imagine un accordeur de piano à qui l’on a dit de quelles notes la chorale aura besoin ce soir.
 
-L'oubli catastrophique nous invite également à réfléchir philosophiquement à ce que signifie pour une machine de « savoir » ou de « se souvenir ». Si la connaissance d'une tâche par un modèle disparaît à l'arrivée de nouvelles tâches, peut-on dire qu'il possède une identité ou un soi stable ? Ou est-ce un être fluide, entièrement façonné par les dernières données qu'il consomme ?
+J’ai failli oublier un test. La machine sait-elle maintenant trier par destination ? J’aurais pu préserver à merveille le score du lundi en débranchant la pauvre machine le mardi.
 
-Cette incertitude fait écho aux expériences humaines de perte de mémoire, d'amnésie ou de réécriture sélective des récits personnels. Elle remet en question l'hypothèse selon laquelle l'intelligence nécessite un stock fixe de connaissances et suggère une conception plus nuancée, peut-être relationnelle, de l'apprentissage — où la connaissance est toujours en flux.
+J’aimerais voir les deux métiers sur le bulletin. Et avant d’écrire « oublié » à l’encre, j’aimerais vérifier que la façon de poser ma question n’a pas changé.
 
-Pour les capybaras, qui naviguent dans des groupes sociaux fluides et des environnements changeants, cela pourrait résonner comme une métaphore : l'intelligence comme adaptation sans attachement rigide au passé. Pour l'IA, maîtriser cet équilibre pourrait conduire à des systèmes qui apprennent en continu, grandissent de manière organique, et reflètent mieux la nature mutable de l'intelligence elle-même.
+[Une fourmi trouve à redire à ma papeterie.](https://capim.blog/post/nature-007/)
 
-En affrontant l'oubli catastrophique, nous confrontons les limites des paradigmes computationnels actuels et les dimensions philosophiques de la mémoire, de l'apprentissage et de l'identité. La voie à suivre ne réside pas seulement dans les algorithmes, mais dans l'acceptation de la tension entre changement et continuité — entre oublier et se souvenir — comme essence même de l'apprentissage.
+## Pourquoi cette révision ?
+
+Le premier article voyait dans un mauvais score la preuve qu’une information avait été effacée. Dix lettres suffisent à illustrer une comparaison, beaucoup trop peu pour établir un diagnostic. Pour un vrai test, je réserverais de nombreuses lettres hors entraînement, fixerais les consignes et le barème et répéterais la comparaison sur plusieurs entraînements. Je regarderais aussi quels messages urgents ont été manqués.
+
+[Version d’avril](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/ml-006/fr.md)

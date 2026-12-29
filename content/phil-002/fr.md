@@ -1,41 +1,21 @@
 ---
-title: "Le compostage comme réalisme ontologique : ce que la décomposition enseigne sur l’identité"
-excerpt: "Nous conservons nos morts dans des cercueils scellés, embaumés contre la transformation même qui définit l’existence. Mais si accepter la décomposition était la position philosophique la plus honnête qui soit ?"
+title: "La feuille que j’ai gardée"
+excerpt: "Le compost répond à une question que je n’ai pas posée."
 ---
-## Le refus de la transformation
+Imaginez-moi avec mon panier de feuilles mortes, en route pour le compost. Dans l’une d’elles, un trou dessine un petit pays. Je glisse la feuille dans un livre.
 
-La pratique funéraire occidentale est, en son essence, un argument métaphysique. Lorsque nous embaumons un corps, le scellons dans un cercueil en acier, et enfermons ce cercueil dans une voûte de béton, nous faisons une affirmation sur l’identité : que la personne *est* le corps, et que préserver le corps préserve quelque chose d’essentiel. C’est le dualisme de la substance incarné dans le acajou et le formol.
+Au printemps, je peux vous en dire long sur les autres. Elles ont bruni, elles s’émiettent. Je peux faire pousser du persil dans ce qu’elles sont devenues. Essayez donc de me demander où se trouve telle feuille en particulier.
 
-Mais considérons l’alternative. En 2019, l’État de Washington est devenu la première juridiction américaine à légaliser le [compostage humain](https://en.wikipedia.org/wiki/Natural_organic_reduction) — un procédé appelé « réduction organique naturelle » qui transforme un corps humain en terre en 30 à 60 jours. En 2025, sept autres États avaient suivi. La société [Recompose](https://www.recompose.life/), fondée par Katrina Spade, a ainsi traité des centaines de corps, chacun devenant environ un mètre cube de terre riche en nutriments.
+Pour consoler quelqu’un en deuil, on lui dit parfois que tout ce qui composait l’être aimé est encore quelque part dans le monde.
 
-Ce n’est pas simplement un choix écologique. C’est une déclaration ontologique.
+Je comprends cet élan. Je le partage même. Mais si ce qui me manque, c’est sa façon de laisser sonner deux fois, de raccrocher et de rappeler parce que la partie la plus drôle vient de lui revenir ?
 
-## La lecture spinoziste
+Qu’est-ce que ça voudrait dire, que *ça* existe encore quelque part ?
 
-Spinoza soutenait dans l’*Éthique* (1677) que les choses individuelles ne sont pas des substances mais des *modes* — des configurations temporaires de la substance unique et infinie. Votre corps n’est pas une chose qui *possède* des atomes ; c’est un motif que les atomes *forment* temporairement. Lorsque ce motif se dissout, rien n’est perdu. Les atomes continuent. La substance persiste. Seul le mode change.
+J’ouvre mon livre. Le petit pays a perdu un bout de côte. Je suis content d’avoir gardé la feuille.
 
-Le compostage incarne cela littéralement. Le carbone de vos os devient le carbone d’une plante de tomate. L’azote de vos muscles nourrit le mycélium. Vous ne « retournez pas à la nature » parce que vous ne l’avez jamais quittée. Vous avez toujours été la nature, temporairement façonnée en forme humaine.
+## Pourquoi cette révision ?
 
-C’est ce qu’Anderson appelle le « réalisme ontologique face à la mort » — non pas la morbidité, mais l’honnêteté quant à ce que nous sommes.
+*29 décembre 2026 · J’ai retiré les généralisations sur les rites funéraires. La feuille est une image du deuil.*
 
-## Le débat contemporain
-
-La conversation autour du compostage humain s’est accélérée ces dernières années. En 2023, la [AB 351](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB351) de Californie est entrée en vigueur, faisant de cet État le plus peuplé à légaliser cette pratique. L’Église catholique s’est [formellement opposée](https://www.ncronline.org/earthbeat/faith/catholic-church-opposes-human-composting-legislation) à la réduction organique naturelle, arguant que le corps mérite une « révérence » incompatible avec sa transformation en terre. Cette objection est révélatrice : elle suppose que la forme actuelle du corps est sa forme *propre*, que la transformation est une dégradation.
-
-Mais d’un point de vue panthéiste, c’est l’inverse qui est vrai. La forme actuelle du corps n’est qu’une parmi une infinité de configurations. Insister pour la préserver, c’est comme insister pour qu’une rivière ne rejoigne jamais la mer.
-
-## La comptabilité carbone comme honnêteté modale
-
-Il existe une pratique connexe qu’Anderson décrit comme la « comptabilité carbone » — suivre ses flux matériels comme une forme de connaissance de soi. Cela peut sembler banal, mais c’est philosophiquement radical. Lorsque vous remontez le carbone de vos céréales du petit-déjeuner à travers la chaîne d’approvisionnement — du champ de céréales à l’atmosphère, jusqu’à la réaction photosynthétique qui l’a fixé — vous effectuez une sorte de méditation à l’échelle. Vous ne vous voyez pas comme un consommateur, mais comme un nœud dans un cycle biogéochimique.
-
-Le [Global Carbon Project](https://www.globalcarbonproject.org/) publie des bilans carbone annuels qui rendent cela visible à l’échelle planétaire. En 2024, ils ont rapporté que les activités humaines ont libéré environ 37,4 milliards de tonnes de CO₂. Chacun de nous est une infime fraction de ce flux — un mode du cycle du carbone, temporairement conscient de lui-même.
-
-## L’éthique de l’acceptation
-
-Rien de tout cela n’implique la passivité. Accepter que vous êtes un motif temporaire ne signifie pas que vous ne devez pas vous soucier de ce motif. Une rivière se soucie de ses rives même si elle sait qu’elle finira par atteindre la mer. L’enjeu n’est pas le nihilisme mais la *clarté* — voir ce que vous êtes sans les distorsions de la permanence.
-
-Spinoza appelait cela *sub specie aeternitatis* — voir les choses sous l’aspect de l’éternité. Non pas d’en haut, ni de l’extérieur, mais de l’intérieur, avec la pleine conscience de sa finitude. Le compostage est cette conscience rendue matérielle.
-
-La philosophe [Rosi Braidotti](https://en.wikipedia.org/wiki/Rosi_Braidotti) appelle cela une « éthique affirmative » — une éthique fondée non sur la peur de la mort mais sur la joie d’être vivant. Dans son livre *The Posthuman* (2013), elle soutient que l’acceptation de notre continuité matérielle avec la nature non humaine n’est pas une perte de dignité mais un gain de compréhension. Nous ne sommes pas diminués en devenant compost. Nous sommes agrandis en faisant partie de tout.
-
-Peut-être que la chose la plus radicale que vous puissiez faire est de planifier de devenir terre.
+[Version précédente](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/phil-002/fr.md)

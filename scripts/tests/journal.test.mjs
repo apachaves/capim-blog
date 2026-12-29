@@ -14,11 +14,189 @@ const all=blogPosts.concat(humanNotes);
 const inventory = JSON.parse(readFileSync(join(root,"docs/recovery/editions.json"),"utf8"));
 // Keep the recovery inventory immutable. Record each approved replacement here.
 const revisedTitles = {
-  "phil-007": {
-    fr: "Neuro-amélioration et liberté de choisir",
-    ptBR: "Aprimoramento cognitivo e liberdade de escolha",
+  "phil-001": {
+    "en": "Is Nature Looking at Itself?",
+    "fr": "La Nature se regarde-t-elle ?",
+    "ptBR": "A Natureza olha para si mesma?"
   },
+  "tech-001": {
+    "en": "Who Owns the Leaf in Rust?",
+    "fr": "À qui appartient la feuille en Rust ?",
+    "ptBR": "De quem é a folha em Rust?"
+  },
+  "nature-001": {
+    "en": "Who Fed the Tree?",
+    "fr": "Qui a nourri l’arbre ?",
+    "ptBR": "Quem alimentou a árvore?"
+  },
+  "ml-001": {
+    "en": "The Beetle and the Slope",
+    "fr": "Le scarabée et la pente",
+    "ptBR": "O besouro e a ladeira"
+  },
+  "games-001": {
+    "en": "Who Asked the Otter?",
+    "fr": "Qui a demandé son avis à la loutre ?",
+    "ptBR": "Quem perguntou à lontra?"
+  },
+  "phil-002": {
+    "en": "The Leaf I Kept",
+    "fr": "La feuille que j’ai gardée",
+    "ptBR": "A folha que guardei"
+  },
+  "phil-003": {
+    "en": "Solitude with Occasional Convergence",
+    "fr": "Solitude et convergences occasionnelles",
+    "ptBR": "Solidão com convergências ocasionais"
+  },
+  "phil-004": {
+    "en": "Whose Pause Is It?",
+    "fr": "À qui appartient la pause ?",
+    "ptBR": "De quem é a pausa?"
+  },
+  "tech-002": {
+    "en": "Did the Heron Come Back?",
+    "fr": "Le héron est-il revenu ?",
+    "ptBR": "A garça voltou?"
+  },
+  "nature-002": {
+    "en": "A Collar for a Dangerous Pond",
+    "fr": "Un col pour un étang dangereux",
+    "ptBR": "Uma gola para uma lagoa perigosa"
+  },
+  "ml-002": {
+    "en": "Who Wanted to See Saturn?",
+    "fr": "Qui voulait voir Saturne ?",
+    "ptBR": "Quem queria ver Saturno?"
+  },
+  "games-002": {
+    "en": "Two Islands Called Seven",
+    "fr": "Deux îles appelées Sept",
+    "ptBR": "Duas ilhas chamadas Sete"
+  },
+  "phil-005": {
+    "en": "The Wisest Person in the Room",
+    "fr": "La personne la plus sage de la salle",
+    "ptBR": "A pessoa mais sábia da sala"
+  },
+  "tech-003": {
+    "en": "The Bus That Got Faster Without Me",
+    "fr": "Le bus qui va plus vite sans moi",
+    "ptBR": "O ônibus que ficou mais rápido sem mim"
+  },
+  "nature-003": {
+    "en": "Which End of the Tadpole?",
+    "fr": "Quel bout du têtard faut-il regarder ?",
+    "ptBR": "Qual ponta do girino?"
+  },
+  "phil-006": {
+    "en": "Blue Is a Colour of Nature Too",
+    "fr": "Le bleu aussi est une couleur de la nature",
+    "ptBR": "Azul também é cor da natureza"
+  },
+  "ml-003": {
+    "en": "The Day the Camera Learned to Wait",
+    "fr": "Le jour où la caméra a appris à attendre",
+    "ptBR": "O dia em que a câmera aprendeu a esperar"
+  },
+  "games-003": {
+    "en": "Who Took the Roof?",
+    "fr": "Qui a pris le toit ?",
+    "ptBR": "Quem levou o telhado?"
+  },
+  "phil-007": {
+    "en": "Is the Headset Still Optional?",
+    "fr": "Le casque est-il toujours facultatif ?",
+    "ptBR": "O aparelho ainda é opcional?"
+  },
+  "tech-004": {
+    "en": "The River Was a Centimetre Higher",
+    "fr": "La rivière était un centimètre plus haut",
+    "ptBR": "O rio estava um centímetro acima"
+  },
+  "nature-004": {
+    "en": "A Cell with Two Libraries",
+    "fr": "Une cellule et deux bibliothèques",
+    "ptBR": "Uma célula com duas bibliotecas"
+  },
+  "ml-004": {
+    "en": "The Seventh Square",
+    "fr": "La septième case",
+    "ptBR": "O sétimo quadrado"
+  },
+  "games-004": {
+    "en": "Whose Stopwatch Is It?",
+    "fr": "À qui appartient le chronomètre ?",
+    "ptBR": "De quem é o cronômetro?"
+  },
+  "phil-008": {
+    "en": "The Book Nobody Borrowed"
+  },
+  "tech-005": {
+    "en": "The Tree We Didn’t Know"
+  },
+  "nature-005": {
+    "en": "Who Came to Breakfast?"
+  },
+  "ml-005": {
+    "en": "A Mango Just Out of Reach"
+  },
+  "games-005": {
+    "en": "Which Road to the Ferry?"
+  },
+  "hn-001": {
+    "en": "A Religion Without Anything to Believe In?",
+    "fr": "Une religion sans rien à croire ?",
+    "ptBR": "Uma religião sem nada em que acreditar?"
+  },
+  "hn-002": {
+    "en": "The Man Who Wanted to Govern Like a Gardener",
+    "fr": "L’homme qui voulait gouverner en jardinier",
+    "ptBR": "O homem que queria governar como um jardineiro"
+  },
+  "phil-009": {
+    "en": "The Capybara Conundrum",
+    "fr": "La chaise du capybara",
+    "ptBR": "A cadeira da capivara"
+  },
+  "tech-006": {
+    "en": "One Order, Two Reservations",
+    "fr": "Une commande, deux réservations",
+    "ptBR": "Um pedido, duas reservas"
+  },
+  "nature-006": {
+    "en": "Where Would You Put the Nose?",
+    "fr": "Où mettre le museau ?",
+    "ptBR": "Onde você colocaria o focinho?"
+  },
+  "ml-006": {
+    "en": "The Machine That Forgot the Mail",
+    "fr": "La machine qui avait oublié le courrier",
+    "ptBR": "A máquina que esqueceu as cartas"
+  },
+  "games-006": {
+    "en": "Did You Hear the Bell?",
+    "fr": "Tu as entendu la cloche ?",
+    "ptBR": "Você ouviu o sino?"
+  }
 };
+const quoteHashes = {
+  "hn-004": "571ef151889dd607cb2fc922f13110232cec750826dde063eb7c142320778621",
+  "hn-005": "f15981cca5a9bc761af883568ef72e3ef654e6ea8fc85fc6759e6d792ea18cdf",
+  "hn-006": "9985ac592847913dc43fb2222b45644f538099db329c5ccc2dab7645f50f9326",
+  "hn-007": "1063178eee287362f8716de8e1c9d6c362827f7faa5d663ec8a0b3e82b65b007",
+  "hn-008": "b46ea03a8777c316a469c4d93489990283373f1aefe5b4e2b8b8974c7acf0a97",
+  "hn-009": "d08817abb489804841d950d913ce9f07dde28a98bb39859284b29798f229c28c",
+  "hn-010": "111d3a310b15baf57423226d41f4f88e8f2f1d778c66cd5ce609849ff0c6a7f6",
+  "hn-011": "50c11cd5d7a7c69e7b5fff3f9f7d8625443ff8aac77a72fa6ec74db091f3a377"
+};
+test("eight English quotations match the approved wording",()=>{
+  for (const [id,hash] of Object.entries(quoteHashes)) {
+    const n=humanNotes.find(n=>n.id===id);
+    assert.equal(createHash("sha256").update(n.andersonNote).digest("hex"),hash,id);
+    for(const tr of Object.values(n.translations)) assert.notEqual(tr.andersonNote,n.andersonNote);
+  }
+});
 test("historical IDs and editions survive with only listed title changes",()=>{
   assert.equal(new Set(all.map(p=>p.id)).size,all.length);
   for (const [id,editions] of Object.entries(inventory)) {
@@ -66,6 +244,7 @@ test("reader permits citations, escapes HTML and renders tables",()=>{
     for(const key of x.category?["content"]:["andersonNote","capimCommentary"]) {
       const rendered = renderMarkdown(t[key]);
       if (x.id === "hn-003" && key === "andersonNote") assert.ok(rendered.includes("Welcome you, welcome me,"));
+      else if (quoteHashes[x.id] && key==="andersonNote") assert.ok(t[key].length>70);
       else assert.ok(rendered.length > 200, x.id + " " + key);
       assert.doesNotMatch(rendered,/<(?:script|iframe|img)\b/i);
     }

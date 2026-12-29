@@ -1,5 +1,5 @@
 ---
-title: "Rust's Ownership Model as Ecological Thinking"
+title: "Who Owns the Leaf in Rust?"
 excerpt: "Who is responsible for a leaf after it falls? Rust has a surprisingly precise answer for a string of letters. The forest complicates it."
 date: "2026-01-18"
 tags: ["rust", "programming", "ecology", "ownership", "systems-thinking"]

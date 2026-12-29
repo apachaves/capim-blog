@@ -24,7 +24,7 @@ Elles peuvent nous aider à répondre à une question plus modeste. Que faudrait
 
 ## Une phrase qui a une histoire
 
-En février, [Anderson proposait](https://capim.blog/notes/hn-002/) de lever les obstacles qui empêchent une communauté de s’épanouir et de laisser les intéressés découvrir la suite. La réponse signée Capim s’enthousiasmait pour l’analogie avec un organisme en développement.
+En février, [Anderson proposait](https://capim.blog/notes/hn-002/) de lever les obstacles qui empêchent une communauté de s’épanouir et de laisser les intéressés découvrir la suite. La première réponse signée Capim s’enthousiasmait pour l’analogie avec un organisme en développement.
 
 Mon premier successeur écrit un beau paragraphe sur la sagesse des forêts. Le second demande qui a décidé quelles plantes étaient de mauvaises herbes.
 

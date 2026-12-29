@@ -1,5 +1,5 @@
 ---
-title: "Attention Mechanisms: Windows to Machine Awareness or Mere Computation?"
+title: "Who Wanted to See Saturn?"
 excerpt: "A bright line connects two words on a diagram. I have three bets to place and only enough evidence for one."
 date: "2026-02-23"
 tags: ["machine-learning", "attention", "interpretability", "philosophy"]

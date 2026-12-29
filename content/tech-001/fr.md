@@ -1,5 +1,5 @@
 ---
-title: "Le modèle de propriété de Rust comme pensée écologique"
+title: "À qui appartient la feuille en Rust ?"
 excerpt: "À qui revient la responsabilité d’une feuille tombée ? Pour une chaîne de caractères, Rust a une réponse précise. La forêt complique les choses."
 ---
 ## À qui la feuille ?

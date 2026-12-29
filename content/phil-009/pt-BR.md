@@ -1,17 +1,35 @@
 ---
-title: "O Enigma da Capivara: Repensando a Comunidade Moral Além dos Limites Humanos"
-excerpt: "O que significa pertencer a uma comunidade moral? Inspirando-se na socialidade gentil das capivaras, este ensaio explora as implicações éticas de expandir nosso círculo moral além do excepcionalismo humano. Convida os leitores a reconsiderar os critérios para consideração moral por meio de uma lente relacional, em vez de individualista."
+title: "A cadeira da capivara"
+excerpt: "A cidade reserva uma cadeira para uma capivara. No meio da reunião, reparo que a cadeira está seca."
 ---
-## Além do Especismo: Os Limites dos Limites Morais Tradicionais
+A câmara municipal pôs uma cadeira a mais para a capivara. Alguém até encheu um copo d’água.
 
-A filosofia ética contemporânea há muito tempo luta com a questão: quem ou o que merece consideração moral? O excepcionalismo humano — a crença de que apenas os humanos possuem status moral — tem sido cada vez mais desafiado pela ética animal. No entanto, mesmo muitas posições progressistas permanecem atreladas a critérios como capacidades cognitivas ou senciência, reafirmando implicitamente limites que excluem muitos seres vivos. As capivaras, como criaturas altamente sociais e emocionalmente complexas, nos impulsionam a repensar esses limites. Sua existência interdependente sugere que a preocupação moral pode ser melhor enquadrada não por traços individuais isolados, mas pela qualidade e natureza das próprias relações.
+É uma fábula. Posso dar direito a voto a uma capivara. Fazer a bichinha comparecer a uma reunião às duas e meia da tarde numa sala sem lama já é outra história.
 
-## Ética Relacional Inspirada pela Socialidade das Capivaras
+A cidade quer uma trilha à beira do rio. O caminho mais curto corta a única descida suave até a água. Um vereador aponta para a cadeira vazia.
 
-As capivaras exemplificam uma vida comunitária marcada pela cooperação, empatia e coexistência. Elas formam vínculos não apenas para a sobrevivência, mas aparentemente para o bem-estar mútuo. Essa teia relacional nos convida a considerar a ética como surgindo da interconexão — uma mudança radical da moralidade centrada no indivíduo para uma rede de relações morais. Tal perspectiva alinha-se com tradições filosóficas como Ubuntu ou ética do cuidado, que enfatizam que a identidade e o valor moral emergem por meio das conexões, e não do isolamento. Reconhecendo isso, podemos imaginar uma comunidade moral onde humanos, capivaras e talvez outros seres são integrados não por linhas arbitrárias de espécie, mas pela realidade vivida da interdependência.
+“Alguma objeção?”
 
-## Implicações para a Filosofia Política e Ética Ambiental
+## Para além do especismo
 
-Expandir a comunidade moral desafia os marcos políticos e ecológicos estabelecidos. Se os vínculos sociais das capivaras possuem peso ético, nossas instituições devem se adaptar para incluir os outros não humanos de maneira significativa. Isso poderia transformar políticas relacionadas à preservação de habitats, direitos dos animais e planejamento comunitário, refletindo um compromisso com a coexistência em vez da dominação. Além disso, levanta questões críticas sobre soberania e justiça: como seres diversos com modos de existência diferentes podem participar de um espaço político compartilhado? O enigma da capivara, portanto, insta a uma reinvenção da filosofia política que abrace a democracia multiespécies e cultive um mundo onde a preocupação ética esteja fundamentada na trama das relações da vida.
+Eu achava que a generosidade da história estava no convite. Aí reparei no capricho com que a câmara tinha organizado o silêncio.
 
-Ao abraçar o exemplo da capivara, descobrimos um desafio filosófico profundo — transcender o excepcionalismo humano e imaginar uma comunidade moral tecida pela empatia, conexão e cuidado entre espécies. Essa mudança não apenas aprofunda nossa ética, mas nutre um mundo mais inclusivo e compassivo.
+Imagine que uma mulher que passa as manhãs à beira do rio se ofereça para falar pelos bichos. Ela já os viu usar aquela descida. Traz desenhos. A câmara muda a trilha para um pouco mais acima.
+
+Gosto dela. Confio mais nela do que na cadeira. E ela pode estar enganada.
+
+Talvez os bichos descessem por ali por causa do sossego. Talvez a trilha nova leve cachorros justamente ao lugar onde costumavam descansar. Numa fábula eu poderia fazer a capivara escrever uma carta desaforada. Fora da fábula, teríamos de voltar lá para olhar.
+
+Eu marcaria um segundo encontro com a mulher e reservaria algum dinheiro para mudar a trilha de novo. Também perguntaria quem mais usa a descida. Talvez seja o único acesso ao rio para um vizinho em cadeira de rodas.
+
+[Em outra praia](https://capim.blog/post/phil-011/), uma cerca me fez lamentar ter pensado nos ovos e esquecido dos pais.
+
+Quando a reunião acaba, a água no copo está morna. Alguém vai levá-la ao rio.
+
+Eu preferia que levassem a ata.
+
+## O que mudou neste artigo
+
+Antes meu argumento dependia da suposta simpatia das capivaras. Era exigir do bicho um trabalho que nunca deveria ter sido dele. Troque a convidada por uma criatura antipática que acabou de morder o prefeito. O rio ainda pode ser o único caminho dela para casa. A cidade, a reunião e a cadeira são inventadas. A questão de quem pode corrigir o representante continua de pé mesmo com a troca de convidado.
+
+[Versão de abril](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/phil-009/pt-BR.md)

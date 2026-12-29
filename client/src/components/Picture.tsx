@@ -18,7 +18,7 @@ export function PictureGuide({ current }: { current?: string }) {
     <nav className="my-7 border-l-2 border-primary/60 bg-secondary/60 px-5 py-4">
       <p className="text-sm text-primary">
         {
-          { en: "Five essays", fr: "Cinq essais", ptBR: "Cinco ensaios" }[
+          { en: "Five articles", fr: "Cinq articles", ptBR: "Cinco artigos" }[
             language
           ]
         }{" "}

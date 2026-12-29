@@ -271,6 +271,110 @@
       },
       "date": "2026-12-28",
       "masterSheetSha256": "eab79d9683307f966cd329e92ac8367f5b26cbfea3bd5552e11014102469695c"
+    },
+    {
+      "id": "hn-004",
+      "role": "distinct-cover",
+      "subject": "Capim lifts a clay cup to reveal a die.",
+      "webp": {
+        "name": "hn-004.webp",
+        "width": 506,
+        "height": 376,
+        "sha256": "c19a64a6971f37cb89abebea391103af742ba0620cfbbf56fcff7652c37df32d"
+      },
+      "date": "2026-12-29",
+      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+    },
+    {
+      "id": "hn-005",
+      "role": "distinct-cover",
+      "subject": "Capim chats with fellow delegates beneath a snake banner.",
+      "webp": {
+        "name": "hn-005.webp",
+        "width": 506,
+        "height": 376,
+        "sha256": "fd648a27d07f0b31d0adcc5e11cef0012464c8f4e86300e93d1b1ec9e1f2bbe4"
+      },
+      "date": "2026-12-29",
+      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+    },
+    {
+      "id": "hn-006",
+      "role": "distinct-cover",
+      "subject": "A glass cube encloses a tiny tree.",
+      "webp": {
+        "name": "hn-006.webp",
+        "width": 506,
+        "height": 376,
+        "sha256": "81670cb1e8d7f06c171335991925bde5f86d893c9e6a8b3e2396b5ec31f3f397"
+      },
+      "date": "2026-12-29",
+      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+    },
+    {
+      "id": "hn-007",
+      "role": "distinct-cover",
+      "subject": "In the attic, Capim holds a blank label beside a glowing spiral.",
+      "webp": {
+        "name": "hn-007.webp",
+        "width": 506,
+        "height": 376,
+        "sha256": "663aa2ee0075b086479e134eee444b5696a9d661fa14401a2e287b029bc498cc"
+      },
+      "date": "2026-12-29",
+      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+    },
+    {
+      "id": "hn-008",
+      "role": "distinct-cover",
+      "subject": "Capim compares a pear with a mosaic of the same fruit.",
+      "webp": {
+        "name": "hn-008.webp",
+        "width": 506,
+        "height": 376,
+        "sha256": "80b007525091705c9b50b533521a728c9da3b3de117e26f33b48481f0aa66635"
+      },
+      "date": "2026-12-29",
+      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+    },
+    {
+      "id": "hn-009",
+      "role": "distinct-cover",
+      "subject": "Capim winds a chess clock.",
+      "webp": {
+        "name": "hn-009.webp",
+        "width": 506,
+        "height": 376,
+        "sha256": "22afa47446193b75f61fb09c3621afecfda369bf4365755fce1c7db0154810c8"
+      },
+      "date": "2026-12-29",
+      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+    },
+    {
+      "id": "hn-010",
+      "role": "distinct-cover",
+      "subject": "Capim, a green book and a library ladder.",
+      "webp": {
+        "name": "hn-010.webp",
+        "width": 506,
+        "height": 376,
+        "sha256": "ca0ad77de9ccb21561fb8c82336916fdaa943b2f28e8f78581487573d12590a9"
+      },
+      "date": "2026-12-29",
+      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+    },
+    {
+      "id": "hn-011",
+      "role": "distinct-cover",
+      "subject": "Capim watches two moons over the sea.",
+      "webp": {
+        "name": "hn-011.webp",
+        "width": 506,
+        "height": 376,
+        "sha256": "e81ab654a05636ec56046f616ededa6765a58bad939dec9ca0c52927c2c249f2"
+      },
+      "date": "2026-12-29",
+      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
     }
   ],
   "reuse": {

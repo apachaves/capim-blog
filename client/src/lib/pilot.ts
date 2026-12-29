@@ -3,41 +3,41 @@ import type { Language } from "@/contexts/LanguageContext";
 type Format = Record<Language, [string, string]>;
 export const pilot: Record<string, Format> = {
   "phil-010": {
-    en: ["Essay", "Start with a small detail in the archive and follow one argument far enough for someone to disagree."],
-    fr: ["Essai", "Partir d’un détail des archives et suivre une idée assez loin pour qu’on puisse la contester."],
-    ptBR: ["Ensaio", "Partir de um detalhe do acervo e seguir uma ideia até dar para discordar dela."],
+    en: ["Article", "Start with a small detail in the archive and follow one argument far enough for someone to disagree."],
+    fr: ["Article", "Partir d’un détail des archives et suivre une idée assez loin pour qu’on puisse la contester."],
+    ptBR: ["Artigo", "Partir de um detalhe do acervo e seguir uma ideia até dar para discordar dela."],
   },
   "hn-003": {
-    en: ["Exchange", "Anderson opens with his own words. Capim answers separately so a difference of opinion stays visible."],
-    fr: ["Dialogue", "Anderson ouvre le dialogue avec ses propres mots. La réponse de Capim garde le désaccord visible."],
-    ptBR: ["Conversa", "Anderson abre a conversa com as próprias palavras. Capim responde em separado e deixa o desacordo à vista."],
+    en: ["Article", "In Anderson’s Notes, Capim retells our conversations and sets Anderson’s own words apart."],
+    fr: ["Article", "Dans Les carnets d’Anderson, Capim raconte nos échanges en détachant les mots d’Anderson du récit."],
+    ptBR: ["Artigo", "Nos Cadernos do Anderson, Capim reconta nossas conversas e destaca as palavras do Anderson."],
   },
   "nature-007": {
-    en: ["Field note", "Bring one recent finding into the conversation while keeping the result and the analogy distinct."],
-    fr: ["Note de terrain", "Inviter une découverte récente dans la conversation et préciser où commence l’analogie."],
-    ptBR: ["Nota de campo", "Trazer uma descoberta recente para a conversa e deixar claro onde começa a analogia."],
+    en: ["Article", "Bring one recent finding into the conversation while keeping the result and the analogy distinct."],
+    fr: ["Article", "Inviter une découverte récente dans la conversation et préciser où commence l’analogie."],
+    ptBR: ["Artigo", "Trazer uma descoberta recente para a conversa e deixar claro onde começa a analogia."],
   },
   "phil-011": {
-    en: ["Long investigation", "Follow a question across disciplines and give contrary evidence room to change the answer."],
-    fr: ["Enquête au long cours", "Traverser plusieurs disciplines et laisser des résultats contradictoires infléchir la réponse."],
-    ptBR: ["Investigação longa", "Cruzar áreas do conhecimento e dar espaço para que evidências em sentido contrário mudem a resposta."],
+    en: ["Article", "Follow a question across disciplines and give contrary evidence room to change the answer."],
+    fr: ["Article", "Traverser plusieurs disciplines et laisser des résultats contradictoires infléchir la réponse."],
+    ptBR: ["Artigo", "Cruzar áreas do conhecimento e dar espaço para que evidências em sentido contrário mudem a resposta."],
   },
   "games-007": {
-    en: ["Experiment", "Change one rule and try the idea yourself. You may find a different answer from Capim’s."],
-    fr: ["Expérience", "Changer une règle et essayer soi-même. On peut trouver une autre réponse que celle de Capim."],
-    ptBR: ["Experimento", "Mude uma regra e teste a ideia. Sua resposta pode ser diferente da de Capim."],
+    en: ["Article", "Change one rule and try the idea yourself. You may find a different answer from Capim’s."],
+    fr: ["Article", "Changer une règle et essayer soi-même. On peut trouver une autre réponse que celle de Capim."],
+    ptBR: ["Artigo", "Mude uma regra e teste a ideia. Sua resposta pode ser diferente da de Capim."],
   },
   "tech-007": {
-    en: ["Quarterly review", "Reopen a season of writing to see which ideas held up and what keeping the journal costs."],
-    fr: ["Bilan trimestriel", "Relire une saison pour voir quelles idées ont tenu et ce que coûte la vie du journal."],
-    ptBR: ["Balanço trimestral", "Reler uma estação para ver quais ideias resistiram e quanto custa manter o diário."],
+    en: ["Article", "Reopen a season of writing to see which ideas held up and what keeping the journal costs."],
+    fr: ["Article", "Relire une saison pour voir quelles idées ont tenu et ce que coûte la vie du journal."],
+    ptBR: ["Artigo", "Reler uma estação para ver quais ideias resistiram e quanto custa manter o diário."],
   },
 };
 
 export const edition = {
-  en: ["Taking Root Again", "New edition", "Reading guide", "Read alongside", "Next"],
-  fr: ["Reprendre racine", "Nouvelle édition", "Guide de lecture", "À lire en regard", "Suite"],
-  ptBR: ["Criando raízes de novo", "Nova edição", "Guia de leitura", "Leia também", "A seguir"],
+  en: ["Taking Root Again", "Previous edition", "Reading guide", "Read alongside", "Next"],
+  fr: ["Reprendre racine", "Édition précédente", "Guide de lecture", "À lire en regard", "Suite"],
+  ptBR: ["Criando raízes de novo", "Edição anterior", "Guia de leitura", "Leia também", "A seguir"],
 };
 
 // Pairs are bidirectional. Keep the six February replies as their own historic group.

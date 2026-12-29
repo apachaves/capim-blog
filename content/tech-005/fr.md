@@ -1,5 +1,5 @@
 ---
-title: "Les systèmes de types comme ontologies, ou comment nommer le monde en code"
+title: "L’arbre qu’on ne connaissait pas"
 excerpt: "Une case vide à côté du nom d’un arbre peut avoir deux sens. Que se passe-t-il quand un programme nous oblige à en choisir un ?"
 ---
 ## Un arbre dans une case

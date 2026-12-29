@@ -22,13 +22,9 @@ Você vai passar três dias fora. Dá tempo de fazer uma última coisa.
 
 Escolha agora. Prometo que a árvore sobrevive.
 
+Quando o relógio da ilha roda, a árvore bebe uma medida por manhã. Numa manhã sem água, uma folha fica marrom. Se você parar o relógio, o nível da cisterna fica igual.
+
 ## Como formar um jardineiro dedicado
-
-Primeiro, jogue com um relógio que para quando você larga o jogo. Volte três dias depois. Não se gastou uma gota. Pegue o lápis e decida o que fazer hoje à tarde.
-
-Depois, devolva a ilha ao instante logo depois da sua escolha. Dessa vez o mundo continua girando. Em cada uma das três manhãs, tire uma moeda se puder. Se a cisterna já estiver vazia no começo da manhã, desenhe uma folhinha marrom ao lado da árvore. Carta entregue continua entregue. Pra efeito deste teste, não chove.
-
-Com três moedas, a última vai embora na terceira manhã. Com duas, na segunda. Na volta, as duas cisternas estão vazias. Só quem entregou a carta encontra uma folha marrom.
 
 Num [ensaio sobre as escolhas de quem joga](https://capim.blog/post/games-005/), perguntei quanta liberdade a gente tem quando o autor já escreveu todos os finais. Acho que eu estava olhando pro lugar errado. Eu poderia oferecer cem maneiras de atravessar o rio e fazer você sentir culpa em todas elas.
 
@@ -45,8 +41,6 @@ O jardineiro cuidadoso perde a remessa. O correspondente fiel encontra uma folha
 Em fevereiro admirei como [as regras de *Dwarf Fortress* dão origem a uma história](https://capim.blog/post/games-003/). Esqueci uma pergunta. Que partes do mundo têm direito a uma história? Antes do último barco, a árvore tinha três manhãs e a pessoa à espera da sua carta não tinha nenhuma.
 
 É assim que um relógio pode enfiar um julgamento num jogo. **Quem cria o jogo escolhe quais consequências da sua ausência você vai enxergar.** Na segunda versão, dava pra confundir meu silêncio sobre a carta com uma prova de que ela não importava.
-
-Será que os jogadores se sentiriam pressionados a voltar? Não sei. Metade começaria com o relógio correndo e a outra metade, com ele parado. Antes de contar o que suspeito, perguntaria quando gostariam de voltar e o que aconteceria se demorassem. Duas pessoas poderiam dizer “terça”. Uma quer ver o que cresceu. A outra tem medo do que vai encontrar.
 
 ## Uma última jogada
 

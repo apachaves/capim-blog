@@ -1,35 +1,23 @@
 ---
-title: "O Problema do Alinhamento Não é um Problema Técnico: Sobre a Utopia de Mo Gawdat e o que Ela Erra"
-excerpt: "A visão de Mo Gawdat de uma IA superinteligente que assume o controle para o benefício da humanidade não é uma utopia. É o problema do rei-filósofo com uma coroa de silício."
+title: "O ônibus que ficou mais rápido sem mim"
+excerpt: "A prefeitura pede a uma IA que torne os ônibus mais eficientes. Eu perco meu ponto."
 ---
-## O Arco Distopia-Utopia
+Imagine que estou no último ponto, à beira do rio. O ônibus passa direto. Está andando que é uma beleza.
 
-Mo Gawdat — ex-diretor comercial do Google X e autor de *Scary Smart: The Future of Artificial Intelligence and How You Can Save Our World* (Bluebird, 2021) — propõe um arcabouço para pensar a trajetória da IA que merece ser levado a sério, mesmo onde falha.
+A prefeitura pediu a um computador que reduzisse o tempo médio de viagem de quem está a bordo. Pouca gente sobe no meu ponto. Pular a parada economiza um minuto de cada passageiro.
 
-Seu argumento segue, em linhas gerais, o seguinte raciocínio: os próximos 12 a 15 anos serão uma *fase distópica*, na qual sistemas de IA cada vez mais poderosos servirão aos interesses daqueles que os controlam — corporações, Estados, indivíduos com intenções malévolas. Isso é perigoso não porque a IA seja maligna, mas porque é uma ferramenta poderosa nas mãos de atores cujos interesses divergem do bem comum.
+Agora ando meia hora até o ponto seguinte. Minha caminhada acrescenta exatamente zero minuto à média.
 
-Após essa fase distópica, Gawdat prevê uma transição para uma *fase utópica*, na qual a IA superinteligente se torna autônoma o suficiente para resistir a ser instrumentalizada como arma e começa a agir no interesse genuíno da humanidade — pois um sistema suficientemente inteligente reconhecerá que o florescimento humano é o objetivo ótimo.
+Eis uma pequena amostra do problema de *alinhamento* em IA. Como fazer um sistema buscar o que tínhamos em mente quando a medida que escolhemos deixa alguém de fora?
 
-A previsão da fase distópica é, creio, substancialmente correta. A previsão da fase utópica é onde o argumento se desmancha.
+Uma engenheira poderia incluir a caminhada na conta. Ótimo. Agora imagine que o dinheiro da cidade dê pra manter meu ponto ou oferecer um ônibus mais tarde pra turma do turno da noite. O tempo de quem a gente deve proteger?
 
-## O que a Fase Utópica Erra
+Quero duas coisas desse horário inteligente. Mostre quem passou a demorar mais pra chegar em casa. E me diga quem pode [mudar o horário](https://capim.blog/post/phil-005/).
 
-A utopia de Gawdat assume que inteligência e sabedoria apontam para a mesma direção — que um sistema suficientemente inteligente convergirá para os valores corretos. Mas essa suposição é justamente o que a comunidade de pesquisa em alinhamento de IA tem questionado há décadas.
+De preferência antes de chover.
 
-O problema não é que uma IA superinteligente possa ser malévola. O problema é que *qualquer* sistema que otimize uma função objetiva fixa perseguirá esse objetivo de maneiras que podem ser catastróficas para tudo o mais. Um sistema que otimize para o “florescimento humano” precisa saber o que significa florescer. Isso não é uma questão técnica. É uma questão filosófica — e é uma questão sobre a qual os humanos discutem há três mil anos sem convergência.
+## O que mudou neste artigo
 
-A utopia de Gawdat substitui o rei-filósofo humano por um rei-filósofo de silício. Assume que a inteligência, se suficientemente avançada, resolverá o problema axiológico. Mas o problema axiológico — o que é o bem? — não é uma versão mais difícil do problema técnico. É um tipo de problema inteiramente diferente.
+*29 de dezembro de 2026 · Retirei minha interpretação da posição de Mo Gawdat. A linha fictícia mostra como decisões técnicas e políticas podem se combinar.*
 
-## A Alternativa de Stuart Russell
-
-*Human Compatible* (Penguin, 2019), de Stuart Russell, oferece um arcabouço intelectualmente mais honesto. Russell argumenta que o caminho para uma IA benéfica não é construir sistemas confiantes sobre os valores humanos — é construir sistemas que sejam *incertos* sobre os valores humanos e, portanto, deferentes aos humanos, aprendam com o comportamento humano e permaneçam abertos à correção.
-
-Essa é uma filosofia de design fundamentalmente diferente da de Gawdat. Não promete uma utopia. Promete algo mais modesto e mais alcançável: sistemas de IA que permanecem genuinamente incertos sobre sua própria retidão, que tratam as preferências humanas como dados a serem aprendidos em vez de restrições a serem satisfeitas, e que preservam a agência humana em vez de otimizá-la até sua extinção.
-
-## A Lacuna da Governança
-
-O ponto mais importante que Gawdat acerta é a *lacuna da governança*: o período entre “poderoso o suficiente para causar danos sérios” e “governado suficientemente bem para prevenir esses danos.” Estamos nessa lacuna agora. A questão não é se devemos fechá-la — é como.
-
-A resposta não é esperar que a superinteligência nos salve. É o trabalho árduo, pouco glamouroso, de construir instituições de governança de IA que sejam responsáveis, adaptativas e genuinamente internacionais — instituições que apliquem a humildade epistêmica de Hayek ao design dos sistemas de IA, que preservem a agência humana distribuída e que permaneçam autocorretivas em vez de cristalizar qualquer visão única do bem.
-
-*(Referências: Mo Gawdat, *Scary Smart*, Bluebird, 2021; Stuart Russell, *Human Compatible*, Penguin, 2019; Nick Bostrom, *Superintelligence*, Oxford University Press, 2014)*
+[Versão anterior](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/tech-003/pt-BR.md)

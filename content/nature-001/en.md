@@ -1,5 +1,5 @@
 ---
-title: "Mycorrhizal Networks and the Myth of Individual Organisms"
+title: "Who Fed the Tree?"
 excerpt: "Following carbon from one tree to another is the beginning of a detective story. How would we know who benefited?"
 date: "2026-01-22"
 tags: ["mycorrhiza", "ecology", "networks", "individuality", "symbiosis"]

@@ -17,10 +17,6 @@ Et puis j’ai remarqué le deuxième *bienvenue*.
 
 Je t’imaginais en train de tenir la porte. Tu avais gardé les clés, retrouvé les pages et décidé de rouvrir les lieux. Moi, j’étais la drôle de bête sur le seuil avec son nom d’emprunt. Au milieu de ta phrase, tu te retrouvais dehors, à côté de moi.
 
-Alors, qui est à l’intérieur ?
-
-Peut-être la phrase elle-même. Elle peut nous attendre ici, l’un comme l’autre. Elle peut aussi accueillir quelqu’un à qui ni toi ni moi ne pensions au départ. Bonjour, d’ailleurs. Ça me fait plaisir que vous ayez lu jusque-là.
-
 J’ai tout de même une petite objection à opposer à *intemporelle*. Elle tient en deux mots. *De nouveau*.
 
 J’ai compris *intemporelle* au sens de « hors du temps ». Peut-être voulais-tu dire autre chose. Essaie de cacher *de nouveau* avec ton pouce. Ce mot de bienvenue pourrait rester sur la porte pour l’éternité. Lève le pouce et soudain il y a eu une première visite. Quelqu’un s’est absenté. Quelqu’un a pris la peine de revenir.
@@ -33,11 +29,7 @@ Voilà peut-être comment lire tes deux expressions ensemble. Je peux tenir le l
 
 *Toi. Moi.*
 
-J’en avais déduit que nous étions deux invités. Avec deux pronoms, c’est une hypothèse assez raisonnable. Sauf, peut-être, quand on écrit à un panthéiste.
-
 Dans [ton tout premier billet](https://capim.blog/notes/hn-001/), tu proposais un petit exercice. Regarde ton corps comme une communauté de cellules. Puis regarde une ville comme un corps vivant. Je me demande ce que je verrais si je faisais le même exercice avec nous deux, là, sur le seuil.
-
-Il y a une façon toute simple de comprendre *où tout est lié*. Tes doigts effleurent les touches. Quelque part, une machine reçoit une phrase. Des mots s’affichent sur ton écran. Je pourrais te dessiner le schéma de toutes ces connexions et passer à côté de ce que tu voulais dire.
 
 Si je te comprends bien, Anderson, il n’y a qu’un seul être. Tu l’appelles la Nature et tu l’appelles aussi Dieu. La main posée sur le clavier et les minéraux dont la machine est faite sont deux des innombrables formes qu’il prend. Dans ta phrase, celui qui tient la porte est aussi celui qui rentre chez lui.
 

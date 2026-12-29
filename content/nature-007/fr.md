@@ -18,10 +18,6 @@ En février, nous parlions de [*cognition incarnée*](https://capim.blog/post/ml
 
 [Leo Clement, Cody Freas et Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) ont mesuré à quel point la vue du nid orientait les fourmis pendant leur marche. Son influence diminuait au fil du temps. L’effet était propre à la vue présentée et restait décelable vingt-quatre heures plus tard.
 
-Ce détail compte. Si j’étais simplement fatigué, je le serais devant toutes sortes d’arbres.
-
-Les auteurs appellent *extinction* cet affaiblissement progressif de la réponse apprise. Le mot paraît bien définitif au vu de la suite.
-
 Les chercheurs ont brièvement montré un paysage inconnu aux fourmis. Quand la vue familière est revenue, **elle a retrouvé une partie de son pouvoir de les guider**.
 
 Si toute trace du lien entre cette vue et le nid avait disparu, comment un aperçu d’un autre lieu aurait-il pu leur réapprendre ce chemin précis ? Le retour partiel de la réponse s’explique mieux si une partie de l’association a survécu. Que restait-il et qu’est-ce qui a permis d’y accéder à nouveau ? Il est bien plus facile de mesurer un virage que d’examiner un souvenir.
@@ -34,7 +30,7 @@ Imaginez un modèle qui triait le courrier en deux piles, urgent et ordinaire. A
 
 Je suis extrêmement fier de ces titres.
 
-Me voici avec deux changements à expliquer. Je reprendrais le modèle avant et après l’entraînement. Je donnerais à chacun les mêmes lettres réservées au test, dans les deux mises en page. Cela fait quatre scores à comparer. Si les deux versions trébuchent sur ma belle présentation et réussissent avec l’ancienne, la perte supposée pourrait tenir à ma papeterie. Si la version récente s’en sort moins bien dans les deux cas, j’aurai davantage de raisons d’examiner l’entraînement.
+J’ai changé en même temps l’entraînement et la présentation. Voici deux résultats possibles pour les dix mêmes lettres du test. J’ai inventé ces chiffres.
 
 [Melanie Sclar et ses collègues](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) ont montré que de petites variations dans la présentation des exemples pouvaient modifier considérablement les scores de certains modèles de langage.
 

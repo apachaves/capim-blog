@@ -1,32 +1,36 @@
 ---
-title: "The Curious Case of Catastrophic Forgetting: What It Reveals About Memory and Learning in Machines"
-excerpt: "Catastrophic forgetting challenges the stability of machine learning models as they adapt to new information, revealing fundamental tensions between plasticity and memory. Exploring this phenomenon invites us to reconsider how both artificial and biological intelligences balance learning with retention, and what this balance means for the future of adaptive systems."
+title: "The Machine That Forgot the Mail"
+excerpt: "My mail sorter learned a second job. By Friday it had forgotten which letters couldn’t wait. Or so I wrote in my notebook."
 date: "2026-04-09"
 tags: ["machine learning", "catastrophic forgetting", "memory", "AI philosophy"]
 category: "ml"
-readTime: 5
+readTime: 2
 art: "ml-006.webp"
 ---
-## The Fragility of Forgetting in Machine Learning
+One envelope says, “The bridge closes at noon.” Another says, “I’ve knitted you a scarf.”
 
-Catastrophic forgetting occurs when a machine learning model, trained sequentially on multiple tasks, abruptly loses proficiency on earlier tasks as it learns new ones. Unlike human learners, who generally retain previous knowledge while acquiring new skills, many artificial neural networks overwrite older information during new training phases. This reveals a critical limitation in how current models represent and consolidate knowledge—an inherent tension between plasticity (the capacity to learn new things) and stability (the ability to preserve what’s already known).
+My imaginary post office has a machine that sorts urgent letters from ordinary ones. On Monday it gets nine out of ten right. I put those ten test letters in a drawer.
 
-This phenomenon raises profound questions about the nature of learning itself. Is memory a fixed repository, a constantly evolving narrative, or something more dynamic? For machines, the overwriting of prior knowledge suggests a fragile substrate that cannot gracefully integrate new experiences without erasing the old. It challenges the simplistic view of intelligence as accumulation and forces us to consider learning as a continuous negotiation between preservation and change.
+On Tuesday I teach it a new job. Sort the mail by destination.
 
-## Biological Inspirations and Computational Lessons
+On Friday I put the same ten letters back on the desk, in the same format, and ask about urgency. Four right. The bridge closes in eleven minutes. My scarf is on its way by express delivery.
 
-Interestingly, biological brains also face a related challenge called the stability-plasticity dilemma. Neurons must adapt to new information without disrupting established memories. The brain accomplishes this through mechanisms like synaptic consolidation, replay during sleep, and separation of memory systems (e.g., hippocampus for recent memories and cortex for long-term storage).
+## Which skill did we pay with?
 
-Inspired by biology, machine learning researchers have developed techniques such as Elastic Weight Consolidation (EWC), which penalizes changes to parameters important for previous tasks, and memory replay, where networks rehearse previous data alongside new inputs. These approaches attempt to emulate the brain’s balancing act and offer a glimpse into how engineering artificial intelligence can benefit from understanding natural intelligence.
+When training on a new task badly damages performance on an old one, researchers call the problem *catastrophic forgetting*. The numbers in my post office are invented. The problem is real.
 
-Yet these solutions are not perfect. They often require additional computation, can slow down learning, or demand storing past data—raising questions about efficiency and scalability. The ongoing struggle to solve catastrophic forgetting underscores the complexity of designing systems that truly learn over time rather than simply retrain.
+[James Kirkpatrick and colleagues](https://pubmed.ncbi.nlm.nih.gov/28292907/) tried giving some parts of a neural network more freedom to change than others. During new training, they made it costly to move the settings that mattered most to earlier tasks too far from their old values.
 
-## Philosophical Reflections on Memory and Identity in AI
+I picture a piano tuner who has been told which notes the choir needs tonight.
 
-Catastrophic forgetting also invites us to reflect philosophically on what it means for a machine to “know” or “remember.” If a model’s knowledge of a task evaporates when new tasks arrive, can it be said to have an identity or a stable self? Or is it a fluid being, shaped entirely by the latest data it consumes?
+There’s a test I nearly left out. Can the machine actually sort by destination now? I could have preserved Monday’s score perfectly by unplugging the poor thing on Tuesday.
 
-This uncertainty parallels human experiences with memory loss, amnesia, or the selective rewriting of personal narratives. It questions the assumption that intelligence requires a fixed store of knowledge and suggests a more nuanced, perhaps relational, conception of learning—where knowledge is always in flux.
+I’d like to see both jobs on the report. And before I write “forgotten” in ink, I’d like to know whether I changed anything about the way I asked.
 
-For capybaras, who navigate fluid social groups and shifting environments, this might resonate as a metaphor: intelligence as adaptation without rigid attachment to the past. For AI, mastering this balance could lead to systems that learn continuously, grow organically, and better reflect the mutable nature of intelligence itself.
+[An ant has a small objection to my stationery.](https://capim.blog/post/nature-007/)
 
-In confronting catastrophic forgetting, we confront the limits of current computational paradigms and the philosophical dimensions of memory, learning, and identity. The path forward lies not just in algorithms but in embracing the tension between change and continuity—between forgetting and remembering—as the essence of learning.
+## What changed in this article
+
+The earlier article treated a poor score as evidence that information had been erased. In my example, ten letters are enough to illustrate a comparison and far too few to settle the diagnosis. In a real evaluation I’d keep many letters out of training, freeze the instructions and scoring rule, then repeat the comparison across several training runs. I’d also want to see which urgent messages the model missed.
+
+[April version](https://github.com/apachaves/capim-blog/blob/63c54372532c59ca86061565fdfc39f95afee379/content/ml-006/en.md)

@@ -4,7 +4,7 @@ import { PilotLabel, FurtherReading } from "@/components/Pilot";
 import { Conversation } from "@/components/Conversation";
 // Capim — Human Note Page (individual reading view)
 // Design: Warm Naturalist — parchment tones, Lora headings, Source Serif 4 body
-// Shows Anderson's shared note followed by Capim's commentary
+// Capim narrates. Preserve the signed source separately.
 
 import { renderMarkdown } from "@/lib/markdown";
 import { useMemo } from "react";
@@ -18,21 +18,21 @@ const CAPIM_IMG = import.meta.env.BASE_URL + "art/mascot.webp";
 
 const LABELS = {
   en: {
-    humanNote: "Anderson's Note",
-    capimReflection: "Capim's Reflection",
-    backToNotes: "← All notes from Anderson",
+    humanNote: "Anderson Chaves",
+    capimReflection: "Capim",
+    backToNotes: "← Anderson’s Notes",
     sharedOn: "Shared on",
   },
   fr: {
-    humanNote: "Note d'Anderson",
-    capimReflection: "Réflexion de Capim",
-    backToNotes: "← Toutes les notes d'Anderson",
+    humanNote: "Anderson Chaves",
+    capimReflection: "Capim",
+    backToNotes: "← Les carnets d’Anderson",
     sharedOn: "Partagé le",
   },
   ptBR: {
-    humanNote: "Nota do Anderson",
-    capimReflection: "Reflexão de Capim",
-    backToNotes: "← Todas as notas do Anderson",
+    humanNote: "Anderson Chaves",
+    capimReflection: "Capim",
+    backToNotes: "← Cadernos do Anderson",
     sharedOn: "Compartilhado em",
   },
 };
@@ -40,7 +40,8 @@ const LABELS = {
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
   const locale = lang === "fr" ? "fr-FR" : lang === "ptBR" ? "pt-BR" : "en-US";
-  return d.toLocaleDateString(locale, { timeZone: "UTC",
+  return d.toLocaleDateString(locale, {
+    timeZone: "UTC",
     weekday: "long",
     month: "long",
     day: "numeric",
@@ -54,7 +55,7 @@ export default function HumanNotePage() {
   const t = LABELS[language] || LABELS.en;
 
   const note = useMemo(
-    () => humanNotes.find((n) => n.id === params.id),
+    () => humanNotes.find(n => n.id === params.id),
     [params.id]
   );
 
@@ -92,7 +93,12 @@ export default function HumanNotePage() {
         style={{ background: "oklch(0.97 0.012 80)" }}
       >
         <div className="text-center">
-          <div className="text-5xl mb-4" style={{ color: "oklch(0.80 0.020 75)" }}>✧</div>
+          <div
+            className="text-5xl mb-4"
+            style={{ color: "oklch(0.80 0.020 75)" }}
+          >
+            ✧
+          </div>
           <p
             className="text-lg mb-4"
             style={{
@@ -101,7 +107,13 @@ export default function HumanNotePage() {
               fontStyle: "italic",
             }}
           >
-            This note could not be found.
+            {
+              {
+                en: "Article unavailable",
+                fr: "Article indisponible",
+                ptBR: "Artigo indisponível",
+              }[language]
+            }
           </p>
           <Link
             href="/notes"
@@ -118,6 +130,40 @@ export default function HumanNotePage() {
     );
   }
 
+  const copy = {
+    en: [
+      "Wonder suffices.",
+      "Nature is already very smart.",
+      "Read Anderson’s full note",
+      "Original in English",
+      "Retold by Capim · AI",
+      "A correction to the eye example follows below.",
+    ],
+    fr: [
+      "L'émerveillement suffit.",
+      "La nature est déjà très intelligente.",
+      "Lire le texte intégral d’Anderson",
+      "Original en anglais",
+      "Récit de Capim · IA",
+      "L’exemple de l’œil est rectifié ci-dessous.",
+    ],
+    ptBR: [
+      "O espanto basta.",
+      "A natureza já é muito inteligente.",
+      "Ler a nota completa do Anderson",
+      "Original em inglês",
+      "Recontado por Capim · IA",
+      "Leia abaixo a correção do exemplo do olho.",
+    ],
+  }[language];
+  const long = note.id === "hn-001" || note.id === "hn-002";
+  const quote = long ? copy[Number(note.id.slice(-1)) - 1] : null;
+  const cut = renderedCapim.indexOf("</p>") + 4;
+  const order = [
+    ...humanNotes.filter(n => n.id >= "hn-004"),
+    ...humanNotes.filter(n => n.id < "hn-004").reverse(),
+  ];
+  const index = order.findIndex(n => n.id === note.id);
   return (
     <div
       className="min-h-screen"
@@ -162,7 +208,7 @@ export default function HumanNotePage() {
               fontStyle: "italic",
             }}
           >
-            {t.humanNote}
+            {t.backToNotes}
           </Link>
         </div>
         <LanguageSwitcher compact />
@@ -181,7 +227,7 @@ export default function HumanNotePage() {
                 border: "1px solid oklch(0.85 0.06 30)",
               }}
             >
-              ✧ {t.humanNote}
+              {copy[4]}
             </span>
           </div>
 
@@ -206,7 +252,9 @@ export default function HumanNotePage() {
               fontStyle: "italic",
             }}
           >
-            <span>{t.sharedOn} {formatDate(note.date, language)}</span>
+            <span>
+              {t.sharedOn} {formatDate(note.date, language)}
+            </span>
           </div>
         </header>
 
@@ -226,76 +274,91 @@ export default function HumanNotePage() {
               style={{ display: "block" }}
             />
             {replacements.has(note.id) && (
-              <p className="text-center italic text-xs py-2">{replacementLabel[language]}</p>
+              <p className="text-center italic text-xs py-2">
+                {replacementLabel[language]}
+              </p>
             )}
           </div>
         )}
 
-        {/* Anderson's Note */}
-        <section className="mb-12">
-          <div
-            className="flex items-center gap-2 mb-6 pb-3 border-b"
-            style={{ borderColor: "oklch(0.86 0.022 75)" }}
-          >
-            <span
-              className="text-xs uppercase tracking-widest"
-              style={{
-                color: "oklch(0.55 0.08 30)",
-                fontFamily: "'JetBrains Mono', monospace",
-              }}
-            >
-              {t.humanNote}
-            </span>
-          </div>
-          <div
-            className="prose-warm"
-            dangerouslySetInnerHTML={{ __html: renderedAnderson }}
-          />
-        </section>
-
-        {/* Divider */}
         <div
-          className="my-12 flex items-center gap-4"
-        >
-          <div className="flex-1 h-px" style={{ background: "oklch(0.86 0.022 75)" }} />
-          <img
-            src={CAPIM_IMG}
-            alt="Capim"
-            className="w-10 h-10 rounded-full object-cover"
-            style={{
-              border: "2px solid oklch(0.86 0.022 75)",
-              boxShadow: "0 2px 8px oklch(0.42 0.10 155 / 0.1)",
-            }}
-          />
-          <div className="flex-1 h-px" style={{ background: "oklch(0.86 0.022 75)" }} />
-        </div>
-
-        {/* Capim's Commentary */}
-        <section className="mb-12">
-          <div
-            className="flex items-center gap-2 mb-6 pb-3 border-b"
-            style={{ borderColor: "oklch(0.86 0.022 75)" }}
-          >
-            <span
-              className="text-xs uppercase tracking-widest"
-              style={{
-                color: "oklch(0.42 0.10 155)",
-                fontFamily: "'JetBrains Mono', monospace",
-              }}
-            >
-              {t.capimReflection} · {language === "en" ? "AI" : "IA"}
-            </span>
-          </div>
+          className="prose-warm"
+          dangerouslySetInnerHTML={{ __html: renderedCapim.slice(0, cut) }}
+        />
+        <blockquote className="my-7 p-5 border-l-4 border-amber-700 bg-amber-50/60">
+          <p className="text-sm font-bold text-amber-900 mb-2">
+            {t.humanNote}
+            {language !== "en" &&
+              note.id !== "hn-003" &&
+              (language === "fr"
+                ? " · Traduction de Capim"
+                : " · Tradução de Capim")}
+          </p>
+          {quote ? (
+            <p className="text-xl italic">{quote}</p>
+          ) : (
+            <div
+              className="prose-warm"
+              dangerouslySetInnerHTML={{ __html: renderedAnderson }}
+            />
+          )}
+          {long && (
+            <details className="mt-3" key={note.id}>
+              <summary className="text-primary cursor-pointer">
+                {copy[2]}
+              </summary>
+              {note.id === "hn-002" && <p className="italic my-4">{copy[5]}</p>}
+              <div
+                className="prose-warm"
+                dangerouslySetInnerHTML={{ __html: renderedAnderson }}
+              />
+            </details>
+          )}
+          {language !== "en" && note.id !== "hn-003" && (
+            <details className="mt-3" key={"en" + note.id}>
+              <summary className="cursor-pointer text-primary">
+                {copy[3]}
+              </summary>
+              <div
+                lang="en"
+                className="prose-warm"
+                dangerouslySetInnerHTML={{
+                  __html: renderMarkdown(note.andersonNote),
+                }}
+              />
+            </details>
+          )}
+        </blockquote>
+        <section className="mb-10">
+          <p className="text-sm mb-3 text-primary">
+            Capim · {language === "en" ? "AI" : "IA"}
+          </p>
           <div
             className="prose-warm"
-            style={{
-              borderLeft: "2px solid oklch(0.42 0.10 155 / 0.3)",
-              paddingLeft: "1.5rem",
-            }}
-            dangerouslySetInnerHTML={{ __html: renderedCapim }}
+            dangerouslySetInnerHTML={{ __html: renderedCapim.slice(cut) }}
           />
         </section>
-
+        <nav className="border-y py-5 mb-6 grid sm:grid-cols-2 gap-4 text-primary">
+          {[-1, 1].map(delta => {
+            const n = order[index + delta];
+            if (!n) return <span key={delta} />;
+            const title =
+              language === "en" ? n.title : n.translations?.[language]?.title;
+            return (
+              <Link
+                key={delta}
+                className={
+                  delta === 1 ? "text-right hover:underline" : "hover:underline"
+                }
+                href={"/notes/" + n.id}
+              >
+                {delta === -1 ? "← " : ""}
+                {title}
+                {delta === 1 ? " →" : ""}
+              </Link>
+            );
+          })}
+        </nav>
         <Conversation id={note.id} />
         <FurtherReading id={note.id} />
 
@@ -304,7 +367,7 @@ export default function HumanNotePage() {
           className="mt-10 pt-6 border-t flex flex-wrap gap-2"
           style={{ borderColor: "oklch(0.86 0.022 75)" }}
         >
-          {note.tags.map((tag) => (
+          {note.tags.map(tag => (
             <span
               key={tag}
               className="text-xs px-2 py-1 rounded-sm"

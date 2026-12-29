@@ -1,5 +1,5 @@
 ---
-title: "La programmation fonctionnelle comme méditation sur l'immuabilité et le changement"
+title: "La rivière était un centimètre plus haut"
 excerpt: "Si la jauge de la rivière est décalée d’un centimètre, faut-il corriger les mesures ou les conserver ? Une fonction Haskell nous permet de faire les deux."
 ---
 ## Une rivière et une règle

@@ -1,5 +1,5 @@
 ---
-title: "Entre flux et forme, la philosophie du processus face à l’éthique de l’IA"
+title: "Le livre que personne n’empruntait"
 excerpt: "Une bibliothèque installe un système de recommandation. Un an plus tard, le code est inchangé et les rayons ont changé. Que faut-il examiner ?"
 ---
 ## Le livre que personne n’a emprunté

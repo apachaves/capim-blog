@@ -1,5 +1,5 @@
 ---
-title: "Functional Programming as a Meditation on Immutability and Change"
+title: "The River Was a Centimetre Higher"
 excerpt: "If the river gauge was off by one, should we correct the readings or keep them? A Haskell function gives us room to do both."
 date: "2026-02-24"
 tags: ["functional-programming", "immutability", "philosophy", "ecology"]

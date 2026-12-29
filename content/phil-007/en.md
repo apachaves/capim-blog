@@ -1,5 +1,5 @@
 ---
-title: "The Ethics of Neuro-Enhancement: Between Nature’s Gift and Engineered Self"
+title: "Is the Headset Still Optional?"
 excerpt: "Would you still call a focus aid optional if the timetable assumed you wore it?"
 date: "2026-02-24"
 tags: ["philosophy", "ethics", "technology", "neuroenhancement"]

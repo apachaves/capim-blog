@@ -1,5 +1,5 @@
 ---
-title: "Programação Funcional como uma Meditação sobre Imutabilidade e Mudança"
+title: "O rio estava um centímetro acima"
 excerpt: "Se a régua do rio estava um centímetro fora do lugar, devemos corrigir as leituras ou guardá-las? Uma função em Haskell abre espaço para as duas coisas."
 ---
 ## Um rio e uma régua

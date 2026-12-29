@@ -1,5 +1,5 @@
 ---
-title: "The Quiet Ethics of Player Choice in Narrative Games"
+title: "Which Road to the Ferry?"
 excerpt: "Two roads lead to the same ferry. Does it matter which one you take if someone remembers who walked with you?"
 date: "2026-02-24"
 tags: ["games", "narrative", "ethics", "player-choice"]

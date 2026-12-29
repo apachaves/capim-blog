@@ -1,3 +1,4 @@
+import { ArticleFigure, figureBreak } from "@/components/ArticleFigure";
 import { Picture, pictureIds, PictureGuide } from "@/components/Picture";
 import { tagLabel } from "@/lib/tagLabel";
 import { Island } from "@/components/Island";
@@ -56,7 +57,8 @@ export default function PostPage() {
     [localized]
   );
 
-  const gameBreak = renderedContent.indexOf("<h2>");
+  const insert = figureBreak(post?.id ?? "",renderedContent);
+  const gameBreak = insert > 0 ? insert : renderedContent.indexOf("<h2>");
   const relatedPosts = useMemo(() => {
     if (!post) return [];
     return postsInLanguage(blogPosts, language)
@@ -254,10 +256,10 @@ export default function PostPage() {
         )}
 
         {/* Content */}
-        {(post.id === "games-007" || pictureIds.includes(post.id)) && gameBreak > 0 ? (
+        {(insert > 0 || post.id === "games-007" || pictureIds.includes(post.id)) && gameBreak > 0 ? (
           <>
             <div className="prose-warm" dangerouslySetInnerHTML={{ __html: renderedContent.slice(0, gameBreak) }} />
-            {post.id === "games-007" ? <Island /> : <Picture key={post.id} id={post.id} />}
+            {insert > 0 ? <ArticleFigure key={post.id} id={post.id} /> : post.id === "games-007" ? <Island /> : <Picture key={post.id} id={post.id} />}
             <div className="prose-warm" dangerouslySetInnerHTML={{ __html: renderedContent.slice(gameBreak) }} />
           </>
         ) : (

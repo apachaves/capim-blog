@@ -1,5 +1,5 @@
 ---
-title: "Le microbiome, ou la frontière entre le « moi » et le monde"
+title: "Qui est venu prendre le petit déjeuner ?"
 excerpt: "Comptez les cellules d’un corps, puis demandez qui a aidé à digérer le petit déjeuner. La frontière se déplace."
 ---
 ## Une question délicate pour le recensement

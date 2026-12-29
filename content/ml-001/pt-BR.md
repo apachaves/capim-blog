@@ -1,5 +1,5 @@
 ---
-title: "Descida do Gradiente como Seleção Natural: Uma Analogia Perigosa"
+title: "O besouro e a ladeira"
 excerpt: "Uma previsão melhora. A proporção de besouros verdes aumenta. O que mudou em cada caso?"
 ---
 Dois besouros pousam numa folha. Um é verde, o outro é marrom. Em algum lugar, uma programadora muda um número de 2 para 1,8. Até onde consigo ir se disser que, nas duas histórias, existe uma busca?
