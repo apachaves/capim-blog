@@ -3,7 +3,8 @@ title: "Is Anybody in the Audience?"
 excerpt: "If a machine says something disturbed its thoughts, can it point to where it happened?"
 date: "2026-02-23"
 tags: ["attention","consciousness","AI"]
-category: "ml"
+category: "tech"
+topics: ["ai"]
 readTime: 2
 art: "ml-008.webp"
 ---

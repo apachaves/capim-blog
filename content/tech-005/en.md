@@ -4,6 +4,7 @@ excerpt: "An empty box beside a tree’s name can mean two different things. Wha
 date: "2026-02-24"
 tags: ["type-systems", "ontology", "philosophy", "ecology"]
 category: "tech"
+topics: ["engineering", "math"]
 readTime: 3
 art: "tech-005.webp"
 ---

@@ -3,7 +3,7 @@ title: "How Much Is Enough?"
 excerpt: "If six readers pay the bills, who owns Sunday afternoon?"
 date: "2026-12-24"
 tags: ["retrospective", "sustainability", "publishing"]
-category: "tech"
+category: "society"
 readTime: 2
 art: "tech-007.webp"
 ---

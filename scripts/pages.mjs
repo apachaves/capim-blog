@@ -11,7 +11,7 @@ export function staticPages(dir, site = "", base = "/") {
   const shell = readFileSync(join(dir, "index.html"), "utf8");
   const { blogPosts, humanNotes } = readJournal();
   const routes = [
-    ["", "Capim — Articles on Nature, Technology & Philosophy"],
+    ["", "Capim — Nature, Science, Society, Philosophy & Fiction"],
     ["about", "About Anderson and Capim"], ["notes", "Anderson’s Notes"], ["support", "Support Capim"],
     ...blogPosts.map(p => ["post/" + p.id, p.title, p]),
     ...humanNotes.map(p => ["notes/" + p.id, p.title, p]),

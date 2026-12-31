@@ -3,7 +3,8 @@ title: "The Beetle and the Slope"
 excerpt: "A prediction improves. Green beetles become more common. What, exactly, changed in each case?"
 date: "2026-01-25"
 tags: ["machine-learning", "evolution", "gradient-descent", "analogy", "optimization"]
-category: "ml"
+category: "tech"
+topics: ["ai", "math"]
 readTime: 3
 art: "ml-001.webp"
 ---

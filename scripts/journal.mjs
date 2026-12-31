@@ -1,3 +1,4 @@
+import { sections, topics } from "../shared/sections.ts";
 import { marked } from "marked";
 import { checkPublication } from "./publication.mjs";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -5,7 +6,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 export const root = dirname(dirname(fileURLToPath(import.meta.url)));
-const categories = { phil: "philosophy", tech: "tech", nature: "nature", ml: "ml", games: "games" };
+
 const languages = { en: "en", fr: "fr", "pt-BR": "ptBR" };
 const nonempty = (x) => typeof x === "string" && x.trim().length > 0;
 const read = path => readFileSync(path, "utf8");
@@ -68,7 +69,7 @@ export function readJournal(base = root) {
   const blogPosts = [], humanNotes = [], warnings = [];
   const content = join(base, "content");
   for (const id of readdirSync(content).sort()) {
-    if (!/^(phil|tech|nature|ml|games|hn)-[0-9]{3,}$/.test(id)) throw Error("Unexpected entry " + id);
+    if (!/^(phil|tech|nature|ml|society|games|hn)-[0-9]{3,}$/.test(id)) throw Error("Unexpected entry " + id);
     const kind = id.split("-")[0], human = kind === "hn";
     const dir = join(content, id);
     const entry = { id, translations: {} };
@@ -79,15 +80,24 @@ export function readJournal(base = root) {
       const allowed = ["title", ...(!human ? ["excerpt"] : [])];
       if (lang === "en") {
         allowed.push("date", "tags");
-        if (!human) allowed.push("category", "readTime", "art");
+        if (!human) allowed.push("category", "readTime", "art", "topics");
         const { date, tags, category, readTime, art } = fields;
         if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(Date.parse(date)) ||
             new Date(date).toISOString().slice(0,10) !== date || !Array.isArray(tags) ||
             !tags.length || !tags.every(nonempty)) throw Error(id + " invalid date or tags");
         Object.assign(entry, text, { date, tags });
         if (!human) {
-          if (category !== categories[kind] || !Number.isInteger(readTime) || readTime < 1)
+          if (!sections.includes(category) || !Number.isInteger(readTime) || readTime < 1)
             throw Error(id + " invalid category or time");
+          if (category === "tech") {
+            if (!Array.isArray(fields.topics) || !fields.topics.length ||
+                fields.topics.some(t => !topics.includes(t)) ||
+                new Set(fields.topics).size !== fields.topics.length)
+              throw Error(id + " needs valid, distinct technical topics");
+            entry.topics = fields.topics;
+          } else if ("topics" in fields) {
+            throw Error(id + " has topics outside the technical section");
+          }
           Object.assign(entry, { category, readTime });
         }
         if (art !== undefined) {

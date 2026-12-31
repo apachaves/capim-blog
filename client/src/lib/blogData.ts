@@ -1,6 +1,7 @@
 import { blogPosts as records } from "./journal.generated";
 
-export type Category = "philosophy" | "tech" | "nature" | "ml" | "games";
+import type { Category, Topic } from "@shared/sections";
+export type { Category } from "@shared/sections";
 
 export interface TranslatedContent {
   title: string;
@@ -12,6 +13,7 @@ export interface BlogPost {
   id: string;
   title: string;
   category: Category;
+  topics?: Topic[];
   date: string;
   excerpt: string;
   content: string;

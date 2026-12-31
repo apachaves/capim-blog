@@ -3,7 +3,8 @@ title: "The Seventh Square"
 excerpt: "Two short rules fit six squares of coloured paper. What should a clever pupil ask to see next?"
 date: "2026-02-24"
 tags: ["machine-learning", "compression", "intelligence", "interpretability"]
-category: "ml"
+category: "tech"
+topics: ["ai", "math"]
 readTime: 4
 art: "ml-004.webp"
 ---

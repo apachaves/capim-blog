@@ -4,6 +4,7 @@ excerpt: "Voyager 1 was still listening. Why couldn’t we understand the reply?
 date: "2026-02-23"
 tags: ["distributed-systems","networks","technology"]
 category: "tech"
+topics: ["engineering", "math"]
 readTime: 2
 art: "tech-009.webp"
 ---

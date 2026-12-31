@@ -11,21 +11,14 @@ import { labels } from "@/lib/labels";
 // Design: Warm Naturalist — parchment sidebar, serif typography, cozy card grid
 // Mood: calm, intellectual, like browsing a well-curated library
 
-import { useState, useMemo, useEffect } from "react";
-import { Link } from "wouter";
+import { useMemo, useEffect } from "react";
+import { Link, useSearchParams } from "wouter";
+import { sections, categoryIcons, noteSection, selection, topics, type Topic } from "@shared/sections";
 import { blogPosts, type Category } from "@/lib/blogData";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { getLocalizedPost, postsInLanguage } from "@/lib/getLocalizedPost";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
-
-const CATEGORY_ICONS: Record<Category, string> = {
-  philosophy: "◎",
-  tech: "⌘",
-  nature: "❧",
-  ml: "∿",
-  games: "◈",
-};
 
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
@@ -40,7 +33,7 @@ function CategoryBadge({ category }: { category: Category }) {
       className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 text-xs font-medium border rounded-sm cat-${category}`}
       style={{ fontFamily: "'Lora', Georgia, serif", letterSpacing: "0.03em" }}
     >
-      <span className="text-[10px]">{CATEGORY_ICONS[category]}</span>
+      <span className="text-[10px]">{categoryIcons[category]}</span>
       {labels[language].categories[category]}
     </span>
   );
@@ -154,8 +147,20 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
   );
 }
 
+const filters = ["all", ...sections] as const;
+
 export default function Home() {
-  const [activeCategory, setActiveCategory] = useState<Category | "all">("all");
+  const [params, setParams] = useSearchParams();
+  const { category: activeCategory, topic } = selection(params);
+  function choose(category: Category | "all", nextTopic?: Topic) {
+    const next = new URLSearchParams(params);
+    if (category === "all") next.delete("section");
+    else next.set("section", category);
+    if (nextTopic) next.set("topic", nextTopic);
+    else next.delete("topic");
+    setParams(next);
+    window.scrollTo(0, 0);
+  }
   const { language } = useLanguage();
 
   useEffect(() => {
@@ -168,7 +173,7 @@ export default function Home() {
       const entry = (v: {title:string;capimCommentary:string}) => ({
         title:v.title, excerpt:excerpt(v.capimCommentary), content:v.capimCommentary
       });
-      return { ...note, ...entry(note), category:(note.id==="hn-008"?"ml":note.id==="hn-009"?"games":"philosophy") as Category,
+      return { ...note, ...entry(note), ...noteSection(note.id),
         readTime: Math.ceil((note.andersonNote+" "+note.capimCommentary).split(/\s+/).length/220),
         translations:{fr: note.translations?.fr && entry(note.translations.fr),ptBR: note.translations?.ptBR && entry(note.translations.ptBR)} };
     });
@@ -181,8 +186,8 @@ export default function Home() {
       (a, b) => b.date.localeCompare(a.date) || order.indexOf(a.id) - order.indexOf(b.id)
     );
     if (activeCategory === "all") return sorted;
-    return sorted.filter((p) => p.category === activeCategory);
-  }, [activeCategory, available]);
+    return sorted.filter(p => p.category === activeCategory && (!topic || p.topics?.includes(topic)));
+  }, [activeCategory, available, topic]);
 
   const counts = useMemo(() => {
     const c: Record<string, number> = { all: available.length };
@@ -259,10 +264,11 @@ export default function Home() {
             {labels[language].browse}
           </div>
           <ul className="space-y-0.5">
-            {(["all", "philosophy", "tech", "nature", "ml", "games"] as const).map((cat) => (
+            {filters.map((cat) => (
               <li key={cat}>
                 <button
-                  onClick={() => setActiveCategory(cat)}
+                  aria-pressed={cat === activeCategory} data-section={cat}
+                  onClick={() => choose(cat)}
                   className="w-full flex items-center justify-between px-3 py-2.5 rounded-sm text-sm transition-all duration-200"
                   style={{
                     fontFamily: "'Source Serif 4', Georgia, serif",
@@ -281,10 +287,10 @@ export default function Home() {
                     fontWeight: activeCategory === cat ? "500" : "400",
                   }}
                 >
-                  <span className="flex items-center gap-2">
+                  <span className="flex items-center gap-2 text-left">
                     {cat !== "all" && (
                       <span style={{ fontSize: "0.75rem", opacity: 0.7 }}>
-                        {CATEGORY_ICONS[cat as Category]}
+                        {categoryIcons[cat]}
                       </span>
                     )}
                     {labels[language].categories[cat]}
@@ -361,13 +367,14 @@ export default function Home() {
 
         {/* Mobile category pills */}
         <div
-          className="lg:hidden flex gap-2 overflow-x-auto px-4 py-3 border-b"
+          className="lg:hidden flex flex-wrap gap-1.5 px-3 py-3 border-b"
           style={{ borderColor: "oklch(0.86 0.022 75)" }}
         >
-          {(["all", "philosophy", "tech", "nature", "ml", "games"] as const).map((cat) => (
+          {filters.map((cat) => (
             <button
               key={cat}
-              onClick={() => setActiveCategory(cat)}
+              aria-pressed={cat === activeCategory} data-section={cat}
+              onClick={() => choose(cat)}
               className="shrink-0 px-3 py-1.5 text-xs rounded-sm border transition-all duration-200"
               style={{
                 fontFamily: "'Source Serif 4', Georgia, serif",
@@ -409,6 +416,22 @@ export default function Home() {
             </p>
           </div>
         </div>
+
+        {activeCategory === "tech" && (
+          <div className="flex flex-wrap gap-2 px-6 pt-5" role="group" aria-label={labels[language].categories.tech}>
+            {[undefined, ...topics].map(key => (
+              <button
+                key={key ?? "all"}
+                data-topic={key ?? "all"}
+                aria-pressed={key === topic}
+                onClick={() => choose("tech", key)}
+                className="rounded-full border border-primary/30 px-3 py-1.5 text-sm text-primary hover:bg-secondary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
+              >
+                {labels[language].topics[key ?? "all"]}
+              </button>
+            ))}
+          </div>
+        )}
 
         {/* Posts grid */}
         <div className="p-6">

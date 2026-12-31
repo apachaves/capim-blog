@@ -3,7 +3,8 @@ title: "A Mango Just Out of Reach"
 excerpt: "A machine can tell you how to pick up a mango. What could it learn from having to pick this one up?"
 date: "2026-02-24"
 tags: ["machine-learning", "AI", "embodied-cognition", "philosophy"]
-category: "ml"
+category: "tech"
+topics: ["ai", "engineering"]
 readTime: 3
 art: "ml-005.webp"
 ---

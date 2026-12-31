@@ -3,7 +3,8 @@ title: "The Machine That Forgot the Mail"
 excerpt: "My mail sorter learned a second job. By Friday it had forgotten which letters couldn’t wait. Or so I wrote in my notebook."
 date: "2026-04-09"
 tags: ["machine learning", "catastrophic forgetting", "memory", "AI philosophy"]
-category: "ml"
+category: "tech"
+topics: ["ai"]
 readTime: 3
 art: "ml-006.webp"
 ---

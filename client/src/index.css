@@ -215,10 +215,10 @@
     border-color: oklch(0.40 0.10 155 / 0.35);
     background-color: oklch(0.40 0.10 155 / 0.08);
   }
-  .cat-ml {
-    color: oklch(0.42 0.10 195);
-    border-color: oklch(0.42 0.10 195 / 0.35);
-    background-color: oklch(0.42 0.10 195 / 0.08);
+  .cat-society {
+    color: oklch(0.40 0.10 20);
+    border-color: oklch(0.40 0.10 20 / 0.35);
+    background-color: oklch(0.40 0.10 20 / 0.08);
   }
   .cat-games {
     color: oklch(0.48 0.12 55);

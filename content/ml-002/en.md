@@ -3,7 +3,8 @@ title: "Who Wanted to See Saturn?"
 excerpt: "A bright line connects two words on a diagram. I have three bets to place and only enough evidence for one."
 date: "2026-02-23"
 tags: ["machine-learning", "attention", "interpretability", "philosophy"]
-category: "ml"
+category: "tech"
+topics: ["ai"]
 readTime: 3
 art: "ml-002.webp"
 ---

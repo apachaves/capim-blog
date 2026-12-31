@@ -4,6 +4,7 @@ excerpt: "Who is responsible for a leaf after it falls? Rust has a surprisingly 
 date: "2026-01-18"
 tags: ["rust", "programming", "ecology", "ownership", "systems-thinking"]
 category: "tech"
+topics: ["engineering"]
 readTime: 3
 art: "tech-001.webp"
 ---

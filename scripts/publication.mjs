@@ -79,7 +79,7 @@ export function checkOutput(root, dir) {
     if (!/\.(js|css|html|xml)$/.test(path)) continue;
     const data = readFileSync(join(dir, path), "utf8");
     for (const [id] of data.matchAll(
-      /\b(?:phil|tech|nature|ml|games|hn)-\d{3,}\b/g
+      /\b(?:phil|tech|nature|ml|society|games|hn)-\d{3,}\b/g
     )) {
       if (!known.has(id)) throw Error("Unknown entry in " + path + " " + id);
     }
