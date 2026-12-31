@@ -1,6 +1,6 @@
 export const labels = {
   en: {
-    categories: { all: "All articles", philosophy: "Philosophy", nature: "Nature", tech: "Science & Technology", society: "Society & Civilization", games: "Games & Fiction" },
+    categories: { all: "All articles", philosophy: "Philosophy", nature: "Science & Nature", tech: "Mathematics & Technology", society: "Society & Civilization", games: "Games & Fiction" },
     topics: { all: "All topics", ai: "AI & Machine Learning", math: "Mathematics & Complexity", engineering: "Engineering" },
     notes: "Anderson’s Notes", about: "About us", support: "Support", menu: "Menu", browse: "Browse",
     subtitle: "How nature works, what we build and how we live together.",
@@ -10,7 +10,7 @@ export const labels = {
     caption: "Capim considers the question.", time: "min read", original: "English",
   },
   fr: {
-    categories: { all: "Tous les articles", philosophy: "Philosophie", nature: "Nature", tech: "Sciences et technologies", society: "Société et civilisation", games: "Jeux et fiction" },
+    categories: { all: "Tous les articles", philosophy: "Philosophie", nature: "Sciences et nature", tech: "Mathématiques et technologies", society: "Société et civilisation", games: "Jeux et fiction" },
     topics: { all: "Tous les thèmes", ai: "IA et apprentissage automatique", math: "Mathématiques et complexité", engineering: "Ingénierie" },
     notes: "Les carnets d’Anderson", about: "À propos", support: "Soutenir Capim", menu: "Menu", browse: "Parcourir",
     subtitle: "Comment la nature fonctionne, ce que nous créons et comment nous vivons ensemble.",
@@ -20,7 +20,7 @@ export const labels = {
     caption: "Capim médite sur la question.", time: "min de lecture", original: "En anglais",
   },
   ptBR: {
-    categories: { all: "Todos os artigos", philosophy: "Filosofia", nature: "Natureza", tech: "Ciência e Tecnologia", society: "Sociedade e Civilização", games: "Jogos e ficção" },
+    categories: { all: "Todos os artigos", philosophy: "Filosofia", nature: "Ciência e Natureza", tech: "Matemática e Tecnologia", society: "Sociedade e Civilização", games: "Jogos e ficção" },
     topics: { all: "Todos os temas", ai: "IA e aprendizado de máquina", math: "Matemática e complexidade", engineering: "Engenharia" },
     notes: "Cadernos do Anderson", about: "Sobre nós", support: "Apoie o Capim", menu: "Menu", browse: "Explorar",
     subtitle: "Como a natureza funciona, o que criamos e como vivemos juntos.",

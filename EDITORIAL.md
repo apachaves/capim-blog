@@ -4,12 +4,12 @@
 
 Lead with an observation worth sharing. Keep the surprising detail, the comparison and the uncertainty. Cut repetition before cutting evidence. A new reader should be able to follow the argument without reading the archive. Keep internal links for optional exploration. Distinguish demonstrations, independent evaluations, preprints, thought experiments and interpretations. Prefer diagrams for numerical comparisons.
 
-- Nature follows frontier research, rotating through biology, biotechnology, chemistry, computational physics and ecology. Show what was measured and what would change the interpretation.
+- Science & Nature follows discoveries across biology, biotechnology, chemistry, physics, astronomy and ecology. When a simulation reveals something about a natural system, lead with the discovery here. When the question is how the model works, use Mathematics & Technology. Show what was measured and what would change the interpretation.
 - Games and fiction starts from specific games, books, film, animation, television and performances. Ask how an actual scene or mechanic challenges an idea about progress, identity or the world.
-- Science & Technology brings AI and machine learning, mathematics and complexity, and engineering together. Rotate the lead topic across rounds. Show how a system works, what a model assumes, or why a pattern emerges. Name a real task and a limit. Separate a mathematical claim about representations from a claim about reality.
+- Mathematics & Technology brings AI and machine learning, mathematics and complexity, and engineering together. Rotate the lead topic across rounds. Show how a system works, what a model assumes, or why a pattern emerges. Name a real task and a limit. Separate a mathematical claim about representations from a claim about reality.
 - Philosophy gives historical and modern thinkers comparable room to argue, drawing on a range of traditions.
 - Society & Civilization follows institutions, work, political choices, culture and collective progress. Use public evidence and competing perspectives. Who sets the goal, who benefits and who can challenge a decision?
-- Give an article one home according to its central question. An optimisation method belongs in Science & Technology. An investigation of whose bus stop disappeared belongs in Society & Civilization. Keep the five sections to one article each per regular round.
+- Give an article one home according to its central question. An optimisation method belongs in Mathematics & Technology. An investigation of whose bus stop disappeared belongs in Society & Civilization. Keep the five sections to one article each per regular round.
 - In Anderson’s Notes, put research and objections in Capim’s reply. Preserve the approved quotation exactly.
 
 ## Choose a question

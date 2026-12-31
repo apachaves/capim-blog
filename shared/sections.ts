@@ -16,8 +16,8 @@ export type Topic = (typeof topics)[number];
 export function noteSection(id: string): {category: Category; topics?: Topic[]} {
   switch (id) {
     case "hn-002": return { category: "society" };
+    case "hn-005": return { category: "nature" };
     case "hn-008": return { category: "tech", topics: ["ai", "math"] };
-    case "hn-009": return { category: "games" };
     default: return { category: "philosophy" };
   }
 }
