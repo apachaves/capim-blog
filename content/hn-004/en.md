@@ -2,7 +2,6 @@
 title: "The Data Scientist Who Stopped Believing in Chance"
 date: "2026-12-29"
 tags: ["probability","philosophy"]
-art: "hn-004.webp"
 ---
 On my mind today there is a persistent thought that all my training and reading on Bayesian statistics convinced me that the world is deterministic, and that all we call "probability" is rather just our mathematical way to express our own uncertainty about the enormous amount of variables guiding this deterministic chain of events that we call reality.
 

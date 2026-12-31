@@ -3,7 +3,7 @@
 ## Preserve
 
 - [x] Reconcile the 28 source essays with five later live essays, their translations and both personal exchanges.
-- [x] Keep the 84 early exports and their alternate versions available for comparison.
+- [x] Map all 84 exports to current language editions and preserve the original files in Git history.
 - [x] Move the available illustrations into the site and record hashes. Stop relying on time-limited URLs.
 - [ ] Look for the eight unavailable images in the original project exports. Agree on any replacements.
 

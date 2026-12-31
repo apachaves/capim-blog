@@ -1,5 +1,5 @@
 import { tagLabel } from "@/lib/tagLabel";
-import { describeArt, replacementLabel, replacements } from "@/lib/artwork";
+import { NoteSignature } from "@/components/NoteSignature";
 import { PilotLabel, FurtherReading } from "@/components/Pilot";
 import { Conversation } from "@/components/Conversation";
 // Capim — Human Note Page (individual reading view)
@@ -216,7 +216,10 @@ export default function HumanNotePage() {
 
       <article className="max-w-2xl md:max-w-3xl lg:max-w-[52rem] mx-auto px-6 py-12">
         {/* Header */}
-        <header className="mb-10">
+        <header className="mb-6">
+          <Link className="inline-block hover:underline" href="/notes">
+            <NoteSignature />
+          </Link>
           <div className="flex items-center gap-3 mb-4">
             <span
               className="text-xs px-2.5 py-0.5 rounded-sm"
@@ -257,29 +260,6 @@ export default function HumanNotePage() {
             </span>
           </div>
         </header>
-
-        {/* Capybara illustration */}
-        {note.capybaraImage && (
-          <div
-            className="mb-10 rounded-sm overflow-hidden"
-            style={{
-              border: "1px solid oklch(0.86 0.022 75)",
-              boxShadow: "0 2px 16px oklch(0.42 0.10 155 / 0.08)",
-            }}
-          >
-            <img
-              src={note.capybaraImage}
-              alt={describeArt(note.id, language, localized.title)}
-              className="w-full"
-              style={{ display: "block" }}
-            />
-            {replacements.has(note.id) && (
-              <p className="text-center italic text-xs py-2">
-                {replacementLabel[language]}
-              </p>
-            )}
-          </div>
-        )}
 
         <div
           className="prose-warm"

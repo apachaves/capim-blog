@@ -1,3 +1,5 @@
+import { Restored } from "@/components/Restored";
+import { NoteSignature } from "@/components/NoteSignature";
 import { PictureGuide, pictureIds } from "@/components/Picture";
 import { humanNotes } from "@/lib/humanNotes";
 import { tagLabel } from "@/lib/tagLabel";
@@ -52,7 +54,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
   return (
     <Link href={post.id.startsWith("hn-") ? "/notes/"+post.id : "/post/"+post.id}>
       <article
-        className="group relative border border-border rounded-sm bg-card hover:shadow-md transition-all duration-300 cursor-pointer overflow-hidden gentle-emerge"
+        className={"group relative border border-border rounded-sm hover:shadow-md transition-all duration-300 cursor-pointer overflow-hidden gentle-emerge "+(post.id.startsWith("hn-")?"bg-[#fff9ed] border-t-2 border-t-[#b77651]":"bg-card")}
         style={{
           animationDelay: `${Math.min(index, 6) * 0.05}s`,
           animationFillMode: "both",
@@ -71,7 +73,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
         )}
 
         <div className="p-5">
-          {/* Top row: category + date */}
+          {post.id.startsWith("hn-") && <div className="mb-4 italic text-[#813e27]">{labels[language].notes}</div>}
           <div className="flex items-center justify-between mb-3 flex-wrap gap-2">
             <CategoryBadge category={post.category} />
             <span
@@ -86,7 +88,7 @@ function PostCard({ post, index }: { post: (typeof blogPosts)[0]; index: number 
             </span>
           </div>
 
-          {post.id.startsWith("hn-") && <p className="text-sm text-primary">{labels[language].notes}</p>}
+
           <PilotLabel id={post.id} />
           {/* Title */}
           <h2
@@ -410,8 +412,8 @@ export default function Home() {
 
         {/* Posts grid */}
         <div className="p-6">
-          {activeCategory === "all" && <><Link href="/notes" className="block rounded-lg bg-[#e6ecdc] border border-[#becdae] p-5 mb-4 text-primary hover:underline">
-          <strong className="text-xl">{labels[language].notes} →</strong>
+          {activeCategory === "all" && <><Restored /><Link href="/notes" className="block rounded-lg bg-[#fff9ed] border border-[#d6b7a4] p-5 mb-4 text-[#813e27] hover:underline">
+          <NoteSignature />
           <p className="mt-1 text-base">{({en:"Eight questions, from the roll of a die to the beginning of everything.",fr:"Huit questions, du lancer de dé au commencement de toutes choses.",ptBR:"Oito perguntas, de um lance de dados ao começo de tudo."})[language]}</p></Link><details className="mb-5 text-sm"><summary className="cursor-pointer text-primary">{({en:"Previous edition",fr:"Édition précédente",ptBR:"Edição anterior"})[language]} · 28.12.2026</summary><PictureGuide /></details><details className="mb-5 text-sm"><summary className="cursor-pointer text-primary">{({en:"Earlier edition",fr:"Autre édition",ptBR:"Outra edição"})[language]} · 25.12.2026</summary><PilotGuide /></details></>}
           {filtered.length === 0 ? (
             <div className="text-center py-16">

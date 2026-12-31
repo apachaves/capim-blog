@@ -16,18 +16,6 @@
       "date": "2026-12-25"
     },
     {
-      "id": "hn-002",
-      "role": "replacement",
-      "subject": "A frog perches on Capim’s rolled plan above a pond full of tadpoles.",
-      "webp": {
-        "name": "hn-002.webp",
-        "width": 1350,
-        "height": 900,
-        "sha256": "ab3e25d2e9b92c765968d0251cb9d07442f8f9cc99d5402ee7c9874fce6876c7"
-      },
-      "date": "2026-12-25"
-    },
-    {
       "id": "ml-002",
       "role": "replacement",
       "subject": "A firefly lands on Capim’s nose while a prism casts a rainbow across his belly.",
@@ -72,18 +60,6 @@
         "width": 1350,
         "height": 900,
         "sha256": "6415408911732da136bfa664dc7336e19e4c7932399d738f307a40b660943756"
-      },
-      "date": "2026-12-25"
-    },
-    {
-      "id": "hn-003",
-      "role": "cover",
-      "subject": "Capim holds the door open beside two steaming cups of tea. The Milky Way stretches over the river.",
-      "webp": {
-        "name": "hn-003.webp",
-        "width": 1350,
-        "height": 900,
-        "sha256": "3cbe65cf39e416df02d7896872aaa6f6b38929f3e1d800729e8a9255bc86a0d3"
       },
       "date": "2026-12-25"
     },
@@ -273,108 +249,69 @@
       "masterSheetSha256": "eab79d9683307f966cd329e92ac8367f5b26cbfea3bd5552e11014102469695c"
     },
     {
-      "id": "hn-004",
+      "id": "games-009",
       "role": "distinct-cover",
-      "subject": "Capim lifts a clay cup to reveal a die.",
+      "subject": "Capim crosses a finish line with a strawberry.",
       "webp": {
-        "name": "hn-004.webp",
-        "width": 506,
-        "height": 376,
-        "sha256": "c19a64a6971f37cb89abebea391103af742ba0620cfbbf56fcff7652c37df32d"
+        "name": "games-009.webp",
+        "width": 552,
+        "height": 459,
+        "sha256": "80b17a090b3a26cdeb0aa40b376404133b42ed608b071b5d43c4b9e5788d4f65"
       },
-      "date": "2026-12-29",
-      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+      "date": "2026-12-31",
+      "masterSheetSha256": "09ab9e722f0c0ecb4d93faa10c2fd93676c31474f7d21ad9bddf493d0e56d076"
     },
     {
-      "id": "hn-005",
+      "id": "ml-008",
       "role": "distinct-cover",
-      "subject": "Capim chats with fellow delegates beneath a snake banner.",
+      "subject": "Capim shines a spotlight on a red umbrella.",
       "webp": {
-        "name": "hn-005.webp",
-        "width": 506,
-        "height": 376,
-        "sha256": "fd648a27d07f0b31d0adcc5e11cef0012464c8f4e86300e93d1b1ec9e1f2bbe4"
+        "name": "ml-008.webp",
+        "width": 552,
+        "height": 459,
+        "sha256": "8a96246ca3c400496e0dec5b7d4abab210b58c6d029227471dfcaa5ca38a99b0"
       },
-      "date": "2026-12-29",
-      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+      "date": "2026-12-31",
+      "masterSheetSha256": "09ab9e722f0c0ecb4d93faa10c2fd93676c31474f7d21ad9bddf493d0e56d076"
     },
     {
-      "id": "hn-006",
+      "id": "nature-009",
       "role": "distinct-cover",
-      "subject": "A glass cube encloses a tiny tree.",
+      "subject": "Capim studies a water flea with a magnifying glass.",
       "webp": {
-        "name": "hn-006.webp",
-        "width": 506,
-        "height": 376,
-        "sha256": "81670cb1e8d7f06c171335991925bde5f86d893c9e6a8b3e2396b5ec31f3f397"
+        "name": "nature-009.webp",
+        "width": 552,
+        "height": 427,
+        "sha256": "6ec06731155f132ce89ea94d0a195996a94b3f8a17c2aba83a279fd6e0e8b190"
       },
-      "date": "2026-12-29",
-      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+      "date": "2026-12-31",
+      "masterSheetSha256": "09ab9e722f0c0ecb4d93faa10c2fd93676c31474f7d21ad9bddf493d0e56d076"
     },
     {
-      "id": "hn-007",
+      "id": "phil-013",
       "role": "distinct-cover",
-      "subject": "In the attic, Capim holds a blank label beside a glowing spiral.",
+      "subject": "Capim holds a cassette beside a family photograph on a rainy evening.",
       "webp": {
-        "name": "hn-007.webp",
-        "width": 506,
-        "height": 376,
-        "sha256": "663aa2ee0075b086479e134eee444b5696a9d661fa14401a2e287b029bc498cc"
+        "name": "phil-013.webp",
+        "width": 552,
+        "height": 427,
+        "sha256": "e64fadac0ec707a5566320448d6475c312c64baf9ceb79c98dd8d9b4f34fd3aa"
       },
-      "date": "2026-12-29",
-      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+      "date": "2026-12-31",
+      "masterSheetSha256": "09ab9e722f0c0ecb4d93faa10c2fd93676c31474f7d21ad9bddf493d0e56d076"
     },
     {
-      "id": "hn-008",
+      "id": "tech-009",
       "role": "distinct-cover",
-      "subject": "Capim compares a pear with a mosaic of the same fruit.",
+      "subject": "Capim and three frogs raise lanterns above a river at dusk.",
       "webp": {
-        "name": "hn-008.webp",
-        "width": 506,
-        "height": 376,
-        "sha256": "80b007525091705c9b50b533521a728c9da3b3de117e26f33b48481f0aa66635"
+        "name": "tech-009.webp",
+        "width": 1114,
+        "height": 492,
+        "sha256": "a9071b42792408b8cd5afb527883ef28601a39464d2db63a8dbe26e202385708"
       },
-      "date": "2026-12-29",
-      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
-    },
-    {
-      "id": "hn-009",
-      "role": "distinct-cover",
-      "subject": "Capim winds a chess clock.",
-      "webp": {
-        "name": "hn-009.webp",
-        "width": 506,
-        "height": 376,
-        "sha256": "22afa47446193b75f61fb09c3621afecfda369bf4365755fce1c7db0154810c8"
-      },
-      "date": "2026-12-29",
-      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
-    },
-    {
-      "id": "hn-010",
-      "role": "distinct-cover",
-      "subject": "Capim, a green book and a library ladder.",
-      "webp": {
-        "name": "hn-010.webp",
-        "width": 506,
-        "height": 376,
-        "sha256": "ca0ad77de9ccb21561fb8c82336916fdaa943b2f28e8f78581487573d12590a9"
-      },
-      "date": "2026-12-29",
-      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
-    },
-    {
-      "id": "hn-011",
-      "role": "distinct-cover",
-      "subject": "Capim watches two moons over the sea.",
-      "webp": {
-        "name": "hn-011.webp",
-        "width": 506,
-        "height": 376,
-        "sha256": "e81ab654a05636ec56046f616ededa6765a58bad939dec9ca0c52927c2c249f2"
-      },
-      "date": "2026-12-29",
-      "masterSheetSha256": "92a0e83126318b7e182f3d2d69beec14f75b4069f2d80100594c6160b7950bfc"
+      "date": "2026-12-31",
+      "masterSheetSha256": "09ab9e722f0c0ecb4d93faa10c2fd93676c31474f7d21ad9bddf493d0e56d076"
     }
   ],
   "reuse": {

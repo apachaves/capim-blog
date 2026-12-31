@@ -221,6 +221,7 @@ test("all 15 recovered April editions have distinct complete text",()=>{
 test("artwork matches the recorded checksums",()=>{
   const {images}=JSON.parse(readFileSync(join(root,"docs/recovery/artwork.json")));
   for (const image of images) {
+    if (image.id === "hn-001") { assert.ok(!existsSync(join(root,"client/public/art/hn-001.webp"))); continue; }
     const bytes=readFileSync(join(root,"client/public/art",image.id+".webp"));
     assert.equal(createHash("sha256").update(bytes).digest("hex"),image.webpSha256);
   }
@@ -262,9 +263,11 @@ test("static entry points, metadata and feeds work under project paths",()=>{
     assert.ok(page.includes("https://example.org/capim-blog/post/phil-009/"));
     assert.ok(page.includes("The Capybara Conundrum"));
     assert.ok(existsSync(join(d,"notes/hn-002/index.html")));
-    const welcome=readFileSync(join(d,"notes/hn-003/index.html"),"utf8");
-    assert.ok(welcome.includes('property="og:image" content="https://example.org/capim-blog/art/welcome.jpg"'));
-    assert.ok(existsSync(join(root,"client/public/art/welcome.jpg")));
+    for(const dir of ["notes", ...humanNotes.map(n=>"notes/"+n.id)]) {
+      const page=readFileSync(join(d,dir,"index.html"),"utf8");
+      assert.ok(page.includes('property="og:image" content="https://example.org/capim-blog/art/anderson.webp"'));
+    }
+    assert.ok(existsSync(join(root,"client/public/art/anderson.webp")));
     assert.equal(readFileSync(join(d,"feed.xml"),"utf8").match(/<item>/g).length,all.length);
     assert.equal(readFileSync(join(d,"sitemap.xml"),"utf8").match(/<loc>/g).length,all.length+4);
   } finally { rmSync(d,{recursive:true,force:true}); }
@@ -281,7 +284,8 @@ test("the six published pieces are complete, distinct and connected in all three
   const greeting = "Welcome you, welcome me, again, in this atemporal interconnected existence.";
   for (const id of ids) {
     const p = all.find(entry => entry.id === id);
-    assert.ok(p.capybaraImage && !inventory[id]);
+    assert.equal(Boolean(p.capybaraImage), !id.startsWith("hn-"));
+    assert.ok(!inventory[id]);
     for (const lang of ["en", "fr", "ptBR"]) {
       const t = lang === "en" ? p : p.translations[lang];
       assert.ok(t.title && pilot[id][lang].every(Boolean));
@@ -315,9 +319,9 @@ test("the six published pieces are complete, distinct and connected in all three
 test("replacements stay distinct from the original art inventory", () => {
   const original = JSON.parse(readFileSync(join(root, "docs/recovery/artwork.json")));
   const recent = JSON.parse(readFileSync(join(root, "docs/illustrations.json")));
-  assert.deepEqual([...replacements].sort(), original.missing.filter(id => id in inventory).sort());
+  assert.deepEqual([...replacements].sort(), original.missing.filter(id => id in inventory && !id.startsWith("hn-")).sort());
   assert.equal(new Set(recent.images.map(x => x.id)).size, recent.images.length);
-  for (const entry of all.filter(p => p.id in inventory || p.id in pilot)) assert.ok(entry.capybaraImage);
+  for (const entry of blogPosts.filter(p => p.id in inventory || p.id in pilot)) assert.ok(entry.capybaraImage);
   for (const image of recent.images) {
     const id = image.id;
     assert.equal(image.role === "replacement", replacements.has(id));
@@ -362,9 +366,16 @@ test("unexpected drafts, translations, edits, public files and cross-links block
 import { getLocalizedPost, postsInLanguage } from "../../client/src/lib/getLocalizedPost.ts";
 import { tagLabel } from "../../client/src/lib/tagLabel.ts";
 
-test("each journal entry has its own cover, even under a different filename", () => {
+test("notes share the About portrait without individual covers", () => {
+  for (const note of humanNotes) {
+    assert.equal(note.capybaraImage, undefined);
+    assert.ok(!existsSync(join(root,"client/public/art",note.id+".webp")));
+  }
+  assert.ok(!existsSync(join(root,"client/public/art/welcome.jpg")));
+});
+test("each illustrated article has a distinct cover", () => {
   const seen = new Map();
-  for (const entry of all) {
+  for (const entry of blogPosts) {
     assert.equal(entry.capybaraImage, "art/" + entry.id + ".webp");
     const bytes = readFileSync(join(root, "client/public", entry.capybaraImage));
     const hash = createHash("sha256").update(bytes).digest("hex");
@@ -423,5 +434,21 @@ test("every archive entry and every local article link is available in all three
         assert.ok(target && (lang === "en" || target.translations[lang]), entry.id + " → " + id);
       }
     }
+  }
+});
+
+test("every legacy work maps to an independent trilingual article", () => {
+  const {articles,languages} = JSON.parse(readFileSync(join(root,"docs/recovery/migration.json"),"utf8"));
+  assert.equal(articles.length,28);
+  assert.equal(new Set(articles.map(a => a.source)).size,28);
+  assert.equal(new Set(articles.map(a => a.target)).size,28);
+  assert.deepEqual(languages,{en:"en",fr:"fr","pt-br":"pt-BR"});
+  assert.ok(!existsSync(join(root,"posts")));
+  for (const {source,target} of articles) {
+    const old = source.split("/")[1].match(/^[a-z]+-\d+/)[0];
+    assert.ok(blogPosts.some(p=>p.id===target), target);
+    if (old!==target) assert.ok(articles.some(a=>a.target===old));
+    for (const language of Object.values(languages))
+      assert.ok(existsSync(join(root,"content",target,language+".md")));
   }
 });

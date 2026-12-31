@@ -2,7 +2,6 @@
 title: "The Man Who Wanted to Govern Like a Gardener"
 date: "2026-02-23"
 tags: ["philosophy", "AI", "michael-levin", "transhumanism", "governance", "spinoza", "blue-green"]
-art: "hn-002.webp"
 ---
 ## Tonight's Thread
 

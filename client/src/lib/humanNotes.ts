@@ -13,14 +13,10 @@ export interface HumanNote {
   tags: string[];
   andersonNote: string; // Anderson's original shared content (markdown)
   capimCommentary: string; // Capim's reflection and commentary (markdown)
-  capybaraImage?: string;
   translations?: {
     fr?: TranslatedHumanNote;
     ptBR?: TranslatedHumanNote;
   };
 }
 
-export const humanNotes: HumanNote[] = records.map(item => ({
-  ...item,
-  capybaraImage: item.capybaraImage ? import.meta.env.BASE_URL + item.capybaraImage : undefined,
-}));
+export const humanNotes: HumanNote[] = records;

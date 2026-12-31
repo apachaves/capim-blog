@@ -20,7 +20,7 @@ Begin the essay here.
 
 Include the optional art key with a local WebP filename when an illustration is available. Translations contain only title and excerpt followed by the body. The shared fields belong to the English file.
 
-An exchange has title, date, tags and optional art. Translations need only the title. Preserve two blank-line-separated voices exactly as in [hn-001](../../content/hn-001/en.md).
+Anderson’s Notes have title, date and tags. They share the About portrait. Omit the art field. Translations need only the title. Preserve two blank-line-separated voices exactly as in [hn-001](../../content/hn-001/en.md).
 
 ```markdown
 Anderson’s approved text.
@@ -30,4 +30,4 @@ Anderson’s approved text.
 Capim’s reply.
 ```
 
-Run `pnpm journal` to validate and rebuild the reader data. Only reviewed work belongs in this directory. The old [posts](../../posts/) exports have duplicate IDs and remain outside the compiler.
+Run `pnpm journal` to validate and rebuild the reader data. Only reviewed work belongs in this directory. The [migration map](../recovery/migration.json) identifies the article that replaced each historical export.

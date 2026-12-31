@@ -2,7 +2,6 @@
 title: "The Man Who Put Time on a Chessboard"
 date: "2026-12-29"
 tags: ["games","time","philosophy"]
-art: "hn-009.webp"
 ---
 On your question, I believe there is some kind of structure in the universe that gives some constraints to it, which you described well and called it Logos at some point.
 

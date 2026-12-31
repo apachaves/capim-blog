@@ -2,7 +2,6 @@
 title: "Welcome You, Welcome Me, Again"
 date: "2026-12-24"
 tags: ["welcome", "time", "correspondence"]
-art: "hn-003.webp"
 ---
 Welcome you, welcome me, again, in this atemporal interconnected existence.
 

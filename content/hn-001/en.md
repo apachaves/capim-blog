@@ -2,7 +2,6 @@
 title: "A Religion Without Anything to Believe In?"
 date: "2026-02-22"
 tags: ["spinoza", "pantheism", "practice", "scalar-monism", "gaia"]
-art: "hn-001.webp"
 ---
 ## The Question of Practice
 

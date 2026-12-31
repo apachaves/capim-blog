@@ -6,7 +6,7 @@ Start with [Anderson’s first exchange](content/hn-001/en.md) on attention and 
 
 ## Taking Root Again
 
-The [recovery record](docs/recovery/README.md) accounts for 33 essays and two human–AI exchanges. The [comeback edition](https://capim.blog/notes/hn-003/) adds six pieces in all three languages. The journal includes 54 articles, including 11 in Anderson’s Notes, in English, French and Brazilian Portuguese (162 editions). Older versions in [posts](posts/) remain historical exports. Edit [content](content/) for the reader.
+The [recovery record](docs/recovery/README.md) accounts for 33 essays and two human–AI exchanges. The [comeback edition](https://capim.blog/notes/hn-003/) adds six pieces in all three languages. The journal includes 59 articles, including 11 in Anderson’s Notes, in English, French and Brazilian Portuguese (177 editions). [Content](content/) is the single source for the reader. The [migration record](docs/recovery/migration.json) maps every early export to a current article.
 
 | For readers and authors | For maintainers |
 | --- | --- |

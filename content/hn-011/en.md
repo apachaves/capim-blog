@@ -2,7 +2,6 @@
 title: "Could God Have Been Otherwise?"
 date: "2026-12-29"
 tags: ["spinoza","time","pantheism"]
-art: "hn-011.webp"
 ---
 I don't think I would have a problem accepting things were like this because they have been always like this, like they could only have been
 

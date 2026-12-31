@@ -2,7 +2,6 @@
 title: "When Plato Met a Neural Network"
 date: "2026-12-29"
 tags: ["AI","philosophy"]
-art: "hn-008.webp"
 ---
 My intuition pushes me towards Plato's view, although for me the "ideas world" would be some kind of Nature's plane we don't yet have learned how to access and explain completely as humans, thus being something like another attribute of the substance.
 

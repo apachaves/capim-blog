@@ -20,15 +20,15 @@ export function staticPages(dir, site = "", base = "/") {
   for (const [path, name, entry] of routes) {
     const title = escape(name + (path ? " · Capim" : ""));
     const summary = escape(entry?.excerpt || (entry ? "A question from Anderson, retold by Capim, his AI companion." : "An independent journal by Anderson Chaves and Capim, his AI companion."));
-    const welcome = entry?.id === "hn-003";
-    const image = welcome ? "art/welcome.jpg" : entry?.capybaraImage || "art/mascot.webp";
+    const isNote = path === "notes" || path.startsWith("notes/");
+    const image = isNote ? "art/anderson.webp" : entry?.capybaraImage || "art/mascot.webp";
     const extra = ['<meta property="og:title" content="' + title + '" />',
       '<meta property="og:description" content="' + summary + '" />'];
-    if (site && welcome) extra.push(
-      '<meta property="og:image:type" content="image/jpeg" />',
-      '<meta property="og:image:width" content="1200" />',
-      '<meta property="og:image:height" content="800" />',
-      '<meta property="og:image:alt" content="Capim holds the door open beside two cups of tea under the Milky Way." />'
+    if (site && isNote) extra.push(
+      '<meta property="og:image:type" content="image/webp" />',
+      '<meta property="og:image:width" content="720" />',
+      '<meta property="og:image:height" content="1280" />',
+      '<meta property="og:image:alt" content="Anderson at his laptop by the sea, with his dachshund beside him." />'
     );
     if (site) {
       extra.push('<link rel="canonical" href="' + url(path) + '" />',

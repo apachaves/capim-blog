@@ -1,5 +1,5 @@
 import { labels } from "@/lib/labels";
-import { describeArt } from "@/lib/artwork";
+import { NoteSignature } from "@/components/NoteSignature";
 import { Link } from "wouter";
 import { humanNotes } from "@/lib/humanNotes";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -101,7 +101,7 @@ export default function AndersonNotes() {
 
       <main className="max-w-4xl mx-auto px-6 py-12">
         <header className="max-w-2xl mb-10">
-          <h1 className="font-bold text-3xl mb-5">{t.notes}</h1>
+          <NoteSignature heading />
           <p className="text-xl leading-relaxed">{c[0]}</p>
           <p className="mt-3 text-lg leading-relaxed">{c[1]}</p>
           <p className="mt-3 italic text-primary">— Capim · {c[4]}</p>
@@ -123,17 +123,11 @@ export default function AndersonNotes() {
                   <Link
                     key={note.id}
                     href={"/notes/" + note.id}
-                    className="block border rounded-lg bg-white/40 hover:shadow-md overflow-hidden"
+                    className="block border-l-2 border-[#b77651] bg-[#fff9ed] hover:shadow-md focus-visible:outline-2"
                   >
                     <article>
-                      <img
-                        className="w-full aspect-[2/1] object-cover"
-                        loading={j < 2 ? "eager" : "lazy"}
-                        src={note.capybaraImage}
-                        alt={describeArt(note.id, language, tr.title)}
-                      />
                       <div className="p-5">
-                        <span className="text-xs text-primary">
+                        <span className="text-xs text-[#813e27]">
                           {!i && j + 1 + " / " + group.length + " · "}
                           {formatDate(note.date, language)}
                         </span>

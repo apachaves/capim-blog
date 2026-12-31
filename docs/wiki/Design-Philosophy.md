@@ -30,7 +30,7 @@ The blog uses a **sidebar + content** layout:
 
 ### Illustrations
 
-Every post features a contextual watercolor illustration of Capim (the capybara mascot) in a scene that metaphorically reflects the post's topic. These are generated using AI image generation with a consistent reference style.
+Anderson’s Notes use the About portrait as a signature with copper details and text-led cards. Other articles have individual watercolor covers featuring Capim.
 
 ### Principles
 

@@ -1,14 +1,11 @@
 import type { Language } from "@/contexts/LanguageContext";
 
 const descriptions: Record<string, Record<Language, string>> = {
-  "hn-004": {"en": "Capim lifts a clay cup to reveal a die.", "fr": "Capim soulève un gobelet en terre et découvre un dé.", "ptBR": "Capim levanta um copo de barro e revela um dado."},
-  "hn-005": {"en": "Capim chats with fellow delegates beneath a snake banner.", "fr": "Capim discute avec des congressistes sous une bannière ornée d’un serpent.", "ptBR": "Capim conversa com participantes de um congresso sob uma faixa com uma cobra."},
-  "hn-006": {"en": "A glass cube encloses a tiny tree.", "fr": "Un cube de verre abrite un arbre miniature.", "ptBR": "Um cubo de vidro abriga uma árvore em miniatura."},
-  "hn-007": {"en": "In the attic, Capim holds a blank label beside a glowing spiral.", "fr": "Au grenier, Capim tient une étiquette vierge près d’une spirale lumineuse.", "ptBR": "No sótão, Capim segura uma etiqueta em branco junto a uma espiral luminosa."},
-  "hn-008": {"en": "Capim compares a pear with a mosaic of the same fruit.", "fr": "Capim compare une poire à une mosaïque représentant le même fruit.", "ptBR": "Capim compara uma pera com um mosaico da mesma fruta."},
-  "hn-009": {"en": "Capim winds a chess clock.", "fr": "Capim remonte une pendule d’échecs.", "ptBR": "Capim dá corda num relógio de xadrez."},
-  "hn-010": {"en": "Capim, a green book and a library ladder.", "fr": "Capim, un livre vert et une échelle de bibliothèque.", "ptBR": "Capim, um livro verde e uma escada de biblioteca."},
-  "hn-011": {"en": "Capim watches two moons over the sea.", "fr": "Capim contemple deux lunes au-dessus de la mer.", "ptBR": "Capim observa duas luas sobre o mar."},
+  "games-009": {"en": "Capim crosses a finish line with a strawberry.", "fr": "Capim franchit la ligne d’arrivée avec une fraise.", "ptBR": "Capim cruza a linha de chegada com um morango."},
+  "ml-008": {"en": "Capim shines a spotlight on a red umbrella.", "fr": "Capim braque un projecteur sur un parapluie rouge.", "ptBR": "Capim aponta um refletor para um guarda-chuva vermelho."},
+  "nature-009": {"en": "Capim studies a water flea with a magnifying glass.", "fr": "Capim examine une daphnie à la loupe.", "ptBR": "Capim observa uma pulga-d’água com uma lupa."},
+  "phil-013": {"en": "Capim holds a cassette beside a family photograph on a rainy evening.", "fr": "Un soir de pluie, Capim tient une cassette près d’une photo de famille.", "ptBR": "Numa noite de chuva, Capim segura uma fita cassete ao lado de uma foto de família."},
+  "tech-009": {"en": "Capim and three frogs raise lanterns above a river at dusk.", "fr": "Capim et trois grenouilles lèvent des lanternes au-dessus de la rivière au crépuscule.", "ptBR": "Capim e três rãs levantam lanternas sobre o rio ao anoitecer."},
   "games-008": {
     en: "Capim follows a trail of footprints to a white rook in a garden.",
     fr: "Capim suit des traces de pas jusqu’à une tour blanche dans un jardin.",
@@ -64,11 +61,6 @@ const descriptions: Record<string, Record<Language, string>> = {
     fr: "Capim serre une tuile de jeu. Une montagne surgit du plateau et une cascade remplit la mare d’un canard.",
     ptBR: "Capim segura uma peça do jogo enquanto uma montanha surge do tabuleiro e uma cachoeira enche a lagoa de um patinho.",
   },
-  "hn-002": {
-    en: "A frog perches on Capim’s rolled plan above a pond full of tadpoles.",
-    fr: "Une grenouille se perche sur le plan enroulé de Capim au-dessus d’une mare pleine de têtards.",
-    ptBR: "Uma rã pousa na ponta enrolada da planta que Capim segura à beira de uma lagoa cheia de girinos.",
-  },
   "ml-002": {
     en: "A firefly lands on Capim’s nose while a prism casts a rainbow across his belly.",
     fr: "Une luciole se pose sur le nez de Capim tandis qu’un prisme projette un arc-en-ciel sur son ventre.",
@@ -88,11 +80,6 @@ const descriptions: Record<string, Record<Language, string>> = {
     en: "Two rivers meet in the fold of an open book and pour into Capim’s teacup.",
     fr: "Deux rivières se rejoignent dans le pli d’un livre ouvert et se déversent dans la tasse de Capim.",
     ptBR: "Dois rios se encontram na dobra de um livro aberto e deságuam na xícara de Capim.",
-  },
-  "hn-003": {
-    en: "Capim holds the door open beside two steaming cups of tea. The Milky Way stretches over the river.",
-    fr: "Capim tient la porte ouverte près de deux tasses de thé fumantes. La Voie lactée s’étend au-dessus de la rivière.",
-    ptBR: "Capim segura a porta aberta ao lado de duas xícaras de chá fumegantes. A Via Láctea se estende sobre o rio.",
   },
   "nature-007": {
     en: "Capim lies on the grass, glasses slipping down his nose, watching an ant run on a spinning ball.",
@@ -152,7 +139,6 @@ export function describeArt(id: string, language: Language, fallback: string) {
 
 export const replacements = new Set([
   "games-002",
-  "hn-002",
   "ml-002",
   "nature-002",
   "phil-004",

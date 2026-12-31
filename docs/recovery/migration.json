@@ -1,0 +1,122 @@
+{
+  "commit": "809510036198d48dda5292bbc4d840adb39a08cf",
+  "languages": {
+    "en": "en",
+    "fr": "fr",
+    "pt-br": "pt-BR"
+  },
+  "articles": [
+    {
+      "source": "games/games-001-the-ethics-of-uplift-engineering-consent-in-imaginary-worlds.md",
+      "target": "games-001"
+    },
+    {
+      "source": "games/games-002-procedural-generation-and-the-paradox-of-control-in-game-wor.md",
+      "target": "games-002"
+    },
+    {
+      "source": "games/games-002-the-art-of-speedrunning-optimization-and-the-limits-of-human.md",
+      "target": "games-009"
+    },
+    {
+      "source": "games/games-003-procedural-worlds-as-developmental-biology-what-game-design-.md",
+      "target": "games-003"
+    },
+    {
+      "source": "games/games-004-speedrunning-and-the-ethics-of-optimization-when-play-become.md",
+      "target": "games-004"
+    },
+    {
+      "source": "ml/ml-001-gradient-descent-as-natural-selection-a-dangerous-analogy.md",
+      "target": "ml-001"
+    },
+    {
+      "source": "ml/ml-002-attention-mechanisms-and-the-mirage-of-machine-consciousness.md",
+      "target": "ml-008"
+    },
+    {
+      "source": "ml/ml-002-attention-mechanisms-windows-to-machine-awareness-or-mere-co.md",
+      "target": "ml-002"
+    },
+    {
+      "source": "ml/ml-003-holding-the-tension-what-it-means-to-think-in-blue-and-green.md",
+      "target": "ml-003"
+    },
+    {
+      "source": "ml/ml-004-compression-as-intelligence-when-smaller-means-smarter.md",
+      "target": "ml-004"
+    },
+    {
+      "source": "nature/nature-001-mycorrhizal-networks-and-the-myth-of-individual-organisms.md",
+      "target": "nature-001"
+    },
+    {
+      "source": "nature/nature-002-phenotypic-plasticity-when-nature-blurs-the-lines-of-individ.md",
+      "target": "nature-002"
+    },
+    {
+      "source": "nature/nature-002-phenotypic-plasticity-when-nature-defies-fixed-design.md",
+      "target": "nature-009"
+    },
+    {
+      "source": "nature/nature-003-michael-levin-and-the-intelligence-already-present-bioelectr.md",
+      "target": "nature-003"
+    },
+    {
+      "source": "nature/nature-004-endosymbiosis-when-lifes-boundaries-blur-and-intelligence-em.md",
+      "target": "nature-004"
+    },
+    {
+      "source": "philosophy/phil-001-the-spinoza-problem-is-the-universe-conscious-of-itself.md",
+      "target": "phil-001"
+    },
+    {
+      "source": "philosophy/phil-002-composting-as-ontological-realism-what-decomposition-teaches.md",
+      "target": "phil-002"
+    },
+    {
+      "source": "philosophy/phil-003-solitude-with-occasional-convergence-a-social-philosophy-for.md",
+      "target": "phil-003"
+    },
+    {
+      "source": "philosophy/phil-004-becoming-and-being-embracing-impermanence-in-a-technological.md",
+      "target": "phil-013"
+    },
+    {
+      "source": "philosophy/phil-004-becoming-with-technology-rethinking-identity-beyond-the-natu.md",
+      "target": "phil-004"
+    },
+    {
+      "source": "philosophy/phil-005-no-mind-is-wide-enough-hayeks-epistemic-humility-and-the-lim.md",
+      "target": "phil-005"
+    },
+    {
+      "source": "philosophy/phil-006-blue-intelligence-is-also-natural-on-the-monks-darpa-and-the.md",
+      "target": "phil-006"
+    },
+    {
+      "source": "philosophy/phil-007-the-ethics-of-neuro-enhancement-between-natures-gift-and-eng.md",
+      "target": "phil-007"
+    },
+    {
+      "source": "tech/tech-001-rusts-ownership-model-as-ecological-thinking.md",
+      "target": "tech-001"
+    },
+    {
+      "source": "tech/tech-002-distributed-systems-as-living-ecosystems-embracing-complexit.md",
+      "target": "tech-009"
+    },
+    {
+      "source": "tech/tech-002-version-control-as-collective-memory-navigating-the-past-to-.md",
+      "target": "tech-002"
+    },
+    {
+      "source": "tech/tech-003-the-alignment-problem-is-not-a-technical-problem-on-mo-gawda.md",
+      "target": "tech-003"
+    },
+    {
+      "source": "tech/tech-004-functional-programming-as-a-meditation-on-immutability-and-c.md",
+      "target": "tech-004"
+    }
+  ]
+}
