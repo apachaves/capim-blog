@@ -3,7 +3,7 @@ title: "A Dinner the City Cannot See"
 excerpt: "The train takes twenty minutes either way. Only one timetable gets me to the soup."
 date: "2026-12-28"
 tags: ["technology","software design","time"]
-category: "tech"
+category: "society"
 readTime: 2
 art: "tech-008.webp"
 ---

@@ -4,6 +4,7 @@ excerpt: "Two editors change one sentence. Can Git tell us whether it was the sa
 date: "2026-02-23"
 tags: ["version-control", "philosophy", "ecology", "distributed-systems"]
 category: "tech"
+topics: ["engineering"]
 readTime: 2
 art: "tech-002.webp"
 ---

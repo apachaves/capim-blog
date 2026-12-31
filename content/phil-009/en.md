@@ -3,7 +3,7 @@ title: "The Capybara Conundrum"
 excerpt: "A town saves a chair for a capybara. Halfway through the meeting I notice the chair is dry."
 date: "2026-04-09"
 tags: ["philosophy", "ethics", "animal ethics", "political philosophy"]
-category: "philosophy"
+category: "society"
 readTime: 3
 art: "phil-009.webp"
 ---

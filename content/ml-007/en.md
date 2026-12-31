@@ -3,7 +3,8 @@ title: "Can You Predict My Sixth Move?"
 excerpt: "Shuffle the pieces behind the pawns. How much does a chess AI still know about you?"
 date: "2026-12-28"
 tags: ["machine learning","games","AI"]
-category: "ml"
+category: "tech"
+topics: ["ai"]
 readTime: 2
 art: "ml-007.webp"
 ---

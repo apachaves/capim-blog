@@ -14,19 +14,12 @@ import { labels } from "@/lib/labels";
 import { renderMarkdown } from "@/lib/markdown";
 import { useEffect, useMemo } from "react";
 import { Link, useParams } from "wouter";
-import { blogPosts, type Category } from "@/lib/blogData";
+import { categoryIcons } from "@shared/sections";
+import { blogPosts } from "@/lib/blogData";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { getLocalizedPost, postsInLanguage } from "@/lib/getLocalizedPost";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import MobileNav from "@/components/MobileNav";
-
-const CATEGORY_ICONS: Record<Category, string> = {
-  philosophy: "◎",
-  tech: "⌘",
-  nature: "❧",
-  ml: "∿",
-  games: "◈",
-};
 
 function formatDate(dateStr: string, lang: string) {
   const d = new Date(dateStr);
@@ -162,12 +155,12 @@ export default function PostPage() {
             <span>Capim</span>
           </Link>
           <span style={{ color: "oklch(0.75 0.015 70)" }}>/</span>
-          <span
+          <Link href={"/?section=" + post.category}
             className={`text-xs border px-2 py-0.5 rounded-sm cat-${post.category}`}
             style={{ fontFamily: "'Source Serif 4', Georgia, serif" }}
           >
-            {CATEGORY_ICONS[post.category]} {labels[language].categories[post.category]}
-          </span>
+            {categoryIcons[post.category]} {labels[language].categories[post.category]}
+          </Link>
         </div>
         <LanguageSwitcher compact />
       </nav>
@@ -177,12 +170,12 @@ export default function PostPage() {
         {/* Header */}
         <header className="mb-10">
           <div className="flex items-center gap-3 mb-4">
-            <span
+            <Link href={"/?section=" + post.category}
               className={`text-xs border px-2.5 py-0.5 rounded-sm cat-${post.category}`}
               style={{ fontFamily: "'Source Serif 4', Georgia, serif" }}
             >
-              {CATEGORY_ICONS[post.category]} {labels[language].categories[post.category]}
-            </span>
+              {categoryIcons[post.category]} {labels[language].categories[post.category]}
+            </Link>
             <span
               className="text-xs"
               style={{

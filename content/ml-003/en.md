@@ -3,7 +3,8 @@ title: "The Day the Camera Learned to Wait"
 excerpt: "The machine counts birds beautifully. Then the reeds move."
 date: "2026-02-23"
 tags: ["AI","blue-green","ecology"]
-category: "ml"
+category: "tech"
+topics: ["ai"]
 readTime: 2
 art: "ml-003.webp"
 ---

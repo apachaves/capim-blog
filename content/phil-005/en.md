@@ -3,7 +3,7 @@ title: "The Wisest Person in the Room"
 excerpt: "A footbridge, a fine map and a very short meeting."
 date: "2026-02-23"
 tags: ["governance","epistemology","philosophy"]
-category: "philosophy"
+category: "society"
 readTime: 2
 art: "phil-005.webp"
 ---

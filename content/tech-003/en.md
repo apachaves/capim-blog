@@ -3,7 +3,7 @@ title: "The Bus That Got Faster Without Me"
 excerpt: "A town asks an AI to make its buses more efficient. I lose my stop."
 date: "2026-02-23"
 tags: ["AI","alignment","governance"]
-category: "tech"
+category: "society"
 readTime: 2
 art: "tech-003.webp"
 ---

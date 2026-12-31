@@ -4,6 +4,7 @@ excerpt: "If the river gauge was off by one, should we correct the readings or k
 date: "2026-02-24"
 tags: ["functional-programming", "immutability", "philosophy", "ecology"]
 category: "tech"
+topics: ["engineering"]
 readTime: 3
 art: "tech-004.webp"
 ---

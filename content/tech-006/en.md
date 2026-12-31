@@ -4,6 +4,7 @@ excerpt: "One order, two copies and a very disappointed neighbour. What must a b
 date: "2026-04-09"
 tags: ["event-driven architecture", "software design", "ecological thinking", "digital ecosystems"]
 category: "tech"
+topics: ["engineering"]
 readTime: 3
 art: "tech-006.webp"
 ---
