@@ -21,6 +21,18 @@ test("all five sections are translated, populated and cover the journal exactly 
   }
 });
 
+test("the central question determines the section across articles and notes", () => {
+  for (const [id, category] of Object.entries({
+    "phil-011": "nature",
+    "hn-005": "nature",
+    "hn-009": "philosophy",
+    "games-008": "games",
+    "hn-008": "tech",
+  })) {
+    assert.equal(entries.find(e => e.id === id)?.category, category, id);
+  }
+});
+
 test("technical topics can overlap and the original AI links still have a home", () => {
   const technical = entries.filter(e => e.category === "tech");
   for (const topic of topics) assert.ok(technical.some(e => e.topics.includes(topic)));

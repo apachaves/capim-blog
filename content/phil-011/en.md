@@ -3,7 +3,7 @@ title: "The Fence and the Nest"
 excerpt: "More nests reach hatching. More nests are abandoned. How can the same fence do both?"
 date: "2026-12-24"
 tags: ["conservation", "agency", "governance", "developmental biology"]
-category: "philosophy"
+category: "nature"
 readTime: 2
 art: "phil-011.webp"
 ---
