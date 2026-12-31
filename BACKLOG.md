@@ -4,9 +4,12 @@
 
 | Item | Evidence | Completion test |
 | --- | --- | --- |
-| Missing drawings | Five essay covers, one personal note and two portraits | Restore verified originals or approve the current fallbacks |
+| Cover policy | Anderson’s Notes use the About portrait | Verify the signature and link previews when replacing the portrait |
 | April citations | No clickable sources survived in the five rendered essay bodies | Check named work and factual claims against primary sources before promoting those essays |
-| Duplicate legacy IDs | The early exports contain five pairs per language | Preserve variants. Any republication needs a distinct ID and editorial approval |
+
+## Archive migration, 31 December 2026
+
+All 28 articles have independent destinations. The five ID collisions are recorded in [the migration map](docs/recovery/migration.json). Check the full source path when looking up an old edition.
 
 ## Completed on 26 December 2026
 

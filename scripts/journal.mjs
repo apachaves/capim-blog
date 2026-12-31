@@ -78,8 +78,8 @@ export function readJournal(base = root) {
       const { fields, text } = parseEdition(read(join(dir,file)), human, id+"/"+file);
       const allowed = ["title", ...(!human ? ["excerpt"] : [])];
       if (lang === "en") {
-        allowed.push("date", "tags", "art");
-        if (!human) allowed.push("category", "readTime");
+        allowed.push("date", "tags");
+        if (!human) allowed.push("category", "readTime", "art");
         const { date, tags, category, readTime, art } = fields;
         if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(Date.parse(date)) ||
             new Date(date).toISOString().slice(0,10) !== date || !Array.isArray(tags) ||
@@ -94,7 +94,7 @@ export function readJournal(base = root) {
           if (!/^[a-z0-9-]+\.webp$/.test(art) || !existsSync(join(base,"client/public/art",art)))
             throw Error(id + " missing or invalid illustration");
           entry.capybaraImage = "art/" + art;
-        } else warnings.push(id + " has no original cover");
+        } else if (!human) warnings.push(id + " has no original cover");
       } else entry.translations[lang] = text;
       for (const k of Object.keys(fields)) if (!allowed.includes(k)) throw Error(id + " unknown field " + k);
       const markdown = Object.values(text).join("\n");

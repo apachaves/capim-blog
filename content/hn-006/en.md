@@ -2,7 +2,6 @@
 title: "The Missing Ingredient of Reality"
 date: "2026-12-29"
 tags: ["spinoza","physics"]
-art: "hn-006.webp"
 ---
 You're right, the substance for Spinoza is the whole already, and the "missing thing" I was looking for to explain the phenomenon outside of matter and energy might be another attribute of the substance (or God, or the Cosmos).
 

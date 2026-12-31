@@ -2,7 +2,6 @@
 title: "Aether, Magic, or Something We Haven’t Named Yet?"
 date: "2026-12-29"
 tags: ["philosophy","biology"]
-art: "hn-007.webp"
 ---
 Should we call it Aether? Magic? I don't know, but at some point we might need to put some names on it, right?
 

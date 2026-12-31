@@ -2,7 +2,6 @@
 title: "Spinoza Needs a New Dictionary"
 date: "2026-12-29"
 tags: ["spinoza","pantheism"]
-art: "hn-010.webp"
 ---
 In the synthesis of my emerging metaphysics that you wrote, while reading when you talk about "attributes", it made me want to use the term "dimensions" instead.
 

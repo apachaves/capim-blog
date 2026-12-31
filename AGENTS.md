@@ -12,7 +12,7 @@ This is Anderson Chaves’s personal journal and an experiment in thinking with 
 ## Repository practice
 
 1. Check the current branch and uncommitted changes. Use a focused branch and a pull request. Never publish or rewrite history as part of routine maintenance.
-2. Edit the language files under `content/<id>/`. Preserve existing IDs and URLs. The older `posts/` exports have divergent records. See [the recovery notes](docs/recovery/README.md).
+2. Edit the language files under `content/<id>/`. Preserve existing IDs and URLs. Keep previous versions in Git history. Check the [migration record](docs/recovery/migration.json) before interpreting a historical ID.
 3. Store optimized images locally in `client/public/art/`. Keep master files in the private archive. Never commit signed URLs, service keys or production settings.
 4. Use Node 24 and the pinned pnpm version. Run `pnpm install --frozen-lockfile`, `pnpm test`, `pnpm check` and `pnpm build`. Review the generated content warnings and inspect the affected views in all three languages.
 5. The checks workflow builds a preview. It has read-only repository permissions. Merging and publishing remain separate decisions.

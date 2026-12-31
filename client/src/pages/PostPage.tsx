@@ -1,3 +1,4 @@
+import { Restored } from "@/components/Restored";
 import { ArticleFigure, figureBreak } from "@/components/ArticleFigure";
 import { Picture, pictureIds, PictureGuide } from "@/components/Picture";
 import { tagLabel } from "@/lib/tagLabel";
@@ -291,6 +292,7 @@ export default function PostPage() {
             </span>
           ))}
         </div>
+        <Restored current={post.id} />
         <Conversation id={post.id} />
         <FurtherReading id={post.id} />
       </article>

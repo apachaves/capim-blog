@@ -4,6 +4,7 @@ import type { Language } from "@/contexts/LanguageContext";
 const terms: Record<string, [string, string]> = {
   "probability": ["probabilité","probabilidade"],
   "physics": ["physique","física"],
+  "speedrunning": ["course contre la montre", "speedrun"],
   "AI": ["IA", "IA"],
   "AI philosophy": ["philosophie de l’IA", "filosofia da IA"],
   "absence": ["absence", "ausência"],

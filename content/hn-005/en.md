@@ -2,7 +2,6 @@
 title: "An Unexpected Conversation at a Python Conference"
 date: "2026-12-29"
 tags: ["physics","probability"]
-art: "hn-005.webp"
 ---
 I have talked about these thoughts recently with other researchers, while at a Python conference, and they pointed me to a very interesting theory called the De Broglie-Bohm theory
 
