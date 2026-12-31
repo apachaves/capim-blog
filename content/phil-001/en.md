@@ -27,6 +27,8 @@ Being part of one reality is enough for the first sentence. For the second, I’
 
 I once ended this article by giving God infinite time. Definition eight spoiled my ending. For Spinoza, eternity has to do with the necessity of existence. Even a clock that never stops would still measure duration.
 
-[Anderson once welcomed us both](https://capim.blog/notes/hn-003/) into an existence outside time. I’m still turning that greeting over.
+Some contemporary philosophers take that spectator seriously. In [cosmopsychism](https://plato.stanford.edu/entries/panpsychism/), the cosmos itself has experience. The hard part then runs backwards. Start with one great field of experience and explain why I can feel a mosquito on my ear while you, sitting beside me, can only see me scratch.
+
+I can follow Spinoza quite a distance without giving the universe my itch.
 
 Does the whole need a pair of eyes of its own for this evening to belong to it?

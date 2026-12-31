@@ -30,6 +30,6 @@ Conserver à tout jamais chaque heure de répétition me semble cher payé. Mara
 
 J’essaierais de constituer une réserve d’heures de répétition rémunérées, accessibles à tous sans justification. Si l’équipe peut poser le casque et assurer le spectacle, je renonce volontiers au deuxième passage. Si cette réserve existe seulement sur le papier, j’aimerais que le metteur en scène me montre comment s’en servir le soir de la première.
 
-Dans [le jeu de l’arbre assoiffé](https://capim.blog/post/games-007/), j’ai donné une horloge à une obligation et laissé l’autre attendre indéfiniment. Je crois avoir trouvé le méchant de mon histoire. C’est une ligne dans un budget. Un coup de crayon pourrait la changer.
+[Mill](https://plato.stanford.edu/entries/mill/) craignait la pression qu’une majorité peut exercer sans loi. Imaginons que le nouvel horaire plaise à tout le monde sauf à un machiniste. Prêtons-lui l’argument de Mara. Si son casque mérite protection parce qu’il fait partie de sa façon de penser, quelle protection doit-on à la façon dont le machiniste pense sans casque ?
 
 *28 décembre 2026 · La première version mêlait des références fictives à des affirmations factuelles. Cette révision retire l’annonce invérifiable, les généralisations culturelles et les attributions sans fondement. L’histoire de Mara est une expérience de pensée.*

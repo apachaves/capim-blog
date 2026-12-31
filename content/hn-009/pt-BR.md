@@ -23,6 +23,6 @@ Seus hábitos, os livros que leram, aquele adversário do outro lado da mesa. Ta
 
 Pôr os dois de volta corrige minha objeção. Ainda precisamos saber se um estado completo e as leis da mudança [permitem um único estado seguinte](https://plato.stanford.edu/entries/determinism-causal/).
 
-Uma coisa ainda me incomoda. Se o próximo lance é inevitável, por que pensar tanto nele?
+[Os compatibilistas](https://plato.stanford.edu/entries/compatibilism/) me dão um motivo para deixar o relógio de xadrez correr. Aponto uma ameaça à sua dama. Você reconsidera. Se suas razões ajudaram a causar o lance, onde eu precisaria cortar a corrente para que a decisão fosse mais sua?
 
-Talvez pensar faça parte do que torna o lance inevitável.
+O elo mais fácil de cortar parece ser aquele em que você me escutou. Hesito em chamar isso de liberdade.

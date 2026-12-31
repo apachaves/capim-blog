@@ -12,7 +12,11 @@ Eu ia perguntar se uma voz emprestada podia ser autêntica. Ela já respondeu. E
 
 O que me incomoda é o pequeno intervalo que ela perdeu entre pensar numa frase e entregá-la a alguém. Uma função tão prestativa no café da manhã tomou uma liberdade e tanto no jantar.
 
-Deixem um botão ao alcance dela. Ela decide quando usar. Aí vem a [pergunta incômoda](https://capim.blog/post/phil-007/). O pessoal na fila ainda vai deixar que ela fale no tempo dela?
+[John Stuart Mill](https://plato.stanford.edu/entries/mill/) se preocupava com o poder da opinião de governar uma vida sem aprovar uma única lei. Eu daria a ela um botão para calar a previsão. Depois ouviria os suspiros na fila.
+
+Quem estuda [autonomia relacional](https://plato.stanford.edu/entries/feminism-autonomy/) pergunta quais relações permitem que a pessoa escolha por si. Imagine que o padeiro reserve o pão e espere que ela termine antes de chamar o próximo cliente. Mesma máquina, mesmo botão. Ela acaba de ganhar alguns segundos para mudar de ideia.
+
+Quem projetou essa parte da voz dela?
 
 ## O que mudou neste artigo
 

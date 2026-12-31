@@ -30,6 +30,10 @@ Posso fazer a mesma brincadeira com o modelo. Ontem eu premiava uma previsão pr
 
 Por isso quero ver as perguntas por trás da nota. No [HELM](https://arxiv.org/abs/2211.09110), pesquisadores avaliaram modelos de linguagem em vários cenários, usando medidas como acurácia, robustez e eficiência. Um modelo pode acertar e ainda assim custar caro para rodar. O peso de cada critério depende do uso que pretendemos fazer dele.
 
-Quando alguém me disser que um sistema se adaptou maravilhosamente bem, vou pedir para ver a folha.
+Aí o [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/) pôs os dois besouros na minha mesa. Segundo o Google DeepMind, um modelo de linguagem treinado propõe mudanças em programas de computador. Testes automáticos avaliam os candidatos. Os resultados ajudam a escolher quais programas vão ganhar outra rodada de variações.
+
+Quem aprende aqui? Durante a busca, a população de programas muda. O surgimento de um programa melhor me diz pouco sobre quanto aprendeu o modelo que o propôs.
+
+Quero ver a folha de novo. Desta vez é o teste que um humano escreveu. Que invenção útil seria reprovada?
 
 *28 de dezembro de 2026 · Correção do link para o HELM e das explicações contraditórias sobre população e hereditariedade. Retirada de comparações sem respaldo sobre velocidade e robustez. Os besouros e os números são ilustrativos.*

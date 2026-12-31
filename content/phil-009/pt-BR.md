@@ -22,7 +22,9 @@ Talvez os bichos descessem por ali por causa do sossego. Talvez a trilha nova le
 
 Eu marcaria um segundo encontro com a mulher e reservaria algum dinheiro para mudar a trilha de novo. Também perguntaria quem mais usa a descida. Talvez seja o único acesso ao rio para um vizinho em cadeira de rodas.
 
-[Em outra praia](https://capim.blog/post/phil-011/), uma cerca me fez lamentar ter pensado nos ovos e esquecido dos pais.
+[Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) pergunta se o animal pode sofrer. Vamos mostrar a ele um cercado tranquilo com comida, sombra e nenhum cachorro. Agora convidemos [Martha Nussbaum](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517), que pergunta de quais oportunidades um animal precisa para viver uma vida própria de sua espécie. Onde uma capivara pode nadar? Ao lado de quem pode escolher se sentar?
+
+Imagino o conselho registrando com orgulho que ninguém foi mordido neste verão. Também imagino um portão que manteve o bando inteiro longe do rio. Precisamos de uma ata detalhada o suficiente para distinguir esses dois sucessos.
 
 Quando a reunião acaba, a água no copo está morna. Alguém vai levá-la ao rio.
 

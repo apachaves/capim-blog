@@ -60,6 +60,8 @@ Imagine que a prefeitura feche o acesso à praia para proteger aves que estão f
 
 Quem antes descia até a água em cadeira de rodas ficou sem o mar. Que obstáculo estamos removendo, e para quem?
 
+[James C. Scott](https://yalebooks.yale.edu/book/9780300252989/seeing-like-a-state/) descreveu como tornar uma paisagem mais fácil de administrar pode apagar saberes locais do retrato oficial. Daria dois mapas ao conselho. Num deles, o caminho da praia é uma linha. No outro, alguém desenhou a inclinação e o lugar onde uma roda emperra. Qual deles o jardineiro usou para decidir o que atrapalhava?
+
 Talvez as aves precisem de proteção hoje. Eu votaria pelo fechamento temporário se a mesma decisão garantisse uma alternativa acessível, testada com quem precisa dela, e desse a alguém na entrada autoridade para mudar o percurso naquela mesma tarde.
 
 As aves trazem outra dificuldade. Mesmo numa reunião perfeitamente acessível, as cadeiras delas ficariam vazias.

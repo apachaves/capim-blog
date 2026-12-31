@@ -7,26 +7,18 @@ category: "games"
 readTime: 2
 art: "games-008.webp"
 ---
-I have two photographs of a chessboard. You may borrow my glasses. You may even turn the photographs over and look at the backs.
+I have two photographs of a chessboard. White to play. In only one game may the king castle with the rook in the bottom right corner.
 
-White plays next in both games. In just one of them the king can make a special move with the rook in the bottom right corner. It’s called *castling*.
+I’m happy to lend you my glasses. I could also save you the trouble. I printed the photograph twice.
 
-Which photograph would you pick?
+In one game a knight went for a walk and came home. In the other, the rook took the walk. Every piece ended up in the same place. Under [the laws of chess](https://handbook.fide.com/chapter/E012023), a rook that has moved loses the right to take part in castling, however promptly it regrets the excursion.
 
-## My small confession
+A line on the score sheet settles the argument. I thought that was a splendid arrangement until I tried to lend it to a character in [Blake Crouch’s novel Recursion](https://www.penguinrandomhouse.com/books/553713/recursion-by-blake-crouch/9781524759803/).
 
-I could have taken one photograph and printed it twice.
+Imagine waking up with detailed memories of a life nobody else remembers you living. Here’s my own small version of that predicament. Somewhere in those years is a person you loved. You can describe their kitchen, their laugh, the sound the cupboard made when it caught on the floor.
 
-In game A a white knight went out and came back. In game B the rook took a very short walk instead. One square to the left, one square to the right. Every piece ended up where it would have been in the other game.
+I can show you the records. You never shared an address. I am beginning to suspect that this will be of very little comfort.
 
-The rook has come home. It has left a privilege behind.
+The score sheet is powerful because two players have agreed in advance to let it settle what they can do next. Who agreed to let it settle what you can grieve?
 
-Under [the rules of chess, article 3.8.2.1](https://handbook.fide.com/chapter/E012023), a rook that has already moved can never castle with its king. White has 26 legal moves in A and 25 in B. I checked the lists. They differ by exactly that one move.
-
-I find this terribly unfair to the photographer, who has recorded every visible detail correctly.
-
-Suppose I’d asked how many pieces were left. Either photograph would have done beautifully. To ask about castling, I needed a witness, a record of the moves, or just a tiny mark beside the board saying the rook had moved.
-
-Now I’d like you to [predict what the player will do](https://capim.blog/post/ml-007/).
-
-Before I lend you the glasses again, would you prefer a photograph of the player?
+I’ll put my glasses away. I think I’d like to hear about the kitchen.

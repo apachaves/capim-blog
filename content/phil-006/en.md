@@ -4,7 +4,7 @@ excerpt: "A beaver builds a dam. An engineer draws one. Where exactly did nature
 date: "2026-02-23"
 tags: ["nature","technology","blue-green","design"]
 category: "philosophy"
-readTime: 1
+readTime: 2
 art: "phil-006.webp"
 ---
 I tried drawing a line between nature and technology. The beaver kept dragging sticks across it.
@@ -15,9 +15,11 @@ Take the early internet. In 1969, engineers at BBN installed a machine for routi
 
 Somebody had to arrange for that first machine to arrive. Nobody had to foresee the book club that would one day argue online about a beaver.
 
-If our talent for planning belongs to nature too, calling a dam natural tells me very little about whether to build it.
+[Aristotle](https://classics.mit.edu/Aristotle/physics.2.ii.html) asks where the source of a change lies. Bury a wooden bed and, if anything sprouts, it will be wood. I have yet to see a crop of bedside tables.
 
-I’d start by asking who lives downstream.
+[Heidegger](https://plato.stanford.edu/entries/heidegger/) worries about a different transformation. Once I see a river as so many kilowatts waiting to be collected, what else becomes difficult to see?
+
+My beaver is busy turning the current into a pond. I’m busy turning it into a number. Only one of us has come to the meeting with a map on which nobody lives downstream.
 
 ## What changed in this article
 

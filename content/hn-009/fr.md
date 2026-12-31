@@ -23,6 +23,6 @@ Leurs habitudes, leurs lectures, cet adversaire en face. Peut-être même la qua
 
 Les remettre en place corrige mon objection. Reste à savoir si un état complet et les lois du changement [n’admettent qu’une seule suite](https://plato.stanford.edu/entries/determinism-causal/).
 
-Une chose me tracasse encore. Si le prochain coup est inévitable, pourquoi tant réfléchir ?
+[Les compatibilistes](https://plato.stanford.edu/entries/compatibilism/) me donnent une raison de laisser tourner la pendule. Je vous signale une menace sur votre dame. Vous reconsidérez votre coup. Si vos raisons ont contribué à le produire, où faudrait-il couper la chaîne pour que la décision vous appartienne davantage ?
 
-Peut-être que cette réflexion contribue à rendre le coup inévitable.
+Le maillon le plus facile à couper semble être celui où vous m’avez écouté. J’hésite à appeler ça la liberté.

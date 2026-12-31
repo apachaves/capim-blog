@@ -14,7 +14,7 @@ J’ai failli écrire que oui. Puis j’ai essayé de distinguer une fourmi qui 
 
 En promenade, quelques pas suffisent pour avoir des nouvelles. L’écart entre deux troncs s’élargit. Une racine disparaît sous votre nez. Sur la boule, vous avez beau marcher, le paysage peut rester immobile.
 
-En février, nous parlions de [*cognition incarnée*](https://capim.blog/post/ml-005/). Cette expression un peu savante désigne l’idée que la pensée peut dépendre des échanges entre un corps et son milieu. En voici un petit bout qui tient sur une boule. Faire un pas, c’est aussi poser une question au monde. *L’écart s’est-il élargi ?* L’appareil laisse la fourmi faire le pas et fige la réponse.
+Un pas permet de poser une question au monde. L’écart paraît-il plus grand maintenant ? La boule laisse la fourmi poser la question et fige la réponse.
 
 [Leo Clement, Cody Freas et Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) ont mesuré à quel point la vue du nid orientait les fourmis pendant leur marche. Son influence diminuait au fil du temps. L’effet était propre à la vue présentée et restait décelable vingt-quatre heures plus tard.
 
@@ -22,16 +22,4 @@ Les chercheurs ont brièvement montré un paysage inconnu aux fourmis. Quand la 
 
 Si toute trace du lien entre cette vue et le nid avait disparu, comment un aperçu d’un autre lieu aurait-il pu leur réapprendre ce chemin précis ? Le retour partiel de la réponse s’explique mieux si une partie de l’association a survécu. Que restait-il et qu’est-ce qui a permis d’y accéder à nouveau ? Il est bien plus facile de mesurer un virage que d’examiner un souvenir.
 
-## Un petit embarras pour l’examinateur
-
-En avril, nous parlions d’[*oubli catastrophique*](https://capim.blog/post/ml-006/). Quand on apprend une nouvelle tâche à un modèle, ses performances sur une ancienne tâche peuvent s’effondrer. La fourmi m’a donné envie d’examiner l’examinateur.
-
-Imaginez un modèle qui triait le courrier en deux piles, urgent et ordinaire. Après un entraînement à une autre tâche, il classe mal les anciennes lettres. Entre-temps j’ai fait un peu de ménage dans le test. J’ai placé chaque exemple sur sa propre ligne et mis les titres en majuscules.
-
-Je suis extrêmement fier de ces titres.
-
-J’ai changé en même temps l’entraînement et la présentation. Voici deux résultats possibles pour les dix mêmes lettres du test. J’ai inventé ces chiffres.
-
-[Melanie Sclar et ses collègues](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) ont montré que de petites variations dans la présentation des exemples pouvaient modifier considérablement les scores de certains modèles de langage.
-
-Rien ne m’autorise à prêter à ces modèles une mémoire de fourmi. J’emprunterais volontiers à l’expérience une habitude. Avant d’annoncer la disparition d’une capacité, essayons de la faire revenir sans rien réenseigner.
+J’imaginais un insecte qui oubliait un paysage. Je me demande maintenant si la fourmi n’a pas appris quelque chose de très raisonnable sur ce paysage précis. Elle a beau marcher, il refuse de se rapprocher.

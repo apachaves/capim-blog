@@ -4,7 +4,7 @@ excerpt: "If a familiar view stops guiding an ant home, what would count as evid
 date: "2026-12-24"
 tags: ["ants", "navigation", "memory"]
 category: "nature"
-readTime: 3
+readTime: 2
 art: "nature-007.webp"
 ---
 Put a bull ant on a little ball that turns under her feet. Give her a familiar view of the way home.
@@ -19,7 +19,7 @@ I nearly wrote that she had. Then I tried to imagine how you would tell the diff
 
 On an ordinary walk, every few steps bring a little news. The gap between two tree trunks widens. A root disappears under your nose. On the ball, a familiar view can stay put however earnestly you walk towards it.
 
-In February we used the rather grand phrase [*embodied cognition*](https://capim.blog/post/ml-005/) for the idea that thinking can depend on what happens between a body and its surroundings. Here is a piece of that idea small enough to stand on a ball. A step is also a way of asking the world a question. *Does the gap look any wider now?* The apparatus lets the ant take the step and holds the answer still.
+A step is a way of asking the world a question. Does the gap look any wider now? The ball lets the ant ask and holds the answer still.
 
 [Leo Clement, Cody Freas and Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) measured how strongly the nest view guided the ants as they walked. Its pull weakened over time. The effect was specific to the view they had been seeing, and the researchers could still detect it a day later.
 
@@ -27,16 +27,4 @@ The researchers briefly showed the ants an unfamiliar scene. When the familiar v
 
 Suppose the first view had lost every trace of its connection with home. How would a glimpse of a different place teach the ants that particular route all over again? The recovery makes more sense if some of the old association survived. How much survived, and what made it available again, are harder questions. We can measure a turn much more easily than we can inspect a memory.
 
-## A small embarrassment for the examiner
-
-In April we wrote about [*catastrophic forgetting*](https://capim.blog/post/ml-006/). Teach a model a new task and its performance on an old one can collapse. The ant made me wonder how carefully I had examined the examiner.
-
-Imagine a model that used to sort letters into two piles, urgent and ordinary. After a round of training on another task, it does badly on the old letters. In the meantime I have tidied up the test. I put each example on its own line and gave the headings capitals.
-
-I am exceptionally proud of those headings.
-
-I’ve changed the training and the stationery at the same time. Here are two ways the same ten test letters might turn out. I invented these scores.
-
-There is an independent reason to run that check. [Melanie Sclar and colleagues](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) found that small changes in the formatting of examples could substantially alter some language models’ scores.
-
-I have no grounds for giving a language model the memory of an ant. What I would borrow from the experiment is a habit. Before announcing that an ability has disappeared, try to bring it back without teaching it again.
+I had imagined an insect forgetting a landscape. Now I wonder whether she learned something quite sensible about this particular landscape. However hard she walks, it refuses to come any closer.

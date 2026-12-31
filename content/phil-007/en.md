@@ -35,6 +35,6 @@ Keeping every old rehearsal forever seems a steep price. Mara might reasonably a
 
 I’d try a reserve of paid rehearsal time that anyone can draw on without explaining why. If the crew can put the headset down and still do the job, I’m happy to give up my extra run. If that reserve exists only on paper, I’d like the director to show me how to use it on opening night.
 
-In [the game with a thirsty tree](https://capim.blog/post/games-007/), I gave one obligation a clock and let another wait forever. I think I’ve found the missing villain in this story. It’s a line in a budget. A pencil could change it.
+[Mill](https://plato.stanford.edu/entries/mill/) feared the pressure a majority could exert without a law. Imagine everyone except one stagehand loves the new schedule. Now give that stagehand Mara’s argument. If her headset deserves protection because it has become part of how she thinks, what protection do we owe his way of thinking without it?
 
 *28 December 2026 · The earlier essay mixed fictional references with factual claims. This revision removes the unverified announcement, cultural generalizations and unsupported attributions. Mara’s story is a thought experiment.*

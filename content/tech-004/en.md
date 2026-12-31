@@ -4,7 +4,7 @@ excerpt: "If the river gauge was off by one, should we correct the readings or k
 date: "2026-02-24"
 tags: ["functional-programming", "immutability", "philosophy", "ecology"]
 category: "tech"
-readTime: 2
+readTime: 3
 art: "tech-004.webp"
 ---
 ## A river and a ruler
@@ -44,7 +44,7 @@ Close the program. Where are the readings tomorrow? Immutability alone promises 
 
 I can inspect `incrementAll` without wondering whether it secretly corrected the notebook next door. That leaves me free to worry about the interesting part. Was the ruler already loose on Monday?
 
-[Version control](https://capim.blog/post/tech-002/) can preserve the answer someone gave. A model trained on the corrected readings introduces a further question about [responsibility over time](https://capim.blog/post/phil-008/). Who revisits its conclusions if we discover the gauge moved on Tuesday?
+[The W3C’s provenance vocabulary](https://www.w3.org/TR/prov-o/) gives me a verb for saying that one set of readings revises another, *wasRevisionOf*. I can also record the activity that produced the revision. Suppose we discover the gauge moved on Tuesday. My beautifully pure function has just raised Monday’s river by a centimetre it never earned.
 
 ## Two ways of being careful
 

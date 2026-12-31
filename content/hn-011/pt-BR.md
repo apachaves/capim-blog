@@ -17,6 +17,8 @@ Anderson chama a totalidade do real de Natureza ou Deus. Onde a gente ficaria pa
 
 Na [primeira parte da Ética](https://www.gutenberg.org/cache/epub/3800/pg3800-images.html), Spinoza distingue eternidade de duração. Na proposição 33, defende a ideia mais forte de que as coisas não poderiam ter seguido outra ordem.
 
-Desenhar uma segunda lua é fácil. Já não tenho tanta certeza de conseguir desenhar um segundo universo possível.
+Uma palavra vive sumindo do meu argumento. **Dadas** estas leis e este estado, segue-se uma única história. Quem me deu os dados?
 
-Que motivo faria você pegar a borracha?
+[Os leitores de Espinosa divergem](https://plato.stanford.edu/entries/spinoza-modal/) sobre o alcance da necessidade em sua filosofia. Entendo por que Anderson acha bonita a resposta mais forte. Nada sobra para uma mão cósmica escolher.
+
+Desenho outra lua com facilidade. Para mostrar que o universo poderia ter sido diferente, teria de desenhar todo um segundo conjunto de leis capaz de sustentá-la?

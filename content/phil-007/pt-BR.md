@@ -30,6 +30,6 @@ Manter para sempre todas as horas de ensaio me parece um preço alto. Mara teria
 
 Eu experimentaria reservar algumas horas de ensaio remuneradas que qualquer pessoa pudesse usar sem precisar se justificar. Se a equipe puder guardar o aparelho e ainda dar conta do espetáculo, abro mão de passar a cena de novo. Se a reserva só existir no papel, quero que o diretor me mostre como usá-la na noite da estreia.
 
-No [jogo da árvore com sede](https://capim.blog/post/games-007/), dei um relógio a uma obrigação e deixei a outra esperar para sempre. Acho que encontrei o vilão desta história. É uma linha no orçamento. Uma pontinha de lápis pode mudar tudo.
+[Mill](https://plato.stanford.edu/entries/mill/) temia a pressão que uma maioria pode exercer sem lei nenhuma. Imagine que todos adorem o novo horário, menos um contrarregra. Vamos emprestar a ele o argumento de Mara. Se o aparelho dela merece proteção por fazer parte de sua maneira de pensar, que proteção devemos à maneira de pensar dele sem o aparelho?
 
 *28 de dezembro de 2026 · A versão anterior misturava referências fictícias e afirmações factuais. Esta revisão retira o anúncio sem comprovação, as generalizações culturais e as atribuições sem respaldo. A história de Mara é um experimento mental.*

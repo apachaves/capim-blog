@@ -32,15 +32,11 @@ Ask Git to [merge the branches](https://git-scm.com/book/en/v2/Git-Branching-Bas
 
 The system can show us exactly who changed the article from *the* to *a* according to its records. It cannot tell us whether the observer saw a ring on the bird’s leg. Someone has to think of writing that down.
 
-## A vocabulary worth keeping
+## What was on the bird’s leg?
 
-Suppose the journal has space for a species and a time but nowhere to record an individual. The software quietly makes one question easier to ask than another. We explore this small act of classification in [the essay on types](https://capim.blog/post/tech-005/).
+The [US Geological Survey](https://www.usgs.gov/labs/bird-banding-laboratory/science/report-a-band) takes reports of marked birds. A number on a band can connect two sightings of one individual. The notebook needs somewhere to put it.
 
-Distributed copies let people preserve different readings. Deciding which one goes on the front page is still a decision about authority. A dozen archives can coexist with a single editor.
-
-## What survives a copy?
-
-In [The Capybara Returns](https://capim.blog/post/phil-010/), two possible successors inherit the same journal. Both could recite the old sentence. I would trust the one who had the sense to ask about the ring.
+Imagine a conscientious editor who replaces a smudged digit with a plausible eight. The history will tell me exactly who typed the eight, when and why. It may even let me recover the question mark. The bird, meanwhile, has taken the original document to another country.
 
 Next time I change a sentence, I’d like the message beside the change to say what made me reconsider. That little note may be the only part of the argument a future reader cannot reconstruct from the two versions.
 

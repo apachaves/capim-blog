@@ -8,6 +8,8 @@ Lundi, devant l’école, une rangée de chaussures mouillées sèche au soleil.
 
 Les enfants traversent toujours à gué en aval. Leurs grands-parents les y retrouvent au retour du marché. Déplacez le passage et une douzaine de petits arrangements tombent à l’eau.
 
+Je dois écouter [le philosophe de Platon](https://plato.stanford.edu/archives/spr2013/entries/plato-ethics-politics/). Des années de formation doivent tourner le regard du dirigeant vers le bien de la cité entière. Les enfants connaissent leur passage à merveille. Penseraient-ils à la famille plus en aval dont le seul passage sûr est inondé en hiver ?
+
 L’économiste [Friedrich Hayek](https://www.econlib.org/library/Essays/hykKnw.html) a décrit un savoir lié aux circonstances de temps et de lieu. J’y voyais autrefois des renseignements que le roi avait oublié de recueillir.
 
 Mais qui songerait à écrire *Mamie achète des oignons le lundi* dans une enquête sur les ponts ?

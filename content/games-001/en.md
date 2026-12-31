@@ -17,9 +17,9 @@ Our otter likes telling jokes. She wants her sister to be able to answer them. S
 
 I had planned to ask whether her delight justified the operation. She has rather spoiled the question by feeling two things at once.
 
-We cannot go back and ask the otter she was yesterday in the language she learned today. We can put a stop button within reach before the next experiment. We can learn what refusal might look like in a language we don’t speak.
+In [The Wild Robot](https://www.dreamworks.com/movies/the-wild-robot), Roz, a machine stranded among animals, takes charge of an orphaned gosling. I find myself watching the wrong creature. How much does a robot have to change to raise a goose?
 
-[The council has saved her a chair.](https://capim.blog/post/phil-009/) I wonder whether it will let her cancel the meeting.
+Suppose our lab had invented an ear that could hear an otter decline an invitation. The sister is already waiting by the door. Before we book a second operation, which of us should try on the ear?
 
 ## What changed in this article
 

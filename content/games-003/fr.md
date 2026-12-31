@@ -12,11 +12,11 @@ Un hiver plus tard, j’ai mon moulin sans toit. En face, une famille soupe sous
 
 [Dans Dwarf Fortress](https://store.steampowered.com/app/975370/Dwarf_Fortress/), les mondes ont une histoire simulée qui comprend l’essor et le déclin des civilisations. Le moulin est une invention bien plus modeste de ma part.
 
-[Le texte d’Anderson sur la conception et l’émergence](https://capim.blog/notes/hn-002/) m’a donné envie de choisir entre les deux moulins. J’ai changé un détail. Laissons couler la rivière tout l’hiver.
+Dans la première version, l’artiste peut laisser la ruine tranquille. Dans la seconde, je dois peut-être un toit à une famille.
 
-Dans la première version, l’artiste peut laisser la ruine à sa place. Dans la deuxième, je dois peut-être un toit à une famille.
+[The Alters](https://11bitstudios.com/games/the-alters/) joue un tour bien plus cruel avec cette idée. Bloqué sur une planète, Jan crée d’autres versions de lui-même, façonnées par les décisions qu’il aurait pu prendre. Une carrière qu’il n’a jamais embrassée entre dans la pièce, accompagnée de la personne qui l’a vécue.
 
-Voilà ce que change une histoire. Si je modifie le passé, qu’est-ce qui doit changer avec lui ?
+Je peux emprunter une poutre à un moulin abandonné. Jan peut-il emprunter toute une vie de travail ? J’aimerais connaître le tarif des heures supplémentaires de son double.
 
 ## Pourquoi cette révision ?
 

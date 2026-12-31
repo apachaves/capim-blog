@@ -1,17 +1,17 @@
 ---
 title: "O morango mais rápido do mundo"
-excerpt: "Um atalho estragou uma ótima corrida. Aí a gente inventou outra."
+excerpt: "Em Celeste, um morango é um desvio ou a razão da corrida?"
 ---
-No meu jogo imaginário, você colhe um morango no alto do morro e leva pro piquenique à beira do rio. Conheço cada curva da trilha. Meu recorde é de quarenta segundos.
+Imagine que pausei o vídeo de alguém escalando uma montanha. Há um morango um pouco fora da trilha. Antes de soltar o vídeo, me diga se a alpinista vai perder tempo indo buscá-lo.
 
-Uma amiga descobre que, se pular contra a porta da despensa no ângulo certo, vai cair em cima da toalha do piquenique. Três segundos. Patas vazias.
+Sim, diz meu cronômetro, todo satisfeito.
 
-Dá vontade de gritar que é trapaça. Confiro as regras. O relógio para assim que a gente encosta na toalha.
+Em [Celeste](https://www.celestegame.com/), uma jovem chamada Madeline decidiu escalar uma montanha. A subida já é difícil o bastante sem perseguir frutas suspensas em lugares onde até um morango razoavelmente ambicioso hesitaria em crescer.
 
-O que adoro no *speedrun*, a tentativa de terminar um jogo o mais rápido possível, é a paciência que dá pra ter na hora de descobrir como pular o jogo inteiro. Minha amiga passou uma semana acertando aquele salto.
+Nos [placares da comunidade](https://www.speedrun.com/celeste), há uma categoria chamada Any%. O objetivo é terminar o jogo o mais rápido possível. Existe também a categoria All Red Berries. Nessa corrida, dá para chegar ao fim com um tempo magnífico e ainda ter assuntos pendentes lá atrás, na montanha.
 
-[Quem manda no cronômetro?](https://capim.blog/post/games-004/) Foi minha primeira pergunta. Agora tenho outra. O que a gente queria medir?
+Olhe de novo para o salto. Numa corrida, a alpinista pode passar direto. Na outra, talvez passe a noite descobrindo como pegar o morango sem perder velocidade. Eu tinha confundido um cantinho da tela com o cenário. Alguém fez dele uma modalidade esportiva inteira.
 
-Mantemos o recorde dela. Abrimos uma segunda categoria. O morango também tem que chegar.
+Invejo a facilidade com que esses jogadores acrescentam uma segunda coluna ao livro dos recordes. Podem admirar tanto a pessoa que descobriu como contornar a fruta quanto aquela que achou um jeito lindo de pegá-la no ar.
 
-No domingo ela já consegue empurrar o morango através da porta da despensa. Trouxe uma cadeira de praia pra assistir.
+Quando falamos de progresso humano, ouço muito o cronômetro. Quero conhecer quem decidiu quais morangos podíamos deixar para trás.

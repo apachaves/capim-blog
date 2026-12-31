@@ -30,6 +30,10 @@ Je peux jouer le même tour au modèle. Hier, je récompensais une prédiction p
 
 Voilà pourquoi je veux voir les questions derrière une note. Dans [HELM](https://arxiv.org/abs/2211.09110), des chercheurs ont évalué des modèles de langage dans plusieurs scénarios en mesurant entre autres l’exactitude, la robustesse et l’efficacité. Un modèle peut répondre juste et coûter cher à faire tourner. L’importance de chaque critère dépend de l’usage prévu.
 
-La prochaine fois qu’on me dira qu’un système s’est admirablement adapté, je demanderai à voir la feuille.
+Puis [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/) a posé les deux coléoptères sur mon bureau. D’après Google DeepMind, un modèle de langage entraîné propose des modifications à des programmes. Des tests automatiques évaluent les candidats. Les résultats aident à choisir les programmes qui auront droit à une nouvelle série de variations.
+
+Qui apprend ici ? Pendant cette recherche, la population de programmes évolue. L’apparition d’un meilleur programme me dit peu de chose sur les progrès du modèle qui l’a proposé.
+
+J’aimerais revoir la feuille. Cette fois, c’est le test écrit par un humain. Quelle invention utile échouerait à l’examen ?
 
 *28 décembre 2026 · Correction du lien vers HELM et des explications contradictoires sur la population et l’hérédité. Retrait de comparaisons non étayées sur la vitesse et la robustesse. Les insectes et les chiffres servent d’illustration.*

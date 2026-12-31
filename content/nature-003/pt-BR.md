@@ -16,8 +16,6 @@ Na primeira versão, dei ao girino o mérito de ter feito aquele olho crescer al
 
 [Levin propõe](https://doi.org/10.3389/fpsyg.2019.02688) perguntar até onde um sistema vivo consegue perceber e agir em busca de um objetivo. Gosto do que essa pergunta faz com a minha atenção. Começo a observar o bicho inteiro. Ainda hesito em dar um par de óculos a cada célula.
 
-Para outra questão, a relação entre padrões elétricos e a forma que um corpo recupera, conheça [dois vermes achatados](https://capim.blog/post/nature-008/).
+Há outra maneira de observar um corpo trabalhando. Em [2026, Patrick McMillen e Michael Levin](https://www.sciencedirect.com/science/article/pii/S0012160626001661) acompanharam a atividade elétrica em tecido de rã em desenvolvimento. Algumas mudanças levavam horas, outras duravam segundos. Com uma foto por minuto, uma conversa inteira poderia escapar entre dois cliques.
 
-E aí vem [a pergunta do Anderson sobre política](https://capim.blog/notes/hn-002/). Podemos ajudar os outros dando espaço para que encontrem o próprio caminho?
-
-Talvez. Mas alguém escolheu qual cor contaria como erro. Quem escolhe isso numa cidade?
+Eram células em migração. Como o girino usava o olho é outra questão. Ainda assim, devo desculpas ao bichinho. De tanto perguntar para onde olhar, esqueci de perguntar com que frequência.

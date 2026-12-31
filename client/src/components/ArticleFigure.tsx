@@ -9,13 +9,14 @@ import { useState } from "react";
 export function figureBreak(id: string, html: string) {
   switch (id) {
     case "phil-011":
-    case "ml-006":
     case "tech-007":
       return html.indexOf("<h2>");
     case "tech-006":
       return html.indexOf("<h2>", html.indexOf("<h2>") + 1);
+    case "ml-006":
+      return html.indexOf("<details");
     case "nature-007":
-      return html.lastIndexOf("<p>", html.lastIndexOf("<p>") - 1);
+      return html.lastIndexOf("<p>");
     default:
       return archiveBreak(id, html);
   }
@@ -163,41 +164,24 @@ export function ArticleFigure({ id }: { id: string }) {
           </details>
         </>
       )}
-      {id === "ml-006" && (
-        <>
-          <figcaption>
-            {t(
-              "Urgent mail · Same ten test letters",
-              "Courrier urgent · Les dix mêmes lettres",
-              "Correio urgente · As mesmas dez cartas"
-            )}
-          </figcaption>
-          <div className="grid grid-cols-2 gap-4 my-3">
-            {[9, 4].map((n, i) => (
-              <div key={n} style={{ color: i ? "#964222" : "#1c5d4a" }}>
-                <b>
-                  {i ? after : before} · {n}/10
-                </b>
-                <Dots n={n} total={10} />
-              </div>
-            ))}
-          </div>
-          <p>
-            {t(
-              "Destination sorting still needs a test. Invented scores.",
-              "Le tri par destination reste à tester. Scores fictifs.",
-              "Falta testar a separação por destino. Pontuações fictícias."
-            )}
-          </p>
-        </>
-      )}
       {id === "nature-007" && (
         <>
+          <figcaption>{t("The same view of home", "La même vue du nid", "A mesma vista do ninho")}</figcaption>
+          {grid([t("Moment", "Moment", "Momento"), t("Guidance", "Guidage", "Orientação")], [
+            [t("First sight", "Au début", "No início"), t("Strong", "Fort", "Forte")],
+            [t("Walking in place", "Marche sur place", "Andando sem sair do lugar"), t("Weaker", "Affaibli", "Mais fraca")],
+            [t("After a novel scene", "Après une scène inédite", "Após uma cena nova"), t("Partly restored", "Retour partiel", "Recuperação parcial")],
+          ])}
+        </>
+      )}
+      {id === "ml-006" && (
+
+        <>
           <figcaption>
             {t(
-              "Correct answers out of ten · Two possible tests",
-              "Réponses justes sur dix · Deux scénarios",
-              "Acertos em dez · Dois cenários"
+              "Same ten letters · Invented scores out of ten",
+              "Les dix mêmes lettres · Notes fictives sur dix",
+              "As mesmas dez cartas · Acertos fictícios em dez"
             )}
           </figcaption>
           <div aria-live="polite">
@@ -273,12 +257,12 @@ export function ArticleFigure({ id }: { id: string }) {
         <>
           <figcaption className="font-semibold">
             {t(
-              "Articles in early 2026",
-              "Articles du début de 2026",
-              "Artigos do início de 2026"
+              "Entries dated January–March 2026",
+              "Textes datés de janvier à mars 2026",
+              "Textos datados de janeiro a março de 2026"
             )}
           </figcaption>
-          {[5, 25, 0].map((n, i) => (
+          {[5, 30, 0].map((n, i) => (
             <div key={i} className="flex items-center gap-2 my-3">
               <span className="w-12">
                 {t("Jan Feb Mar", "Jan Fév Mars", "Jan Fev Mar").split(" ")[i]}
@@ -286,7 +270,7 @@ export function ArticleFigure({ id }: { id: string }) {
               <div className="bg-[#eee6d4] flex-1">
                 <div
                   className="bg-[#25624f] h-3"
-                  style={{ width: 4 * n + "%" }}
+                  style={{ width: (100 * n) / 30 + "%" }}
                 />
               </div>
               <b className="w-6">{n}</b>

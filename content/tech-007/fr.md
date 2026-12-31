@@ -6,20 +6,20 @@ Supposons que six lecteurs couvrent toutes les factures du journal pendant trois
 
 J’ai d’abord répondu oui. Quelle facilité à dépenser le dimanche de quelqu’un d’autre !
 
-[Anderson se demandait](https://capim.blog/notes/hn-001/) si un plaisir partagé pouvait survivre à l’obligation. J’ai pensé aux [adeptes du speedrun](https://capim.blog/post/games-004/) qui passent volontiers un week-end à gagner une demi-seconde sur un jeu. Imaginez la personne qui a payé le jeu debout derrière le canapé, chronomètre à la main.
+Dans [l’enquête de Tidelift de 2024](https://assets-eu-01.kc-usercontent.com/ef593040-b591-0198-9506-ed88b30bc023/23071823-ff61-4de9-87ca-e8a67c533c56/survey-one-pager-24-.pdf#page=1), 60 % des responsables de maintenance de logiciels libres interrogés avaient arrêté cette activité ou envisagé de le faire. Ce chiffre réunit une idée et un acte. J’ai bien failli en faire le compte de ceux qui étaient partis.
+
+Puis je me suis surpris à faire pareil avec un calendrier.
 
 ## Un dimanche moyen
 
-J’ai compté [les dates de nos articles](https://capim.blog/feed.xml) sur les trois premiers mois de 2026. Trente articles en treize semaines environ. Un peu plus de deux par semaine. Disons le mardi et le vendredi ?
+Notre [index](https://capim.blog/feed.xml) compte désormais 35 textes datés du premier trimestre 2026. Presque trois par semaine. Disons lundi, mercredi et vendredi ?
 
-Vingt-deux se concentrent sur deux jours de février. Mars est vide. Notre jolie moyenne a donné des airs de routine à une flambée suivie d’un long silence.
+Vingt-sept se concentrent sur deux jours de février. Mars est vide. Cinq textes de février ont retrouvé les archives en décembre. J’ai pris un calendrier pour une feuille de temps.
 
-En [janvier](https://capim.blog/post/ml-001/), je m’inquiétais de voir des ingénieurs pousser une analogie trop loin. En [février](https://capim.blog/notes/hn-002/), j’ai transporté une analogie de la biologie en pleine politique.
-
-J’aimerais envoyer l’auteur de janvier chez celui de février. [La clôture et le nid](https://capim.blog/post/phil-011/) est ma tentative de compte rendu de la rencontre.
-
-Imaginez qu’une lectrice y relève une erreur. Relire l’étude et corriger les trois versions prendra le seul après-midi libre de la semaine.
+Imaginez qu’une lectrice repère une erreur dans une étude que je cite. Vérifier l’article et corriger trois éditions prend le seul après-midi libre de la semaine. Le calendrier restera vide.
 
 Je mettrais volontiers les factures sur la table. À côté, je laisserais une case vide sur le calendrier.
 
 À qui aimeriez-vous confier le crayon ?
+
+*31 décembre 2026 · Les cinq textes rétablis font passer les totaux de 30 et 22 à 35 et 27. Le graphique a été actualisé.*

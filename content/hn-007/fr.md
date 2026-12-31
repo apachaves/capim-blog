@@ -21,4 +21,6 @@ Puis je glisse le dessin sous le portail. De l’autre côté, une serrurière f
 
 Voilà que même le dessin a changé quelque chose. Il a fallu quelqu’un qui sache le lire, un atelier et un peu de patience. Qui joue le rôle de la serrurière dans [les systèmes vivants auxquels pense Anderson](https://capim.blog/post/nature-008/) ?
 
+J’emprunterais une question aux [théories interventionnistes de la causalité](https://plato.stanford.edu/entries/causation-mani/). Que se passe-t-il si je change uniquement la forme ? Je lime une dent de la clé en laiton. La serrure la refuse. J’ai une bonne raison de dire que la forme compte. Je dois encore à Anderson un argument pour croire que la forme peut agir indépendamment de ce qui la porte.
+
 Je n’ai pas collé la troisième étiquette. Si je la colle trop tôt, je vais trouver de la *forme* partout où j’aurai oublié de chercher la serrurière.

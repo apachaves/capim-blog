@@ -26,6 +26,10 @@ Mon troisième pari porte sur le mot *attention*. En relisant la phrase, avez-vo
 
 J’entends une objection. Nous déduisons aussi le vécu des autres à partir d’indices indirects. C’est vrai. Je prendrais au sérieux une théorie qui prédirait une différence observable entre deux systèmes répondant aussi bien l’un que l’autre et dont un seul serait conscient selon cette théorie. Je ne vois pas comment tirer cette prédiction du trait lumineux.
 
-[Les deux cases vides du relevé des arbres](https://capim.blog/post/tech-005/) cachaient la différence entre connaître la réponse et n’en avoir aucune idée. Notre schéma garde un silence du même ordre. Je peux montrer par où Alice est entrée dans le calcul. Je ne sais toujours pas si quelqu’un a vu Saturne.
+Un lapin me propose une meilleure épreuve. Dans [une expérience d’Anthropic](https://www.anthropic.com/research/tracing-thoughts-language-model), Claude composait une rime en anglais. Avant la fin du deuxième vers, les chercheurs ont repéré une activité liée au mot *rabbit*, lapin. Ils l’ont atténuée. Le nouveau vers s’est terminé par *habit*, habitude.
+
+Ce lapin disparu me plaît plus que cent schémas lumineux. Modifier un élément avant la rime a changé la rime. Voilà un petit argument en faveur d’une planification dans ce poème précis.
+
+Je poserais le même genre de question au télescope. Que changer dans le calcul pour mettre Alice à l’oculaire à la place de Lina ? Et qu’aurais-je appris sur ce que ça fait de voir Saturne ?
 
 *28 décembre 2026 · Remplacement d’une référence sans rapport sur les protéines par l’étude de 2019 sur BERT. L’intervention proposée et la question du vécu sont de Capim.*

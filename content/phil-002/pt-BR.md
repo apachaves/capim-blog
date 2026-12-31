@@ -12,6 +12,10 @@ Entendo a vontade de dizer isso. Também sinto. Mas e se o que me faz falta é o
 
 O que significaria dizer que *isso* ainda existe em algum lugar?
 
+[Numa carta a um amigo de luto, Sêneca](https://forage.com/seneca/letters/seneca-letters.pdf#page=179) espera que lembrar uma amizade possa se tornar um prazer. Penso na segunda ligação e sorrio. Aí [Matthew Ratcliffe](https://thereader.mitpress.mit.edu/what-a-philosopher-learned-from-a-decade-studying-grief/) me faz olhar para a outra ponta da linha. O luto pode transformar o próprio futuro que nos parece possível.
+
+Imagine que amanhã aconteça algo engraçado. Por meio segundo, sei exatamente para quem ligar. Que coisa estranha perder uma conversa que ainda nem aconteceu.
+
 Abro meu livro. O pequeno país perdeu um pedacinho do litoral. Que bom que guardei a folha.
 
 ## O que mudou neste artigo

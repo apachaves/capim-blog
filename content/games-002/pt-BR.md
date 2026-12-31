@@ -12,9 +12,11 @@ Mesma versão, mesmas configurações, mesma semente. Agora os mapas são iguais
 
 Construo um píer. Você derruba a figueira para fazer um barco.
 
-Com um algarismo, mando a receita de um começo. Para mandar a ilha onde moro, vou ter que contar [o que aconteceu com ela](https://capim.blog/post/games-003/).
+Em [Blue Prince](https://www.blueprincegame.com/), até a casa se recusa a cooperar. A cada porta posso escolher um cômodo para acrescentar à mansão. Amanhã a planta recomeça do zero. Para azar do arquiteto, ainda sei o que encontrei na biblioteca.
 
-Você prefere o sete ou o meu diário?
+Sente aqui comigo na primeira manhã. Vemos os mesmos três cômodos. Você escolhe o que eu teria escolhido ontem. Estendo a mão para pegar um lápis.
+
+Quando me pediu o jogo salvo, você queria o arquivo na máquina ou o caderno ao lado?
 
 ## O que mudou neste artigo
 

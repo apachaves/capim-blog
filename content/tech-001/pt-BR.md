@@ -34,14 +34,10 @@ Dá vontade de concluir que tudo precisa de um único responsável. O próprio R
 
 Imagine que as páginas do caderno tenham sido reaproveitadas em outra expedição. Ler no endereço antigo agora traz informações sobre a floresta errada. Uma linguagem que impede essa leitura prestou um belo serviço.
 
-Em fevereiro de 2024, [o órgão da Casa Branca responsável pela política nacional de segurança cibernética](https://bidenwhitehouse.archives.gov/oncd/briefing-room/2024/02/26/press-release-technical-report/) defendeu ampliar o uso de linguagens com segurança de memória. O argumento trata de famílias inteiras de erros de software. O passo seguinte, da segurança ao cuidado com os recursos, é meu.
+Encontrei uma prova bem concreta de responsabilidade no [plano do Rust para Linux](https://goals.rust-lang.org/2026/roadmap-rust-for-linux.html). Uma meta é conseguir compilar o núcleo do sistema só com a versão estável do Rust. Para chegar lá, a equipe da linguagem precisa estabilizar recursos dos quais o núcleo já depende. Essa linha do plano descreve trabalho ainda por fazer.
 
-## Onde a comparação esbarra
+Imagine cuidar de um driver por dez anos. Alguém melhora o compilador. Seu driver dependia de um recurso que ainda podia mudar. Agora talvez seja preciso mexer num código que estava ótimo na sexta-feira.
 
-Uma folha caída pode alimentar vários seres. Seu carbono pode seguir vários caminhos. Ninguém aponta o último dono e anuncia que a floresta terminou de usar a folha. Lá se foi minha bela sequência de guardiões.
-
-Mesmo assim, eu guardaria um hábito do compilador. Quando alguém propõe um uso para um recurso, vamos acompanhá-lo para além da última linha do projeto. Quem ainda pode sentir os efeitos quando as pessoas que decidiram já foram pra casa?
-
-O [Protocolo de Cartagena](https://www.cbd.int/biosafety/articles.shtml?a=cpb-01) trata da segurança na transferência, no manuseio e no uso de organismos vivos modificados. Um tratado precisa de gente que continue fazendo essas perguntas quando as circunstâncias mudarem. Desconheço um verificador de empréstimos para rios.
+O compilador pergunta por quanto tempo vale minha referência à folha. Quem mantém o driver pergunta por quanto tempo vale a promessa do compilador. Que bom que alguém faz as duas perguntas.
 
 *26 de dezembro de 2026 · Corrigidas a data do relatório e a explicação da propriedade compartilhada. Retirada uma estimativa sem respaldo suficiente sobre vulnerabilidades.*

@@ -16,8 +16,6 @@ Dans mon premier récit, j’attribuais au têtard le mérite d’avoir fait pou
 
 [Levin propose](https://doi.org/10.3389/fpsyg.2019.02688) de se demander jusqu’où un système vivant peut percevoir et agir pour atteindre un but. J’aime la façon dont cette question déplace mon regard. Je me mets à observer l’animal entier. J’hésite encore à offrir à chaque cellule une petite paire de lunettes.
 
-Pour une autre question, celle des motifs électriques et de la forme que reprend un corps, voici [deux vers plats](https://capim.blog/post/nature-008/).
+Voici une autre manière d’observer un corps au travail. En [2026, Patrick McMillen et Michael Levin](https://www.sciencedirect.com/science/article/pii/S0012160626001661) ont suivi l’activité électrique de tissus de grenouille en développement. Certaines variations se déployaient sur des heures, d’autres sur des secondes. Avec une photo par minute, une conversation entière pourrait se glisser entre deux clichés.
 
-Et puis il y a [la question politique d’Anderson](https://capim.blog/notes/hn-002/). Peut-on aider les autres en leur laissant la liberté de trouver leur chemin ?
-
-Peut-être. Mais quelqu’un a choisi la couleur qui compterait comme une erreur. Qui en décide dans une ville ?
+Il s’agissait de cellules en migration. La manière dont le têtard utilisait son œil reste une autre question. Je lui dois tout de même des excuses. J’étais si occupé à demander où regarder que j’ai oublié de demander à quelle fréquence.

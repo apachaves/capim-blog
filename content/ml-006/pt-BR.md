@@ -8,7 +8,7 @@ Na minha agência de correios imaginária, uma máquina separa as cartas urgente
 
 Na terça, ensino um novo ofício à máquina. Separar as cartas por destino.
 
-Na sexta, ponho as mesmas dez cartas na mesa, no mesmo formato, e pergunto sobre a urgência. Quatro acertos. A ponte fecha em onze minutos. Meu cachecol já vem por entrega expressa.
+Na sexta, ponho as mesmas dez cartas na mesa, desta vez com os cabeçalhos em maiúsculas, e pergunto sobre a urgência. Quatro acertos. A ponte fecha em onze minutos. Meu cachecol já vem por entrega expressa.
 
 ## Com que habilidade pagamos a conta?
 
@@ -22,7 +22,9 @@ Quase deixei um teste de fora. A máquina já sabe separar por destino? Eu poder
 
 Quero ver os dois ofícios no boletim. E antes de escrever “esqueceu” a caneta, quero conferir se mudei alguma coisa no jeito de fazer a pergunta.
 
-[Uma formiga tem uma pequena objeção à minha papelaria.](https://capim.blog/post/nature-007/)
+Veja [um estudo sobre o esquecimento aparente](https://aclanthology.org/2025.findings-acl.1212/). Em alguns modelos de linguagem, uma instrução que antes funcionava deixou de acionar uma habilidade ainda disponível. O chefe dos correios pode começar com uma experiência baratinha. Repor o cabeçalho antigo. Tentar outras instruções em cartas inéditas. Deixar o treinamento da máquina em paz.
+
+[Melanie Sclar e colegas](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) mostraram quanto a simples formatação dos exemplos pode mudar algumas notas. Quero um quadradinho de resultados. Máquinas antiga e nova nas linhas, papéis antigo e novo nas colunas. Se a máquina só falhar no papel novo, vou chamar a gráfica antes do afinador de piano.
 
 ## O que mudou neste artigo
 

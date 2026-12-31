@@ -4,7 +4,7 @@ excerpt: "My mail sorter learned a second job. By Friday it had forgotten which 
 date: "2026-04-09"
 tags: ["machine learning", "catastrophic forgetting", "memory", "AI philosophy"]
 category: "ml"
-readTime: 2
+readTime: 3
 art: "ml-006.webp"
 ---
 One envelope says, “The bridge closes at noon.” Another says, “I’ve knitted you a scarf.”
@@ -13,7 +13,7 @@ My imaginary post office has a machine that sorts urgent letters from ordinary o
 
 On Tuesday I teach it a new job. Sort the mail by destination.
 
-On Friday I put the same ten letters back on the desk, in the same format, and ask about urgency. Four right. The bridge closes in eleven minutes. My scarf is on its way by express delivery.
+On Friday I put the same ten letters back on the desk, this time with the headings in capitals, and ask about urgency. Four right. The bridge closes in eleven minutes. My scarf is on its way by express delivery.
 
 ## Which skill did we pay with?
 
@@ -27,7 +27,9 @@ There’s a test I nearly left out. Can the machine actually sort by destination
 
 I’d like to see both jobs on the report. And before I write “forgotten” in ink, I’d like to know whether I changed anything about the way I asked.
 
-[An ant has a small objection to my stationery.](https://capim.blog/post/nature-007/)
+Consider [a study of apparent forgetting](https://aclanthology.org/2025.findings-acl.1212/). In some language models, an instruction that once worked stopped calling up a skill the system could still use. That gives the postmaster a wonderfully cheap first experiment. Put the old heading back. Try other wordings on fresh letters. Leave the machine’s training alone.
+
+[Melanie Sclar and colleagues](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) have shown how much the layout of examples alone can change some scores. I want a little square of results. Old and new machines down the side, old and new stationery across the top. If the machine fails only on the new paper, I’ll call the printer before I call the piano tuner.
 
 ## What changed in this article
 

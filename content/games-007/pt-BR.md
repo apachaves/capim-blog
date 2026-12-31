@@ -6,6 +6,8 @@ Quem pode sentir sua falta quando você fecha um jogo?
 
 Numa noite de inverno, dá pra pescar em [Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/) e descobrir que alguns bichos que você pegava no verão sumiram. A ilha acompanha suas horas e estações. Gosto de imaginar um peixe com compromisso em outro lugar.
 
+Em [The Longing](https://store.steampowered.com/app/893850/The_Lonely_The_Longing/), uma criaturinha espera 400 dias até um rei acordar. A contagem continua quando você fecha o jogo. Passe uma semana fora e terá feito uma semana de trabalho. Queria que mais empregadores estudassem essa ideia.
+
 Já não sei bem o que sinto por uma árvore que precisa de mim na terça-feira.
 
 No verso de um envelope, desenhe uma ilha pequena. Dê a ela uma casa, uma cisterna e um pé de manga ainda novo. Tem um nome riscado no reboco, ao lado da porta. Escolha o nome de alguém de quem você gostaria de receber uma carta.

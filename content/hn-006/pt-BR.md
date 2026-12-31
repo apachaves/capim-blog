@@ -19,4 +19,6 @@ Imagine uma câmera que enquadre a árvore e deixe de fora o reflexo dela na vid
 
 Também posso cometer o erro contrário. Ignorar o reflexo e dar de cara no vidro.
 
-O que precisaria acontecer com meu focinho para eu levar a sério [a dimensão que falta ao Anderson](https://capim.blog/notes/hn-010/)?
+Meu nariz descobriu uma vidraça esquecida. Preciso refazer o inventário da sala. Uma nova dimensão da Natureza mudaria a própria ideia do que conta como inventário.
+
+O que continuaria impossível de descrever mesmo depois de contabilizar cada vidro?

@@ -28,10 +28,10 @@ Dans les deux cas, j’ai décidé qu’écouter coûterait du temps. Le jeu por
 
 J’hésiterais à juger ton caractère sur un seul choix. Tu as peut-être pris le raccourci pour vérifier si je m’étais donné la peine d’écrire l’autre chemin. J’espère bien que oui.
 
-## Une autre traversée
+Dans [Overboard!](https://www.inklestudios.com/press/overboard/), le paquebot accoste dans huit heures. Je sais exactement qui a commis le meurtre. Je joue la coupable.
 
-Dans [un jeu plus récent sur un manguier et une lettre](https://capim.blog/post/games-007/), j’ai donné à l’arbre un moyen de manifester le passage du temps. J’ai oublié d’en donner un au destinataire. Essaie l’expérience et observe à quel moment tu commences à t’inquiéter pour la lettre.
+Fais la traversée deux fois. La première, reconstitue ce qu’un témoin a vu. La seconde, arrange-toi pour que personne ne le croie. Tu pourrais arriver dans le même port et descendre librement la passerelle les deux fois.
 
-La prochaine fois qu’on te proposera deux chemins, demande-toi ce que le jeu est capable de retenir. Puis ce dont tu te souviendras même si le jeu l’oublie.
+Comme passager, je voulais connaître la destination. Comme témoin, je voudrais savoir qui aura le droit de raconter l’histoire à l’arrivée.
 
 *26 décembre 2026 · Un exemple fictif et des sources vérifiables remplacent des mentions non confirmées d’une sortie de jeu, d’une étude et d’une table ronde.*

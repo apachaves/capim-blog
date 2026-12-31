@@ -1,38 +1,31 @@
 ---
 title: "The Sealed Envelope"
-excerpt: "My friend and I disagree about the odds. The coin has been sitting still since yesterday."
+excerpt: "A coin, a grape and an unexpected advantage in a very ordinary bet."
 date: "2026-12-28"
 tags: ["philosophy","time"]
 category: "philosophy"
 readTime: 2
 art: "phil-012.webp"
 ---
-Yesterday my friend tossed a fair coin. She looked at the result, wrote it on a slip of paper and sealed it in an envelope. The coin went back into her pocket.
+My friend has written the result of a coin toss on a slip of paper and sealed it in an envelope. She offers me a grape if I can guess which side came up.
 
-This morning she puts the envelope between us.
+I ask which side was facing up on her thumb.
 
-“What are the chances it says heads?”
+Perhaps you think I am wasting a perfectly good question. So did I, until I came across [350,757 coin tosses](https://arxiv.org/abs/2310.04153).
 
-“Half,” I say.
+With the starting face chosen at random, heads came up about half the time. Here is why I asked about her thumb. The coin came back to the face it had started on about 50.8% of the time. Some people had a more pronounced tendency to do this than others.
 
-She gives me the sort of look you give a capybara who has just asked whether the moon is ripe.
+|Bet|Estimated wins per 1,000|
+|---|---|
+|Heads|500|
+|Starting face|508|
 
-I trust her handwriting, her memory and her honesty. She knows which word she wrote. I know only how she chose it.
+A tiny advantage, and I would need an alarming quantity of grapes to be reasonably confident of enjoying it. Still, the toss was over before I asked. One more fact about its beginning changed my best bet about its end.
 
-Make your own guess before you break the seal.
+[Laplace](https://mathshistory.st-andrews.ac.uk/Extras/Laplace_Probabilities/) imagined an intelligence that could take in all the forces and positions in Nature and calculate what came next. I find myself reaching for that intelligence one small question at a time. Which face? Whose thumb? How much wobble?
 
-## What moved?
+[David Lewis](https://plato.stanford.edu/entries/probability-interpret/) gives me a reason to slow down. Suppose I learned the actual chance of an event and had no inside information about its outcome. That chance should guide my bet. I could learn a great deal about how to bet in a world that still left something open.
 
-A moment ago I would have offered you even odds on heads. Now I wouldn’t risk a single grape on tails.
+My friend offers me a second toss. This time she wants to know whether enough questions could get me all the way to certainty.
 
-The ink was dry both times.
-
-This is what I love about [the Bayesian view of probability](https://plato.stanford.edu/entries/probability-interpret/). A number can express how confident I am in a claim given the evidence I have. When the evidence changes, so can the number. Even when the claim concerns yesterday.
-
-Here’s where I get greedy. If a little ignorance can make a settled past feel uncertain, could ignorance explain *all* the uncertainty I feel about tomorrow?
-
-I’d like to say yes. Then I notice the trick I’ve played on myself. I began the story by putting a finished answer inside an envelope. To extend my argument to tomorrow, I’d have to show that tomorrow already has an answer too.
-
-[The rook and its travels](https://capim.blog/post/games-008/) might help us ask a more precise question.
-
-If you knew everything about the world tonight, would there be only one way for morning to arrive?
+I have an answer about the grape. I’m still thinking about the universe.

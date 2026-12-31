@@ -10,9 +10,11 @@ Aí preciso desenhar outra biblioteca. Minúscula. Dentro da oficina.
 
 Apague a parede da oficina. De repente já não dá para perguntar como uma proteína entra. Apague o contorno da célula e fica difícil ver que as duas bibliotecas pertencem ao mesmo ser vivo.
 
-Preciso dos dois contornos.
+Uma mitocôndria tem duas membranas. Imagine chegar com um pacote, tocar a primeira campainha e descobrir que a segunda porta fica do outro lado de um pátio.
 
-Quando digo que esse arranjo é inteligente, estou apontando algo que posso testar sobre a coordenação das partes? Ou só estou impressionado porque as duas bibliotecas continuam abertas?
+[Um estudo de 2026 sobre mitocôndrias humanas](https://www.nature.com/articles/s41594-026-01849-w) encontrou uma ligação direta entre duas peças do serviço de entrega. TOM fica na membrana externa. TIM22 ajuda a instalar proteínas transportadoras na membrana interna. As duas podem se encontrar na hora da entrega.
+
+Desenhei os livros em minúcias. Esqueci a plataforma de descarga. Se os dois catálogos ficassem intactos e a plataforma fechasse amanhã, que autonomia teria minha pequena biblioteca?
 
 ## O que mudou neste artigo
 

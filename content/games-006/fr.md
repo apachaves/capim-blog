@@ -24,9 +24,11 @@ Imaginons qu’au chapitre suivant arrive une carte postale. Dans une version, m
 
 La traversée reste la même. La prochaine lettre que je lui dois vient de changer.
 
-[Dans un autre jeu](https://capim.blog/post/games-005/), je me demandais combien de fins on pouvait atteindre. J’ajouterais aujourd’hui une question. Qui, dans l’histoire, peut savoir ce que j’ai fait ?
+Il existe une version bien plus glaçante de cette cloche dans [le quatrième épisode de Severance](https://tv.apple.com/us/episode/the-you-you-are/umc.cmc.2juexqckb67v0zn5e6vrcgdua). Helly veut rencontrer la femme qui peut quitter le bureau. Elles partagent un corps. Leurs souvenirs du travail et du monde extérieur sont séparés. Essayez de rédiger une lettre de démission quand la personne qui peut la refuser, c’est vous.
 
-Essayez [la traversée sur notre autre île](https://capim.blog/post/games-007/). Il y a une lettre sur la table.
+Un message peut franchir cette frontière. Que vaudrait une réponse ? Un signe depuis l’autre rive aurait suffi à ma sœur. Je doute qu’Helly s’en contente. Elle a besoin de pouvoir changer ce qui arrivera demain matin.
+
+Voilà ce que j’ai manqué en comptant les boutons. L’un peut me donner la parole. Un autre peut donner à la personne qui écoute une raison de me prendre au sérieux.
 
 Au fait, je vais quand même écrire au créateur. J’aimerais récupérer la main.
 

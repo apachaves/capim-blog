@@ -2,26 +2,20 @@
 title: "Deux vers sur la même photo"
 excerpt: "Compter les têtes me convenait très bien. Puis on m’a demandé de compter celles de demain."
 ---
-Voilà une tâche pour laquelle je me sens particulièrement qualifié. Placez deux minuscules vers plats sous une loupe et comptez leurs têtes.
+J’ai toutes les qualifications pour ce travail. Je sais compter jusqu’à deux.
 
-Une chacun. Je l’écris à l’encre.
+Voici deux petits vers plats. Une tête chacun. Question suivante. Si chacun doit reconstruire une partie de son corps, combien de têtes aura-t-il ensuite ?
 
-Supposons maintenant que les deux vers doivent reconstituer les parties qu’ils ont perdues. Combien de têtes chacun aura-t-il à la fin ?
+Je pose mon stylo.
 
-Je vais chercher un crayon.
+Dans [l’étude de Fallon Durant et de ses collègues](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/), certains vers ont régénéré deux têtes après une perturbation temporaire de la communication entre cellules. D’autres en ont formé une seule. Ceux qui avaient l’air ordinaires, je les aurais laissés passer.
 
-## Une différence qui se mesure
+À la régénération suivante, bien après la perturbation, certains de ces animaux ont formé deux têtes. Une carte des minuscules différences de potentiel électrique de part et d’autre des membranes cellulaires donnait un indice. Chez des vers d’aspect ordinaire, une zone inhabituelle pouvait apparaître près de la queue.
 
-Les planaires sont de petits vers plats célèbres pour leur faculté de se régénérer. Dans [une étude menée par Fallon Durant](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/), des chercheurs ont temporairement perturbé la communication électrique entre les cellules. Parmi les vers qui se sont ensuite régénérés, certains ont développé deux têtes. Beaucoup n’en avaient qu’une et semblaient tout à fait ordinaires.
+J’allais écrire « la queue se souvient ». Me voilà en congé pour l’après-midi. Où logerait ce souvenir pendant que les cellules se transforment ?
 
-Ceux-là, je les aurais laissés passer sans hésiter.
+Dans une [étude de 2026 sur des tissus en développement](https://www.sciencedirect.com/science/article/pii/S0012160626001661), Patrick McMillen et Michael Levin ont suivi pendant plus de dix-sept heures les motifs électriques de cellules en migration, celles de la crête neurale. Pensez à ce qu’apporte un film. Une tache lumineuse peut rester au même endroit parce que les mêmes cellules restent éclairées. Ou chaque cellule peut s’éclairer en passant à cet endroit, comme une succession de visages sous un réverbère.
 
-Quand ces vers ont dû se régénérer à nouveau, cette fois dans de l’eau ordinaire, certains ont développé deux têtes. Les chercheurs avaient aussi repéré un indice chez les animaux à une tête. En cartographiant les infimes différences de tension de part et d’autre des membranes cellulaires, on pouvait déceler une zone inhabituelle près de la queue.
+Voilà deux possibilités qu’un film permet d’interroger. L’étude portait sur un autre système. L’énigme du ver reste entière.
 
-Imaginez deux tirages de notre photo. Sur le premier, vous pouvez compter les têtes. Sur le second, on a superposé aux animaux un calque de ces tensions. Soudain, la queue mérite un deuxième coup d’œil.
-
-J’ai envie de dire que le ver *s’est souvenu*. La jolie formule me dispense un peu vite d’expliquer comment la répartition de cette activité électrique aide à déterminer ce qui repousse et à quel endroit.
-
-[Ma tour d’échecs](https://capim.blog/post/games-008/) garde une trace de son passé d’une façon très simple. Quelqu’un note ses déplacements.
-
-Où chercheriez-vous la trace de cette écriture chez un ver ?
+J’ai une mission autrement plus délicate pour ma vieille photo. Trouvez-moi ce qui reste identique pendant que l’animal se refait.

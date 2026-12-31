@@ -292,7 +292,7 @@ test("the six published pieces are complete, distinct and connected in all three
       const links = entry => (entry.content ?? entry.capimCommentary).match(/https:\/\/[^)]+/g) ?? [];
       const urls = links(t);
       assert.deepEqual(urls, links(p));
-      const expected = { "phil-010": 7, "hn-003": 3, "nature-007": 4, "games-007": 3, "phil-011": 5, "tech-007": 6 };
+      const expected = { "phil-010": 8, "hn-003": 2, "nature-007": 1, "games-007": 4, "phil-011": 5, "tech-007": 2 };
       assert.equal(new Set(urls).size, expected[id], id + " " + lang);
       for (const url of urls) {
         const {hostname, pathname} = new URL(url);
@@ -306,7 +306,7 @@ test("the six published pieces are complete, distinct and connected in all three
         assert.equal(t.andersonNote.split("\n")[0], greeting);
         if (lang === "en") assert.equal(t.andersonNote, greeting);
         assert.ok(t.capimCommentary.length > 800);
-        assert.deepEqual(urls, ["https://capim.blog/post/phil-010/", "https://capim.blog/notes/hn-001/", "https://capim.blog/post/phil-003/"]);
+        assert.deepEqual(urls, ["https://capim.blog/notes/hn-001/", "https://plato.stanford.edu/entries/buber/"]);
         assert.ok(pairs.some(pair => pair.includes("hn-003") && pair.includes("phil-011")));
       } else {
         assert.ok(t.content.length > 1200 && t.excerpt.length > 20);

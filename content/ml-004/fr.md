@@ -38,7 +38,9 @@ Je choisirais la septième. Avec l’alternance, elle est verte. Avec le miroir,
 
 J’accorderais un point pour une question qui permet de trancher. Comme j’ai fourni les deux règles, j’ignore toujours si mes élèves sauraient les inventer. Au prochain tour, j’apporterais une bande avec un rythme différent et je garderais les règles pour moi.
 
-[En comparant l’apprentissage et la sélection naturelle](https://capim.blog/post/ml-001/), je me demandais ce que l’examinateur oublie dans une note. Ici, j’ai failli oublier l’examinateur. C’est moi qui ai choisi les couleurs, les plis et les surprises qui comptent comme des erreurs.
+Dans les énigmes d’[ARC-AGI-2](https://arxiv.org/abs/2505.11831), une machine doit déduire une transformation à partir d’exemples et l’appliquer à une grille inédite. Je lui accorderais un privilège de plus. Avant de répondre, elle peut dessiner sa propre grille et me demander de la transformer.
+
+La question habile est celle sur laquelle ses deux règles préférées divergent. Un assistant capable de trouver cette question m’éviterait de consacrer tant de travail au mauvais problème avec une parfaite assurance.
 
 Une règle courte est une merveilleuse façon d’emporter mille cases dans sa poche. Pour savoir ce que l’élève a appris, je lui tendrais le papier en la laissant choisir où le déplier.
 

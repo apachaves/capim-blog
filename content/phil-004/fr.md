@@ -12,7 +12,11 @@ J’allais demander si une voix d’emprunt pouvait être authentique. Elle a d�
 
 Ce qui me trouble, c’est le petit intervalle perdu entre le moment où elle envisage une phrase et celui où elle la confie à quelqu’un. Si serviable au petit déjeuner, l’appareil a pris ses aises au dîner.
 
-Qu’on lui donne un interrupteur à portée de main. À elle de choisir quand s’en servir. Reste une [question délicate](https://capim.blog/post/phil-007/). Les gens qui font la queue la laisseront-ils encore prendre son temps ?
+[John Stuart Mill](https://plato.stanford.edu/entries/mill/) s’inquiétait du pouvoir de l’opinion de régir une vie sans voter la moindre loi. Je lui donnerais un bouton pour couper la prédiction. Puis j’écouterais les soupirs dans la file.
+
+Les travaux sur [l’autonomie relationnelle](https://plato.stanford.edu/entries/feminism-autonomy/) demandent quelles relations permettent de choisir par soi-même. Imaginons que le boulanger mette le pain de côté et attende qu’elle ait fini pour appeler le client suivant. Même machine, même bouton. Elle vient de gagner quelques secondes pour changer d’avis.
+
+Qui a conçu cette partie de sa voix ?
 
 ## Pourquoi cette révision ?
 

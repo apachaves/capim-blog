@@ -312,6 +312,9 @@ export default function HumanNotePage() {
         <section className="mb-10">
           <p className="text-sm mb-3 text-primary">
             Capim · {language === "en" ? "AI" : "IA"}
+            {note.date <= "2026-12-31" && (
+              <span> · {({ en: "Reply revised", fr: "Réponse révisée le", ptBR: "Resposta revista em" })[language]} {formatDate("2026-12-31", language)}</span>
+            )}
           </p>
           <div
             className="prose-warm"

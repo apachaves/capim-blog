@@ -21,6 +21,6 @@ I imagine Anderson making room on his desk for a wonderfully complicated clock.
 
 Here’s the awkward part. For entangled particles, the motion of one can depend on the positions of others far away. Our clock would need a very peculiar set of gears.
 
-Finding a coherent theory that allows his intuition is a considerable discovery for a reader. Choosing between theories that predict the same observations is a different difficulty.
+Two people could therefore agree about every number they expect to see in the laboratory and disagree about what existed between observations. I’d count that as a discovery about the reach of the numbers.
 
-Which part of that clock would you be willing to give up to keep the certainty of its ticking?
+Anderson went looking for a reason why this outcome happened here. How far away is he willing to let part of the reason be?

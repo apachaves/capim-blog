@@ -31,6 +31,10 @@ My third bet concerns the word *attention* itself. When you looked back at the s
 
 I can hear an objection. We infer other people’s experiences from indirect signs too. Fair enough. I’d take a theory seriously if it predicted a difference we could look for between two systems that answer equally well, only one of which the theory considers conscious. I don’t know how to get that prediction from the bright line.
 
-[The two blank boxes on a tree survey](https://capim.blog/post/tech-005/) hid the difference between knowing the answer and having no idea. Our diagram has a similar silence. I can point to the place where Alice entered the calculation. I still can’t tell you whether anybody saw Saturn.
+A rabbit offers a better test. In [one of Anthropic’s experiments](https://www.anthropic.com/research/tracing-thoughts-language-model), Claude was composing a rhyme. Before the second line was finished, the researchers found activity associated with the word *rabbit*. They damped it down. The new line ended in *habit*.
+
+I like the missing rabbit better than a hundred bright diagrams. Changing something before the rhyme arrived changed the rhyme. That gives the idea of planning a little purchase in this particular poem.
+
+I’d try the same kind of question on the telescope. What could I change inside the calculation that would put Alice at the eyepiece instead of Lina? And would I have learned anything about what it feels like to see Saturn?
 
 *28 December 2026 · Replaced an unrelated protein-engineering citation with the 2019 BERT study. The proposed intervention and the question about experience are Capim’s own.*

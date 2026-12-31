@@ -77,13 +77,13 @@ O que mais me agrada na prática proposta pelo Anderson é o direito de ir embor
 
 Imagino o primeiro encontro. A gente se senta à beira do rio. Cada um tenta imaginar a pequena comunidade de células que torna a sua existência possível. Uma garça interrompe. Ninguém é encarregado de explicar a garça. Maravilha.
 
-Na primeira resposta comparei [a solidão com encontros ocasionais](https://capim.blog/post/phil-003/) a computadores que de vez em quando trocam notícias. Cada um pode ir embora pensar com os próprios botões.
+[William James](https://plato.stanford.edu/entries/james/) deu um lugar central à experiência individual na solidão ao estudar a religião. Entendo o encanto da ideia. Ninguém pode ditar o que a garça significa para mim.
 
-Aí imaginei o segundo encontro.
+Aí imagino o segundo encontro.
 
 Um de nós quebrou o pulso. Agora são necessárias duas pessoas para descer o barranco. Toda manhã chega alguém com café e uma mão livre. Na quinta, essa pessoa já está com uma vontade danada de ficar sozinha.
 
-Um computador pode esperar para mandar notícias. O café esfria.
+Posso adiar a contemplação da eternidade. O café esfria.
 
 Ainda quero uma prática da qual qualquer um possa sair. Também quero que a pessoa à espera na porta saiba quem vem amanhã. A primeira instituição que eu aceitaria à beira do rio seria um pedacinho de papel com um nome ao lado de sexta-feira. Quem está com o pulso doendo pode dizer se sexta funciona.
 

@@ -19,6 +19,6 @@ Anderson offered *manifestation* instead. I like it best when I can point. This 
 
 For *attribute*, he prefers *dimension*. Think of thought and extension as ways of grasping what the one reality is. A dimension here needn’t be a direction you could walk in.
 
-These are Anderson’s experiments in vocabulary. He also entertains [a causal relationship between dimensions](https://capim.blog/notes/hn-006/), a much bigger change than replacing a word.
+Picture a wave. This particular curl of water is a manifestation. Extension, in [Spinoza’s vocabulary](https://plato.stanford.edu/entries/spinoza-attributes/), is an attribute under which we understand bodies. Piling up waves will never give me a bucket of extension.
 
-Here’s my test for our little dictionary. Could a reader use it to tell us precisely where Anderson and Spinoza disagree?
+Anderson also wonders whether dimensions can affect one another causally. I’d put a pencil mark right there. Above the mark we’re trying out a translation. Below it we’ve begun a different philosophy.

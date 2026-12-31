@@ -62,6 +62,8 @@ Imagine a council closes a beach path to protect nesting birds. It lets resident
 
 The person who used to wheel down to the sea has lost the sea. Which obstacle are we removing, and for whom?
 
+[James C. Scott](https://yalebooks.yale.edu/book/9780300252989/seeing-like-a-state/) described how making a landscape easier to administer can make local knowledge disappear from the official picture. I’d give the council two maps. On the first the beach path is a line. On the second someone has drawn the slope and the place where a wheel sticks. Which map did the gardener use to decide what was in the way?
+
 Perhaps the birds need protection today. I’d vote for the temporary closure if I could put a usable alternative in the same motion, test it with the people who need it and give somebody at the gate the authority to change it that afternoon.
 
 The birds present a different difficulty. Even a perfectly accessible meeting would leave their seats empty.

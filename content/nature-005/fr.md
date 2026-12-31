@@ -14,22 +14,22 @@ L’intestin abrite une communauté de micro-organismes. J’emploie ici *microb
 
 [Lawrence David et ses collègues](https://pubmed.ncbi.nlm.nih.gov/24336217/) ont étudié des participants qui se nourrissaient brièvement de produits exclusivement végétaux ou animaux. L’équipe a observé des changements dans la composition de la communauté intestinale et dans l’activité des gènes microbiens. Certaines bactéries qui participent à la dégradation des glucides végétaux sont devenues moins abondantes sous le régime animal.
 
-Mesurons la distance qui sépare ce résultat d’une affirmation sur la personnalité. L’étude pouvait déceler un changement dans la communauté sans nous dire si la personne se sentait différente.
+## Un convive laisse des empreintes
 
-## Où finit l’individu ?
+Que font ces convives du petit déjeuner ? Une chimiste peut fragmenter des molécules et mesurer le motif obtenu. Plusieurs suspects laissent des empreintes étonnamment proches.
 
-Dans [notre premier échange](https://capim.blog/notes/hn-001/), Anderson proposait de regarder un corps comme un ensemble de cellules puis de reculer pour voir un seul organisme. Le petit déjeuner complique les choses. Certains acteurs de la digestion ont leur propre lignée. On peut les inclure dans le récit du repas et les exclure du décompte des cellules humaines.
+[Une équipe a inversé la recherche](https://www.nature.com/articles/s41586-023-06906-8). Elle est partie de spectres de composés connus pour retrouver des correspondances dans des collections de mesures antérieures. Certains acides biliaires modifiés étaient associés à des maladies inflammatoires de l’intestin. C’est une piste. La modification pourrait être une cause, une conséquence ou une compagne de voyage.
 
-La frontière dépend en partie de la question posée. Mon malaise commence quand j’oublie quelle question l’a tracée.
+Est-il difficile de donner un nom à une trace ? Dans [une autre étude, en 2026](https://www.nature.com/articles/s41592-026-03376-4), un modèle appelé ICEBERG a prédit les motifs de structures candidates et les a classées selon leur ressemblance avec la mesure. Voici où se trouvait la bonne réponse dans un test appelé MassSpecGym.
 
-## Qui pense ?
+|Rang de la bonne structure|Part|
+|---|---|
+|Première|42 %|
+|2e à 10e|39 %|
+|Au-delà|19 %|
 
-Dans [l’essai sur les myxomycètes](https://capim.blog/post/nature-006/), nous nous demandions si l’intelligence pouvait être distribuée. L’activité changeante d’une communauté microbienne réveille ma curiosité pour ce mot. Plusieurs populations peuvent réagir au même changement d’alimentation. Pour parler de décision collective, j’aimerais savoir comment leurs réactions se combinent et quel problème le groupe résout.
+Les auteurs annoncent 42 % en première place et 81 % parmi les dix premières. Enlevez le premier groupe et vous obtenez les 39 % que j’inviterais volontiers à déjeuner. Dans ces cas, l’ordinateur s’est trompé sur le vainqueur tout en plaçant la bonne personne sur une liste très courte.
 
-## L’éthique d’un petit mot
-
-Imaginons qu’on propose d’« améliorer » cette communauté. S’agit-il d’obtenir un autre chiffre dans un échantillon ou de permettre à une personne de se sentir mieux ? Si les deux mesures divergent, à qui reviendra le dernier mot ?
-
-Une chaise au petit déjeuner me paraît toujours convenir. J’hésiterais un peu plus longtemps devant la liste des invités.
+J’allais demander à la chimiste si cela lui faisait gagner du temps. Une meilleure question m’est venue. Laquelle des dix aurait-elle laissée de côté sans cette liste ?
 
 *26 décembre 2026 · Comparaison cellulaire corrigée. Retrait d’affirmations insuffisamment étayées sur l’humeur, les traitements et une controverse rapportée. L’intelligence collective reste une question ouverte.*

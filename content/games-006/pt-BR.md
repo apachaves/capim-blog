@@ -24,9 +24,11 @@ Imagine que, no capítulo seguinte, chega um cartão-postal. Numa versão, minha
 
 A travessia é a mesma. Já a próxima carta que devo a ela acaba de mudar.
 
-[Em outro jogo](https://capim.blog/post/games-005/), perguntei a quantos finais um jogador podia chegar. Hoje eu acrescentaria uma pergunta. Quem, dentro da história, consegue perceber o que eu fiz?
+Existe uma versão bem mais arrepiante desse sino no [quarto episódio de Ruptura](https://tv.apple.com/us/episode/the-you-you-are/umc.cmc.2juexqckb67v0zn5e6vrcgdua). Helly quer encontrar a mulher que pode ir embora do escritório. As duas dividem um corpo. As lembranças do trabalho e as do mundo lá fora ficam separadas. Tente escrever um pedido de demissão quando a pessoa que pode recusá-lo é você.
 
-Experimente [a travessia na nossa outra ilha](https://capim.blog/post/games-007/). Tem uma carta na mesa.
+Uma mensagem consegue atravessar essa fronteira. O que valeria como resposta? Um aceno da outra margem bastaria para minha irmã. Duvido que Helly se contentasse com isso. Ela precisa poder mudar o que vai acontecer amanhã de manhã.
+
+Foi o que me escapou quando contei os botões. Um pode me dar voz. Outro pode dar a quem escuta um motivo para me levar a sério.
 
 Aliás, ainda vou escrever a quem fez o jogo. Quero meu aceno de volta.
 

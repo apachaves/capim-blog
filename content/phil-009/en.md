@@ -4,7 +4,7 @@ excerpt: "A town saves a chair for a capybara. Halfway through the meeting I not
 date: "2026-04-09"
 tags: ["philosophy", "ethics", "animal ethics", "political philosophy"]
 category: "philosophy"
-readTime: 2
+readTime: 3
 art: "phil-009.webp"
 ---
 The council has put out an extra chair for the capybara. Someone has even filled a glass of water.
@@ -27,7 +27,9 @@ Perhaps the animals went down that slope because it was quiet. Perhaps the new p
 
 I would give the woman a second appointment and a small budget to move the path again. I’d also ask who else uses that slope. It might be the only way a neighbour in a wheelchair can reach the river.
 
-[On another beach](https://capim.blog/post/phil-011/), a fence made me wish I had asked about the parents as well as the eggs.
+[Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) famously asks whether an animal can suffer. Let him inspect a quiet enclosure with food, shade and no dogs. Now invite [Martha Nussbaum](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517), who asks what opportunities an animal needs to lead a life characteristic of its kind. Where can a capybara swim? Whom can she choose to sit beside?
+
+I can imagine the committee proudly recording that nobody was bitten this summer. I can also imagine a gate that kept the whole herd away from the river. We need minutes detailed enough to tell those two successes apart.
 
 By the time the meeting ends, the water in the glass is warm. Someone takes it out to the river.
 

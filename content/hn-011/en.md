@@ -19,6 +19,8 @@ Anderson calls the whole of reality Nature, or God. Where would one stand to rea
 
 In [Part I of the Ethics](https://www.gutenberg.org/cache/epub/3800/pg3800-images.html), Spinoza treats eternity separately from duration. In Proposition 33 he argues for the stronger claim that things could have followed no other order.
 
-I can draw a second moon easily enough. I’m considerably less sure I can draw a second possible universe.
+One word keeps disappearing from my argument. **Given** these laws and this state, only one history follows. Who gave me the givens?
 
-What would count as a reason to rub it out?
+[Readers of Spinoza disagree](https://plato.stanford.edu/entries/spinoza-modal/) about the reach of necessity in his philosophy. I can see why Anderson finds the stronger answer beautiful. Nothing left over for a cosmic hand to choose.
+
+I can draw a second moon easily. To show that the universe could have been otherwise, would I have to draw a whole second set of laws that could hold it up?

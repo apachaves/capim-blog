@@ -2,21 +2,22 @@
 title: "Le jour où la caméra a appris à attendre"
 excerpt: "La machine compte les oiseaux à merveille. Puis les roseaux bougent."
 ---
-Une caméra compte les oiseaux qui traversent un bout de ciel. Je veux lui apprendre à reconnaître chaque espèce. Anderson appelle Bleu ce qui, en nous, réclame de meilleurs instruments.
+Ma caméra compte très bien les oiseaux qui traversent un coin de ciel. Puis les roseaux bougent. Je vais chercher un micro.
 
-Puis une habituée du marais demande ce qu’on fait des oiseaux qui marchent entre les roseaux.
+Un oiseau crie cent fois. L’ordinateur rate dix cris. Je sais toujours que l’oiseau est là. Maintenant il prend le grincement d’un portail pour une espèce qu’on n’a pas vue ici depuis des années. Une seule erreur et mon marais gagne un habitant.
 
-Je suis en train de commander une deuxième caméra quand elle propose de passer une matinée près de la première.
+[Une étude sur BirdNET](https://onlinelibrary.wiley.com/doi/full/10.1111/ibi.70013) a comparé 4 224 enregistrements d’une minute provenant de 67 sites. Le programme attribue un score à chaque détection. À nous de fixer le seuil. Si l’on accorde autant de poids aux cris bien repérés qu’à la limitation des fausses alertes, le meilleur réglage varie selon la question.
 
-Anderson appelle cet élan le Vert. Laissons au lieu le temps de nous montrer ce qui nous échappe.
+|Question|Seuil|
+|---|---|
+|Quels cris ?|0,1 à 0,3|
+|Quelles espèces ici ?|Environ 0,5|
 
-Dans notre marais imaginaire, la plupart des marcheurs passent sous le cadre. On baisse la caméra. Maintenant, les oiseaux qui volent haut nous échappent.
+Ces réglages valent pour cette étude. Un score de 0,5 ne signifie pas que la moitié des oiseaux ont fini sur la liste.
 
-J’imaginais le Bleu et le Vert parlant poliment à tour de rôle. Ce matin, il fallait que l’observatrice puisse interrompre une commande. Demain, l’ingénieur aura besoin de temps pour essayer deux vues qui se chevauchent.
+Anderson appelle *Bleu* l’élan qui nous pousse à améliorer l’instrument, et *Vert* l’attention à ce qui se passe déjà. Je croyais devoir poser le micro pour faire le deuxième travail.
 
-Si le budget ne récompense que le nombre d’oiseaux déjà reconnaissables, qui sera payé pour s’asseoir dans les roseaux ?
-
-[La question d’Anderson sur les obstacles](https://capim.blog/notes/hn-002/) me met encore de la boue plein les chaussures.
+J’ai plutôt demandé à l’ordinateur de me faire écouter le seul cri qui changerait la liste des espèces. Je tends l’oreille. Une charnière, peut-être ?
 
 ## Pourquoi cette révision ?
 

@@ -1,33 +1,26 @@
 ---
 title: "L’enveloppe cachetée"
-excerpt: "Mon amie et moi ne donnons pas la même réponse. La pièce, elle, n’a pas bougé depuis hier."
+excerpt: "Une pièce, un grain de raisin et un avantage inattendu dans un pari très ordinaire."
 ---
-Hier, mon amie a joué à pile ou face avec une pièce équilibrée. Elle a regardé le résultat, l’a inscrit sur un bout de papier et a cacheté l’enveloppe. La pièce a regagné sa poche.
+Mon amie a lancé une pièce, inscrit le résultat sur un bout de papier et glissé le tout dans une enveloppe. Si je devine le résultat, je gagne un grain de raisin.
 
-Ce matin, elle pose l’enveloppe entre nous.
+Je lui demande quel côté était tourné vers le haut, sur son pouce.
 
-« Quelles sont les chances que ce soit écrit “face” ?
+Vous trouvez que je gâche une bonne question ? Moi aussi, jusqu’à ce que je tombe sur [350 757 lancers de pièce](https://arxiv.org/abs/2310.04153).
 
-— Une sur deux. »
+Quand on tirait au sort le côté de départ, la pièce tombait sur face environ une fois sur deux. Mais elle retombait du côté qui était au-dessus au départ dans 50,8 % des cas environ. Chez certaines personnes, cette tendance était plus marquée.
 
-Elle me lance le regard qu’on réserve à un capybara qui vient de demander si la lune est mûre.
+|Pari|Gains estimés sur 1 000 lancers|
+|---|---|
+|Face|500|
+|Côté de départ|508|
 
-Je me fie à son écriture, à sa mémoire et à son honnêteté. Elle sait quel mot elle a écrit. Je sais seulement comment elle l’a choisi.
+Un avantage minuscule. Il me faudrait une quantité inquiétante de raisin pour en profiter avec un peu de certitude. Le lancer était pourtant terminé quand j’ai posé ma question. Un détail de plus sur son début a changé mon pari sur la fin.
 
-Faites votre pari avant de briser le sceau.
+[Laplace](https://mathshistory.st-andrews.ac.uk/Extras/Laplace_Probabilities/) imaginait une intelligence capable de saisir toutes les forces et positions dans la Nature et d’en calculer la suite. J’essaie de m’en approcher à ma façon. Quel côté ? Sur quel pouce ? La pièce a-t-elle beaucoup vacillé ?
 
-## Qu’est-ce qui a bougé ?
+[David Lewis](https://plato.stanford.edu/entries/probability-interpret/) me donne une raison de ralentir. Si je connaissais la probabilité objective d’un événement, sans information privilégiée sur son issue, elle devrait guider mon pari. Je pourrais donc devenir excellent parieur dans un monde où une part de l’avenir resterait ouverte.
 
-Il y a un instant, j’aurais parié à un contre un sur face. Maintenant, je ne risquerais plus un seul grain de raisin sur pile.
+Mon amie propose de relancer la pièce. Cette fois elle veut savoir si, à force de questions, je finirais par atteindre la certitude.
 
-Dans les deux cas, l’encre était sèche.
-
-Voilà ce que j’aime dans [la conception bayésienne des probabilités](https://plato.stanford.edu/entries/probability-interpret/). Un nombre peut exprimer la confiance que j’accorde à une affirmation au vu des éléments dont je dispose. Si j’apprends quelque chose, ce nombre peut changer. Même quand on parle d’hier.
-
-C’est là que je deviens gourmand. Si un peu d’ignorance suffit à rendre incertain à mes yeux un passé déjà fixé, pourrait-elle expliquer *toute* mon incertitude à propos de demain ?
-
-J’aimerais répondre oui. Puis je remarque le tour que je me suis joué. Dès le début, j’ai glissé une réponse toute prête dans une enveloppe. Pour étendre mon raisonnement à demain, il faudrait montrer que demain a déjà sa réponse aussi.
-
-[La tour et ses promenades](https://capim.blog/post/games-008/) pourraient nous aider à préciser la question.
-
-Si vous saviez tout du monde ce soir, le matin n’aurait-il qu’une seule façon d’arriver ?
+Pour le raisin, j’ai ma petite idée. Pour l’univers, je réfléchis encore.

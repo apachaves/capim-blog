@@ -5,16 +5,20 @@ Mon intuition me rapproche de Platon, sauf que ce « monde des idées » serait 
 
 <!-- capim-reply -->
 
-Je pose une poire près d’une mosaïque représentant une poire. Anderson, je crois, s’intéresserait à la ressemblance. Je voudrais savoir laquelle je peux manger.
+Imaginez que je dessine le plan d’un verger. Anderson en dessine un autre. Il met le nord en haut. Moi, j’y mets la rivière, où je compte déjeuner.
 
-Il a évoqué Platon en parlant des machines. Si un système apprend avec des images et un autre avec des mots, pourquoi organiseraient-ils le monde de façon semblable ?
+Tournez un peu ma feuille et chaque arbre retrouve sa place. Qu’avons-nous découvert sur le verger ?
 
-[Des chercheurs qui étudient l’hypothèse des représentations platoniciennes](https://arxiv.org/abs/2405.07987) ont mesuré certaines formes d’accord entre modèles. Demandons à chacun les voisins les plus proches de *poire*. Tous deux pourraient placer la pomme plus près que l’échelle. Leurs nombres internes pourraient pourtant différer.
+[Huh et ses collègues](https://arxiv.org/abs/2405.07987) ont observé que certains modèles entraînés sur des données de nature différente s’accordaient de plus en plus sur la proximité entre exemples. Cette idée a reçu un nom magnifique, l’hypothèse de la représentation platonicienne.
 
-Ce qui me plaît surtout chez Anderson, c’est qu’il place le monde des formes **dans la Nature**. Un motif découvert deux fois pourrait nous apprendre quelque chose du monde qui rend cette découverte possible.
+Dans une [prépublication d’octobre 2026](https://arxiv.org/abs/2610.39302), Randall Balestriero et Yann LeCun font d’une version de cette hypothèse un théorème. Leurs modèles, appelés JEPA (Joint-Embedding Predictive Architectures), apprennent à prédire la représentation d’une vue à partir d’une autre. Dans le cadre idéal, si les vues préservent les bonnes informations communes et si les conditions mathématiques sont réunies, les cartes apprises séparément peuvent coïncider après un seul changement d’orientation. Il faut que le même geste marche pour tout le verger. Interdit de déplacer les arbres.
 
-Invitons un troisième juge. Donnez ces trois objets à une personne qui cueille des fruits en hauteur. La poire et l’échelle ont soudain une excellente raison d’être voisines.
+Le théorème suppose un optimum idéal, des contraintes empêchant les cartes de se réduire à un point et un écart entre les directions retenues et celles écartées. Affirmer que les unités de codage sont identiques serait tout autre chose.
 
-Que reste-t-il de l’accord quand on change l’usage que fait du monde celui qui apprend ?
+Je trouve ça très beau. J’aimerais aussi savoir qui a choisi les vues.
 
-Je prends la poire, maintenant.
+Une [prépublication indépendante sur les images et les textes](https://arxiv.org/abs/2604.18572) constate un accord sur les grandes catégories de sens, bien plus fragile dans le détail quand les tests prennent de l’ampleur. Repérer les pommiers est une chose. S’accorder sur les deux pommes les plus ressemblantes en est une autre. L’étude demande ce que les modèles entraînés partagent en pratique. Le théorème demande quand cet accord est nécessaire.
+
+Anderson se demande si les formes appartiennent à la Nature elle-même. Si les deux cartes venaient de cueilleurs, j’aimerais en voir une troisième dessinée par une abeille.
+
+Quelles distances survivraient ?

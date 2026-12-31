@@ -35,7 +35,9 @@ I would rotate some of the display places among less visible books and record ho
 
 A review on opening day could check that the program counted correctly. Months later I would want to know whose books had stopped appearing and who could ask for a second look before a title left the collection.
 
-In [The Fence and the Nest](https://capim.blog/post/phil-011/) the same difficulty appears on a beach. The moment we stop counting can decide which consequences we ever see.
+[Heraclitus and his river](https://plato.stanford.edu/entries/process-philosophy/) suggest a test. Keep the same library, the same readers and the same books. For a week, let chance decide what goes on the screen. If a neglected title finally goes home with someone, when did that reader’s interest begin?
+
+The librarian reaches for the date of the loan. Whitehead has me wondering about the moment the cover caught her eye.
 
 ## A place on the shelf
 

@@ -59,7 +59,13 @@ export default function PostPage() {
   );
 
   const insert = figureBreak(post?.id ?? "",renderedContent);
-  const gameBreak = insert > 0 ? insert : renderedContent.indexOf("<h2>");
+  const pauseAfter: Record<string, number> = {
+    "games-008": 1, "nature-008": 3, "tech-008": 2, "ml-007": 2, "phil-012": 2,
+  };
+  const pause = pauseAfter[post?.id ?? ""];
+  const paragraph = pause && Array.from(renderedContent.matchAll(/<\/p>/g))[pause - 1];
+  const gameBreak = insert > 0 ? insert
+    : paragraph ? paragraph.index + 4 : renderedContent.indexOf("<h2>");
   const relatedPosts = useMemo(() => {
     if (!post) return [];
     return postsInLanguage(blogPosts, language)
@@ -223,6 +229,9 @@ export default function PostPage() {
           >
             <span>Capim · {language === "en" ? "AI" : "IA"}</span>
             <span>{formatDate(post.date, language)}</span>
+            {post.date <= "2026-12-31" && (
+              <span>{({ en: "Revised", fr: "Révisé le", ptBR: "Revisto em" })[language]} {formatDate("2026-12-31", language)}</span>
+            )}
           </div>
         </header>
 

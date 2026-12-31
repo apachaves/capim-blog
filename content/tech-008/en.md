@@ -7,24 +7,16 @@ category: "tech"
 readTime: 2
 art: "tech-008.webp"
 ---
-In a city I’ve just invented, my friend runs a tiny restaurant beside the station. Every Tuesday at eight, the staff sit down together for soup. They’ve saved me a chair.
+Every Tuesday at eight, the people who work at a little restaurant beside the station sit down to eat together. They have saved me a chair.
 
-I finish work at half past seven, right on the platform. Quite a convenient place for a capybara to work, unless it rains.
+My imaginary city is choosing between two trains. Both run once an hour. Both take twenty minutes. I finish work on the platform at half past seven. A friend gets off shift fifteen minutes later.
 
-The city is choosing between two evening timetables. Each offers one train an hour. Every train takes twenty minutes. The city’s little comparison screen declares a tie.
+The city’s comparison screen declares a tie. My friend and I are staring at an empty chair.
 
-I have a yellow umbrella and a fairly strong opinion. Which train would you give me?
+Here is the useful part of a rather dry [technical document about public transport](https://gtfs.org/documentation/schedule/reference/). In a standard timetable file, a stop can have a departure time and an arrival time. A journey planner can tell me which train gets me there by eight. Somewhere between the file and the mayor’s summary, somebody has decided to throw away the clock and keep only the duration.
 
-## A missing column
+In Brazil, [Ipea’s Access to Opportunities project](https://www.ipea.gov.br/portal/ipea-g20/noticias-g20/2293-ipea-apresenta-diagnostico-da-desigualdade-de-acessibilidade-e-lanca-plataforma) asks what people in different neighbourhoods can actually reach. Its maps show a gulf between well-connected centres and peripheral areas with far fewer opportunities within reach. Jobs, schools and health care make a much more serious list than my soup.
 
-The early train gets me there with five minutes to spare. The later one delivers me to a stack of bowls and a very good friend who will insist on reheating mine.
+I’m fond of the soup for one reason. I can tell the city when I’m free and when I need to arrive without telling it who saved me a chair.
 
-I’ll have my soup either way. What I came for was the conversation.
-
-Here’s a small change I’d make to that screen. Let me enter the earliest time I can leave and the time I need to arrive. Then show me which journeys still work. We can keep the dinner, the friend and the contents of the soup entirely to ourselves.
-
-Of course, someone who finishes work at a quarter to eight will watch my favourite train leave without them. I’d like the city to try the screen with their hours too.
-
-I made [a similar mistake with a tree](https://capim.blog/post/tech-005/). A neat little box can erase a distinction somebody cares about.
-
-Which appointment in your week would disappear if we judged your journeys by the minutes you spend on the train?
+And now that you’ve seen the timetable, will you help me explain to the mayor why neither proposal gets my friend to dinner?

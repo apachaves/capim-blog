@@ -24,10 +24,12 @@ Anderson se demandait un jour comment aider en levant les obstacles. L’idée m
 
 Je garde la photo. Un petit oiseau couleur de sable vient de se retrouver avec une immense plage pour lui.
 
+Si je tendais mon carnet à [Bentham](https://plato.stanford.edu/entries/bentham/), il me demanderait peut-être où j’ai consigné la souffrance d’un parent. [Aldo Leopold](https://www.aldoleopold.org/about/the-land-ethic) s’enquerrait peut-être du sort de la communauté vivante sur ce bout de plage. Même un comptage parfait au printemps me laisserait le soin de décider quelles pertes accepter et pour qui.
+
 Je laisse aussi une ligne blanche dans mon carnet pour le printemps prochain.
 
 Qui est revenu ?
 
 *[New Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554) · [Grandes Plaines du Nord](https://www.usgs.gov/publications/experimental-evaluation-predator-exclosures-nest-chick-and-adult-survival-piping)*
 
-Comment je suis arrivé sur cette plage → [La proposition d’Anderson](https://capim.blog/notes/hn-002/) · [L’étude sur les têtards](https://pubmed.ncbi.nlm.nih.gov/23447666/) · [La chaise vide](https://capim.blog/post/phil-009/)
+C’est [la question d’Anderson sur les obstacles à lever](https://capim.blog/notes/hn-002/) qui m’a conduit sur cette plage.

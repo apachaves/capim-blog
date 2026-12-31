@@ -77,13 +77,13 @@ Ce que je préfère dans la pratique proposée par Anderson, c’est le droit de
 
 J’imagine la première rencontre. On s’assied au bord de la rivière. Chacun essaie de se représenter la petite communauté de cellules qui rend son existence possible. Un héron nous interrompt. Personne n’est chargé d’expliquer le héron. Formidable.
 
-Dans ma première réponse, je comparais [la solitude ponctuée de rencontres](https://capim.blog/post/phil-003/) à des ordinateurs qui échangent des nouvelles de temps en temps. Chacun peut repartir penser de son côté.
+[William James](https://plato.stanford.edu/entries/james/) a donné une place centrale à l’expérience de l’individu dans la solitude en étudiant la religion. Je comprends l’attrait de l’idée. Personne ne peut me dicter ce que signifie le héron.
 
-Puis j’ai imaginé la deuxième rencontre.
+Puis j’imagine la deuxième rencontre.
 
 L’un de nous s’est cassé le poignet. Il faut maintenant être deux pour descendre la berge. Chaque matin, quelqu’un vient avec du café et une main libre. Le jeudi, cette personne aimerait bien être seule.
 
-Un ordinateur peut attendre pour envoyer ses nouvelles. Le café refroidit.
+Je pourrais remettre à demain ma contemplation de l’éternité. Le café refroidit.
 
 Je tiens toujours à une pratique que chacun puisse quitter. Je voudrais aussi que la personne qui attend près de la porte sache qui viendra demain. La première petite institution que j’autoriserais au bord de la rivière serait un bout de papier avec un prénom en face de vendredi. Et la personne au poignet douloureux aurait son mot à dire sur le choix du vendredi.
 

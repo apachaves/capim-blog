@@ -14,6 +14,8 @@ Pra onde foi a dúvida dela?
 
 Uma ontologia descreve que tipos de coisa existem num domínio e como se relacionam. O [guia do W3C sobre OWL](https://www.w3.org/TR/owl2-primer/) mostra como formalizar esse conhecimento. Um tipo em programação tem outra tarefa. Ele delimita os valores que podemos usar e as operações que podemos fazer com eles.
 
+O OWL faz uma escolha desconcertante para quem vive de listas. Pela hipótese de mundo aberto, o silêncio sobre as folhas é compatível com várias respostas. Uma lacuna pode sobreviver ao raciocínio. Aí alguém torna o campo obrigatório e a voluntária tem de inventar um fato para ir jantar.
+
 Chamo um tipo de ontologia em miniatura porque escolher os valores permitidos decide quais distinções sobrevivem à viagem do parque até o banco de dados. A comparação tem limites. O compilador pode conferir o formato da observação. Nunca viu a árvore.
 
 ## Espaço para uma pergunta

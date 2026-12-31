@@ -1,17 +1,24 @@
 ---
 title: "Como o rio fica sabendo"
-excerpt: "As quatro lanternas estão acesas. Quantas rãs sabem disso?"
+excerpt: "A Voyager 1 ainda escutava. Por que já não entendíamos a resposta?"
 ---
-Imagine quatro rãs em quatro trapiches no meio da neblina. Cada uma só enxerga o trapiche vizinho rio acima, se houver um. A primeira descobre que a balsa está funcionando e acende uma lanterna. Quando uma rã vê uma luz rio acima, acende a dela.
+Em 18 de abril de 2024, uma equipe na Terra enviou uma correção à Voyager 1. Depois deu tempo de ir para casa, dormir, voltar ao trabalho, ir para casa de novo e se preocupar bastante.
 
-Logo a última fica sabendo. E a primeira? Sabe que a notícia chegou?
+Àquela distância, [o sinal de rádio levava cerca de 22 horas e meia em cada sentido](https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/).
 
-Não dei a ela como descobrir.
+|Abril de 2024|Sinal|
+|---|---|
+|18|Envio da correção|
+|20|Dados técnicos legíveis|
 
-Na engenharia, uma família de métodos de difusão leva o nome de *gossip*, fofoca em inglês. No [projeto original do Dynamo da Amazon](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf), as máquinas trocavam periodicamente notícias sobre quais delas faziam parte do sistema. Ao contrário das minhas rãs enfileiradas, uma máquina podia escolher outra ao acaso. Uma conversa perdida podia ser compensada mais tarde.
+Havia cinco meses a equipe vivia uma situação curiosa. Sabia que a sonda ainda recebia os comandos. O que voltava tinha ficado ilegível. A falha de um componente de um computador de bordo prejudicara a tarefa de empacotar os dados para a viagem de volta.
 
-Gosto da ideia. Uma comunidade inteira pode saber de algo sem uma central encarregada de avisar todo mundo. Mas [uma segunda cópia da mensagem](https://capim.blog/post/tech-006/) e uma resposta da outra margem cumprem papéis diferentes.
+Em 20 de abril, a equipe voltou a ler os relatórios técnicos da sonda. Os dados científicos ainda dariam outro trabalho.
 
-Hoje sou a primeira rã. Minha filha está esperando no último trapiche.
+Penso em quatro rãs na margem de um rio. Cada uma acende uma lanterna quando vê uma luz rio acima. Logo o rio inteiro sabe que a balsa está funcionando. A primeira rã continua ali, querendo saber se a filha recebeu o recado.
 
-Como você mudaria as regras pra eu poder apagar minha lanterna e ir dormir?
+Às vezes os computadores espalham notícias conversando com vizinhos diferentes a cada rodada. [O sistema Dynamo da Amazon](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) usava uma versão dessa ideia para informar quais máquinas faziam parte do grupo. A notícia pode circular maravilhosamente bem e ainda deixar alguém esperando uma resposta.
+
+Dei uma lanterna à filha. Depois peguei de volta. Uma luz poderia dizer à mãe que ela tinha visto o recado. A mãe queria saber se ela tinha embarcado na balsa.
+
+Peçam a ela que acenda a lanterna ao embarcar.

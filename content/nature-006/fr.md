@@ -20,7 +20,9 @@ Voilà ce que mon crayon peine à rendre. Le trait qui reste est le corps vivant
 
 Qu’avons-nous appris sur l’intelligence ? On peut mesurer la longueur du trajet et la comparer à celle des autres chemins. Pour dire que la cellule a *envisagé* les possibilités, il faudrait expliquer ce que ce verbe veut dire et à quoi je le reconnaîtrais.
 
-[Une fourmi sur une petite boule](https://capim.blog/post/nature-007/) m’a posé le même genre de problème.
+[Mirna Kramar et Karen Alim](https://pmc.ncbi.nlm.nih.gov/articles/PMC7958412/) ont trouvé où chercher le souvenir d’un repas. La nourriture a marqué les diamètres relatifs des tubes de l’organisme. Le liquide circulait ensuite dans un réseau dont la tuyauterie même gardait une trace de l’emplacement de la nourriture.
+
+Imaginez une ville où les routes s’élargissent quand vous rapportez le dîner. Demain, sans consulter de plan, la circulation ressentira l’appétit d’hier. Quelle part de ce que j’appelle une décision pourrait tenir à la largeur d’une rue ?
 
 Je cherchais peut-être un museau parce que j’avais besoin d’un endroit où placer le mot *je*. Où le mettriez-vous sur ce trait jaune ?
 

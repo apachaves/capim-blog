@@ -35,6 +35,10 @@ I can play the same trick on the model. Yesterday I rewarded a prediction close 
 
 That is why I want to see the questions behind an exam score. In [HELM](https://arxiv.org/abs/2211.09110), researchers evaluated language models across scenarios using measures including accuracy, robustness and efficiency. A model can answer correctly and still be expensive to run. Which matters more depends on where we intend to use it.
 
-If someone tells me a system has adapted beautifully, I’ll ask them to show me the leaf.
+Then [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/) put both beetles on my desk. In Google DeepMind’s account, a trained language model proposes changes to computer programs. Automatic tests score the candidates. The results help decide which programs get another round of variations.
+
+What learns here? During that search the population of programs changes. A better program turning up tells me very little about whether the model proposing it got any wiser.
+
+I’d like to see the leaf again. This time it’s the test a human wrote. What useful invention would fail it?
 
 *28 December 2026 · Corrected the HELM citation and the conflicting accounts of population and inheritance. Removed unsupported comparisons of speed and robustness. The beetles and figures are illustrative.*

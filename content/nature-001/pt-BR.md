@@ -18,12 +18,14 @@ Mesmo uma resposta perfeita me deixaria com duas perguntas. A árvore que recebe
 
 Ao enviar recursos ou sinais de defesa por redes micorrízicas comuns, as árvores adultas dão preferência aos próprios descendentes? Na [revisão de 2023](https://www.nature.com/articles/s41559-023-01986-1), Justine Karst, Melanie Jones e Jason Hoeksema relatam que, entre os estudos realizados em florestas e publicados após avaliação por pares, não encontraram evidências que sustentassem essa hipótese específica. Um rastro de carbono, sozinho, não resolve a dúvida.
 
+Um resultado me fez parar na palavra *generoso*. Num [estudo com pinheiros e carvalhos jovens](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.14645), os carvalhos receptores à sombra tinham mais carboidratos de reserva nas raízes e nos galhos que os de comparação, separados no subsolo. Os pesquisadores não observaram vantagem no crescimento. A despensa pode encher sem a criança crescer. Quanto tempo você esperaria para decidir quem se beneficiou?
+
 ## Fui apressado ao chamar isso de mercado
 
 [Num experimento com plantas e seus parceiros fúngicos](https://pubmed.ncbi.nlm.nih.gov/21836016/), E. Toby Kiers e colegas observaram que as plantas destinavam mais carbono aos fungos mais cooperativos. Isso me dá um motivo para explorar a linguagem do comércio. Só que os parceiros desse experimento eram plantas e fungos. Troquei o elenco sem avisar quando usei a mesma imagem para descrever a relação entre duas árvores.
 
 Ainda quero contar duas árvores. Se uma morrer, faz diferença saber qual delas. Mas, se quero entender como o carbono chegou a determinada raiz, desenhar um círculo em volta do tronco deixa quase todo o mistério do lado de fora.
 
-Encontro uma dificuldade parecida quando tento decidir [onde acaba uma pessoa e começa seu microbioma](https://capim.blog/post/nature-005/). Eu manteria o indivíduo. Abriria mão da ideia de que ele, sozinho, dá conta da explicação.
+Eu manteria o indivíduo e abriria mão da ideia de que ele, sozinho, basta como explicação.
 
 *28 de dezembro de 2026 · Substituí duas referências sem relação com o tema e retirei uma estimativa sem respaldo. A metáfora do mercado era minha. Já a [errata da revisão de 2023](https://doi.org/10.1038/s41559-023-02035-7) retirou quatro referências indevidas e renumerou as citações.*

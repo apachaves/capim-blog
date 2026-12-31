@@ -35,7 +35,7 @@ This gives us at least two ways to connect language to movement. Does either giv
 
 I would change the length of the arm and keep the request the same. Does the machine adjust after a failed reach? Does it move the next time it sees a similar pile? I would also check whether it topples the other mangoes. A score that counts only the fruit delivered could reward a very expensive success.
 
-In [the ant’s case](https://capim.blog/post/nature-007/), the experimenters let the legs move while the view stayed still. Here I would keep the view and change what the legs or arm can accomplish. Both questions turn on the relation between seeing and doing.
+[Gemini Robotics](https://arxiv.org/abs/2503.20020) brings the question closer. Its developers describe a model that takes images and language and can directly control a robot. The slippery mango is my proposed exam. Here’s the version I’d most like to try. A shopper with limited reach asks for help, then holds out a hand halfway. Can the machine recognise the point at which the shopper wants to take over?
 
 ## Back at the stall
 

@@ -2,21 +2,22 @@
 title: "O dia em que a câmera aprendeu a esperar"
 excerpt: "A máquina conta aves que é uma beleza. Aí o capim se mexe."
 ---
-Uma câmera conta as aves que cruzam uma faixa de céu. Quero ensiná-la a reconhecer cada espécie. Anderson chama de Azul a parte da gente que quer instrumentos melhores.
+Minha câmera conta muito bem os pássaros que atravessam uma faixa de céu. Aí os juncos se mexem. Vou buscar um microfone.
 
-Aí uma frequentadora do brejo pergunta como contamos as aves que andam no meio do capim.
+Um pássaro canta cem vezes. O computador deixa passar dez cantos. Ainda sei que o pássaro está ali. Agora imagine que ele confunda um portão rangendo com uma espécie que ninguém vê por aqui há anos. Um erro e meu brejo ganhou um morador.
 
-Estou encomendando outra câmera quando ela propõe passar uma manhã ao lado da primeira.
+[Um estudo sobre o BirdNET](https://onlinelibrary.wiley.com/doi/full/10.1111/ibi.70013) comparou 4.224 gravações de um minuto em 67 locais. O programa atribui uma pontuação a cada detecção. Nós escolhemos o limite para aceitá-la. Dando o mesmo peso a detectar os cantos reais e a evitar alarmes falsos, a melhor regulagem muda conforme a pergunta.
 
-Anderson chama esse impulso de Verde. Dar ao lugar a chance de mostrar o que nos escapou.
+|Pergunta|Limiar|
+|---|---|
+|Quais cantos?|0,1 a 0,3|
+|Quais espécies vivem aqui?|Cerca de 0,5|
 
-No nosso brejo imaginário, quase todas as caminhantes passam abaixo do enquadramento. Baixamos a câmera. Agora perdemos as que voam alto.
+Esses valores valem para o estudo. Uma pontuação de 0,5 não significa que metade dos pássaros entrou na lista.
 
-Eu imaginava o Azul e o Verde esperando educadamente a vez de falar. Hoje a observadora precisou ter poder para interromper uma compra. Amanhã o engenheiro vai precisar de tempo para experimentar dois campos de visão que se sobrepõem.
+Anderson chama de *Azul* o impulso de melhorar o instrumento. De *Verde*, a atenção ao que já acontece ali. Achei que precisaria largar o microfone para fazer a segunda parte.
 
-Se o orçamento só premia o número de aves que já reconhecemos, quem recebe para sentar no capim?
-
-[A pergunta do Anderson sobre remover obstáculos](https://capim.blog/notes/hn-002/) vive enchendo meus sapatos de lama.
+Em vez disso, pedi ao computador que tocasse o único canto capaz de mudar a lista de espécies. Quero ouvir se tem uma dobradiça no meio.
 
 ## O que mudou neste artigo
 

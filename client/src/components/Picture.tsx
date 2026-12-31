@@ -255,7 +255,7 @@ export function Picture({ id }: { id: string }) {
               "Primeiras saídas após o trabalho · Jantar às 20h"
             )}
           </figcaption>
-          {["19:35", "20:25"].map((time, i) => (
+          {["19:35", "19:50"].map((time, i) => (
             <div
               key={time}
               className="flex items-center justify-center gap-2 my-3 font-semibold tabular-nums"
@@ -264,7 +264,7 @@ export function Picture({ id }: { id: string }) {
               <span className="border-b border-dashed border-current text-sm px-2">
                 20 min →
               </span>
-              <span>{open ? ["19:55", "20:45"][i] : "?"}</span>
+              <span>{open ? ["19:55", "20:10"][i] : "?"}</span>
             </div>
           ))}
           {button(
@@ -272,9 +272,9 @@ export function Picture({ id }: { id: string }) {
           )}
           {answer(
             t(
-              "5 minutes early or 45 minutes late.",
-              "5 minutes d’avance ou 45 minutes de retard.",
-              "5 minutos antes ou 45 minutos depois."
+              "5 minutes early or 10 minutes late.",
+              "5 minutes d’avance ou 10 minutes de retard.",
+              "5 minutos antes ou 10 minutos depois."
             )
           )}
         </>
@@ -283,9 +283,9 @@ export function Picture({ id }: { id: string }) {
         <>
           <figcaption>
             {t(
-              "Ten games · Each tile shows White’s move",
-              "Dix parties · Chaque case montre le coup des Blancs",
-              "Dez partidas · Cada quadrinho mostra o lance das brancas"
+              "Ten imaginary games · Each tile shows White’s move",
+              "Dix parties fictives · Chaque case montre le coup des Blancs",
+              "Dez partidas fictícias · Cada quadrinho mostra o lance das brancas"
             )}
           </figcaption>
           <div className="flex gap-1 my-4 mx-auto max-w-md" aria-hidden="true">

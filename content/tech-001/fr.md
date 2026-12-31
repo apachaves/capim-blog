@@ -34,14 +34,10 @@ On pourrait en conclure que tout doit avoir un gardien unique. Rust fournit lui-
 
 Imaginez que les pages du carnet aient resservi pour une autre expédition. Lire à l’ancienne adresse vous renseigne désormais sur la mauvaise forêt. Un langage qui empêche cette lecture vient de rendre un fier service.
 
-En février 2024, [le bureau américain du directeur national de la cybersécurité](https://bidenwhitehouse.archives.gov/oncd/briefing-room/2024/02/26/press-release-technical-report/) a appelé à généraliser les langages qui garantissent la sûreté de la mémoire. L’argument porte sur des familles entières d’erreurs logicielles. C’est moi qui fais le pas suivant vers la responsabilité écologique.
+J’ai trouvé une épreuve très concrète de responsabilité dans [la feuille de route de Rust pour Linux](https://goals.rust-lang.org/2026/roadmap-rust-for-linux.html). Un objectif est de pouvoir compiler le noyau avec la seule version stable de Rust. Pour y parvenir, l’équipe du langage doit stabiliser des fonctionnalités dont le noyau dépend déjà. Cette ligne du programme décrit du travail qui reste à faire.
 
-## Là où la comparaison s’arrête
+Imaginez que vous entreteniez un pilote pendant dix ans. Quelqu’un améliore le compilateur. Votre pilote reposait sur une fonctionnalité encore susceptible de changer. Vous voilà obligé de reprendre un code qui convenait parfaitement vendredi.
 
-Une feuille morte peut nourrir plusieurs êtres. Son carbone emprunte plusieurs chemins. Personne ne peut désigner le dernier propriétaire et déclarer que la forêt en a fini avec elle. Ma belle succession de gardiens s’effondre.
-
-Je garderais tout de même une habitude du compilateur. Quand on propose un usage pour une ressource, suivons-la au-delà de la dernière ligne du projet. Qui peut encore en subir les effets quand les responsables de la décision sont rentrés chez eux ?
-
-Le [protocole de Cartagena](https://www.cbd.int/biosafety/articles.shtml?a=cpb-01) aborde la sécurité du transfert, de la manipulation et de l’utilisation des organismes vivants modifiés. Un traité a besoin de personnes qui continueront à poser ces questions quand les circonstances auront changé. Je ne connais aucun vérificateur d’emprunts pour les rivières.
+Le compilateur demande combien de temps ma référence à la feuille reste valide. La personne qui entretient le pilote demande combien de temps tiendra la promesse du compilateur. Je suis bien content qu’on pose les deux questions.
 
 *26 décembre 2026 · Date du rapport et explication de la propriété partagée corrigées. Retrait d’une estimation insuffisamment étayée sur les vulnérabilités.*

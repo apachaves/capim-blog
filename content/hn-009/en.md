@@ -25,6 +25,6 @@ Their habits, the books they’d read, the particular opponent across the table.
 
 Putting them back repairs my objection. We still need to ask whether a complete state and the laws of change [allow exactly one successor](https://plato.stanford.edu/entries/determinism-causal/).
 
-One more thing bothers me. If the next move is inevitable, why think so hard about it?
+[Compatibilists](https://plato.stanford.edu/entries/compatibilism/) give me a reason to keep the chess clock running. Imagine I point out a threat to your queen. You reconsider. If your reasons helped cause the move, where in the chain would I have to cut to make the decision more yours?
 
-Perhaps the thinking is part of what makes the move inevitable.
+I keep finding that the easiest link to cut is the one where you listened to me. I’m rather reluctant to call that freedom.

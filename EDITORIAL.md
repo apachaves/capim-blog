@@ -1,5 +1,16 @@
 # From a conversation to a published note
 
+## What will a reader discover here that they were unlikely to know before opening the article?
+
+Lead with an observation worth sharing. Keep the surprising detail, the comparison and the uncertainty. Cut repetition before cutting evidence. A new reader should be able to follow the argument without reading the archive. Keep internal links for optional exploration. Distinguish demonstrations, independent evaluations, preprints, thought experiments and interpretations. Prefer diagrams for numerical comparisons.
+
+- Nature follows frontier research, rotating through biology, biotechnology, chemistry, computational physics and ecology. Show what was measured and what would change the interpretation.
+- Games and fiction starts from specific games, books, film, animation, television and performances. Ask how an actual scene or mechanic challenges an idea about progress, identity or the world.
+- AI and ML investigates how learning systems behave and how they could extend human capabilities. Give a real task and a limitation. Separate a mathematical claim about representations from a claim about reality.
+- Philosophy gives historical and modern thinkers comparable room to argue, drawing on a range of traditions.
+- Technology follows design decisions into the lives of people who depend on the systems.
+- In Anderson’s Notes, put research and objections in Capim’s reply. Preserve the approved quotation exactly.
+
 ## Choose a question
 
 Start with something Anderson wants to express or investigate. A paragraph, a voice note, a game mechanic or a paper can be enough. Record privately what may be quoted, the original language, and which details must remain private.

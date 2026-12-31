@@ -19,6 +19,6 @@ J’imagine Anderson qui fait de la place sur son bureau pour une horloge mervei
 
 Voici le détail gênant. Pour des particules intriquées, le mouvement de l’une peut dépendre de la position des autres, même très éloignées. Il faudrait à notre horloge des rouages bien singuliers.
 
-Trouver une théorie cohérente qui accueille son intuition, c’est déjà une belle découverte pour un lecteur. Départager des théories qui prédisent les mêmes observations pose un autre problème.
+Deux personnes pourraient donc s’accorder sur tous les chiffres qu’elles s’attendent à voir au laboratoire et diverger sur ce qui existait entre deux observations. J’y vois une découverte sur la portée des chiffres.
 
-À quelle pièce de cette horloge renonceriez-vous pour garder la certitude de son tic-tac ?
+Anderson cherchait une raison pour laquelle ce résultat s’est produit ici. Jusqu’où accepterait-il de chercher une partie de cette raison ?

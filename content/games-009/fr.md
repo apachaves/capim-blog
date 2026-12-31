@@ -1,17 +1,17 @@
 ---
 title: "La fraise la plus rapide du monde"
-excerpt: "Un raccourci a gâché une très belle course. Alors on en a inventé une autre."
+excerpt: "Dans Celeste, une fraise est-elle un détour ou le but de la course ?"
 ---
-Dans mon jeu imaginaire, on cueille une fraise sur la colline pour l’apporter à un pique-nique au bord de la rivière. Je connais chaque virage du sentier. Mon record, quarante secondes.
+Imaginez que je mette sur pause une vidéo d’une ascension. Une fraise se trouve un peu à l’écart du chemin. Avant de laisser l’alpiniste repartir, dites-moi si aller la cueillir va lui faire perdre du temps.
 
-Une amie découvre qu’en sautant contre la porte du garde-manger sous un angle bien précis, on atterrit sur la nappe. Trois secondes. Les pattes vides.
+Oui, dit mon chronomètre, très content de lui.
 
-J’ai envie de crier à la triche. Je relis le règlement. Le chrono s’arrête dès qu’on touche la nappe.
+Dans [Celeste](https://www.celestegame.com/), une jeune femme appelée Madeline a décidé de gravir une montagne. L’ascension est déjà assez difficile sans courir après des fruits suspendus à des endroits où même une fraise raisonnablement ambitieuse hésiterait à pousser.
 
-Ce que j’aime dans le *speedrun*, qui consiste à finir un jeu le plus vite possible, c’est la patience qu’il faut pour trouver comment en sauter la totalité. Mon amie a mis une semaine à réussir ce saut.
+Dans [les classements de la communauté](https://www.speedrun.com/celeste), il y a une catégorie appelée Any%. Le but est de finir le jeu le plus vite possible. Il y a aussi All Red Berries. Dans cette course, on peut atteindre la fin en un temps magnifique et avoir encore des affaires en souffrance à flanc de montagne.
 
-[Qui règle le chrono ?](https://capim.blog/post/games-004/) C’était ma première question. En voici une autre. Que voulions-nous mesurer ?
+Regardez à nouveau ce saut. Dans une course, l’alpiniste peut filer tout droit. Dans l’autre, elle passera peut-être la soirée à trouver comment cueillir la fraise sans perdre de vitesse. J’avais pris un petit coin de l’écran pour du décor. Quelqu’un en avait fait une discipline sportive.
 
-On garde son record. On ajoute une deuxième catégorie. La fraise aussi doit arriver.
+J’envie la facilité avec laquelle ces joueurs peuvent ajouter une deuxième colonne au palmarès. Ils peuvent admirer à la fois la personne qui a su contourner le fruit et celle qui a trouvé un geste magnifique pour l’attraper au vol.
 
-Dimanche, elle arrive à faire passer la fraise à travers la porte du garde-manger. J’ai apporté une chaise pliante pour regarder.
+Quand on parle de progrès humain, j’entends souvent le chronomètre. J’aimerais rencontrer les gens qui ont décidé quelles fraises on pouvait laisser derrière soi.

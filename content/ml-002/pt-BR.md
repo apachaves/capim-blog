@@ -26,6 +26,10 @@ Minha terceira aposta diz respeito à palavra *atenção*. Quando você releu a 
 
 Já imagino uma objeção. Também inferimos o que outras pessoas sentem a partir de sinais indiretos. É verdade. Eu levaria a sério uma teoria que previsse uma diferença observável entre dois sistemas que respondem igualmente bem e dos quais só um seria consciente segundo essa teoria. Não sei como tirar essa previsão da linha brilhante.
 
-[Os dois quadradinhos em branco no cadastro das árvores](https://capim.blog/post/tech-005/) escondiam a diferença entre saber a resposta e não ter a menor ideia. Nosso diagrama guarda um silêncio parecido. Consigo apontar por onde Alice entrou no cálculo. Ainda não sei se alguém viu Saturno.
+Um coelho oferece um teste melhor. Em [um experimento da Anthropic](https://www.anthropic.com/research/tracing-thoughts-language-model), Claude compunha uma rima em inglês. Antes de concluir o segundo verso, os pesquisadores encontraram atividade associada à palavra *rabbit*, coelho. Eles a atenuaram. O novo verso terminou em *habit*, hábito.
+
+Gosto mais desse coelho desaparecido do que de cem diagramas luminosos. Mudar algo antes da rima mudou a rima. É um indício de planejamento naquele poema específico.
+
+Eu faria uma pergunta parecida ao telescópio. O que mudar dentro do cálculo para pôr Alice na ocular no lugar de Lina? E quanto eu teria aprendido sobre a sensação de ver Saturno?
 
 *28 de dezembro de 2026 · Substituição de uma referência sem relação com o tema sobre engenharia de proteínas pelo estudo de 2019 sobre o BERT. A intervenção proposta e a pergunta sobre a experiência subjetiva são de Capim.*

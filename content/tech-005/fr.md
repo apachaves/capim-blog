@@ -14,6 +14,8 @@ Où est passée son incertitude ?
 
 Une ontologie décrit les sortes de choses qui peuplent un domaine et les relations entre elles. Le [guide du W3C sur OWL](https://www.w3.org/TR/owl2-primer/) montre comment formaliser ces connaissances. Un type en programmation remplit une autre fonction. Il délimite les valeurs utilisables et les opérations qu’on peut leur appliquer.
 
+OWL fait un choix déroutant quand on a l’habitude des listes à cocher. Selon son hypothèse de monde ouvert, le silence sur le feuillage reste compatible avec plusieurs réponses. Un blanc peut survivre au raisonnement. Puis on rend la case obligatoire et la bénévole doit inventer un fait pour rentrer dîner.
+
 Je parle d’ontologie miniature parce que le choix des valeurs admises détermine quelles distinctions feront le trajet du parc à la base de données. La comparaison a ses limites. Un compilateur peut vérifier la forme d’une observation. Il n’a jamais rencontré l’arbre.
 
 ## Une place pour la question

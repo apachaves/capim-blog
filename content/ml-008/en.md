@@ -1,22 +1,33 @@
 ---
 title: "Is Anybody in the Audience?"
-excerpt: "A spotlight finds the red umbrella. I turn around to see who is watching."
+excerpt: "If a machine says something disturbed its thoughts, can it point to where it happened?"
 date: "2026-02-23"
 tags: ["attention","consciousness","AI"]
 category: "ml"
-readTime: 1
+readTime: 2
 art: "ml-008.webp"
 ---
-Imagine a theatre where a spotlight follows a red umbrella. It catches the very tip as the umbrella slips behind a curtain. Such attention to detail.
+I have invented an exceptionally sensitive smoke alarm. Whisper “Is something burning?” and it says yes.
 
-I turn round. Every seat is empty.
+It has never missed a fire. My insurance company has a follow-up question.
 
-A machine learning paper uses the word *attention* in a very particular way. In a [Transformer](https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf), one part of the calculation gives different weights to pieces of information and combines them. Picture a mixing desk with a separate volume knob for each input.
+In [a preprint](https://arxiv.org/abs/2601.01828), Jack Lindsey describes introducing a signal associated with a known concept into a language model’s internal activity. Sometimes the model reported something unusual and could even name the concept. That is a much more interesting starting point than asking a chatbot whether it has feelings. An observer knows what changed.
 
-I might learn something useful by watching those knobs. Even then, [experiments with language models](https://aclanthology.org/N19-1357/) found cases where very different settings produced nearly the same prediction. I’d want to test my explanation by changing something, as we did with [Lina’s telescope](https://capim.blog/post/ml-002/).
+But what if the change itself makes the word “yes” easier to produce?
 
-And suppose I could explain every movement of the spotlight. What would that tell me about the experience of watching a play?
+[Ely Hahami and colleagues](https://arxiv.org/abs/2512.12411) found just that problem in a separate preprint on a Llama model. They gave it a harder job. Here are ten sentences. Which one was disturbed?
 
-I gave the theatre empty seats. A rather sneaky move on my part. I could just as easily have filled them.
+|Finding the sentence|Accuracy|
+|---|---|
+|Random choice|10%|
+|Best tested case|88%|
 
-Which observation would help us decide between those two pictures?
+In the most favourable conditions it picked the right one as often as 88% of the time. Blind guessing gets you about 10%. Move the disturbance to later stages of the model’s processing and that advantage disappeared.
+
+I’d quite like an assistant that could warn me when something had interfered with its work. Before relying on it, I’d want to know which kinds of interference it was in a position to detect.
+
+The insurance company has asked whether my alarm can tell the kitchen from the bedroom. Fair enough.
+
+There is another question I keep wanting to ask it. Does smoke smell like anything to you?
+
+The first question has an answer key. I have yet to make one for the second.

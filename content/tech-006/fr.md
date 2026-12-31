@@ -28,7 +28,7 @@ Notre réparation a ses limites. Supposons que l’annulation E8 parvienne à l�
 
 ## Il reste un livre
 
-Dans [l’histoire de la règle qui mesure la hauteur de la rivière](https://capim.blog/post/tech-004/), la conservation de la mesure initiale permettait une correction ultérieure.
+[AWS décrit une convention utile](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp04.html). Donnez à la requête un identifiant qui l’accompagne à chaque nouvelle tentative. Commandez délibérément deux exemplaires, un pour chaque neveu. Même adresse, même titre, deux identifiants distincts. Mes neveux seraient très contrariés si je tentais de deviner une intention en comparant des paniers.
 
 Dans la première version de notre librairie, les deux livres sont toujours sur l’étagère et l’écran affiche zéro. La nouvelle règle ne corrigera pas l’erreur d’hier. Il faut vérifier la commande 42 et annuler la réservation en double. Ensuite, je rappellerais votre voisine. « Excusez-nous, on vous a dit par erreur que le guide était épuisé. Vous le voulez toujours ? »
 

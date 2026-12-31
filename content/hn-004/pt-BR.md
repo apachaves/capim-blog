@@ -17,8 +17,10 @@ Aí o Anderson faz uma compra e tanto. Com essa pequena observação, leva o uni
 
 Talvez *todo* aparente lance de dados da Natureza esconda uma cadeia de causas. Com informação suficiente, só um resultado teria sido possível desde o início.
 
-Entendo a tentação. Também devo a ele um teste melhor. Pus o copo **depois** do lançamento, como fiz quando [lacrei um envelope](https://capim.blog/post/phil-012/) depois de jogar cara ou coroa.
+Eu levaria Anderson lá fora para olhar uma nuvem. O [NeuralGCM](https://www.nature.com/articles/s41586-024-07744-y), um modelo da atmosfera, usa equações físicas para os movimentos de grande escala e uma rede neural para aproximar efeitos que não consegue representar diretamente. Mesmo uma leitura perfeita do termômetro na porta deixaria dúvidas sobre o próprio modelo.
 
-Vamos devolver o dado à minha pata. Ninguém viu nada ainda.
+Minha previsão pode ser incerta porque medi pouco ou porque minhas equações deixaram algo de fora. [Filósofos da probabilidade](https://plato.stanford.edu/entries/probability-interpret/) fazem outra pergunta. Mesmo após os dois reparos, o próprio mundo ainda poderia deixar vários resultados em aberto?
+
+Vamos pôr o dado de volta na minha pata. Nenhum de nós viu nada ainda.
 
 O que seria preciso saber para eliminar cinco das seis faces antes que eu abra os dedos?

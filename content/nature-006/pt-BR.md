@@ -20,7 +20,9 @@ Aqui meu lápis se atrapalha. O traço que fica é o corpo vivo do viajante. Dev
 
 O que aprendemos sobre inteligência? Dá para medir o comprimento da ligação e comparar com os outros caminhos possíveis. Para dizer que a célula *considerou* as alternativas, eu precisaria explicar o que entendo por esse verbo e como reconheceria isso.
 
-[Uma formiga em cima de uma bolinha](https://capim.blog/post/nature-007/) me deu trabalho parecido.
+[Mirna Kramar e Karen Alim](https://pmc.ncbi.nlm.nih.gov/articles/PMC7958412/) descobriram onde procurar a lembrança de uma refeição. A comida deixou sua marca na largura relativa dos tubos do organismo. Depois, o líquido encontrava uma rede cuja própria tubulação guardava informação sobre onde estivera a comida.
+
+Imagine uma cidade onde as ruas se alargam quando você leva o jantar para casa. Amanhã, sem consultar um mapa, o trânsito sentirá o apetite de ontem. Quanto do que chamo de decisão caberia numa mudança de largura da rua?
 
 Talvez eu estivesse procurando um focinho porque queria um lugar onde pôr a palavra *eu*. Onde você a colocaria nessa linha amarela?
 

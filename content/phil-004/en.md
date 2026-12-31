@@ -4,7 +4,7 @@ excerpt: "A woman tries a new voice and asks for an old hesitation back."
 date: "2026-02-23"
 tags: ["identity","technology","consent"]
 category: "philosophy"
-readTime: 1
+readTime: 2
 art: "phil-004.webp"
 ---
 Imagine a woman who types what she wants to say. A little box speaks the words. She’s chosen a low voice, a quick tempo and a magnificent rolling R.
@@ -17,7 +17,11 @@ I was going to ask whether a borrowed voice could ever be authentic. She’s alr
 
 What troubles me is the tiny interval she lost between considering a sentence and giving it to somebody else. An excellent feature at breakfast took a liberty at supper.
 
-Give her a switch, within reach, and let her decide when to use it. Then ask the more [awkward question](https://capim.blog/post/phil-007/). Will the people waiting in line still let her take her time?
+[John Stuart Mill](https://plato.stanford.edu/entries/mill/) worried about the power of social opinion to govern a life without passing a single law. I’d give her a switch to silence the prediction. Then I’d listen to the sighs in the queue.
+
+Writers on [relational autonomy](https://plato.stanford.edu/entries/feminism-autonomy/) ask which relationships make it possible to choose for oneself. Suppose the baker sets the bread aside and waits for her to finish before calling the next customer. Same machine, same switch. She has just gained a few seconds in which to change her mind.
+
+Who designed that part of her voice?
 
 ## What changed in this article
 

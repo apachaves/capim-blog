@@ -2,26 +2,18 @@
 title: "La tour qui est rentrée chez elle"
 excerpt: "Deux photos, les mêmes pièces sur les mêmes cases. Dans une seule des parties, les Blancs ont un coup de plus. Lequel ?"
 ---
-J’ai deux photos d’un échiquier. Je vous prête mes lunettes. Vous pouvez même retourner les photos pour voir ce qu’il y a au dos.
+J’ai deux photos d’un échiquier. Aux blancs de jouer. Dans une seule des parties, le roi peut roquer avec la tour en bas à droite.
 
-Dans les deux parties, les Blancs ont le trait. Dans une seule, le roi peut jouer un coup particulier avec la tour en bas à droite. C’est le *petit roque*.
+Je vous prête volontiers mes lunettes. Ou je vous épargne cet effort. J’ai imprimé deux fois la même photo.
 
-Quelle photo choisissez-vous ?
+Dans une partie, un cavalier est sorti se promener puis rentré chez lui. Dans l’autre, c’est la tour qui a fait un tour. Toutes les pièces ont fini aux mêmes endroits. D’après [les règles des échecs](https://handbook.fide.com/chapter/E012023), une tour qui a bougé perd le droit de participer au roque, même si elle regrette aussitôt sa promenade.
 
-## Un petit aveu
+Une ligne sur la feuille de partie tranche la question. J’ai trouvé cet arrangement merveilleux jusqu’au moment où j’ai essayé de le prêter à un personnage de [Récursion, le roman de Blake Crouch](https://www.penguinrandomhouse.com/books/553713/recursion-by-blake-crouch/9781524759803/).
 
-J’aurais pu prendre une seule photo et la tirer en deux exemplaires.
+Imaginez-vous au réveil avec des souvenirs précis d’une vie que personne d’autre ne vous a vu mener. Voici ma petite variation sur cette idée. Quelque part dans ces années, il y a une personne que vous avez aimée. Vous pouvez décrire sa cuisine, son rire, le bruit de la porte du placard qui raclait le sol.
 
-Dans la partie A, un cavalier blanc est sorti puis revenu. Dans la partie B, c’est la tour qui a fait un petit tour. Une case à gauche, une case à droite. À la fin, chaque pièce occupe exactement la même case que dans l’autre partie.
+Je peux vous montrer les registres. Vous n’avez jamais habité ensemble. Quelque chose me dit que cette nouvelle vous consolera assez peu.
 
-La tour est rentrée chez elle. Elle a perdu un privilège en chemin.
+La feuille de partie a du pouvoir parce que deux joueurs ont convenu à l’avance de la laisser déterminer ce qu’ils auront le droit de faire ensuite. Qui a accepté de lui confier le soin de décider de qui vous pouvez faire le deuil ?
 
-D’après [les règles du jeu, article 3.8.2.1](https://handbook.fide.com/chapter/E012023), une tour qui a déjà bougé ne peut plus participer au roque. Les Blancs ont 26 coups possibles en A et 25 en B. J’ai comparé les listes. Seul le petit roque les distingue.
-
-Je trouve ça terriblement injuste pour le photographe. Il a saisi le moindre détail visible.
-
-Si je vous avais demandé combien de pièces il restait, chaque photo aurait fait l’affaire. Pour le roque, il me fallait un témoin, la liste des coups ou une simple marque en marge pour dire que la tour avait bougé.
-
-Maintenant, j’aimerais que vous [deviniez ce que fera le joueur](https://capim.blog/post/ml-007/).
-
-Avant que je vous prête à nouveau mes lunettes, préféreriez-vous une photo du joueur ?
+Je range mes lunettes. Parlez-moi donc de la cuisine.

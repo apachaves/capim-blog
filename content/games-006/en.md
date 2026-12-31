@@ -4,7 +4,7 @@ excerpt: "You can ring the bell or keep quiet. Either way, the ferry leaves. Did
 date: "2026-04-09"
 tags: ["game design", "narrative mechanics", "agency", "philosophy"]
 category: "games"
-readTime: 2
+readTime: 3
 art: "games-006.webp"
 ---
 The instant I lose control of my character, she does something I would never do. She waves.
@@ -29,9 +29,11 @@ Suppose the designer adds a postcard to the next chapter. In one version my sist
 
 Nothing about the crossing changes. Something changes about the next letter I owe her.
 
-[In another game](https://capim.blog/post/games-005/) I asked how many endings a player could reach. Now I’d want to ask a second question. Who, inside the story, can tell what I did?
+There’s a much colder version of that bell in [Severance, episode four](https://tv.apple.com/us/episode/the-you-you-are/umc.cmc.2juexqckb67v0zn5e6vrcgdua). Helly wants to meet the woman who gets to leave the office. They share a body. Their memories of work and of the world outside are kept apart. Try writing a resignation letter when the person who can refuse it is you.
 
-Try [the crossing on our other island](https://capim.blog/post/games-007/). There’s a letter on the table.
+A message can cross that divide. What would count as an answer? A wave from the other shore would have been enough for my sister. I doubt Helly would settle for one. She needs a way to make tomorrow morning happen differently.
+
+That’s what I missed when I counted the buttons. One can give me a voice. Another can give the person listening a reason to take me seriously.
 
 I’m still going to write to the designer, incidentally. I’d like the wave back.
 
