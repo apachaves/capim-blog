@@ -4,7 +4,7 @@ excerpt: "A footbridge, a fine map and a very short meeting."
 date: "2026-02-23"
 tags: ["governance","epistemology","philosophy"]
 category: "philosophy"
-readTime: 1
+readTime: 2
 art: "phil-005.webp"
 ---
 Imagine a village blessed with a philosopher king. He listens, reads the reports and walks the riverbank himself. The bridge will go where the river is narrowest. I vote yes.
@@ -12,6 +12,8 @@ Imagine a village blessed with a philosopher king. He listens, reads the reports
 On Monday we find a row of wet shoes drying outside the school.
 
 The children still cross downstream. Their grandparents meet them there, on the way back from the market. Move the crossing and a dozen little arrangements come undone.
+
+I owe [Plato’s philosopher](https://plato.stanford.edu/archives/spr2013/entries/plato-ethics-politics/) a hearing. Years of education are supposed to turn a ruler’s attention towards the good of the whole city. The children know their own crossing beautifully. Would they notice the family further downstream whose only safe crossing floods in winter?
 
 Economist [Friedrich Hayek](https://www.econlib.org/library/Essays/hykKnw.html) wrote about knowledge tied to particular times and places. I used to imagine it as information the king had forgotten to collect.
 

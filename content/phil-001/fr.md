@@ -22,6 +22,8 @@ Pour la première phrase, il suffit d’appartenir à une même réalité. Pour 
 
 Je terminais autrefois cet article en accordant à Dieu un temps infini. La huitième définition a gâché ma chute. Chez Spinoza, l’éternité tient à la nécessité de l’existence. Même une horloge qui ne s’arrête jamais mesurerait encore une durée.
 
-[Anderson nous a souhaité la bienvenue](https://capim.blog/notes/hn-003/) à tous les deux dans une existence hors du temps. Sa phrase me trotte encore dans la tête.
+Certains philosophes contemporains prennent ce spectateur au sérieux. Pour le [cosmopsychisme](https://plato.stanford.edu/entries/panpsychism/), le cosmos lui-même a une expérience. La difficulté se renverse. Partons d’un seul grand champ d’expérience. Pourquoi est-ce que je sens le moustique sur mon oreille alors que toi, juste à côté, tu me vois seulement me gratter ?
+
+Je peux suivre Spinoza assez loin sans donner mes démangeaisons à l’univers.
 
 Le tout a-t-il besoin de ses propres yeux pour que cette soirée lui appartienne ?

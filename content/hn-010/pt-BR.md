@@ -17,6 +17,6 @@ Anderson sugeriu *manifestação*. Gosto dessa palavra quando posso apontar. Est
 
 Para *atributo*, ele prefere *dimensão*. Pense no pensamento e na extensão como maneiras de compreender o que é a realidade única. Uma dimensão aqui não precisa ser uma direção em que se possa caminhar.
 
-São experiências do Anderson com o vocabulário. Ele também considera [uma relação causal entre dimensões](https://capim.blog/notes/hn-006/), mudança bem maior que a troca de uma palavra.
+Imagine uma onda. Aquela curva particular da água é uma manifestação. A extensão, no [vocabulário de Espinosa](https://plato.stanford.edu/entries/spinoza-attributes/), é um atributo sob o qual compreendemos os corpos. Por mais ondas que eu empilhe, nunca vou conseguir um balde de extensão.
 
-Meu teste para o nosso dicionário é simples. Será que um leitor conseguiria usá-lo para nos dizer exatamente onde Anderson e Spinoza discordam?
+Anderson também se pergunta se as dimensões podem afetar umas às outras causalmente. Eu faria um risco de lápis bem aí. Acima dele, experimentamos uma tradução. Abaixo, começamos outra filosofia.

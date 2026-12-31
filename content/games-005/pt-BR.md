@@ -28,10 +28,10 @@ Nos dois casos, decidi que escutar custaria tempo. O jogo já tem uma opinião s
 
 Eu hesitaria em julgar seu caráter por uma escolha só. Talvez você tenha pegado o atalho pra descobrir se me dei ao trabalho de escrever o outro caminho. Tomara que sim.
 
-## Mais uma travessia
+Em [Overboard!](https://www.inklestudios.com/press/overboard/), o navio vai atracar em oito horas. Sei exatamente quem cometeu o assassinato. Estou jogando no papel da assassina.
 
-Num [jogo posterior sobre uma mangueira e uma carta](https://capim.blog/post/games-007/), dei à árvore um jeito de mostrar que o tempo tinha passado. Esqueci de dar um ao destinatário. Faça a experiência e repare em que momento começa a se preocupar com a carta.
+Faça a viagem duas vezes. Na primeira, reconstrua o que uma testemunha viu. Na segunda, cuide para que ninguém acredite nela. Você poderia chegar ao mesmo porto, livre para descer a prancha nas duas vezes.
 
-Da próxima vez que alguém oferecer dois caminhos, pergunte o que o jogo consegue guardar. Depois pergunte do que você vai se lembrar mesmo que o jogo esqueça.
+Como passageiro, eu queria saber para onde ia o barco. Como testemunha, quero saber quem vai poder contar a história quando a gente chegar.
 
 *26 de dezembro de 2026 · Um exemplo fictício e fontes verificáveis substituem menções sem confirmação ao lançamento de um jogo, a um estudo e a um debate.*

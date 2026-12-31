@@ -10,9 +10,11 @@ Puis je dois dessiner une autre bibliothèque. Minuscule. Dans l’atelier.
 
 Effacez le mur de l’atelier. Impossible désormais de demander comment une protéine entre. Effacez le contour de la cellule et on peine à voir que les deux bibliothèques appartiennent au même être vivant.
 
-Il me faut les deux contours.
+Une mitochondrie a deux membranes. Imaginez que vous arriviez avec un colis, sonniez à la première porte et découvriez la deuxième de l’autre côté d’une cour.
 
-Quand je qualifie cet arrangement d’intelligent, est-ce que je désigne quelque chose de vérifiable sur la coordination des parties ? Ou suis-je simplement impressionné que les deux bibliothèques soient encore ouvertes ?
+[Une étude de 2026 sur les mitochondries humaines](https://www.nature.com/articles/s41594-026-01849-w) a mis en évidence une liaison directe entre deux éléments du service de livraison. TOM se trouve dans la membrane externe. TIM22 aide à installer des protéines de transport dans la membrane interne. Les deux peuvent se rejoindre pour la livraison.
+
+J’avais dessiné les livres dans leurs moindres détails. J’avais oublié le quai de déchargement. Si les deux catalogues restaient intacts et que le quai fermait demain, quelle autonomie garderait ma petite bibliothèque ?
 
 ## Pourquoi cette révision ?
 

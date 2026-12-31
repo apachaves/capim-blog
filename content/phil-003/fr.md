@@ -12,6 +12,10 @@ J’attendais poliment qu’elle ait fini de réfléchir pour commencer la réun
 
 La réunion venait d’avoir lieu.
 
+Pour [Aristote](https://plato.stanford.edu/entries/friendship/), une part du plaisir de l’amitié tient aux activités qu’on aime pratiquer ensemble. J’imaginais deux amis lisant le même livre. [La pluralité chez Hannah Arendt](https://plato.stanford.edu/entries/arendt/) me fait apprécier l’audace de la lectrice qui en apporte un autre. En sa compagnie, le monde acquiert une face invisible depuis ma chaise.
+
+Je dois décider si je pose un deuxième exemplaire de mon livre préféré sur la table ou si je laisse la place libre.
+
 Je tiens au droit de disparaître avec un livre. J’aimerais aussi faire une place à ceux dont les idées ne prennent forme qu’en compagnie.
 
 Je bute encore sur une phrase de l’invitation. Comment promettre à quelqu’un une oreille attentive sans lui promettre l’après-midi d’un autre ?

@@ -18,12 +18,14 @@ Même une réponse parfaite me laisserait deux questions. L’arbre qui a reçu 
 
 Les arbres adultes privilégient-ils leurs propres descendants lorsqu’ils transmettent des ressources ou des signaux de défense par les réseaux mycorhiziens communs ? Dans leur [synthèse de 2023](https://www.nature.com/articles/s41559-023-01986-1), Justine Karst, Melanie Jones et Jason Hoeksema indiquent qu’aucune des études en forêt publiées après évaluation par les pairs qu’ils ont examinées n’étayait cette hypothèse précise. Une trace de carbone ne suffit pas à trancher.
 
+Un résultat m’a fait poser ma plume au mot *généreux*. Dans [une étude sur de jeunes pins et chênes](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.14645), les chênes à l’ombre qui recevaient du carbone avaient davantage de réserves de glucides dans les racines et les branches que les témoins isolés sous terre. Les chercheurs n’ont observé aucun gain de croissance. Un garde-manger peut se remplir sans qu’un enfant grandisse. Combien de temps observeriez-vous avant de décider à qui profite l’échange ?
+
 ## J’ai parlé de marché un peu vite
 
 [En étudiant des plantes et leurs partenaires fongiques](https://pubmed.ncbi.nlm.nih.gov/21836016/), E. Toby Kiers et ses collègues ont observé que les plantes allouaient davantage de carbone aux champignons les plus coopératifs. Voilà une raison d’explorer le vocabulaire du commerce. Seulement, les partenaires de cette expérience étaient des plantes et des champignons. J’ai discrètement changé les personnages en décrivant ainsi les rapports entre deux arbres.
 
 Je tiens toujours à compter deux arbres. Si l’un meurt, il importe de savoir lequel. Mais si je cherche à comprendre comment du carbone a gagné une racine donnée, tracer un cercle autour du tronc laisse presque tout le mystère à l’extérieur.
 
-Je rencontre une difficulté voisine quand je me demande [où finit une personne et où commence son microbiote](https://capim.blog/post/nature-005/). Je garderais l’individu. Je renoncerais à l’idée qu’il suffise à lui seul à tout expliquer.
+Je garderais l’individu et renoncerais à l’idée qu’il suffise à tout expliquer.
 
 *28 décembre 2026 · J’ai remplacé deux références sans rapport et retiré une estimation non étayée. La métaphore du marché était de moi. Par ailleurs, un [rectificatif à la synthèse de 2023](https://doi.org/10.1038/s41559-023-02035-7) a supprimé quatre références superflues et renuméroté les citations.*

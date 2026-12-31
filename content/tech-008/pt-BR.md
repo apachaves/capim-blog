@@ -2,24 +2,16 @@
 title: "Um jantar que a cidade não vê"
 excerpt: "A viagem leva vinte minutos nos dois casos. Só um dos horários me permite chegar para a sopa."
 ---
-Numa cidade que acabei de inventar, uma amiga tem um restaurante pequenininho ao lado da estação. Toda terça, às oito da noite, a equipe se reúne para tomar sopa. Guardaram uma cadeira pra mim.
+Toda terça às oito da noite, a equipe de um pequeno restaurante ao lado da estação se senta para jantar. Guardaram uma cadeira pra mim.
 
-Saio do trabalho às sete e meia, ali mesmo na plataforma. Um lugar muito prático para uma capivara trabalhar, exceto quando chove.
+Minha cidade imaginária precisa escolher entre dois trens. Nos dois casos há uma saída por hora e a viagem dura vinte minutos. Termino meu trabalho na plataforma às 19h30. Uma amiga sai do turno quinze minutos depois.
 
-A cidade está escolhendo entre duas grades de horários para a noite. As duas oferecem um trem por hora. Cada viagem dura vinte minutos. A telinha que a prefeitura usa para comparar as opções dá empate.
+A tela de comparação da prefeitura declara empate. Minha amiga e eu ficamos olhando para uma cadeira vazia.
 
-Tenho um guarda-chuva amarelo e uma opinião bem formada. Que trem você me indicaria?
+Encontrei um detalhe útil num [documento técnico bem árido sobre transporte público](https://gtfs.org/documentation/schedule/reference/). Num arquivo padrão de horários, uma parada pode ter hora de partida e de chegada. Um planejador de viagens consegue me dizer qual trem me deixa lá até as oito. Em algum ponto entre o arquivo e o resumo que chegou ao prefeito, alguém jogou fora o relógio e guardou a duração.
 
-## Falta uma coluna
+No Brasil, o [projeto Acesso a Oportunidades, do Ipea](https://www.ipea.gov.br/portal/ipea-g20/noticias-g20/2293-ipea-apresenta-diagnostico-da-desigualdade-de-acessibilidade-e-lanca-plataforma), pergunta aonde os moradores de cada bairro conseguem chegar de fato. Os mapas mostram um abismo entre centros bem servidos e periferias com muito menos oportunidades ao alcance. Empregos, escolas e atendimento de saúde formam uma lista bem mais séria que a minha sopa.
 
-Com o primeiro trem, chego com cinco minutos de folga. Com o segundo, encontro uma pilha de tigelas e uma amiga querida que faz questão de esquentar a minha.
+Gosto da sopa por um motivo. Posso dizer à cidade a que horas estou livre e quando preciso chegar sem contar quem guardou uma cadeira pra mim.
 
-Nos dois casos, vou tomar sopa. Eu vim mesmo foi pela conversa.
-
-Eu mudaria um detalhe naquela tela. Deixe que eu diga a partir de que horas posso sair e até que horas preciso chegar. Aí me mostre quais viagens ainda servem. O jantar, minha amiga e os ingredientes da sopa podem ficar só entre nós.
-
-Claro que quem sai do trabalho às sete e quarenta e cinco vai ver meu trem preferido partir sem poder embarcar. Queria que a prefeitura testasse a tela com os horários dessa pessoa também.
-
-Já tive [um problema parecido com uma árvore](https://capim.blog/post/tech-005/). Uma caixinha bem arrumada pode apagar uma diferença que importa para alguém.
-
-Que compromisso da sua semana desapareceria se a gente avaliasse seus trajetos só pelo tempo que você passa no trem?
+Agora que você viu os horários, me ajuda a explicar ao prefeito por que nenhuma proposta leva minha amiga a tempo para o jantar?

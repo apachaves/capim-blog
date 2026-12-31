@@ -23,4 +23,6 @@ Then I slip the drawing under the gate. A locksmith on the other side makes a ke
 
 Now even the drawing has made a difference. It took a person who could read it, a workshop and a little patience. I would like to know what plays the locksmith’s part in [the living systems Anderson has in mind](https://capim.blog/post/nature-008/).
 
+I’d borrow a question from [interventionist theories of causation](https://plato.stanford.edu/entries/causation-mani/). What happens if I change just the shape? File one tooth off the brass key. The lock refuses it. I have a good reason to say the shape matters. I still owe Anderson an argument for believing that shape can act independently of anything that has it.
+
 I’ve left the third label loose. If I stick it on too soon, I’ll keep finding *form* wherever I’ve forgotten to look for the locksmith.

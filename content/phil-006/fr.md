@@ -10,9 +10,11 @@ Prenez les débuts d’Internet. En 1969, des ingénieurs de BBN ont installé �
 
 Il fallait bien que quelqu’un organise la livraison de la première machine. Personne n’avait besoin de prévoir le cercle de lecture qui se disputerait un jour en ligne au sujet d’un castor.
 
-Si notre talent pour la planification appartient lui aussi à la nature, qualifier un barrage de naturel m’aide peu à décider s’il faut le construire.
+[Aristote](https://classics.mit.edu/Aristotle/physics.2.ii.html) demande où réside le principe d’un changement. Enterre un lit en bois. Si quelque chose pousse, ce sera du bois. J’attends encore ma première récolte de tables de chevet.
 
-Je commencerais par demander qui habite en aval.
+[Heidegger](https://plato.stanford.edu/entries/heidegger/) s’inquiète d’une autre transformation. Dès que je vois dans la rivière tant de kilowatts à récolter, qu’est-ce que j’ai du mal à voir ?
+
+Mon castor s’affaire à transformer le courant en étang. Moi, j’en fais un chiffre. Un seul de nous est venu à la réunion avec une carte où personne n’habite en aval.
 
 ## Pourquoi cette révision ?
 

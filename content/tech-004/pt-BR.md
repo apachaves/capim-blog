@@ -39,7 +39,7 @@ Feche o programa. Onde estarão as leituras amanhã? A imutabilidade por si só 
 
 Posso examinar `incrementAll` sem me perguntar se ela corrigiu às escondidas o caderno ao lado. Fico livre pra me preocupar com a parte interessante. A régua já estava solta na segunda?
 
-O [controle de versão](https://capim.blog/post/tech-002/) pode guardar a resposta de alguém. Treinar um modelo com as leituras corrigidas traz outra pergunta sobre [responsabilidade ao longo do tempo](https://capim.blog/post/phil-008/). Quem vai rever as conclusões se descobrirmos que a régua se mexeu na terça?
+[O vocabulário de proveniência do W3C](https://www.w3.org/TR/prov-o/) me dá um verbo para dizer que uma série revisa outra, *wasRevisionOf*. Também posso registrar a atividade que gerou a revisão. Se a régua mudou de lugar na terça, minha função tão pura acaba de dar ao rio de segunda um centímetro que ele nunca teve.
 
 ## Duas maneiras de cuidar
 

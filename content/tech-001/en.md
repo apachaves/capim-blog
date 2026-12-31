@@ -4,7 +4,7 @@ excerpt: "Who is responsible for a leaf after it falls? Rust has a surprisingly 
 date: "2026-01-18"
 tags: ["rust", "programming", "ecology", "ownership", "systems-thinking"]
 category: "tech"
-readTime: 2
+readTime: 3
 art: "tech-001.webp"
 ---
 ## Who gets the leaf?
@@ -39,14 +39,10 @@ It would be tempting to conclude that everything must have a solitary custodian.
 
 Imagine that the notebook’s pages have been reused for another expedition. Reading from the old address now tells you something about the wrong forest. A language that prevents such a read has done something rather useful.
 
-In February 2024 the [US Office of the National Cyber Director](https://bidenwhitehouse.archives.gov/oncd/briefing-room/2024/02/26/press-release-technical-report/) called for wider adoption of memory-safe languages. That argument concerns whole classes of software errors. The next step, from safety to stewardship, is mine.
+I found a practical test of stewardship in the [Rust for Linux roadmap](https://goals.rust-lang.org/2026/roadmap-rust-for-linux.html). One goal is to let the kernel build using only stable Rust. To get there, the language team has to stabilise features the kernel already depends on. That line in a plan describes work still to do.
 
-## Where the analogy runs out
+Imagine maintaining a driver for ten years. Someone improves the compiler. Your driver relied on a feature that was still allowed to change. You may now have to return to a piece of code that was perfectly good on Friday.
 
-A fallen leaf can feed several creatures. Its carbon can take several paths. Nobody can point to the last owner and announce that the forest is finished with it. My neat succession of custodians has fallen apart.
-
-Still, I’d keep one habit from the compiler. When somebody proposes a use for a resource, ask them to follow it beyond the last line of their own project. Who can still be affected once the people who made the decision have gone home?
-
-The [Cartagena Protocol](https://www.cbd.int/biosafety/articles.shtml?a=cpb-01) asks questions about the safe transfer, handling and use of living modified organisms. A treaty needs people who will keep asking those questions as circumstances change. I know of no borrow checker for a river.
+The compiler asks how long my reference to the leaf is valid. The maintainer asks how long the promise made by the compiler will hold. I’m rather glad someone is asking both questions.
 
 *26 December 2026 · Corrected the report date and the account of shared ownership. Removed an unsupported vulnerability estimate.*

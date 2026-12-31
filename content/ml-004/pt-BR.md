@@ -38,7 +38,9 @@ Eu escolheria o sétimo. Pela regra da alternância, ele é verde. Pela do espel
 
 Eu daria um ponto por uma pergunta capaz de tirar a dúvida. Como fui eu que forneci as regras, continuo sem saber se as alunas conseguiriam inventá-las. Na próxima rodada, traria uma tira com outro ritmo e guardaria as regras para mim.
 
-[Quando comparei o aprendizado à seleção natural](https://capim.blog/post/ml-001/), fiquei pensando no que o examinador deixa de fora da nota. Aqui quase deixei o próprio examinador de fora. Fui eu que escolhi as cores, as dobras e quais surpresas contam como erros.
+Os desafios do [ARC-AGI-2](https://arxiv.org/abs/2505.11831) pedem que uma máquina deduza uma transformação a partir de exemplos e a aplique a uma grade inédita. Eu daria um privilégio a mais. Antes de responder, ela poderia desenhar uma grade e me pedir para transformá-la.
+
+A pergunta esperta é aquela em que suas duas regras favoritas discordam. Um assistente que encontrasse essa pergunta me pouparia um bocado de trabalho confiante no problema errado.
 
 Uma regra curta pode ser um jeito maravilhoso de levar mil quadradinhos no bolso. Para descobrir o que a aluna aprendeu, eu entregaria o papel a ela e deixaria que escolhesse onde desdobrá-lo.
 

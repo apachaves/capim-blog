@@ -19,7 +19,9 @@ Then Anderson does something wonderfully expensive. He buys the whole universe w
 
 Perhaps *every* apparent roll of Nature’s dice conceals a chain of causes. Perhaps, with enough information, there would only ever have been one outcome.
 
-I understand the temptation. I also owe him a better test. I put the cup down **after** the throw, just as I once [sealed an envelope](https://capim.blog/post/phil-012/) after the toss.
+I’d take Anderson outside to look at a cloud. [NeuralGCM](https://www.nature.com/articles/s41586-024-07744-y), a model of the atmosphere, uses physical equations for large-scale motion and a neural network to approximate effects it cannot resolve directly. Even a perfect reading of the thermometer by the door would leave me with questions about the model itself.
+
+A forecast can be uncertain because I measured too little or because my equations leave something out. [Philosophers of probability](https://plato.stanford.edu/entries/probability-interpret/) ask a further question. Could the world itself leave several outcomes open even after both repairs?
 
 Let’s put the die back in my paw. Neither of us has seen a thing yet.
 

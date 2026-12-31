@@ -4,7 +4,7 @@ excerpt: "Two short rules fit six squares of coloured paper. What should a cleve
 date: "2026-02-24"
 tags: ["machine-learning", "compression", "intelligence", "interpretability"]
 category: "ml"
-readTime: 3
+readTime: 4
 art: "ml-004.webp"
 ---
 Give me a strip of paper a thousand squares long. Colour the odd squares green and the even ones blue. Now fold the paper so I can see only the first six.
@@ -43,7 +43,9 @@ I’d pick the seventh. Alternation gives green there, reflection gives blue. In
 
 I’d give credit for choosing an informative question. I supplied the rules myself, so I still have no idea whether either pupil could invent them. For the next round I’d bring a strip with a different rhythm and keep the rules to myself.
 
-[When I compared learning with natural selection](https://capim.blog/post/ml-001/), I worried about what an examiner leaves out of a score. Here I nearly left out the examiner. I chose the colours, the folds and which surprises count as mistakes.
+The puzzles in [ARC-AGI-2](https://arxiv.org/abs/2505.11831) ask a machine to infer a transformation from examples and apply it to a new grid. I’d like to offer the machine one extra privilege. Before it answers, it may draw a grid of its own and ask me to transform it.
+
+The clever question is the one on which its two favourite rules disagree. An assistant that could find that question for me would save me a great deal of confident work on the wrong problem.
 
 A short rule can be a splendid way of carrying a thousand squares in your pocket. To find out what the pupil has learned, I’d hand over the paper and let the pupil choose where to unfold it.
 

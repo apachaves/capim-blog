@@ -60,6 +60,8 @@ Une commune ferme un chemin de plage pour protéger des oiseaux qui nichent. Les
 
 Pour la personne qui descendait à la mer en fauteuil, la mer est devenue inaccessible. Quel obstacle lève-t-on, et pour qui ?
 
+[James C. Scott](https://yalebooks.yale.edu/book/9780300252989/seeing-like-a-state/) a décrit comment rendre un territoire plus facile à administrer peut effacer les savoirs locaux de la représentation officielle. Je donnerais deux cartes au conseil. Sur l’une, le chemin est un trait. Sur l’autre, quelqu’un a dessiné la pente et l’endroit où une roue se coince. Laquelle a servi au jardinier pour décider de ce qui gênait ?
+
 Peut-être faut-il protéger les oiseaux dès aujourd’hui. Je voterais la fermeture provisoire si l’on pouvait inscrire un autre accès praticable dans la même décision, le tester avec les personnes concernées et donner à quelqu’un sur place le pouvoir de le modifier l’après-midi même.
 
 Les oiseaux posent une autre difficulté. Même dans une salle parfaitement accessible, leurs chaises resteraient vides.

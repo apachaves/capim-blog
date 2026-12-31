@@ -12,9 +12,9 @@ Nossa lontra adora contar piadas. Queria que a irmã pudesse responder. Também 
 
 Eu ia perguntar se a alegria justificava a operação. Ela estragou minha pergunta sentindo duas coisas ao mesmo tempo.
 
-Não dá para perguntar à lontra de ontem no idioma que aprendeu hoje. Dá para pôr um botão de parada ao alcance dela antes do próximo experimento. E aprender a reconhecer uma recusa numa língua que a gente não fala.
+Em [Robô Selvagem](https://www.dreamworks.com/movies/the-wild-robot), Roz, uma máquina que vai parar entre animais, assume os cuidados de um gansinho órfão. Percebo que estou olhando para o bicho errado. Quanto um robô precisa mudar para criar um ganso?
 
-[A câmara reservou uma cadeira para ela.](https://capim.blog/post/phil-009/) Será que vai deixar a lontra cancelar a reunião?
+Imagine que o laboratório tivesse inventado um ouvido capaz de escutar uma lontra recusar um convite. A irmã já está esperando na porta. Antes de marcar outra operação, quem deveria experimentar o ouvido?
 
 ## O que mudou neste artigo
 

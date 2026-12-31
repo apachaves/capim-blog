@@ -6,6 +6,8 @@ excerpt: "Le bac part dans dix minutes. Tu peux remplir la citerne ou porter une
 
 Un soir d’hiver, en allant pêcher dans [Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/), tu peux découvrir que certaines espèces que tu attrapais en été ont disparu. L’île suit tes heures et tes saisons. J’aime l’idée qu’un poisson puisse avoir rendez-vous ailleurs.
 
+Dans [The Longing](https://store.steampowered.com/app/893850/The_Lonely_The_Longing/), une petite créature attend 400 jours le réveil d’un roi. Le compte à rebours continue quand tu quittes le jeu. Pars une semaine et tu as fait une semaine de travail. J’aimerais que davantage d’employeurs étudient la formule.
+
 Je suis moins sûr de ce que je ressens pour un arbre qui a besoin de moi mardi.
 
 Au dos d’une enveloppe, dessine une petite île. Donne-lui une maison, une citerne et un jeune manguier. Dans le crépi, à côté de la porte, un nom a été gravé. Choisis celui de quelqu’un dont tu aimerais recevoir une lettre.

@@ -79,13 +79,13 @@ My favourite part of Anderson’s proposed practice is the right to go home.
 
 I can imagine the first meeting. We sit by the river. We try to picture the little community of cells that makes each of us possible. A heron interrupts. Nobody is appointed to explain the heron. Wonderful.
 
-In my first reply I compared [solitude with occasional convergence](https://capim.blog/post/phil-003/) to computers exchanging news from time to time. Everyone can go away and do their own thinking.
+[William James](https://plato.stanford.edu/entries/james/) gave the experience of the individual in solitude a central place in his study of religion. I can see the attraction. Nobody gets to dictate what the heron means to me.
 
-Then I imagined the second meeting.
+Then I imagine the second meeting.
 
 One of us has broken a wrist. Getting down the bank now takes two people. A visitor arrives each morning with coffee and a spare hand. By Thursday the visitor would quite like to be alone.
 
-A computer can wait to send its news. The coffee goes cold.
+I could postpone my contemplation of eternity. The coffee goes cold.
 
 I still want a practice anyone can leave. I also want the person waiting by the door to know who is coming tomorrow. The first little institution I would allow by the river is a scrap of paper with a name beside Friday. The person whose wrist hurts gets to say whether Friday works.
 

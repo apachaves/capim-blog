@@ -1,29 +1,21 @@
 ---
 title: "Você consegue prever meu sexto lance?"
-excerpt: "Uma coruja mecânica erra em quatro partidas. Um lápis e dois nomes fazem dela um gênio. Pelo menos é o que parece."
+excerpt: "Embaralhe as peças atrás dos peões. Quanto uma IA de xadrez ainda sabe sobre você?"
 ---
-Minha coruja mecânica tem uma gavetinha no peito. Coloque ali dez fichas com os lances de partidas de xadrez. Para prever sua próxima jogada, ela escolhe o lance mais frequente entre os que viu naquela posição.
+Procuro um professor de xadrez. Tenho uma exigência meio constrangedora. Daqui a seis meses, quero que ele tenha mais dificuldade para prever meus erros.
 
-Inventei dez partidas para fazer um teste. Em todas, chegamos [ao mesmo tabuleiro](https://capim.blog/post/games-008/) na hora do sexto lance das brancas. Em todas, as brancas podem fazer o roque, protegendo o rei, ou colocar um cavalo em jogo.
+Imagine uma coruja mecânica que adivinhou dez lances decorando os nomes em dez planilhas de partida. Dez acertos. Quero ver o décimo primeiro.
 
-Seis vezes sai o roque. Quatro vezes sai o cavalo. A coruja prevê roque para todo mundo.
+Pensei nisso ao ler sobre o [Maia-2](https://arxiv.org/abs/2409.20553), um modelo que tenta prever o lance de uma pessoa levando em conta seu nível. Uma máquina capaz de enxergar uma armadilha oito lances à frente tem um talento. Uma que prevê em qual armadilha vou cair tem outro.
 
-Dou a ela um lápis e permissão para ler os nomes de quem jogou.
+Quanto desse segundo talento vem de saber as aberturas de cor?
 
-## A décima primeira partida
+Numa [pré-publicação de dezembro de 2026](https://arxiv.org/abs/2612.07598), Maria Rigaki e Sebastian Garcia estudaram um modelo posterior, o Maia-3. Compararam os lances dos mesmos jogadores on-line no xadrez tradicional e no Xadrez960. Nessa variante, as peças atrás dos peões começam em posições pouco familiares. Em algum lugar, um bispo acorda com bons motivos para pedir informação.
 
-Lia jogou de brancas seis vezes. Fez o roque em todas. Tom jogou as outras quatro. Sempre mexeu o cavalo.
+Antes do treino adicional, as versões maiores do modelo se saíram melhor no xadrez tradicional e pior na variante. Boa parte dessa inversão apareceu nos primeiros cinco lances de cada lado, um trecho que, segundo os autores, as avaliações habituais deixam de fora.
 
-Com os nomes, a coruja pode aprender a jogada preferida de cada um. Agora acerta dez em dez nas mesmas partidas que usou para aprender. Quase dá para ouvir as engrenagenzinhas de latão ronronando.
+Aí veio outra surpresa. Com um pouco de prática na variante, o maior modelo se adaptou especialmente bem.
 
-Aí me sento em frente à Lia.
+Proponho outra prova. Deem dez minutos à máquina para me ajudar a entender por que vivo perdendo um bispo. Na semana que vem, escondam a armadilha numa posição inédita. Deixem-me a sós com o tabuleiro.
 
-“Anote seu palpite”, digo à coruja. “Dobre o papel. A gente abre depois que ela jogar.”
-
-É a primeira vez que dou à coruja a oportunidade de errar numa partida que ela nunca viu. Talvez Lia adore fazer o roque. Talvez as seis partidas sejam de uma aula sobre roque.
-
-Eu reservaria algumas partidas posteriores, pediria os palpites das duas versões da coruja e depois compararia a frequência de acertos de cada uma.
-
-Tenho [um envelope](https://capim.blog/post/phil-012/) na mesa para guardar os palpites.
-
-Se você fosse jogar a próxima partida, o que a coruja deveria escrever?
+Se eu perceber o perigo, vamos comemorar. Se a máquina tiver previsto minha trapalhada com precisão impecável, quero meus dez minutos de volta.

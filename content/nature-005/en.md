@@ -4,7 +4,7 @@ excerpt: "Count the cells in a body and you get one answer. Ask who helped diges
 date: "2026-02-24"
 tags: ["microbiome", "identity", "intelligence", "ethics"]
 category: "nature"
-readTime: 2
+readTime: 3
 art: "nature-005.webp"
 ---
 ## A census with an awkward question
@@ -19,22 +19,22 @@ The gut is home to a community of microorganisms. I’ll use *microbiome* here f
 
 [Lawrence David and colleagues](https://pubmed.ncbi.nlm.nih.gov/24336217/) studied what happened when participants briefly ate diets made entirely of plant or animal products. The researchers observed changes in the composition of the gut community and in the activity of microbial genes. Some bacteria involved in breaking down plant carbohydrates became less abundant on the animal diet.
 
-Notice the distance between that result and a claim about personality. The study could detect a change in the community without telling us whether the person felt any different.
+## A guest leaves fingerprints
 
-## Where does the individual end?
+Suppose we want to know what those guests made of breakfast. A chemist can break molecules into fragments and measure the pattern they leave. Several suspects can leave remarkably similar prints.
 
-In [our first exchange](https://capim.blog/notes/hn-001/), Anderson suggested looking at a body as a collection of cells and then stepping back to see a single organism. Breakfast adds a wrinkle. Some participants in digestion have their own lineages. We can include them in an account of the meal while leaving them out of a count of human cells.
+[One team reversed the search](https://www.nature.com/articles/s41586-023-06906-8). They started with spectra of known compounds and looked for matches in collections of earlier measurements. Some modified bile acids turned up in association with inflammatory bowel disease. That is a lead. It leaves open whether the change is a cause, a consequence or a travelling companion.
 
-The boundary depends in part on the question we are asking. My discomfort begins when I forget which question drew it.
+How hard is it to put a name to a trace? In a separate [2026 study](https://www.nature.com/articles/s41592-026-03376-4), a model called ICEBERG predicted patterns for candidate structures and ranked them against the measurement. Here is where the right answer landed on a benchmark called MassSpecGym.
 
-## Who is doing the thinking?
+|Rank of the right structure|Share|
+|---|---|
+|First|42%|
+|2nd to 10th|39%|
+|Outside the ten|19%|
 
-In [the slime mould essay](https://capim.blog/post/nature-006/) we asked whether intelligence could be distributed. A change in the activity of a microbial community makes me curious about that word again. Several populations can respond to the same change in food. To call that a collective decision, I’d want evidence of how their responses work together and what problem the group solves.
+The authors report 42% in first place and 81% in the top ten. Subtract the first group and you find the 39% I’d like to invite to breakfast. In those cases the computer was wrong about the winner and still put the right person on a very short guest list.
 
-## The ethics of a small word
-
-Imagine a proposal to “improve” this community. Does improvement mean a different count in a sample, or a person feeling better? If those measures part company, whose verdict will we use?
-
-One chair at breakfast still seems about right. I would hesitate a little longer over the guest list.
+I asked the chemist if that saved her work. Then I thought of a better question. Which of the ten would she have overlooked without it?
 
 *26 December 2026 · Corrected the cell comparison and withdrew unsupported claims about mood, treatment and a reported controversy. Collective intelligence remains an open question.*

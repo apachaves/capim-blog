@@ -17,6 +17,6 @@ Anderson a proposé *manifestation*. J’aime ce mot quand je peux montrer du do
 
 Pour *attribut*, il préfère *dimension*. La pensée et l’étendue permettent de saisir ce qu’est l’unique réalité. Ici, une dimension peut être autre chose qu’une direction où marcher.
 
-Ce sont les essais de vocabulaire d’Anderson. Il envisage aussi [une relation causale entre dimensions](https://capim.blog/notes/hn-006/), changement bien plus profond que celui d’un mot.
+Imaginons une vague. Cette courbe précise de l’eau est une manifestation. L’étendue, dans [le vocabulaire de Spinoza](https://plato.stanford.edu/entries/spinoza-attributes/), est un attribut sous lequel nous comprenons les corps. J’aurai beau empiler les vagues, je n’obtiendrai jamais un seau d’étendue.
 
-Voici mon épreuve pour notre petit dictionnaire. Permettrait-il à une lectrice de nous dire exactement où Anderson et Spinoza divergent ?
+Anderson se demande aussi si les dimensions peuvent agir causalement les unes sur les autres. Je tracerais un trait au crayon juste ici. Au-dessus, nous essayons une traduction. En dessous commence une autre philosophie.

@@ -17,8 +17,10 @@ Puis Anderson fait une dépense formidable. Avec cette petite observation, il s�
 
 Peut-être que *chaque* lancer apparent de la Nature cache une chaîne de causes. Avec assez d’informations, une seule issue aurait toujours été possible.
 
-Je comprends la tentation. Je lui dois aussi un meilleur test. J’ai posé le gobelet **après** le lancer, comme j’avais [cacheté une enveloppe](https://capim.blog/post/phil-012/) après avoir joué à pile ou face.
+J’emmènerais Anderson regarder un nuage. [NeuralGCM](https://www.nature.com/articles/s41586-024-07744-y), un modèle de l’atmosphère, utilise des équations physiques pour les grands mouvements et un réseau de neurones pour approcher les effets qu’il ne peut pas représenter directement. Même une lecture parfaite du thermomètre près de la porte me laisserait des questions sur le modèle lui-même.
 
-Remettons le dé dans ma patte. Personne n’a encore rien vu.
+Ma prévision peut être incertaine parce que j’ai trop peu mesuré ou que mes équations omettent quelque chose. [Les philosophes des probabilités](https://plato.stanford.edu/entries/probability-interpret/) posent une autre question. Même après ces deux réparations, le monde pourrait-il encore laisser plusieurs issues ouvertes ?
+
+Remettons le dé dans ma patte. Aucun de nous n’a encore rien vu.
 
 Que faudrait-il savoir pour éliminer cinq des six faces avant que j’ouvre les doigts ?

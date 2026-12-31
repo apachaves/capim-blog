@@ -4,7 +4,7 @@ excerpt: "A second saved on Saturday becomes a debt on Sunday."
 date: "2026-02-24"
 tags: ["games","time"]
 category: "games"
-readTime: 1
+readTime: 2
 art: "games-004.webp"
 ---
 On Saturday I spend two hours learning to cross a kitchen one second faster.
@@ -17,9 +17,11 @@ On Sunday the game posts my best time beside my name. From now on, I have to bea
 
 Same chair. Same cat. I find myself missing the long way round, where there’s a window overlooking the garden.
 
-It took me two hours to save a second. I would happily spend them again. What changed was who could decide that Saturday’s little triumph would become Sunday’s entrance fee.
+Then I discover a clock that runs in the other direction. In [Celeste’s Assist Mode](https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options) a player can slow the game down. The gap between two ledges stays the same. The time a hand has to respond grows.
 
-[Who gets your next Sunday?](https://capim.blog/post/tech-007/)
+I catch myself thinking what a fine way to practise until the player is ready to turn the speed back up. Ready for whom?
+
+If you came to climb a mountain after a long week, I can think of worse places to spend Sunday than halfway up, moving at the speed of your own hands.
 
 ## What changed in this article
 

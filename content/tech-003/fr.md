@@ -8,11 +8,15 @@ La ville a demandé à un ordinateur de réduire la durée moyenne des trajets �
 
 Maintenant, je marche une demi-heure jusqu’à l’arrêt suivant. Ma marche ajoute exactement zéro minute à la moyenne.
 
-Voilà un petit exemple du problème de l’*alignement* en IA. Comment faire pour qu’un système poursuive notre intention quand la mesure qu’on lui donne oublie quelqu’un ?
+J’ai inventé l’arrêt. Au Brésil, [le projet de l’Ipea sur l’accès aux possibilités offertes par la ville](https://www.ipea.gov.br/portal/ipea-g20/noticias-g20/2293-ipea-apresenta-diagnostico-da-desigualdade-de-acessibilidade-e-lanca-plataforma) pose la question que ma ville imaginaire aurait dû poser en premier. À quels emplois, écoles et services de santé peut-on accéder depuis chez soi ? Ses cartes révèlent de grands écarts entre centre et périphérie.
+
+Déclenchez le chronomètre sur le pas de la porte et il arrive une chose extraordinaire. La personne qui ne monte jamais dans le bus apparaît enfin dans une statistique de transport.
+
+En IA, une version de cette difficulté s’appelle l’alignement. L’ordinateur a exécuté à merveille une très mauvaise description de nos souhaits.
 
 Une ingénieure pourrait compter la marche. Très bien. Imaginons que la ville ait de quoi financer soit mon arrêt, soit un bus tardif pour l’équipe de nuit. De qui faut-il préserver le temps ?
 
-J’attends deux choses de nos horaires intelligents. Montrez-moi qui met plus longtemps à rentrer. Et dites-moi qui a le pouvoir de [changer les horaires](https://capim.blog/post/phil-005/).
+Montrez-moi les personnes qui ont perdu un trajet. Puis l’endroit où elles peuvent contester la décision.
 
 Si possible avant la pluie.
 

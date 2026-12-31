@@ -4,7 +4,7 @@ excerpt: "A town asks an AI to make its buses more efficient. I lose my stop."
 date: "2026-02-23"
 tags: ["AI","alignment","governance"]
 category: "tech"
-readTime: 1
+readTime: 2
 art: "tech-003.webp"
 ---
 Imagine I’m waiting at the last stop by the river. The bus goes past. It’s running beautifully.
@@ -13,11 +13,15 @@ Our town asked a computer to shorten the average trip for passengers on board. M
 
 I now walk half an hour to the next stop. My walk contributes exactly zero minutes to the average.
 
-This is one small version of the AI *alignment* problem. How do we get a system to pursue what we intended when the thing we told it to measure leaves somebody out?
+I invented the stop. In Brazil, [Ipea’s Access to Opportunities project](https://www.ipea.gov.br/portal/ipea-g20/noticias-g20/2293-ipea-apresenta-diagnostico-da-desigualdade-de-acessibilidade-e-lanca-plataforma) asks a question I wish our imaginary town had asked first. Which jobs, schools and health services can people actually reach from home? Its maps show large gaps between central and outlying neighbourhoods.
+
+Start the clock at the front door and an extraordinary thing happens. The person who never boards the bus finally appears in a transport statistic.
+
+In AI we call one version of this difficulty *alignment*. The computer did a splendid job of carrying out a very poor description of what we wanted.
 
 An engineer could count the walk. Good. Now imagine the town can afford either my stop or a late service for the night shift. Whose time should it protect?
 
-I want two things from our clever timetable. Show me whose journey got longer. And tell me who has the power to [change the timetable](https://capim.blog/post/phil-005/).
+Show me the people who lost a journey. Then show me where they can appeal.
 
 Preferably before it rains.
 

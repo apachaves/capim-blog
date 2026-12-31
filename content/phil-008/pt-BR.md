@@ -30,7 +30,9 @@ Eu reservaria algumas vagas na tela pra um rodízio de livros pouco visíveis e 
 
 No dia da inauguração, dá pra conferir se o programa conta direito. Meses depois, eu gostaria de saber quais autores sumiram da tela e quem pode pedir uma segunda avaliação antes que um título saia do acervo.
 
-Em [A cerca e o ninho](https://capim.blog/post/phil-011/), a mesma dificuldade aparece numa praia. A hora em que paramos de contar pode decidir quais consequências chegaremos a ver.
+[Heráclito e seu rio](https://plato.stanford.edu/entries/process-philosophy/) me sugerem um teste. Mantenha a biblioteca, o público e os livros. Por uma semana, sorteie os títulos da tela. Se uma leitora enfim levar um livro esquecido para casa, quando começou o interesse dela?
+
+A bibliotecária procura a data do empréstimo. Whitehead me faz pensar no momento em que a capa chamou a atenção da leitora.
 
 ## Um lugar na estante
 

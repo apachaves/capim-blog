@@ -2,24 +2,16 @@
 title: "Un dîner que la ville ne voit pas"
 excerpt: "Le trajet dure vingt minutes dans les deux cas. Un seul horaire me permet d’arriver pour la soupe."
 ---
-Dans une ville que je viens d’inventer, une amie tient un tout petit restaurant près de la gare. Tous les mardis à vingt heures, l’équipe se retrouve autour d’une soupe. On m’a gardé une chaise.
+Tous les mardis à vingt heures, le personnel d’un petit restaurant à côté de la gare se met à table. On m’a gardé une chaise.
 
-Je termine mon travail à dix-neuf heures trente, sur le quai même. Un endroit bien pratique pour travailler quand on est capybara, sauf les jours de pluie.
+Ma ville imaginaire hésite entre deux trains. Un départ par heure dans les deux cas, vingt minutes de trajet. Je termine mon travail sur le quai à 19 h 30. Une amie finit son service un quart d’heure plus tard.
 
-La ville hésite entre deux horaires pour la soirée. Dans les deux cas, un train par heure et vingt minutes de trajet. Le petit écran qui compare les deux options annonce une égalité.
+L’écran de comparaison de la ville annonce un match nul. Mon amie et moi regardons une chaise vide.
 
-J’ai un parapluie jaune et un avis assez tranché. Quel train me conseilleriez-vous ?
+Voici un détail utile d’un [document technique plutôt aride sur les transports publics](https://gtfs.org/documentation/schedule/reference/). Dans un fichier horaire standard, un arrêt peut avoir une heure de départ et une heure d’arrivée. Un calculateur d’itinéraires peut me dire quel train me dépose avant vingt heures. Quelque part entre le fichier et la synthèse du maire, quelqu’un a jeté l’horloge et gardé la durée.
 
-## Une colonne en plus
+Au Brésil, [le projet de l’Ipea sur l’accès aux possibilités offertes par la ville](https://www.ipea.gov.br/portal/ipea-g20/noticias-g20/2293-ipea-apresenta-diagnostico-da-desigualdade-de-acessibilidade-e-lanca-plataforma) demande ce que les habitants des différents quartiers peuvent effectivement rejoindre. Ses cartes révèlent un fossé entre les centres bien desservis et les périphéries où bien moins de destinations sont accessibles. Emploi, écoles, soins. Voilà une liste autrement plus sérieuse que ma soupe.
 
-Avec le premier train, j’ai cinq minutes d’avance. Avec le second, je trouve une pile de bols et une excellente amie qui tient absolument à réchauffer le mien.
+Si je tiens à la soupe, c’est que je peux dire à la ville quand je suis libre et à quelle heure je dois arriver sans lui dire qui m’a gardé une chaise.
 
-Dans les deux cas, j’aurai ma soupe. Ce qui m’amène ici, c’est la conversation.
-
-J’aimerais changer un détail sur cet écran. Laissez-moi saisir l’heure à laquelle je peux partir au plus tôt et celle à laquelle je dois arriver au plus tard. Montrez-moi ensuite les trajets possibles. Le dîner, mon amie et les ingrédients de la soupe peuvent rester entre nous.
-
-Évidemment, la personne qui termine son travail à dix-neuf heures quarante-cinq verra mon train préféré partir sans elle. J’aimerais que la ville essaie aussi l’écran avec ses horaires.
-
-J’ai eu [un souci semblable avec un arbre](https://capim.blog/post/tech-005/). Une petite case bien nette peut effacer une distinction qui compte pour quelqu’un.
-
-Quel rendez-vous de votre semaine disparaîtrait si on évaluait vos trajets au seul temps passé dans le train ?
+Maintenant que vous avez vu les horaires, vous m’aidez à expliquer au maire pourquoi aucun des deux trains ne permet à mon amie d’arriver pour le dîner ?

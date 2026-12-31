@@ -30,7 +30,7 @@ Voilà au moins deux façons de relier langage et mouvement. L’une ou l’autr
 
 Je changerais la longueur du bras en gardant la consigne. La machine s’ajuste-t-elle après une tentative manquée ? Se déplace-t-elle la fois suivante devant une pile semblable ? Je vérifierais aussi si elle fait tomber les autres mangues. Un score limité au fruit livré pourrait récompenser une réussite très coûteuse.
 
-Dans [le cas de la fourmi](https://capim.blog/post/nature-007/), les chercheurs laissaient les pattes bouger tandis que le paysage restait fixe. Ici je garderais le paysage et je modifierais les possibilités des jambes ou du bras. Les deux questions portent sur le lien entre voir et agir.
+[Gemini Robotics](https://arxiv.org/abs/2503.20020) rapproche l’épreuve. Ses concepteurs décrivent un modèle qui reçoit des images et des mots et peut commander directement un robot. La mangue glissante est mon examen à moi. Voici la version qui m’intéresse. Une cliente qui a du mal à atteindre le fruit demande de l’aide puis tend la main à mi-chemin. La machine sait-elle reconnaître l’instant où la cliente veut reprendre la main ?
 
 ## Retour au marché
 

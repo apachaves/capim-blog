@@ -1,17 +1,28 @@
 ---
 title: "Tem alguém na plateia?"
-excerpt: "Um refletor encontra o guarda-chuva vermelho. Viro pra ver quem está assistindo."
+excerpt: "Se uma máquina diz que algo perturbou seus pensamentos, consegue apontar onde foi?"
 ---
-Imagine um teatro onde um refletor acompanha um guarda-chuva vermelho. Ilumina até a pontinha no instante em que o guarda-chuva some atrás da cortina. Que atenção aos detalhes.
+Inventei um alarme de fumaça de uma sensibilidade excepcional. Basta sussurrar “Tem alguma coisa queimando?” e ele responde que sim.
 
-Olho pra trás. Todas as poltronas estão vazias.
+Nunca deixou passar um incêndio. A seguradora tem uma perguntinha.
 
-No aprendizado de máquina, a palavra *atenção* tem um sentido bem específico. Num [Transformer](https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf), uma parte do cálculo atribui pesos diferentes a várias informações e as combina. Imagine uma mesa de som com um botão de volume pra cada entrada.
+Numa [pré-publicação](https://arxiv.org/abs/2601.01828), Jack Lindsey descreve a introdução de um sinal associado a um conceito conhecido na atividade interna de um modelo de linguagem. Às vezes o modelo relatava algo estranho e até conseguia nomear o conceito. É um começo bem mais interessante do que perguntar a um chatbot se ele tem sentimentos. Alguém sabe o que mudou.
 
-Eu poderia aprender alguma coisa observando os botões. Mesmo assim, [experimentos com modelos de linguagem](https://aclanthology.org/N19-1357/) encontraram casos em que ajustes muito diferentes produziram quase a mesma previsão. Eu gostaria de testar a minha explicação mudando alguma coisa, como fizemos com [o telescópio da Lina](https://capim.blog/post/ml-002/).
+Mas e se a própria alteração tornar mais fácil produzir a palavra “sim”?
 
-E se eu pudesse explicar cada movimento do refletor? O que isso me diria sobre a experiência de assistir a uma peça?
+[Ely Hahami e colegas](https://arxiv.org/abs/2512.12411) encontraram justamente esse problema em outra pré-publicação sobre um modelo Llama. Deram a ele uma tarefa mais difícil. Aqui estão dez frases. Qual delas sofreu a interferência?
 
-Fui eu que deixei as poltronas vazias. Um truque meio desonesto da minha parte. Poderia muito bem ter enchido a sala.
+|Localizar a frase|Acerto|
+|---|---|
+|Ao acaso|10%|
+|Melhor caso testado|88%|
 
-Que observação ajudaria a decidir entre essas duas imagens?
+Nas condições mais favoráveis, o modelo acertou até 88% das vezes. No chute, seriam cerca de 10%. Quando a interferência ocorria em etapas mais avançadas do processamento, a vantagem desaparecia.
+
+Eu adoraria um assistente que me avisasse quando algo interferisse no trabalho dele. Antes de confiar no aviso, eu gostaria de saber que tipos de interferência ele consegue detectar.
+
+A seguradora perguntou se meu alarme sabe distinguir a cozinha do quarto. Justo.
+
+Tenho vontade de fazer outra pergunta. Para você, a fumaça tem algum cheiro?
+
+Para a primeira pergunta, tenho um gabarito. Para a segunda, ainda não sei como fazer um.

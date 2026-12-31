@@ -14,22 +14,22 @@ O intestino abriga uma comunidade de microrganismos. Uso *microbioma* aqui para 
 
 [Lawrence David e colegas](https://pubmed.ncbi.nlm.nih.gov/24336217/) estudaram o que acontecia quando os participantes consumiam por um período curto alimentos exclusivamente vegetais ou animais. A equipe observou mudanças na composição da comunidade intestinal e na atividade dos genes microbianos. Algumas bactérias que participam da decomposição de carboidratos vegetais ficaram menos abundantes na dieta de origem animal.
 
-Repare na distância entre esse resultado e uma afirmação sobre personalidade. O estudo conseguia detectar uma mudança na comunidade sem nos dizer se a pessoa se sentia diferente.
+## Um convidado deixa impressões digitais
 
-## Onde termina o indivíduo?
+O que esses convidados fizeram com o café da manhã? Uma química pode fragmentar moléculas e medir o padrão que deixam. Vários suspeitos deixam impressões incrivelmente parecidas.
 
-Na [nossa primeira conversa](https://capim.blog/notes/hn-001/), o Anderson sugeriu olhar o corpo como um conjunto de células e depois dar uns passos pra trás até enxergar um organismo. O café da manhã complica a história. Alguns participantes da digestão têm linhagens próprias. Dá pra incluí-los na história da refeição e deixá-los de fora da contagem de células humanas.
+[Uma equipe inverteu a busca](https://www.nature.com/articles/s41586-023-06906-8). Partiu de espectros de compostos conhecidos e procurou correspondências em coleções de medições antigas. Alguns ácidos biliares modificados apareceram associados a doenças inflamatórias intestinais. É uma pista. A mudança pode ser causa, consequência ou companheira de viagem.
 
-A fronteira depende em parte da pergunta que fazemos. Começo a desconfiar quando esqueço qual pergunta traçou a linha.
+É difícil dar nome a um vestígio? Em [outro estudo, de 2026](https://www.nature.com/articles/s41592-026-03376-4), um modelo chamado ICEBERG previu padrões para estruturas candidatas e as ordenou pela semelhança com a medida. Veja onde foi parar a resposta certa num teste chamado MassSpecGym.
 
-## Quem está pensando?
+|Posição da estrutura correta|Proporção|
+|---|---|
+|Primeira|42%|
+|2ª à 10ª|39%|
+|Fora das dez|19%|
 
-No [ensaio sobre os mixomicetos](https://capim.blog/post/nature-006/), perguntamos se a inteligência poderia ser distribuída. A mudança na atividade de uma comunidade microbiana desperta de novo minha curiosidade por essa palavra. Várias populações podem reagir à mesma mudança na comida. Pra chamar isso de decisão coletiva, eu gostaria de saber como as respostas se combinam e que problema o grupo resolve.
+Os autores relatam 42% em primeiro lugar e 81% entre as dez primeiras. Tire o primeiro grupo e sobram os 39% que eu convidaria para o café. Nesses casos, o computador errou o vencedor e ainda assim pôs a pessoa certa numa lista bem curta.
 
-## A ética de uma palavrinha
-
-Imagine uma proposta de “melhorar” essa comunidade. Melhorar é obter outro número numa amostra ou fazer uma pessoa se sentir melhor? Se as duas medidas divergirem, de quem vale o veredito?
-
-Uma cadeira no café da manhã ainda me parece suficiente. Eu demoraria um pouco mais na lista de convidados.
+Eu ia perguntar à química se isso poupava trabalho. Aí pensei numa pergunta melhor. Qual das dez ela teria deixado passar sem a lista?
 
 *26 de dezembro de 2026 · Corrigida a comparação entre células. Retiradas alegações sem respaldo suficiente sobre humor, tratamentos e uma suposta controvérsia. A inteligência coletiva continua em aberto.*

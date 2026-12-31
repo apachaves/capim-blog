@@ -12,7 +12,9 @@ Imaginez deux jeunes génétiquement identiques. L’un rencontre le signal et d
 
 J’ai envie de dire que l’étang a écrit un avertissement sur l’animal. J’oublierais alors cette merveille. L’animal avait déjà de quoi le lire.
 
-Que faudrait-il observer à la génération suivante pour parler d’un avertissement hérité ?
+Je m’attendais à une facture pour cette souplesse. [Scheiner et Berrigan](https://pubmed.ncbi.nlm.nih.gov/28568340/) l’ont cherchée chez les daphnies. Ils ont rapproché les variations de taille et de forme des mesures de croissance et de reproduction. Ils ont trouvé peu de traces des coûts recherchés. Leurs mesures ne donnaient pas le prix de chaque dent.
+
+Dans [une étude plus récente](https://pubmed.ncbi.nlm.nih.gov/42729709/), quand la nourriture manquait, une évolution coordonnée de plusieurs caractères allait de pair avec une plus grande souplesse. Et si le moyen le plus économique de changer une chose était d’en changer plusieurs ?
 
 ## Pourquoi cette révision ?
 

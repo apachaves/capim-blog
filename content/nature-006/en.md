@@ -25,7 +25,9 @@ Here is the detail my pencil can’t quite manage. The line you leave behind is 
 
 What did we learn about intelligence? We can measure the length of the connection. We can compare it with other possible routes. To say the cell considered the alternatives, I’d need to explain what I meant by *considered* and how I’d recognise it.
 
-[An ant on a little ball](https://capim.blog/post/nature-007/) has given me similar trouble.
+[Mirna Kramar and Karen Alim](https://pmc.ncbi.nlm.nih.gov/articles/PMC7958412/) found a place to look for the memory of a meal. Food left its mark in the relative widths of the organism’s tubes. A later flow of fluid encountered a network whose very plumbing carried information about where food had been.
+
+Imagine a city where the roads widen as you take dinner home. Tomorrow, without consulting a map, the traffic will feel yesterday’s appetite. How much of what I call a decision could a change of street width accomplish?
 
 Perhaps I was looking for a nose because I wanted a place to put the word *I*. Where would you put it on that yellow line?
 

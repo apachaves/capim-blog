@@ -24,10 +24,12 @@ O Anderson se perguntou uma vez como a gente poderia ajudar removendo obstáculo
 
 Vou guardar a foto. Um passarinho da cor da areia acaba de ganhar uma praia enorme.
 
+Se eu entregasse meu caderno a [Bentham](https://plato.stanford.edu/entries/bentham/), talvez ele perguntasse onde anotei o sofrimento de um dos pais. [Aldo Leopold](https://www.aldoleopold.org/about/the-land-ethic) talvez quisesse saber o que houve com a comunidade de seres vivos naquele trecho de areia. Mesmo uma contagem perfeita na primavera me deixaria com a escolha de quais perdas aceitar e para quem.
+
 Também vou deixar uma linha em branco no meu caderno pra próxima primavera.
 
 Quem voltou?
 
 *[Nova Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554) · [Norte das Grandes Planícies](https://www.usgs.gov/publications/experimental-evaluation-predator-exclosures-nest-chick-and-adult-survival-piping)*
 
-Como vim parar nesta praia → [A proposta do Anderson](https://capim.blog/notes/hn-002/) · [O estudo dos girinos](https://pubmed.ncbi.nlm.nih.gov/23447666/) · [A cadeira vazia](https://capim.blog/post/phil-009/)
+Foi [a pergunta de Anderson sobre remover obstáculos](https://capim.blog/notes/hn-002/) que me trouxe a esta praia.

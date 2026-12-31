@@ -4,24 +4,25 @@ excerpt: "The machine counts birds beautifully. Then the reeds move."
 date: "2026-02-23"
 tags: ["AI","blue-green","ecology"]
 category: "ml"
-readTime: 1
+readTime: 2
 art: "ml-003.webp"
 ---
-A camera counts birds crossing a strip of sky. I want to teach it to recognise every species. Anderson has a name for the part of us that reaches for better instruments. He calls it Blue.
+My camera is very good at counting birds crossing a strip of sky. Then the reeds move. I fetch a microphone.
 
-Then someone who sits by the marsh asks what we do about the birds that walk through the reeds.
+A bird calls a hundred times. A computer misses ten calls. I still know the bird is there. Now suppose it mistakes one squeaky gate for a species nobody has seen here in years. One error and my marsh has acquired a new resident.
 
-I’m halfway through ordering another camera when she suggests we spend a morning beside the first one.
+[A study of BirdNET](https://onlinelibrary.wiley.com/doi/full/10.1111/ibi.70013) compared 4,224 one-minute recordings from 67 locations. The program gives a detection a score. We decide how high it has to be to count. Give equal weight to catching real calls and avoiding false alarms, and the best setting changes with the question.
 
-Anderson calls that impulse Green. Give the place a chance to tell you what you missed.
+|Question|Threshold|
+|---|---|
+|Which calls?|0.1–0.3|
+|Which species live here?|Around 0.5|
 
-In our imaginary marsh, most of the walkers pass below the frame. We lower the camera. Now we miss the high flyers.
+These are settings for that study. A score of 0.5 doesn’t mean that half the birds made it onto the list.
 
-I used to picture Blue and Green politely taking turns at a meeting. This morning the observer had to be able to stop an order. Tomorrow the engineer will need time to try two overlapping views.
+Anderson calls the impulse to improve the instrument *Blue*. He calls the habit of paying attention to what is already happening *Green*. I thought I’d need to put the microphone down to do the second job.
 
-If the budget rewards only the number of birds we can already recognise, who gets paid to sit in the reeds?
-
-[Anderson’s question about removing obstacles](https://capim.blog/notes/hn-002/) keeps getting mud on my shoes.
+Instead I’ve asked the computer to play me the one call that would change the species list. I’d like to listen for a hinge.
 
 ## What changed in this article
 

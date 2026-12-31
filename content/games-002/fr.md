@@ -12,9 +12,11 @@ Même version, mêmes réglages, même graine. Nos deux cartes coïncident maint
 
 Je construis une jetée. Vous abattez le figuier pour faire un bateau.
 
-Un chiffre suffit pour vous envoyer la recette d’un début. Pour vous envoyer l’île où j’habite, il faudra vous raconter [ce qui lui est arrivé](https://capim.blog/post/games-003/).
+Dans [Blue Prince](https://www.blueprincegame.com/), même la maison refuse de coopérer. À chaque porte je peux choisir une pièce à ajouter au manoir. Demain, le plan repart de zéro. Hélas pour l’architecte, je sais toujours ce que j’ai trouvé à la bibliothèque.
 
-Vous préférez le sept ou mon journal ?
+Asseyez-vous près de moi le premier matin. On voit les mêmes trois pièces. Vous choisissez celle que j’aurais prise hier. Je tends la main vers mon crayon.
+
+Quand vous m’avez demandé ma sauvegarde, vous vouliez le fichier sur la machine ou le carnet posé à côté ?
 
 ## Pourquoi cette révision ?
 

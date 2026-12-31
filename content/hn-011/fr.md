@@ -17,6 +17,8 @@ Anderson appelle la totalité du réel Nature ou Dieu. Où se placer pour réarr
 
 Dans la [première partie de l’Éthique](https://www.gutenberg.org/cache/epub/3800/pg3800-images.html), Spinoza distingue l’éternité de la durée. À la proposition 33, il défend l’idée plus forte que les choses ne pouvaient suivre aucun autre ordre.
 
-Je dessine facilement une deuxième lune. Je suis beaucoup moins sûr de pouvoir dessiner un deuxième univers possible.
+Un mot disparaît sans cesse de mon raisonnement. **Étant donné** ces lois et cet état, une seule histoire s’ensuit. Qui m’a donné les données ?
 
-Quelle raison vous ferait prendre la gomme ?
+[Les lecteurs de Spinoza divergent](https://plato.stanford.edu/entries/spinoza-modal/) sur la portée de la nécessité dans sa philosophie. Je comprends qu’Anderson trouve belle la réponse la plus forte. Rien ne reste à choisir pour une main cosmique.
+
+Je dessine facilement une deuxième lune. Pour montrer que l’univers aurait pu être autre, devrais-je dessiner tout un autre ensemble de lois capable de la soutenir ?

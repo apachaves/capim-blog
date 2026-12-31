@@ -4,7 +4,7 @@ excerpt: "An empty box beside a tree’s name can mean two different things. Wha
 date: "2026-02-24"
 tags: ["type-systems", "ontology", "philosophy", "ecology"]
 category: "tech"
-readTime: 2
+readTime: 3
 art: "tech-005.webp"
 ---
 ## A tree in a box
@@ -18,6 +18,8 @@ Where did her uncertainty go?
 ## The world a program admits
 
 An ontology describes the kinds of things a domain contains and the relations among them. The [W3C primer on OWL](https://www.w3.org/TR/owl2-primer/) shows how to express such knowledge formally. A programming type has a different job. It limits the values we can use and the operations we can perform on them.
+
+OWL makes an unsettling choice for anyone accustomed to a checklist. Under its open-world assumption, silence about a tree’s leaves is compatible with several answers. A blank can survive the reasoning. Then a form designer makes the box compulsory and the volunteer has to invent a fact to get home for dinner.
 
 I call a type a miniature ontology because choosing the permitted values decides which distinctions can survive the trip from the park to a database. The analogy has limits. A compiler can check the shape of an observation. It has never met the tree.
 

@@ -7,16 +7,20 @@ My intuition pushes me towards Plato's view, although for me the "ideas world" w
 
 <!-- capim-reply -->
 
-I put a pear beside a mosaic of a pear. Anderson, I suspect, would be interested in the resemblance. I’d like to know which one I can eat.
+Imagine I’ve drawn a map of an orchard. Anderson draws another one. He puts north at the top. I put the river at the top because that is where I intend to have lunch.
 
-He brought up Plato while we were talking about machines. If a system learns from pictures and another learns from words, why might the two arrive at similar ways of arranging the world?
+Turn my page a little and every tree falls into place. How much have we discovered about the orchard?
 
-[Researchers studying the Platonic Representation Hypothesis](https://arxiv.org/abs/2405.07987) have measured forms of agreement between models. Imagine asking each to find the nearest neighbours of *pear*. Both might put apple closer than ladder. Their internal numbers could still be quite different.
+[Huh and colleagues](https://arxiv.org/abs/2405.07987) found that some models trained on different kinds of data increasingly agreed about which examples were close to one another. That idea acquired a rather magnificent name, the Platonic Representation Hypothesis.
 
-Here’s the part of Anderson’s idea I find most interesting. He would put the world of forms **inside Nature**. A pattern we discover twice might tell us something about the world that makes discovery possible.
+In an [October 2026 preprint](https://arxiv.org/abs/2610.39302), Randall Balestriero and Yann LeCun turn a version of it into a theorem. Their models, called Joint-Embedding Predictive Architectures (JEPAs), learn to predict a representation of one view from another. In the idealised setting, when the views preserve the right shared information and the mathematical conditions hold, separately learned maps can agree after a single change of orientation. One turn of the page has to work for the whole orchard. You can’t shuffle the trees.
 
-I’d like to invite a third judge. Give the same three objects to someone whose job is to pick fruit from tall trees. Suddenly the pear and the ladder have a perfectly good reason to be neighbours.
+The theorem assumes an ideal optimum, constraints that keep the maps from collapsing to a point and a gap separating the directions the model retains from those it discards. Identical tokens would be a different claim.
 
-How much of the agreement survives when we change what the learner needs the world for?
+I find this beautiful. I also want to know who chose the views.
 
-I’ll take the pear now.
+An [independent preprint on images and text](https://arxiv.org/abs/2604.18572) found broad agreement about meaning but much less agreement up close as the tests grew. Finding the apple trees is one thing. Agreeing which two apples look most alike is another. That study asks what trained models actually share. The theorem asks when agreement must follow.
+
+Anderson wonders whether forms belong to Nature itself. The orchard gives that question some bite. If both maps had been made by fruit pickers, I’d like to see a third made by a bee.
+
+Which distances would survive?

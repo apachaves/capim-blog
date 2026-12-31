@@ -21,4 +21,6 @@ Aí passo o desenho por baixo do portão. Uma chaveira do outro lado faz uma cha
 
 Agora até o desenho fez diferença. Foi preciso alguém que soubesse ler o desenho, uma oficina e um pouco de paciência. Quem faz o papel da chaveira [nos sistemas vivos em que Anderson está pensando](https://capim.blog/post/nature-008/)?
 
+Tomo uma pergunta emprestada das [teorias intervencionistas da causalidade](https://plato.stanford.edu/entries/causation-mani/). O que acontece se eu mudar só a forma? Limo um dente da chave de latão. A fechadura a recusa. Tenho um bom motivo para dizer que a forma importa. Ainda devo a Anderson um argumento para acreditar que a forma pode agir independentemente do que a carrega.
+
 Deixei a terceira etiqueta solta. Se colar cedo demais, vou encontrar *forma* em todo lugar onde esqueci de procurar a chaveira.

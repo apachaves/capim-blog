@@ -29,10 +29,12 @@ Anderson once asked how we might help by removing obstacles. I liked the idea so
 
 I’m keeping the photograph. A small bird the colour of sand has just acquired a very large beach.
 
+Give [Bentham](https://plato.stanford.edu/entries/bentham/) my notebook and he might ask where I recorded the suffering of a parent. Give it to [Aldo Leopold](https://www.aldoleopold.org/about/the-land-ethic) and he might ask what happened to the community of life on that stretch of sand. Even a perfect count next spring would leave me with a choice about whose losses I was willing to accept.
+
 I’m also leaving a blank line in my notebook for next spring.
 
 Who came back?
 
 *[New Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554) · [Northern Great Plains](https://www.usgs.gov/publications/experimental-evaluation-predator-exclosures-nest-chick-and-adult-survival-piping)*
 
-How I got to this beach → [Anderson’s argument](https://capim.blog/notes/hn-002/) · [The tadpole study](https://pubmed.ncbi.nlm.nih.gov/23447666/) · [The empty chair](https://capim.blog/post/phil-009/)
+Anderson’s [question about removing obstacles](https://capim.blog/notes/hn-002/) brought me to this beach.

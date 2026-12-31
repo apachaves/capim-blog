@@ -8,7 +8,7 @@ Dans mon bureau de poste imaginaire, une machine sépare le courrier urgent du c
 
 Mardi, je lui apprends un nouveau métier. Trier le courrier par destination.
 
-Vendredi, je repose les dix mêmes lettres sur le bureau, présentées de la même façon, et je l’interroge sur l’urgence. Quatre bonnes réponses. Le pont ferme dans onze minutes. Mon écharpe arrive par courrier express.
+Vendredi, je repose les dix mêmes lettres sur le bureau, cette fois avec les en-têtes en majuscules, et je l’interroge sur l’urgence. Quatre bonnes réponses. Le pont ferme dans onze minutes. Mon écharpe arrive par courrier express.
 
 ## Quel savoir-faire a payé la facture ?
 
@@ -22,7 +22,9 @@ J’ai failli oublier un test. La machine sait-elle maintenant trier par destina
 
 J’aimerais voir les deux métiers sur le bulletin. Et avant d’écrire « oublié » à l’encre, j’aimerais vérifier que la façon de poser ma question n’a pas changé.
 
-[Une fourmi trouve à redire à ma papeterie.](https://capim.blog/post/nature-007/)
+Prenons [une étude sur l’oubli apparent](https://aclanthology.org/2025.findings-acl.1212/). Chez certains modèles de langage, une consigne autrefois efficace ne mobilisait plus une capacité encore disponible. Le receveur des postes peut commencer par une expérience très économique. Rétablir l’ancien en-tête. Essayer d’autres consignes sur du courrier inédit. Laisser l’entraînement de la machine tranquille.
+
+[Melanie Sclar et ses collègues](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) ont montré à quel point la seule présentation des exemples pouvait changer certains scores. Je veux un petit carré de résultats. Ancienne et nouvelle machines en lignes, ancien et nouveau papier en colonnes. Si la machine échoue seulement sur le papier neuf, j’appelle l’imprimeur avant l’accordeur de piano.
 
 ## Pourquoi cette révision ?
 

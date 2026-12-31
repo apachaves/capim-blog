@@ -12,9 +12,11 @@ Dimanche, le jeu affiche mon record à côté de mon nom. Désormais, il faudra 
 
 Même chaise. Même chat. Le chemin le plus long commence à me manquer. Il y a une fenêtre qui donne sur le jardin.
 
-Deux heures pour gagner une seconde. Je les redonnerais volontiers. Ce qui a changé, c’est qui peut décider que mon petit triomphe du samedi sera le prix d’entrée du dimanche.
+Puis je découvre une horloge qui fait l’inverse. Le [mode assistance de Celeste](https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options) permet de ralentir le jeu. L’écart entre deux corniches reste le même. La main a plus de temps pour réagir.
 
-[À qui appartient votre prochain dimanche ?](https://capim.blog/post/tech-007/)
+Je me dis que c’est une excellente façon de s’entraîner en attendant d’être prêt à remettre la vitesse normale. Prêt pour qui ?
+
+Si vous êtes venu gravir une montagne après une longue semaine, il y a de pires endroits où passer le dimanche qu’à mi-pente, au rythme de vos mains.
 
 ## Pourquoi cette révision ?
 

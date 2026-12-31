@@ -19,6 +19,6 @@ Imagino o Anderson abrindo espaço na mesa para um relógio maravilhosamente com
 
 Eis o detalhe incômodo. Para partículas emaranhadas, o movimento de uma pode depender da posição das outras, mesmo muito distantes. Nosso relógio ia precisar de umas engrenagens bem peculiares.
 
-Encontrar uma teoria coerente que acolha sua intuição já é uma bela descoberta para um leitor. Escolher entre teorias que preveem as mesmas observações é outra dificuldade.
+Duas pessoas poderiam concordar sobre cada número que esperam ver no laboratório e discordar sobre o que existia entre as observações. Para mim, isso já é uma descoberta sobre o alcance dos números.
 
-De que peça desse relógio você abriria mão para conservar a certeza do tique-taque?
+Anderson saiu à procura de uma razão para esse resultado ter acontecido aqui. A que distância ele aceitaria encontrar parte dessa razão?

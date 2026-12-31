@@ -2,26 +2,20 @@
 title: "Dois vermes na mesma fotografia"
 excerpt: "Eu estava muito contente contando cabeças. Até que me pediram para contar as de amanhã."
 ---
-Eis uma tarefa para a qual me sinto qualificadíssimo. Ponha dois verminhos achatados sob uma lupa e conte as cabeças.
+Minhas qualificações para esse trabalho são excelentes. Sei contar até dois.
 
-Uma para cada um. Vou anotar a caneta.
+Aqui estão duas planárias. Uma cabeça cada uma. Próxima pergunta. Se cada uma precisar reconstruir uma parte do corpo, com quantas cabeças vai ficar?
 
-Agora imagine que os dois precisem regenerar as partes que perderam. Quantas cabeças cada um vai ter no fim?
+Largo a caneta.
 
-Deixa eu pegar um lápis.
+No [estudo de Fallon Durant e colegas](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/), algumas planárias regeneraram duas cabeças depois de uma alteração passageira na comunicação entre as células. Outras formaram uma só. As de aparência comum eu teria deixado passar sem pestanejar.
 
-## Uma diferença que dá para medir
+Quando precisaram se regenerar de novo, muito depois daquela alteração, algumas dessas planárias formaram duas cabeças. Um mapa das pequenas diferenças de voltagem entre os dois lados das membranas celulares dava uma pista. Em animais aparentemente comuns, podia aparecer uma mancha incomum perto da cauda.
 
-As planárias são pequenos vermes achatados famosos pela capacidade de se regenerar. Em [um estudo liderado por Fallon Durant](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/), pesquisadores alteraram por um tempo a comunicação elétrica entre as células. Entre os vermes que se regeneraram depois disso, alguns desenvolveram duas cabeças. Muitos ficaram com uma só e pareciam perfeitamente comuns.
+Eu ia escrever que a cauda se lembra. Acabei de me dar a tarde de folga. Onde moraria essa lembrança enquanto as células estão ocupadas se transformando?
 
-Esses eu teria deixado passar sem pestanejar.
+Num [estudo de 2026 sobre tecidos em desenvolvimento](https://www.sciencedirect.com/science/article/pii/S0012160626001661), Patrick McMillen e Michael Levin acompanharam por mais de dezessete horas os padrões elétricos de células em migração, as da crista neural. Pense no que um filme permite ver. Uma mancha luminosa pode ficar no mesmo lugar porque as mesmas células continuam acesas. Ou cada célula pode se acender ao passar por ali, como uma sucessão de rostos sob um poste de luz.
 
-Quando esses vermes precisaram se regenerar de novo, dessa vez em água comum, alguns desenvolveram duas cabeças. Os pesquisadores também encontraram uma pista nos animais de uma cabeça só. Ao mapear as pequenas diferenças de tensão entre os dois lados das membranas celulares, dava para perceber uma região incomum perto da cauda.
+São duas possibilidades que um filme permite investigar. O estudo acompanhou outro sistema. O enigma da planária continua à nossa espera.
 
-Imagine duas cópias da nossa foto. Na primeira, dá para contar as cabeças. Na segunda, alguém pôs sobre os bichinhos uma folha de papel vegetal com o mapa dessas tensões. De repente, vale a pena olhar de novo para a cauda.
-
-Dá vontade de dizer que o verme *se lembrou*. Acho bonito. A expressão também me deixa escapar da pergunta difícil. Como a distribuição dessa atividade elétrica ajuda a determinar o que vai crescer e onde?
-
-[A minha torre de xadrez](https://capim.blog/post/games-008/) tem um jeito bem simples de guardar o passado. Alguém anota por onde ela andou.
-
-Onde você procuraria essa letra num verme?
+Quero dar à minha velha fotografia uma tarefa bem mais difícil. Encontre o que permanece igual enquanto o animal se refaz.

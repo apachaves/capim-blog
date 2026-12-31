@@ -1,29 +1,21 @@
 ---
 title: "Pouvez-vous prédire mon sixième coup ?"
-excerpt: "Une chouette mécanique se trompe sur quatre parties. Un crayon et deux prénoms lui donnent des airs de génie."
+excerpt: "Mélangez les pièces derrière les pions. Que sait encore de vous une IA qui joue aux échecs ?"
 ---
-Ma chouette mécanique a un petit tiroir dans la poitrine. Glissez-y dix feuilles de partie d’échecs. Pour prédire votre prochain coup, elle choisira le coup le plus fréquent parmi ceux qu’elle a vus dans la même position.
+Je cherche un professeur d’échecs. J’ai une exigence un peu embarrassante. Dans six mois, je voudrais qu’il ait plus de mal à prévoir mes erreurs.
 
-J’ai inventé dix parties pour faire un essai. On y retrouve [le même échiquier](https://capim.blog/post/games-008/) au moment où les Blancs vont jouer leur sixième coup. Chaque fois, ils peuvent roquer pour mettre le roi à l’abri ou sortir un cavalier.
+Imaginez un hibou mécanique qui a deviné dix coups en mémorisant les noms sur dix feuilles de partie. Dix sur dix. J’aimerais bien le voir à la onzième.
 
-Six fois, les Blancs roquent. Quatre fois, le cavalier sort. La chouette prédit le roque pour tout le monde.
+J’y ai pensé en lisant les travaux sur [Maia-2](https://arxiv.org/abs/2409.20553), un modèle qui cherche à prévoir le coup d’une personne en fonction de son niveau. Une machine capable de voir un piège huit coups à l’avance a un talent. Celle qui sait dans quel piège je vais tomber en a un autre.
 
-Je lui donne un crayon et la permission de lire les prénoms.
+Quelle part de ce deuxième talent tient à la récitation des ouvertures ?
 
-## La onzième partie
+Dans une [prépublication de décembre 2026](https://arxiv.org/abs/2612.07598), Maria Rigaki et Sebastian Garcia examinent un modèle plus récent, Maia-3. Ils comparent les coups des mêmes joueurs en ligne aux échecs classiques et aux échecs 960. Dans cette variante, les pièces derrière les pions commencent dans un ordre inhabituel. Quelque part, un fou se réveille avec une excellente raison de demander son chemin.
 
-Lia avait les blancs six fois. Elle a roqué à chaque fois. Tom a joué les quatre autres parties. Il a toujours sorti le cavalier.
+Avant tout entraînement supplémentaire, les grandes versions du modèle faisaient mieux aux échecs classiques et moins bien dans la variante. Une bonne partie de cette inversion se jouait dans les cinq premiers coups de chaque camp, que les évaluations habituelles écartent, selon les auteurs.
 
-Grâce aux prénoms, la chouette peut apprendre le coup préféré de chacun. Elle obtient maintenant dix sur dix sur les parties mêmes qui lui ont servi à apprendre. J’entends presque ronronner ses petits engrenages en laiton.
+Puis, surprise. Une fois entraîné à la variante, le plus grand modèle s’y adaptait particulièrement bien.
 
-Puis je m’assieds en face de Lia.
+Je propose un autre examen. Accordez dix minutes à la machine pour m’aider à comprendre pourquoi je perds toujours un fou. La semaine prochaine, cachez le piège dans une position inédite. Laissez-moi seul devant l’échiquier.
 
-« Écris ta prédiction, dis-je à la chouette. Plie le papier. On l’ouvrira quand elle aura joué. »
-
-Pour la première fois, je lui donne l’occasion de se tromper sur une partie qu’elle n’a jamais vue. Peut-être que Lia adore roquer. Peut-être que les six parties viennent d’un cours sur le roque.
-
-Je garderais quelques parties ultérieures à part. Je demanderais aux deux versions de la chouette de faire leurs prédictions, puis je comparerais leurs taux de réussite.
-
-J’ai [une enveloppe](https://capim.blog/post/phil-012/) sur mon bureau pour les prédictions.
-
-Si vous jouiez la prochaine partie, que devrait écrire la chouette ?
+Si je le repère, on fête ça. Si la machine a prévu ma gaffe avec une précision exquise, je réclame mes dix minutes.

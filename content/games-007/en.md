@@ -11,6 +11,8 @@ Who gets to miss you when you close a game?
 
 On a winter evening you can go fishing in [Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/) and find that some of the creatures you caught in summer have gone. The island keeps your hours and your seasons. I like the thought of a fish having an appointment elsewhere.
 
+In [The Longing](https://store.steampowered.com/app/893850/The_Lonely_The_Longing/), a little creature waits 400 days for a king to wake up. The countdown keeps going when you quit. Go away for a week and you’ve done a week’s work. I wish more employers would study this arrangement.
+
 I’m less sure how I feel about a tree that needs me on Tuesday.
 
 Let’s invent a game small enough to fit on the back of an envelope. Draw a house, a young mango tree and a cistern, a tank that stores water. Scratch the name of somebody you would like to hear from beside the front door. There’s a letter for them on the kitchen table.

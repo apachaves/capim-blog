@@ -27,15 +27,11 @@ Demandons à Git de [fusionner les branches](https://git-scm.com/book/en/v2/Git-
 
 Le système indique qui, d’après ses registres, a remplacé *le* par *un*. A-t-on vu une bague à la patte de l’oiseau ? Pour le savoir, encore fallait-il que quelqu’un pense à le noter.
 
-## Un vocabulaire à conserver
+## Que portait l’oiseau à la patte ?
 
-Si le carnet prévoit des cases pour l’espèce et l’heure, mais aucune pour identifier un individu, le logiciel rend une question plus facile à poser qu’une autre. Nous examinons ce petit geste de classement dans [l’essai sur les types](https://capim.blog/post/tech-005/).
+Le [service géologique américain](https://www.usgs.gov/labs/bird-banding-laboratory/science/report-a-band) recueille les signalements d’oiseaux marqués. Un numéro de bague peut relier deux observations du même individu. Encore faut-il une place pour le noter.
 
-Les copies distribuées permettent de conserver plusieurs lectures. Choisir celle qui fera la une reste une question de pouvoir. On peut avoir douze archives et une seule personne à la rédaction.
-
-## Que préserve une copie ?
-
-Dans [Le retour du capybara](https://capim.blog/post/phil-010/), deux successeurs possibles héritent du même journal. Tous deux pourraient réciter la phrase. Je ferais confiance à celui qui pense à demander si le héron était bagué.
+Imaginez un rédacteur consciencieux qui remplace un chiffre taché par un huit plausible. L’historique me dira exactement qui a tapé ce huit, quand et pourquoi. Je retrouverai peut-être le point d’interrogation. L’oiseau, lui, a emporté l’original à l’étranger.
 
 La prochaine fois que je modifierai une phrase, j’aimerais que le message associé dise ce qui m’a fait changer d’avis. Ce sera peut-être la seule partie du raisonnement que les deux versions ne permettront pas de reconstituer.
 

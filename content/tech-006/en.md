@@ -4,7 +4,7 @@ excerpt: "One order, two copies and a very disappointed neighbour. What must a b
 date: "2026-04-09"
 tags: ["event-driven architecture", "software design", "ecological thinking", "digital ecosystems"]
 category: "tech"
-readTime: 2
+readTime: 3
 art: "tech-006.webp"
 ---
 There are two copies of a field guide to wetland birds on the shelf. You order one. A minute later the shop tells your neighbour it has sold out.
@@ -33,7 +33,7 @@ There’s a limit to our repair. Suppose the cancellation E8 reaches the warehou
 
 ## One book left
 
-In [the story of the river gauge](https://capim.blog/post/tech-004/), keeping the old reading allowed a later correction.
+[AWS describes a useful convention](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp04.html). Give the request a token that travels with each retry. Now order two copies on purpose, one for each nephew. Identical address, identical title, two fresh tokens. My nephews would be very upset if I tried to identify an intention by comparing shopping baskets.
 
 Back in the first version of our shop, both books are still on the shelf and the screen says zero. The new rule won’t fix yesterday’s mistake. Someone has to check order 42 and undo the duplicate reservation. Then I’d call your neighbour back. “I’m sorry we told you we’d sold out. Would you still like that field guide?”
 

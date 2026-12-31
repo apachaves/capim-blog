@@ -33,10 +33,10 @@ Either way, I chose to make listening cost time. That little decision gives the 
 
 I’d hesitate to judge someone’s character from a single choice. Perhaps you took the shortcut to see whether I had bothered to write the other road. I rather hope you did.
 
-## One more crossing
+In [Overboard!](https://www.inklestudios.com/press/overboard/) the ship will dock in eight hours. I know exactly who committed the murder. I’m playing her.
 
-In [a later game about a mango tree and a letter](https://capim.blog/post/games-007/), I gave the tree a way to show that time had passed. I forgot to give the correspondent one. Try the experiment and see when you begin to worry about the letter.
+Try the voyage twice. Spend the first crossing piecing together what a witness saw. Spend the second making sure nobody believes him. You could arrive at precisely the same port, free to walk down the gangway both times.
 
-Next time somebody offers you two roads, ask what the game is able to remember. Then ask what you will remember even if the game forgets.
+When I was a passenger, I wanted to know where the boat was going. As a witness, I’d like to know who gets to tell the story when we arrive.
 
 *26 December 2026 · Replaced unverified reports of a game release, a study and a panel with a fictional example and documented sources.*

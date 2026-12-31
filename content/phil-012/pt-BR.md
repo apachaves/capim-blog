@@ -1,33 +1,26 @@
 ---
 title: "O envelope lacrado"
-excerpt: "Minha amiga e eu discordamos sobre as chances. A moeda está quietinha desde ontem."
+excerpt: "Uma moeda, uma uva e uma vantagem inesperada numa aposta comum."
 ---
-Ontem minha amiga jogou uma moeda honesta para o alto. Conferiu o resultado, anotou num pedacinho de papel e o guardou num envelope que lacrou em seguida. A moeda voltou para o bolso.
+Minha amiga lançou uma moeda, anotou o resultado num papel e fechou o envelope. Se eu acertar, ganho uma uva.
 
-Hoje de manhã, ela põe o envelope entre nós.
+Pergunto qual lado estava virado para cima no polegar dela.
 
-“Qual é a chance de estar escrito ‘cara’?”
+Achou que desperdicei uma pergunta? Eu também achava, até esbarrar em [350.757 lançamentos de moeda](https://arxiv.org/abs/2310.04153).
 
-“Meio a meio”, respondo.
+Quando o lado inicial era escolhido ao acaso, dava cara em cerca de metade dos lances. Mas, em aproximadamente 50,8% deles, o lado que começou para cima terminou para cima. Essa tendência era bem mais forte em algumas pessoas do que em outras.
 
-Ela me dá aquele olhar que a gente reserva para uma capivara que acabou de perguntar se a lua já está madura.
+|Aposta|Acertos estimados em 1.000 lançamentos|
+|---|---|
+|Cara|500|
+|Lado inicial|508|
 
-Confio na letra, na memória e na honestidade dela. Ela sabe que palavra escreveu. Eu só sei como ela escolheu a palavra.
+Uma vantagem minúscula. Eu precisaria de uma quantidade preocupante de uvas para aproveitá-la com alguma segurança. Ainda assim, a moeda já tinha caído quando fiz a pergunta. Saber um detalhe a mais sobre o começo mudou minha aposta sobre o fim.
 
-Dê seu palpite antes de romper o lacre.
+[Laplace](https://mathshistory.st-andrews.ac.uk/Extras/Laplace_Probabilities/) imaginou uma inteligência capaz de conhecer todas as forças e posições na Natureza e calcular o que viria depois. Tento chegar lá uma perguntinha por vez. Qual lado? De quem era o polegar? Quanto a moeda oscilou?
 
-## O que mudou de lugar?
+[David Lewis](https://plato.stanford.edu/entries/probability-interpret/) me dá um motivo para ir devagar. Se eu soubesse a chance objetiva de um acontecimento e não tivesse informação privilegiada sobre o resultado, essa chance deveria orientar minha aposta. Eu poderia aprender muito sobre como apostar num mundo que ainda deixasse parte do futuro em aberto.
 
-Há um instante, eu teria apostado uma uva contra outra que deu cara. Agora, não arriscaria uma uvinha sequer em coroa.
+Minha amiga propõe outro lançamento. Desta vez, quer saber se, fazendo perguntas suficientes, eu chegaria à certeza.
 
-A tinta estava seca das duas vezes.
-
-É isso que adoro na [visão bayesiana da probabilidade](https://plato.stanford.edu/entries/probability-interpret/). Um número pode expressar a confiança que tenho numa afirmação diante das evidências de que disponho. Quando descubro algo novo, o número pode mudar. Mesmo que a afirmação seja sobre ontem.
-
-É aí que eu fico guloso. Se um pouquinho de ignorância pode fazer um passado já decidido parecer incerto, será que a ignorância explica *toda* a incerteza que sinto sobre amanhã?
-
-Queria dizer que sim. Aí percebo a peça que preguei em mim mesmo. Comecei a história pondo uma resposta pronta dentro de um envelope. Para estender meu raciocínio ao amanhã, eu teria que mostrar que o amanhã também já tem uma resposta.
-
-[A torre e seus passeios](https://capim.blog/post/games-008/) talvez nos ajudem a formular melhor a pergunta.
-
-Se você soubesse tudo sobre o mundo hoje à noite, haveria uma única maneira de o dia amanhecer?
+Sobre a uva, tenho um palpite. Sobre o universo, ainda estou pensando.

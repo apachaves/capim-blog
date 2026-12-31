@@ -7,26 +7,20 @@ category: "nature"
 readTime: 2
 art: "nature-008.webp"
 ---
-Here is a job for which I feel splendidly qualified. Put two tiny flatworms under a magnifying glass and count their heads.
+My qualifications for this job are excellent. I can count to two.
 
-One each. I’m going to write that in ink.
+Here are two little flatworms. One head each. Next question. If each has to rebuild a missing part of its body, how many heads will it have afterwards?
 
-Now suppose both worms have to grow back the parts they’ve lost. How many heads will each have when they’re done?
+I put the pen down.
 
-I reach for a pencil.
+In [Fallon Durant and colleagues’ study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/), some flatworms grew two heads after a temporary disturbance to the way their cells communicated. Others grew one. I’d have waved the ordinary-looking ones through the door.
 
-## A difference you can measure
+Some of those animals grew two heads the next time they regenerated, long after the original disturbance. A map of the tiny voltage differences across cell membranes offered a clue. In animals that looked ordinary, an unusual patch could show up near the tail.
 
-Planarians are little flatworms famous for rebuilding themselves. In [a study led by Fallon Durant](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/), researchers temporarily disturbed the electrical communication between cells. Among the worms that regenerated afterwards, some grew two heads. Plenty grew just one and looked quite ordinary.
+I was about to write “the tail remembers” when I realised I’d given myself an afternoon off. Where would a memory like that live while the cells were busy changing?
 
-It’s the ordinary-looking ones I’d have waved through the door.
+In a [2026 study of developing tissue](https://www.sciencedirect.com/science/article/pii/S0012160626001661), Patrick McMillen and Michael Levin followed electrical patterns in migrating cells called neural crest cells for more than seventeen hours. Think about what a film gives you here. A bright patch can stay in the same place because the same cells stay bright. Or each cell could brighten as it passes through that place, like a succession of faces passing a streetlamp.
 
-When those worms had to regenerate again, this time in plain water, some grew two heads. The researchers also found a clue in the one-headed animals. A map of the tiny voltage differences across cell membranes could reveal an unusual patch near the tail.
+Those are two possibilities a film lets us ask about. The study followed a different system. The puzzle of the worm is still waiting for us.
 
-Imagine two prints of our photograph. On the first, you can count heads. On the second, someone has laid a tracing of those voltages over the animals. Suddenly you have a reason to look twice at a tail.
-
-I’m tempted to say the worm *remembered*. It’s a lovely word. It also lets me skip the hard question of how a pattern of electrical activity helps shape what grows where.
-
-[My chess rook](https://capim.blog/post/games-008/) has quite a simple way of carrying its past. A person writes down where it went.
-
-Where would you look for the handwriting in a worm?
+I’d like to give my old photograph a much harder job. Find me the thing that stays the same while the animal makes itself again.

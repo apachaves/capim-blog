@@ -27,15 +27,11 @@ Peça ao Git para [juntar os dois ramos](https://git-scm.com/book/en/v2/Git-Bran
 
 O sistema pode mostrar quem, segundo os registros, trocou *a* por *uma*. Será que a pessoa que viu a ave reparou numa anilha na perna dela? Pra gente saber, alguém precisa ter lembrado de anotar.
 
-## Um vocabulário que vale a pena guardar
+## O que havia na perna da ave?
 
-Se o caderno tem campos para a espécie e a hora, mas nenhum para identificar um indivíduo, o software facilita uma pergunta mais do que outra. Exploramos esse pequeno ato de classificação no [ensaio sobre tipos](https://capim.blog/post/tech-005/).
+O [Serviço Geológico dos Estados Unidos](https://www.usgs.gov/labs/bird-banding-laboratory/science/report-a-band) recebe registros de aves marcadas. O número de uma anilha pode ligar duas observações do mesmo indivíduo. O caderno precisa ter espaço para ele.
 
-Cópias distribuídas permitem preservar leituras diferentes. Escolher qual vai pra primeira página continua sendo uma questão de poder. É possível ter doze arquivos e um único editor.
-
-## O que sobrevive numa cópia?
-
-Em [A volta da capivara](https://capim.blog/post/phil-010/), dois possíveis sucessores herdam o mesmo diário. Ambos saberiam recitar a frase antiga. Eu confiaria naquele que lembrasse de perguntar pela anilha.
+Imagine um editor cuidadoso que troca um algarismo borrado por um oito plausível. O histórico me dirá exatamente quem digitou o oito, quando e por quê. Talvez até recupere o ponto de interrogação. Enquanto isso, a ave levou o documento original para outro país.
 
 Na próxima vez que eu mudar uma frase, quero que a mensagem da alteração conte o que me fez mudar de ideia. Talvez seja a única parte do raciocínio que um leitor não consiga reconstruir comparando as duas versões.
 

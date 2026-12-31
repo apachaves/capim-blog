@@ -22,6 +22,8 @@ Para a primeira frase, basta pertencer à mesma realidade. Na segunda, dá vonta
 
 Eu terminava este artigo dando a Deus tempo infinito. A oitava definição estragou meu final. Para Spinoza, a eternidade tem a ver com a necessidade da existência. Até um relógio que nunca parasse continuaria medindo duração.
 
-[O Anderson nos deu as boas-vindas](https://capim.blog/notes/hn-003/) a uma existência fora do tempo. Ainda estou aqui matutando sobre essa saudação.
+Alguns filósofos contemporâneos levam esse espectador a sério. No [cosmopsiquismo](https://plato.stanford.edu/entries/panpsychism/), o próprio cosmos tem experiência. A dificuldade se inverte. Partindo de um único grande campo de experiência, como explicar que eu sinta o mosquito na orelha e você, aqui ao lado, só me veja coçar?
+
+Posso acompanhar Espinosa por um bom trecho sem passar minha coceira ao universo.
 
 Será que o todo precisa ter olhos próprios para que esta noite lhe pertença?

@@ -1,22 +1,29 @@
 ---
 title: "How a River Learns the News"
-excerpt: "All four lanterns are lit. How many frogs know it?"
+excerpt: "Voyager 1 was still listening. Why couldn’t we understand the reply?"
 date: "2026-02-23"
 tags: ["distributed-systems","networks","technology"]
 category: "tech"
-readTime: 1
+readTime: 2
 art: "tech-009.webp"
 ---
-Imagine four frogs on four jetties in the fog. Each can see only the jetty immediately upstream, if there is one. The first frog learns that the ferry is running and lights a lantern. Whenever a frog sees a light upstream, it lights its own.
+On 18 April 2024 a team on Earth sent a repair to Voyager 1. Then they had time to go home, sleep, come back to work, go home again and worry quite a bit.
 
-Soon the last frog knows the news. How about the first frog? Does she know the message arrived?
+At that distance [a radio signal took about 22½ hours each way](https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/).
 
-I’ve given her no way to find out.
+|April 2024|Signal|
+|---|---|
+|18|Repair sent|
+|20|Readable engineering data|
 
-Engineers call one family of ways to spread information *gossip*. In [Amazon’s original Dynamo design](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf), machines periodically exchanged news about which machines belonged to the system. Unlike my tidy row of frogs, a machine could pick a random peer. A missed conversation could be made up for later.
+For five months the team had been in a peculiar position. They could tell the spacecraft was still receiving commands. What came back had become unreadable. A failing part of an onboard computer had disrupted the job of packing up the data for the journey home.
 
-There’s an appealing idea here. A whole community can learn something without a central dispatcher. But [a second copy of a message](https://capim.blog/post/tech-006/) and a reply from the far bank do different jobs.
+On 20 April the team could read the spacecraft’s engineering reports again. The science data were a separate job.
 
-Tonight I’m the first frog. My daughter is waiting at the last jetty.
+I keep thinking about four frogs on a riverbank. Each lights a lantern when it sees the light upstream. Pretty soon the whole river knows the ferry is running. The first frog is still standing there wondering whether her daughter got the message.
 
-How would you change the rules so I could blow out my lantern and go to bed?
+Computers sometimes spread news by talking to different neighbours in turn. [Amazon’s original Dynamo system](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) used a version of that idea to share news about membership. You can make news travel wonderfully well that way and still leave a particular sender waiting.
+
+I gave the daughter a lantern. Then I took it back. A light might tell her mother that she’d seen the message. Her mother wanted to know she’d caught the ferry.
+
+Ask her to light it when she steps aboard.

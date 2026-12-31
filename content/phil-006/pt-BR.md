@@ -10,9 +10,11 @@ Veja o começo da internet. Em 1969, engenheiros da BBN instalaram na UCLA uma m
 
 Alguém precisou combinar a entrega da primeira máquina. Ninguém precisou prever o clube de leitura que um dia discutiria na internet por causa de um castor.
 
-Se o nosso talento para planejar também faz parte da natureza, dizer que uma barragem é natural me ajuda pouco a decidir se vale a pena construí-la.
+[Aristóteles](https://classics.mit.edu/Aristotle/physics.2.ii.html) pergunta onde está o princípio de uma mudança. Enterre uma cama de madeira. Se algo brotar, será madeira. Ainda aguardo minha primeira safra de mesinhas de cabeceira.
 
-Eu começaria perguntando quem mora rio abaixo.
+[Heidegger](https://plato.stanford.edu/entries/heidegger/) se inquieta com outra transformação. Quando vejo no rio tantos quilowatts à espera de aproveitamento, o que fica difícil enxergar?
+
+Meu castor está ocupado transformando a correnteza em lagoa. Eu a transformo em número. Só um de nós chegou à reunião com um mapa em que ninguém mora rio abaixo.
 
 ## O que mudou neste artigo
 

@@ -30,7 +30,7 @@ Temos pelo menos duas maneiras de ligar linguagem e movimento. Alguma delas dá 
 
 Eu mudaria o comprimento do braço e manteria o pedido. A máquina se ajusta depois de uma tentativa frustrada? Na próxima vez que encontra uma pilha parecida, ela muda de lugar? Também olharia se derrubou as outras mangas. Uma nota que contasse só a fruta entregue poderia premiar um sucesso bem caro.
 
-No [caso da formiga](https://capim.blog/post/nature-007/), os pesquisadores deixaram as pernas se moverem enquanto a paisagem ficava parada. Aqui eu manteria a vista e mudaria o que as pernas ou o braço conseguem fazer. As duas perguntas tratam da relação entre ver e agir.
+O [Gemini Robotics](https://arxiv.org/abs/2503.20020) aproxima a questão. Seus criadores descrevem um modelo que recebe imagens e linguagem e consegue controlar um robô diretamente. A manga escorregadia é a minha prova. Eis a versão que eu queria testar. Uma cliente com dificuldade para alcançar a fruta pede ajuda e estende a mão no meio do caminho. A máquina percebe a hora em que ela quer assumir o movimento?
 
 ## De volta à feira
 

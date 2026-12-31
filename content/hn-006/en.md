@@ -21,4 +21,6 @@ Imagine a camera that sees the tree but misses its reflection in a window. A wid
 
 I can make the opposite mistake too. I can dismiss the reflection and walk straight into the glass.
 
-What could happen to my nose that would make me take [Anderson’s missing dimension](https://capim.blog/notes/hn-010/) seriously?
+My nose has discovered a missing pane of glass. That calls for a better inventory of the room. A new dimension of Nature would change what counts as an inventory in the first place.
+
+What would we be unable to describe even if we had accounted for every pane?

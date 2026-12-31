@@ -39,7 +39,7 @@ Fermons le programme. Où retrouverons-nous les mesures demain ? L’immuabilit�
 
 Je peux examiner `incrementAll` sans me demander si elle a corrigé en douce le carnet voisin. Il me reste toute latitude pour m’inquiéter de la question intéressante. La règle avait-elle déjà du jeu lundi ?
 
-[La gestion des versions](https://capim.blog/post/tech-002/) peut conserver la réponse proposée. Entraîner un modèle sur les données corrigées soulève une autre question de [responsabilité dans le temps](https://capim.blog/post/phil-008/). Qui réexaminera ses conclusions si on découvre que la jauge a bougé mardi ?
+[Le vocabulaire de provenance du W3C](https://www.w3.org/TR/prov-o/) me donne un verbe pour dire qu’une série en révise une autre, *wasRevisionOf*. Je peux aussi consigner l’opération à l’origine de la révision. Si la jauge a bougé mardi, ma fonction si pure vient d’offrir à la rivière du lundi un centimètre qu’elle n’a jamais eu.
 
 ## Deux formes de soin
 

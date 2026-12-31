@@ -2,18 +2,22 @@
 title: "O silêncio na fita"
 excerpt: "A gravação acaba no meio de uma receita. Uma máquina se oferece pra terminar."
 ---
-Imagine encontrar uma fita cassete numa gaveta da cozinha. Sua avó está explicando como faz o bolo dela. Ela diz “Quando a manteiga começar a…” Um barulho de louça, uma risada e um longo silêncio.
+Vovó chegou à parte crucial da receita quando alguém derrubou uma panela. Na fita, dá para ouvi-la dizer “Quando a manteiga começar a…” Depois, uma risada. Depois, nada.
 
-Agora imagine que uma máquina tenha ouvido gravações da família suficientes pra completar a frase com a voz dela.
+Uma máquina treinada com gravações da família preenche a lacuna com a voz dela. “Espumar.”
 
-Dou a receita à máquina. Ela diz “Quando a manteiga começar a espumar.”
+O bolo fica excelente.
 
-O bolo fica ótimo.
+Um ano depois, seu irmão conta à filha que a vovó sempre mandava esperar a espuma. Por um instante, você já não sabe onde a gravação terminava.
 
-Um ano depois, seu irmão conta pra filha que a vó sempre dizia pra esperar a espuma. Você abre a boca pra corrigir. Por um instante, já não lembra onde a gravação acabava.
+[John Locke](https://plato.stanford.edu/entries/locke-personal-identity/index.html) se perguntava até onde a consciência de uma pessoa podia alcançar seus atos e pensamentos passados. Nessa cozinha, uma voz familiar fez algo curioso. Deu aos vivos uma nova lembrança de uma fala. Quem se lembra de ter dito aquilo?
 
-[O que faz de alguém um sucessor?](https://capim.blog/post/phil-010/) Uma vez fiz essa pergunta a meu respeito. Nessa cozinha ela ganha outro sabor. Quem pode acrescentar uma frase ao passado de outra pessoa?
+Agora imagine que encontramos outra fita. Vovó pede expressamente que terminemos a primeira.
 
-Eu guardaria a nova gravação, com a data e o nome de quem pediu. Guardaria também o silêncio.
+Num [artigo sobre a vida digital após a morte](https://link.springer.com/article/10.1007/s13347-024-00744-w), Tomasz Hollanek e Katarzyna Nowaczyk-Basińska imaginam um pai que providencia um encontro dos filhos com uma versão digital dele depois de sua morte. Pensou com cuidado no que queria. Esqueceu o pequeno detalhe de perguntar aos filhos.
 
-É o único trecho em que consigo ouvir a família tentando se lembrar junto.
+Meu primeiro impulso foi etiquetar a nova gravação e guardar a original em segurança. Ainda faria isso. Mas uma etiqueta só ajuda quem já concordou em apertar o botão de tocar.
+
+Domingo que vem, levo o bolo. Deixo a fita na mesa.
+
+Saio da sala antes que alguém se sinta na obrigação de me agradecer.

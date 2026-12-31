@@ -12,11 +12,11 @@ Um inverno depois tenho meu moinho sem teto. Do outro lado da rua uma família j
 
 [Em Dwarf Fortress](https://store.steampowered.com/app/975370/Dwarf_Fortress/), os mundos têm histórias simuladas que incluem a ascensão e a queda de civilizações. O moinho é uma invenção minha, bem menor.
 
-[O texto do Anderson sobre projeto e emergência](https://capim.blog/notes/hn-002/) me fez pensar com qual moinho eu queria jogar. Mudei um detalhe. Vamos deixar o rio correr o inverno todo.
+Na primeira versão, o artista pode deixar a ruína em paz. Na segunda, talvez eu deva um teto a uma família.
 
-Na primeira versão a artista pode deixar a ruína no lugar. Na segunda talvez eu esteja devendo um teto a uma família.
+[The Alters](https://11bitstudios.com/games/the-alters/) faz uma brincadeira bem mais cruel com essa ideia. Preso num planeta, Jan cria outras versões de si, moldadas por decisões que poderia ter tomado. Uma carreira que ele nunca seguiu entra pela porta, acompanhada da pessoa que a viveu.
 
-É essa a diferença que uma história faz. Se eu mudar o passado, o que mais precisa mudar junto?
+Posso pegar uma viga emprestada de um moinho abandonado. Jan pode pegar emprestada uma vida inteira de trabalho? Queria saber quanto o outro Jan cobra pela hora extra.
 
 ## O que mudou neste artigo
 

@@ -12,9 +12,11 @@ No domingo o jogo põe meu recorde ao lado do meu nome. Agora preciso bater a ma
 
 Mesma cadeira. Mesmo gato. Começo a sentir falta do caminho mais comprido. Tem uma janela que dá para o jardim.
 
-Duas horas para ganhar um segundo. Eu gastaria de novo com prazer. O que mudou foi quem pode decidir que meu pequeno triunfo de sábado virou o preço da entrada no domingo.
+Aí descubro um relógio que faz o contrário. No [modo de assistência de Celeste](https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options), dá para desacelerar o jogo. A distância entre duas plataformas continua igual. A mão ganha tempo para reagir.
 
-[De quem é o seu próximo domingo?](https://capim.blog/post/tech-007/)
+Penso que deve ser ótimo para treinar até a pessoa estar pronta para aumentar a velocidade de novo. Pronta para quem?
+
+Se você veio escalar uma montanha depois de uma semana comprida, há domingos bem piores do que passar o dia a meio caminho do topo, no ritmo das próprias mãos.
 
 ## O que mudou neste artigo
 

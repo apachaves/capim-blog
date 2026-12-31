@@ -1,34 +1,26 @@
 ---
 title: "Can You Predict My Sixth Move?"
-excerpt: "A mechanical owl gets four games wrong. A pencil and two names make it look like a genius."
+excerpt: "Shuffle the pieces behind the pawns. How much does a chess AI still know about you?"
 date: "2026-12-28"
 tags: ["machine learning","games","AI"]
 category: "ml"
 readTime: 2
 art: "ml-007.webp"
 ---
-My mechanical owl has a little drawer in its chest. Feed it ten chess scores and it will predict your next move by picking the most common move it saw in the same position.
+I would like to hire a chess teacher. I have one rather awkward requirement. Six months from now I want my teacher to be worse at predicting my mistakes.
 
-I made up ten games to try it out. Each reaches [the same board](https://capim.blog/post/games-008/) with White about to play move six. In all ten games, White can castle, tucking the king away, or bring a knight out to play.
+Picture a mechanical owl that guessed ten moves by memorising the names on ten score sheets. All ten right. I would like to see it try an eleventh.
 
-Six times White castles. Four times the knight comes out. The owl predicts castling for everyone.
+I thought of this while reading about [Maia-2](https://arxiv.org/abs/2409.20553), a model built to predict the move a human would play at a given skill level. A machine that can see a trap eight moves away has one talent. A machine that can tell which trap I am about to fall into has another.
 
-I give it a pencil and permission to read the players’ names.
+How much of that second talent comes from knowing the opening by heart?
 
-## The eleventh game
+In a [December 2026 preprint](https://arxiv.org/abs/2612.07598), Maria Rigaki and Sebastian Garcia looked at a later model, Maia-3. They compared moves by the same online players in ordinary chess and Chess960. In the latter, the pieces behind the pawns begin in an unfamiliar arrangement. Somewhere a bishop wakes up with a very good reason to ask for directions.
 
-Lia played White six times. She castled every time. Tom played the other four. He always moved the knight.
+Before extra training, larger versions of the model did better at ordinary chess and worse at the shuffled game. Much of the reversal came in the first five moves by each side, a stretch the authors say standard evaluations leave out.
 
-With names, the owl can learn a separate favourite for each player. It now gets ten out of ten on the very games I gave it to learn from. I can practically hear the little brass gears purring.
+Then the result turned again. With practice on the unfamiliar game, the biggest model adapted especially well.
 
-Then I sit down opposite Lia.
+I’d like to try a different exam. Give the machine ten minutes to help me see why I keep losing a bishop. Next week, put the trap somewhere neither of us has seen it. Leave me alone with the board.
 
-“Write your guess down,” I tell the owl. “Fold the paper. We’ll open it after she plays.”
-
-This is the first time I’ve offered it a chance to be wrong about a game it hasn’t seen. Perhaps Lia loves castling. Perhaps all six games came from a lesson on how to castle.
-
-I’d keep a few later games aside, let both versions of the owl make their guesses, then compare how often each got them right.
-
-There’s [an envelope](https://capim.blog/post/phil-012/) on my desk for the predictions.
-
-What would you have the owl write down if the next player were you?
+If I spot it, we can celebrate. If the machine foresaw my blunder with exquisite precision, I’d like my ten minutes back.

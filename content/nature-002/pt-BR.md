@@ -12,7 +12,9 @@ Imagine dois filhotes geneticamente idênticos. Um encontra o sinal e desenvolve
 
 Dá vontade de dizer que a lagoa escreveu um aviso no bicho. Aí eu esqueceria o mais extraordinário. O bicho já tinha como ler.
 
-O que precisaríamos ver na próxima geração para chamar esse aviso de herança?
+Eu esperava uma conta por essa versatilidade. [Scheiner e Berrigan](https://pubmed.ncbi.nlm.nih.gov/28568340/) foram procurá-la nas dáfnias. Compararam mudanças de tamanho e forma com medidas de crescimento e reprodução. Encontraram poucos indícios dos custos que procuravam. Suas medidas não davam o preço de cada dente.
+
+Num [estudo mais recente](https://pubmed.ncbi.nlm.nih.gov/42729709/), quando faltava comida, mudanças coordenadas de várias características estavam associadas a maior flexibilidade. E se o jeito mais barato de mudar uma coisa fosse mudar várias?
 
 ## O que mudou neste artigo
 

@@ -28,7 +28,7 @@ Nosso conserto tem um limite. Suponha que o cancelamento E8 chegue ao estoque an
 
 ## Sobrou um livro
 
-[Na história da régua que mede o nível do rio](https://capim.blog/post/tech-004/), guardar a leitura original permitiu uma correção posterior.
+[A AWS descreve uma convenção útil](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp04.html). Dê ao pedido um identificador que o acompanhe a cada nova tentativa. Agora faça duas compras de propósito, uma para cada sobrinho. Mesmo endereço, mesmo título, dois identificadores novos. Meus sobrinhos ficariam chateados se eu tentasse adivinhar uma intenção comparando carrinhos.
 
 Na primeira versão da livraria, os dois livros continuam na prateleira e a tela mostra zero. A regra nova não corrige o erro de ontem. Alguém precisa conferir o pedido 42 e desfazer a reserva duplicada. Depois eu ligaria de volta para a sua vizinha. “Desculpe, a gente se enganou quando disse que o guia tinha esgotado. A senhora ainda quer o livro?”
 

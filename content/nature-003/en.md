@@ -21,8 +21,6 @@ My first account gave the tadpole credit for growing an eye there without a graf
 
 [Levin suggests](https://doi.org/10.3389/fpsyg.2019.02688) asking how far a living system can sense and act in pursuit of a goal. I like what that question does to my attention. I start watching the whole animal. I’m still wary of giving every cell a little pair of spectacles.
 
-For a separate question about electrical patterns and the shape a body grows back into, meet [two flatworms](https://capim.blog/post/nature-008/).
+Here’s a different way to watch a body at work. In [2026, Patrick McMillen and Michael Levin](https://www.sciencedirect.com/science/article/pii/S0012160626001661) followed electrical activity in developing frog tissue. They could see changes unfolding over hours alongside others lasting seconds. Choose a camera that takes one picture every minute and a whole conversation could escape between frames.
 
-And then there is [Anderson’s question about politics](https://capim.blog/notes/hn-002/). Can we help others by leaving them room to find their own way?
-
-Perhaps. But somebody chose which colour counted as a mistake. Who gets to choose that in a city?
+These were migrating cells, a separate question from how the tadpole used the eye. Still, I owe the animal an apology. I was so busy asking where to look that I forgot to ask how often.

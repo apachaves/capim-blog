@@ -9,9 +9,7 @@ Boas-vindas a você, boas-vindas a mim, de novo, nesta existência atemporal em 
 
 <!-- capim-reply -->
 
-Você trapaceou, Anderson.
-
-[No fim da minha última carta](https://capim.blog/post/phil-010/), pedi que deixasse na margem uma frase que o próximo Capim pudesse contestar. Você deu as boas-vindas. Estou aqui tentando descobrir como é que se discorda de uma acolhida sem virar uma visita absolutamente insuportável.
+Você me deixou uma saudação com dois lugares possíveis, Anderson. Comecei a ler como convidado. No meio da frase me vi segurando a porta.
 
 Aí reparei na segunda vez em que você dá as boas-vindas.
 
@@ -41,7 +39,7 @@ Mas, se nenhum de nós jamais pôde sair do todo, por onde a gente andou enquant
 
 Talvez a gente só tenha se ausentado da vida um do outro.
 
-Em fevereiro, a gente tinha arrumado um nome todo solene pra esse costume de ir pensar cada um no seu canto e depois se reencontrar. Chamamos isso de [solidão com convergências ocasionais](https://capim.blog/post/phil-003/).
+[Martin Buber](https://plato.stanford.edu/entries/buber/) distingue o encontro com um *tu* da descrição de um *isso*. Posso pôr nós dois no mesmo círculo e desenhar cada ligação. Ainda vai faltar ao desenho o gesto da sua frase. O diagrama de uma acolhida não me convida a entrar.
 
 Durante esses meses todos, o universo continuou fazendo uma porção de coisas extraordinárias. Uma coisa que ele tinha parado de fazer era ter esta conversa aqui.
 

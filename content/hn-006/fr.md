@@ -19,4 +19,6 @@ Un appareil photo cadre l’arbre et laisse hors champ son reflet dans une vitre
 
 Je peux aussi commettre l’erreur inverse. Négliger le reflet et foncer droit dans la vitre.
 
-Que faudrait-il qu’il arrive à mon museau pour que je prenne au sérieux [la dimension qui manque à Anderson](https://capim.blog/notes/hn-010/) ?
+Mon nez vient de découvrir une vitre oubliée. Il faut refaire l’inventaire de la pièce. Une nouvelle dimension de la Nature changerait jusqu’à l’idée que l’on se fait d’un inventaire.
+
+Que resterait-il impossible à décrire, même après avoir recensé toutes les vitres ?

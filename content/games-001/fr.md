@@ -12,9 +12,9 @@ Notre loutre aime raconter des blagues. Elle voudrait que sa sœur puisse lui r�
 
 Je voulais demander si son plaisir justifiait l’opération. Elle a gâché ma question en éprouvant deux choses à la fois.
 
-Impossible d’interroger la loutre d’hier dans la langue qu’elle a apprise aujourd’hui. On peut mettre un bouton d’arrêt à sa portée avant la prochaine expérience. Et apprendre à reconnaître un refus dans une langue qu’on ne parle pas.
+Dans [Le Robot sauvage](https://www.dreamworks.com/movies/the-wild-robot), Roz, une machine échouée parmi les animaux, prend en charge un oison orphelin. Je me surprends à observer la mauvaise créature. À quel point un robot doit-il changer pour élever une oie ?
 
-[Le conseil lui a réservé une chaise.](https://capim.blog/post/phil-009/) La laissera-t-il annuler la réunion ?
+Imaginons que le labo ait inventé une oreille capable d’entendre une loutre décliner une invitation. La sœur attend déjà à la porte. Avant de prévoir une deuxième opération, qui de nous devrait essayer cette oreille ?
 
 ## Pourquoi cette révision ?
 

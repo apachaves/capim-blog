@@ -22,7 +22,9 @@ Peut-être que les animaux descendaient là pour être tranquilles. Peut-être q
 
 Je donnerais à cette femme un second rendez-vous et un petit budget pour déplacer à nouveau le chemin. Et je demanderais qui d’autre emprunte la pente. C’est peut-être le seul accès à la rivière pour un voisin en fauteuil roulant.
 
-[Sur une autre plage](https://capim.blog/post/phil-011/), une clôture m’a fait regretter d’avoir pensé aux œufs en oubliant les parents.
+[Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) demande si l’animal peut souffrir. Faisons-lui visiter un enclos tranquille avec de la nourriture, de l’ombre et aucun chien. Invitons [Martha Nussbaum](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517), qui demande de quelles possibilités un animal a besoin pour mener une vie propre à son espèce. Où une capybara peut-elle nager ? Auprès de qui peut-elle choisir de s’asseoir ?
+
+J’imagine le conseil fier de consigner que personne n’a été mordu cet été. J’imagine aussi une barrière qui a tenu tout le groupe loin de la rivière. Il nous faut un procès-verbal assez précis pour distinguer ces deux succès.
 
 À la fin de la réunion, l’eau du verre est tiède. Quelqu’un va la porter à la rivière.
 

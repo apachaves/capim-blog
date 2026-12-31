@@ -30,7 +30,9 @@ Je réserverais à tour de rôle quelques places à l’écran à des titres peu
 
 Le jour de l’ouverture, on peut vérifier que le programme compte juste. Quelques mois plus tard, j’aimerais savoir quels auteurs ont disparu de l’écran et qui peut demander qu’on réexamine un titre avant de le retirer de la collection.
 
-Dans [La clôture et le nid](https://capim.blog/post/phil-011/), la même difficulté se présente sur une plage. Le moment où l’on cesse de compter peut déterminer les conséquences que l’on verra.
+[Héraclite et son fleuve](https://plato.stanford.edu/entries/process-philosophy/) me suggèrent une expérience. Gardez la bibliothèque, le public et les livres. Pendant une semaine, tirez au sort les titres à l’écran. Si un ouvrage délaissé trouve enfin preneuse, quand l’intérêt de cette lectrice a-t-il commencé ?
+
+La bibliothécaire cherche la date du prêt. Whitehead me fait penser au moment où la couverture a attiré le regard de la lectrice.
 
 ## Une place sur l’étagère
 
