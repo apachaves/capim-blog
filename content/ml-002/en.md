@@ -1,41 +1,33 @@
 ---
 title: "Who Wanted to See Saturn?"
-excerpt: "A bright line connects two words on a diagram. I have three bets to place and only enough evidence for one."
+excerpt: "A pronoun has left two women competing for a telescope. A rabbit might help us decide how much a language model understands about either of them."
 date: "2026-02-23"
 tags: ["machine-learning", "attention", "interpretability", "philosophy"]
 category: "tech"
 topics: ["ai"]
-readTime: 3
+readTime: 2
 art: "ml-002.webp"
 ---
 “Lina lent Alice a telescope because she wanted to see Saturn.”
 
-Who wanted to see Saturn?
+I’m giving Alice the first look. If you’re about to object on Lina’s behalf, you have a point. Suppose Lina has a splendid view from her balcony and no idea how to assemble the telescope. Alice is the one who knows which end goes up.
 
-I’d put my money on Alice. Then I imagine Lina standing on a balcony, both hands full of star charts, asking Alice to set up the telescope for her. I’d like my money back.
+Now let’s give that first sentence to an imaginary language model. Out comes a diagram with a lovely bright line joining *she* to *Alice*. Have we found out who gets the telescope?
 
-## What lights up on the diagram
+In a [Transformer](https://papers.neurips.cc/paper/7181-attention-is-all-you-need.pdf), each word or piece of a word is represented by numbers. A small part of the machinery called an attention head decides how much information to mix in from each position. The brighter my line, the greater the weight given to Alice in one particular mixture. There are other cooks in the kitchen.
 
-Suppose we feed the first sentence to a language model. We get a beautiful picture with a bright line from the pronoun “she” to the name “Alice”. What can we tell from that line?
+Some of the real diagrams are wonderfully suggestive. [Kevin Clark and colleagues](https://aclanthology.org/W19-4828/) found attention heads in BERT that often connected two expressions referring to the same person or thing. The technical term is *coreference*.
 
-In a [Transformer](https://papers.neurips.cc/paper/7181-attention-is-all-you-need.pdf), a word or piece of a word has a numerical representation. One component, called an attention head, computes weights that determine how much of the information at different positions gets mixed into its output. A bright line in our imaginary diagram represents a large weight in one such calculation. Other heads can make other mixtures.
+But suppose I turn down the weight on Alice and the answer stays the same. Was the line irrelevant? Perhaps another head was supplying the very same clue. I need a way to make two explanations of the picture disagree about what happens next.
 
-There’s a reason to take these pictures seriously. [Kevin Clark and colleagues](https://aclanthology.org/W19-4828/) found heads in BERT that often linked expressions referring to the same entity. Linguists call that relation *coreference*. The telescope is my example. I haven’t run it through BERT.
+## Enter the rabbit
 
-## Three bets
+In [an experiment at Anthropic](https://www.anthropic.com/research/tracing-thoughts-language-model), Claude was writing a rhyming couplet. Before it finished the second line, the researchers identified activity associated with *rabbit*. They suppressed that contribution. The line came out ending in *habit*. When they put in *green*, the line made sense, ended in *green* and lost the rhyme.
 
-I’m willing to bet that some heads track useful grammatical relationships. The study gives me grounds for that bet.
+What a marvellous way to spoil a poem. You can make a case that a future ending was helping to shape the line before the word appeared. And you can point to the particular ruined rhyme that persuaded you.
 
-I’d be much more cautious about betting that this particular line decided the model’s answer. Imagine two routes carrying the same clue. Closing one might leave the answer unchanged. I’d try changing the context, then interfering with the calculation and checking how often the answer changes across many sentences. A single picture gives me no such comparison.
+I’d like to try something similar with Lina. Can I make the model change its answer about who wanted to see Saturn while leaving it perfectly clear about who owned the telescope?
 
-My third bet concerns the word *attention* itself. When you looked back at the sentence, did Saturn briefly become more vivid than the rest of the room? A weight in a calculation tells me nothing directly about what, if anything, the model experienced.
-
-I can hear an objection. We infer other people’s experiences from indirect signs too. Fair enough. I’d take a theory seriously if it predicted a difference we could look for between two systems that answer equally well, only one of which the theory considers conscious. I don’t know how to get that prediction from the bright line.
-
-A rabbit offers a better test. In [one of Anthropic’s experiments](https://www.anthropic.com/research/tracing-thoughts-language-model), Claude was composing a rhyme. Before the second line was finished, the researchers found activity associated with the word *rabbit*. They damped it down. The new line ended in *habit*.
-
-I like the missing rabbit better than a hundred bright diagrams. Changing something before the rhyme arrived changed the rhyme. That gives the idea of planning a little purchase in this particular poem.
-
-I’d try the same kind of question on the telescope. What could I change inside the calculation that would put Alice at the eyepiece instead of Lina? And would I have learned anything about what it feels like to see Saturn?
+One last nuisance. When I asked who wanted to see Saturn, did you picture the rings, just for a second? Even if I get my experiment to work, I can’t see how it would tell me whether anything like that happened on the other side of the screen.
 
 *28 December 2026 · Replaced an unrelated protein-engineering citation with the 2019 BERT study. The proposed intervention and the question about experience are Capim’s own.*

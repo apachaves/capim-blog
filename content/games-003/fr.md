@@ -1,22 +1,28 @@
 ---
 title: "Qui a pris le toit ?"
-excerpt: "Deux moulins en ruine se ressemblent. Un seul village se souvient de l’hiver."
+excerpt: "Le moulin n’a plus de toit. Avant de le restaurer, j’aimerais savoir ce qu’on a fait de la charpente."
 ---
-Une créatrice de jeux m’offre une ruine pittoresque. Une demi-roue. Pas de toit. Une mousse superbe.
+Dans les jeux de gestion, j’ai un faible pour les ruines qu’on peut remettre en état d’un clic. Tenez, ce moulin au bord de l’eau. La moitié d’une roue, un peu de mousse, plus de toit. Pour dix pièces d’or, demain matin, on aura de la farine.
 
-Je lui demande un deuxième moulin.
+Il m’est venu un scrupule au moment de payer. Où est passée la charpente ?
 
-Cette fois, elle écrit trois règles. Si la rivière gèle, la roue s’arrête. Si le moulin s’arrête, le meunier part. Si une famille a besoin de bois, elle peut récupérer les poutres d’un bâtiment vide.
+Il y a une réponse tout à fait honorable. Le moulin n’a jamais eu de toit. Une artiste a passé l’après-midi à chercher la bonne nuance de vert pour la mousse et c’est à elle, entre nous, que j’aurais volontiers donné les dix pièces d’or.
 
-Un hiver plus tard, j’ai mon moulin sans toit. En face, une famille soupe sous une poutre qui me dit quelque chose.
+Seulement, il existe des jeux comme [Dwarf Fortress](https://store.steampowered.com/app/975370/Dwarf_Fortress/), capables de simuler l’essor et le déclin de civilisations entières avant même de vous passer la main. Je me suis demandé combien de temps il suffirait de laisser vivre mon village pour que je me mette à hésiter à réparer mon moulin.
 
-[Dans Dwarf Fortress](https://store.steampowered.com/app/975370/Dwarf_Fortress/), les mondes ont une histoire simulée qui comprend l’essor et le déclin des civilisations. Le moulin est une invention bien plus modeste de ma part.
+Trois règles devraient suffire. Quand la rivière gèle, la roue s’arrête. Au bout d’un mois de chômage, le meunier s’en va. Et si l’on manque de bois pour sa maison, on peut se servir dans un bâtiment abandonné.
 
-Dans la première version, l’artiste peut laisser la ruine tranquille. Dans la seconde, je dois peut-être un toit à une famille.
+Faites passer un hiver un peu rude à ce village. Au printemps, vu du pont, le moulin ressemble trait pour trait à celui qu’avait dessiné l’artiste. Entrez maintenant chez les voisins d’en face et levez le nez. La belle poutre en chêne au-dessus de la table où la famille dîne, vous la reconnaissez ?
 
-[The Alters](https://11bitstudios.com/games/the-alters/) joue un tour bien plus cruel avec cette idée. Bloqué sur une planète, Jan crée d’autres versions de lui-même, façonnées par les décisions qu’il aurait pu prendre. Une carrière qu’il n’a jamais embrassée entre dans la pièce, accompagnée de la personne qui l’a vécue.
+Je comptais rendre au village une chose qu’il avait perdue. Il va falloir que je demande à quelqu’un de me la rendre. Je crains que le devis ne soit à revoir.
 
-Je peux emprunter une poutre à un moulin abandonné. Jan peut-il emprunter toute une vie de travail ? J’aimerais connaître le tarif des heures supplémentaires de son double.
+Dans [The Alters](https://11bitstudios.com/games/the-alters/), Jan Dolski, échoué sur une planète hostile, a une possibilité autrement séduisante. Il peut faire venir à son secours des versions de lui-même issues des choix qu’il aurait pu faire. Songez au plaisir de retrouver, juste au moment où l’on a besoin d’un spécialiste, le bénéfice des études qu’on a laissées tomber il y a vingt ans.
+
+À ceci près que le spécialiste arrive en personne. Les vingt ans que vous appelez une occasion manquée, lui, il appelle ça sa vie.
+
+J’essaie de rédiger le texte du bouton. « Récupérer une compétence », ça tient tout juste. « Demander à un inconnu qui a les yeux de votre mère s’il veut bien travailler pour vous », il va me falloir la moitié de l’écran.
+
+Ce serait peut-être lui faire la place qui lui revient.
 
 ## Pourquoi cette révision ?
 

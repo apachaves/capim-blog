@@ -1,12 +1,12 @@
 ---
 title: "De quem é a folha em Rust?"
-excerpt: "Quem se responsabiliza por uma folha depois que ela cai? Para uma cadeia de caracteres, Rust tem uma resposta precisa. A floresta complica a história."
+excerpt: "O programa escreve “mango” duas vezes. Peço uma terceira e fico sem manga nenhuma. Fui ver onde foi que perdi o direito de ler meu caderno."
 ---
-## De quem é a folha?
+Arrumei briga com o compilador de Rust. Tudo o que eu queria era ler três vezes a palavra “mango”.
 
-Uma folha de mangueira cai num riacho. Ainda pertence à árvore? À correnteza? Eu esperava tirar dessa folha uma lição de programação e já estou enrolado com o verbo.
+Lá em cima, uma folha de mangueira caiu no rio. Anoto no caderno de campo o nome da árvore. Se eu quiser passar a tarde discutindo de quem é a folha agora, o Rust me deixa à vontade. Já sobre a anotação no caderno ele tem uma opinião firmíssima.
 
-Em Rust, a [propriedade](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) responde a uma pergunta prática. Quando um texto ocupa memória, quem se encarrega de liberá-la? Vamos seguir o nome da fruta por um programa bem pequeno.
+A ideia de [propriedade](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) ajuda o Rust a saber quem responde por um valor e quando dá pra liberar a memória que ele ocupa. Mesmo que você nunca tenha programado, procure as duas barrinhas quase no fim. Elas avisam ao compilador que pode ignorar o resto daquela linha.
 
 ```rust
 fn consume(s: String) {
@@ -22,22 +22,20 @@ fn main() {
 }
 ```
 
-## Emprestar e dar
+Do jeito que está, o programa escreve “mango” duas vezes. Tire as barrinhas e você fica sem uma manga sequer. O compilador se recusa a montar o programa.
 
-A variável `leaf` é dona da cadeia de caracteres. O pequeno e comercial em `&leaf` permite [tomá-la emprestada](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html). Exibimos a etiqueta e ainda podemos usar o original. Imagine emprestar seu caderno de campo a alguém que quer ler o nome de uma árvore.
+## Onde foi que perdi a manga?
 
-Depois passamos a própria cadeia para `consume`. A propriedade passa para o parâmetro da função. Quando a função termina, a cadeia é descartada e a memória é liberada. Tire as duas barras da última linha e Rust vai reclamar antes mesmo de o programa rodar. Demos o caderno de presente e agora queremos ler o que estava nele.
+De saída, o texto pertence a `leaf`. O sinal de & em `&leaf` permite que `label` [pegue o texto emprestado](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html). Alguém dá uma espiada por cima do meu ombro. Terminou de ler, o caderno continua na minha mão.
 
-Dá vontade de concluir que tudo precisa de um único responsável. O próprio Rust oferece um contraexemplo. Com [Rc](https://doc.rust-lang.org/book/ch15-04-rc.html), vários donos podem compartilhar um valor. Num caso simples, sem ciclos, o valor é descartado quando a última referência forte desaparece.
+Aí entrego o caderno inteiro à função `consume`. O dono do texto passa a ser o parâmetro `s`. A função escreve a palavra e, quando termina, libera a memória. Na última linha, lá vou eu tentar ler de novo uma página cujo papel já pode estar servindo pra anotar as descobertas de outra expedição.
 
-## Por que a hora importa
+Mas não dá pra ter um caderno da equipe inteira? Dá. Dentro de uma mesma linha de execução, o [`Rc`](https://doc.rust-lang.org/book/ch15-04-rc.html) permite dividir a propriedade de um valor. No caso simples, sem ciclos, o valor é descartado quando some a última referência forte. O problema era descobrir quando todo mundo tinha acabado de usar o caderno.
 
-Imagine que as páginas do caderno tenham sido reaproveitadas em outra expedição. Ler no endereço antigo agora traz informações sobre a floresta errada. Uma linguagem que impede essa leitura prestou um belo serviço.
+Tem outra conversa sobre prazos no [plano de trabalho do Rust para o Linux](https://goals.rust-lang.org/2026/roadmap-rust-for-linux.html). Uma das metas é conseguir compilar as versões do núcleo do sistema só com recursos estáveis da linguagem. Pra chegar lá, é preciso estabilizar recursos dos quais o núcleo já depende.
 
-Encontrei uma prova bem concreta de responsabilidade no [plano do Rust para Linux](https://goals.rust-lang.org/2026/roadmap-rust-for-linux.html). Uma meta é conseguir compilar o núcleo do sistema só com a versão estável do Rust. Para chegar lá, a equipe da linguagem precisa estabilizar recursos dos quais o núcleo já depende. Essa linha do plano descreve trabalho ainda por fazer.
+Imagine ficar dez anos responsável pela manutenção de um driver. Hoje o compilador diz direitinho até quando você pode contar com aquela página. Amanhã alguém mexe num recurso experimental e o programa corre o risco de nem compilar mais.
 
-Imagine cuidar de um driver por dez anos. Alguém melhora o compilador. Seu driver dependia de um recurso que ainda podia mudar. Agora talvez seja preciso mexer num código que estava ótimo na sexta-feira.
-
-O compilador pergunta por quanto tempo vale minha referência à folha. Quem mantém o driver pergunta por quanto tempo vale a promessa do compilador. Que bom que alguém faz as duas perguntas.
+Fui atrás de uma garantia sobre o tempo de vida de uma folha. Agora queria saber qual é o prazo de validade da garantia.
 
 *26 de dezembro de 2026 · Corrigidas a data do relatório e a explicação da propriedade compartilhada. Retirada uma estimativa sem respaldo suficiente sobre vulnerabilidades.*

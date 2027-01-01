@@ -1,20 +1,28 @@
 ---
 title: "Quem perguntou à lontra?"
-excerpt: "O primeiro bicho a falar pede um ótimo advogado."
+excerpt: "A lontra aprendeu a falar e já quer inscrever a irmã no mesmo programa. Tem um detalhe que ninguém combinou com a irmã."
 ---
-Numa história que estou inventando, uma lontra acaba de ganhar a fala humana. A primeira coisa que ela diz é “Quem assinou isso aqui?”
+De todas as tarefas que se pode dar a um robô, criar um ganso me parece das mais ingratas. Ainda mais se o robô tem o hábito de perguntar ao cliente o que ele deseja. Experimente perguntar a um filhote de ganso como é que se cria um filhote de ganso.
 
-Os pesquisadores tinham providenciado um bolo. Ninguém tinha providenciado uma assinatura.
+Em [Robô Selvagem](https://www.dreamworks.com/movies/the-wild-robot), a Roz vai parar numa ilha e acaba assumindo os cuidados de um gansinho órfão. Até o dia em que ele tiver idade pra reclamar da criação que recebeu, boa parte do estrago, ou do acerto, já vai estar feita. Imagino que muito pai e muita mãe tenham se reconhecido na lata.
 
-A ficção científica chama esse tipo de intervenção de *elevação*. A própria palavra empresta uma escada ao inventor e já o põe no último degrau.
+Fiquei matutando o que aconteceria se, em vez de ensinar o robô a entender o bicho, a gente resolvesse dar uma melhorada no bicho. Repare que já me dei o direito de dizer o que seria uma melhora.
 
-Nossa lontra adora contar piadas. Queria que a irmã pudesse responder. Também quer uma tranca na porta do laboratório, do lado dela.
+No laboratório que inventei pra ocasião, a primeira lontra do mundo a falar a nossa língua vai dar uma coletiva. Encomendaram bolo, chamaram a televisão. Mal o repórter encosta o microfone no focinho dela, a entrevistada toma a dianteira e pergunta quem foi que autorizou aquilo tudo.
 
-Eu ia perguntar se a alegria justificava a operação. Ela estragou minha pergunta sentindo duas coisas ao mesmo tempo.
+Na ficção científica, dar a outros animais certas capacidades intelectuais humanas ganhou o nome de *uplift*. Uma espécie de elevação. A gente se instala no último degrau da escada e, lá de cima, estende a mão. Uma gentileza.
 
-Em [Robô Selvagem](https://www.dreamworks.com/movies/the-wild-robot), Roz, uma máquina que vai parar entre animais, assume os cuidados de um gansinho órfão. Percebo que estou olhando para o bicho errado. Quanto um robô precisa mudar para criar um ganso?
+Por sinal, a lontra adorou o resultado. Descobriu o trocadilho e não quer outra vida. Pediu também que ponham um trinco na porta do laboratório, do lado de dentro. Eu contava com a satisfação dela pra decidir se os cientistas tinham feito bem em tocar o projeto sem consultá-la. Agora estou aqui com o bolo na mão.
 
-Imagine que o laboratório tivesse inventado um ouvido capaz de escutar uma lontra recusar um convite. A irmã já está esperando na porta. Antes de marcar outra operação, quem deveria experimentar o ouvido?
+No dia seguinte já consigo até imaginar a manchete. “Primeira voluntária aprova o resultado da experiência.” Peraí. Voluntária?
+
+Pra complicar, ela quer que façam o mesmo com a irmã. Bolou uma piada de manhã e garante que a outra vai se acabar de rir.
+
+Eu bem que gostaria de ouvir a irmã. Acontece que, pra ela me dar a resposta em português, a gente já teria de ter feito a cirurgia. E, por mais que as duas sejam chegadas, não sei se entregaria à primeira uma decisão desse tamanho.
+
+Se ainda sobrou dinheiro da pesquisa, tenho uma sugestão. Vamos ver se a gente consegue ensinar um cientista a perceber quando uma lontra está a fim de ir embora. Pra conferir se ele aprendeu, basta uma porta que ela mesma consiga abrir.
+
+A piada depois alguém me conta.
 
 ## O que mudou neste artigo
 

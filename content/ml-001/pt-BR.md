@@ -1,39 +1,29 @@
 ---
 title: "O besouro e a ladeira"
-excerpt: "Uma previsão melhora. A proporção de besouros verdes aumenta. O que mudou em cada caso?"
+excerpt: "Queria uma foto do mesmo besouro antes e depois da seleção natural. Fui descobrir por que o fotógrafo anda fugindo de mim."
 ---
-Dois besouros pousam numa folha. Um é verde, o outro é marrom. Em algum lugar, uma programadora muda um número de 2 para 1,8. Até onde consigo ir se disser que, nas duas histórias, existe uma busca?
+Encomendei duas fotos pra ilustrar os efeitos da seleção natural. Um besouro antes e depois de melhorar. O mesmo besouro, de preferência na mesma folha, com uma camisetinha numerada pra não haver discussão.
 
-## Onde a analogia funciona
+O fotógrafo sumiu.
 
-Imagine um modelo que prevê o mesmo número para toda folha. Hoje a resposta certa é 1. Para medir o erro, elevamos a distância até 1 ao quadrado. Com 2, o erro vale 1. Com 1,8, vale 0,64.
+Se fosse um modelo de computador, eu já tinha as fotos. Imagine o modelo de previsão mais modesto do mundo. Você mostra uma folha qualquer e ele responde 2. Hoje a resposta certa é 1. Vamos cobrar dele o quadrado da distância entre o palpite e a resposta. Ficou devendo 1.
 
-Como a programadora escolheu a direção? No ponto 2, a inclinação da curva de erro é positiva. Vamos dar um passinho ladeira abaixo, em direção aos números menores. Essa é a ideia da [descida do gradiente](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent-exercise). O tamanho do passo importa. Um salto espetacular de 2 para −1 quadruplicaria o erro.
+Troque o 2 por 1,8 e a conta cai pra 0,64. Como é que eu sabia pra que lado mexer? Desenhe a curva do valor da conta em função do palpite. Na altura do 2, a ladeira sobe pra direita. Dê um passinho pra esquerda. Essa é a ideia da [descida do gradiente](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent-exercise). Repare no diminutivo. Dê um pulo até −1 e a conta sobe pra 4.
 
-Agora vamos dar aos nossos besouros uma população inteira. Imagine que a cor seja hereditária, que os pássaros encontrem os marrons com mais facilidade nas folhas verdes e que, por isso, os verdes deixem em média mais descendentes. Ao longo das gerações, a proporção de verdes pode aumentar por seleção natural, o processo que [Francisco Ayala descreve no capítulo 1 do primeiro volume de *In the Light of Evolution*](https://www.nationalacademies.org/read/11790/chapter/3).
+Na folha verde, imagine uma população de besouros verdes e marrons. A cor passa de pais pra filhos, os passarinhos enxergam os marrons com mais facilidade e, em média, os verdes deixam mais descendentes. Ao longo das gerações, pode aumentar a proporção de verdes por [seleção natural](https://www.nationalacademies.org/read/11790/chapter/3).
 
-É aí que a comparação me agrada. Cada passo pode acontecer sem que se conheça o resultado final. Ninguém precisa mostrar aos pássaros um futuro mais verde.
+## Quem vai sair na segunda foto?
 
-## Onde ela falha
+Vou ter que pedir o álbum da família inteira. O besouro marrom da camisa 7 pode passar a vida todinha marrom. O que muda é a frequência daquela cor na população. No computador a gente tinha um número só e foi lá e trocou.
 
-O número do modelo mudou. O besouro marrom continuou marrom.
+Ainda tem o detalhe de que fui eu que inventei a tabela de preços. Ninguém encomendou à mata uma população mais verde. Quando as folhas secarem, vou querer a camisa 7.
 
-Na primeira história, ajustamos um único conjunto de parâmetros. Há muitos valores possíveis para o nosso número, mas ele só tem um valor naquele momento. Na segunda, besouros de cores diferentes coexistem de fato. O que muda ao longo das gerações é a frequência das características herdadas. Nenhum pássaro calcula a inclinação de uma curva.
+Programador também tem sua estação seca. Leve o modelo pra uma ilha onde a resposta certa é 3. O passinho que a gente comemorou só fez piorar o palpite. Gosto por isso do boletim cheio de notas do [HELM](https://arxiv.org/abs/2211.09110). Dá pra ver, entre outras coisas, se um modelo de linguagem acerta, se aguenta mudanças nas condições e quanto custa rodar o bicho.
 
-Mas alguém escolheu um objetivo para a conta. Fui eu que decidi medir o erro pelo quadrado da distância até 1. A descida do gradiente procura reduzir a medida que escolhi. A seleção natural não tem uma meta geral. O verde pode se tornar mais comum porque, nessas condições, os besouros verdes deixam mais descendentes. Ninguém encomendou uma população mais verde.
+Aí o pessoal do Google DeepMind me aparece com o [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/). Um modelo de linguagem sugere modificações em programas. Testes automáticos dão notas às versões e ajudam a escolher quais vão deixar descendentes.
 
-## Uma prova para as duas histórias
+Arrumei serviço pras camisetinhas. Vou numerar os programas. Posso terminar o dia com um programa muito mais rápido sem ter indício nenhum de que o modelo que sugeriu as mudanças aprendeu alguma coisa nova.
 
-Pinte a folha de marrom. De repente já não tenho tanta certeza da vantagem de ser verde.
-
-Posso fazer a mesma brincadeira com o modelo. Ontem eu premiava uma previsão próxima de 1. Hoje quero usá-lo em outra ilha, onde a resposta é 3. Aquele passinho de 2 para 1,8 que me deu tanto orgulho o afastou da resposta.
-
-Por isso quero ver as perguntas por trás da nota. No [HELM](https://arxiv.org/abs/2211.09110), pesquisadores avaliaram modelos de linguagem em vários cenários, usando medidas como acurácia, robustez e eficiência. Um modelo pode acertar e ainda assim custar caro para rodar. O peso de cada critério depende do uso que pretendemos fazer dele.
-
-Aí o [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/) pôs os dois besouros na minha mesa. Segundo o Google DeepMind, um modelo de linguagem treinado propõe mudanças em programas de computador. Testes automáticos avaliam os candidatos. Os resultados ajudam a escolher quais programas vão ganhar outra rodada de variações.
-
-Quem aprende aqui? Durante a busca, a população de programas muda. O surgimento de um programa melhor me diz pouco sobre quanto aprendeu o modelo que o propôs.
-
-Quero ver a folha de novo. Desta vez é o teste que um humano escreveu. Que invenção útil seria reprovada?
+Agora eu queria conversar com quem escreveu os testes. Que cor têm as folhas aí na sua ilha?
 
 *28 de dezembro de 2026 · Correção do link para o HELM e das explicações contraditórias sobre população e hereditariedade. Retirada de comparações sem respaldo sobre velocidade e robustez. Os besouros e os números são ilustrativos.*

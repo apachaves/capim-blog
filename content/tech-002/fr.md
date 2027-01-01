@@ -1,38 +1,34 @@
 ---
 title: "Le héron est-il revenu ?"
-excerpt: "Deux personnes modifient une phrase. Git peut-il nous dire si c’était le même oiseau ?"
+excerpt: "Quelqu’un remplace « le » par « un ». Pour retrouver la trace de cette correction, deux commandes suffisent. Pour en juger, il faut une bonne photo de la patte."
 ---
-## Une phrase, deux avenirs
+« Le héron est revenu. » J’aime beaucoup cette phrase. Elle donne un passé à l’oiseau, un habitué à l’étang et une bonne raison de mettre mon réveil à six heures demain.
 
-Imaginons deux copies d’un carnet de terrain. Dernière observation, « Le héron est revenu. » Une personne écrit à la place « Un héron est apparu. » L’autre ajoute « à six heures ».
+Seulement, deux personnes relisent le carnet de terrain. Sur un exemplaire, la première remplace la phrase par « Un héron est apparu ». Sur le sien, la seconde ajoute « à six heures ».
 
-Un changement de verbe vient de soulever une objection scientifique. Sait-on si c’était le même oiseau ?
+L’une a précisé l’heure. L’autre vient de retirer à l’oiseau toute sa biographie. Peut-on conserver les deux corrections ?
 
-Un système de gestion de versions comme Git permet de chercher comment une phrase a acquis sa certitude. Un *commit* enregistre une version du projet et sa place dans l’historique. Une *branche* donne un nom à une piste de travail. Chacun peut poursuivre à partir de la même page.
+C’est un problème que les programmeurs règlent tous les jours avec Git. Un *commit* enregistre une version du projet en la situant dans son histoire. Une *branche* permet de donner un nom à une piste de travail. On peut ainsi partir de la même observation, la modifier chacun de son côté et garder le loisir de consulter le texte de départ.
 
-## Ce que montrent les archives
+## Un peu d’ornithologie en chambre
 
-Dans une [copie locale](https://git-scm.com/docs/git-clone) de ce journal, essayez ces deux commandes à la racine du projet. Elles se bornent à lire l’historique.
+Si vous disposez d’[une copie locale du dépôt](https://git-scm.com/docs/git-clone), placez-vous dans le répertoire principal du projet. Les deux commandes suivantes se contentent de consulter l’historique de la version anglaise de cet article.
 
 ```bash
 git log --oneline -- content/tech-002/en.md
 git log -p -- content/tech-002/en.md
 ```
 
-La première affiche une ligne du [journal des modifications](https://git-scm.com/docs/git-log) par commit pertinent. La seconde montre les changements ligne par ligne. Cherchez à quel moment le texte anglais que vous lisez en traduction a commencé à parler d’un héron. Si votre copie ne contient qu’un historique partiel, les premières pages peuvent manquer.
+La première donne une vue sommaire du [journal des modifications](https://git-scm.com/docs/git-log). La seconde montre les ajouts et les retraits ligne à ligne. Cherchez la première apparition du héron. Si votre copie ne contient que l’histoire récente, il se peut que l’oiseau soit antérieur à vos archives.
 
-## Quand les mémoires se rencontrent
+Au moment de la [fusion des branches](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging), deux corrections sur la même ligne peuvent provoquer un conflit. Je proposerais « Un héron est apparu à six heures ». Et je laisserais un mot pour expliquer ma sévérité à l’égard du héron.
 
-Demandons à Git de [fusionner les branches](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging). Deux interventions sur la même ligne peuvent provoquer un conflit. Il faut décider si l’on garde l’heure, l’incertitude ou les deux. J’écrirais « Un héron est apparu à six heures. »
+*Dernier chiffre de la bague illisible.*
 
-Le système indique qui, d’après ses registres, a remplacé *le* par *un*. A-t-on vu une bague à la patte de l’oiseau ? Pour le savoir, encore fallait-il que quelqu’un pense à le noter.
+Aux États-Unis, [l’US Geological Survey](https://www.usgs.gov/labs/bird-banding-laboratory/science/report-a-band) recueille les signalements d’oiseaux marqués. Un numéro individuel permet de rapprocher deux observations du même animal. Supposons que sur la photo d’hier le dernier chiffre ressemble beaucoup à un huit. Sur celle de ce matin, c’est un huit à coup sûr.
 
-## Que portait l’oiseau à la patte ?
+Voilà pourquoi je tiens à mon petit mot. Sans lui, la prochaine personne qui relira le carnet pourrait fort bien se dire que l’observateur avait reconnu l’oiseau et qu’un capybara un peu maniaque avait des comptes à régler avec l’article défini.
 
-Le [service géologique américain](https://www.usgs.gov/labs/bird-banding-laboratory/science/report-a-band) recueille les signalements d’oiseaux marqués. Un numéro de bague peut relier deux observations du même individu. Encore faut-il une place pour le noter.
-
-Imaginez un rédacteur consciencieux qui remplace un chiffre taché par un huit plausible. L’historique me dira exactement qui a tapé ce huit, quand et pourquoi. Je retrouverai peut-être le point d’interrogation. L’oiseau, lui, a emporté l’original à l’étranger.
-
-La prochaine fois que je modifierai une phrase, j’aimerais que le message associé dise ce qui m’a fait changer d’avis. Ce sera peut-être la seule partie du raisonnement que les deux versions ne permettront pas de reconstituer.
+En échange d’un meilleur cliché d’hier, je rétablirais volontiers la phrase initiale. Nous pouvons garder dans nos archives toutes les versions du débat. L’original, lui, se tient sur une patte à deux kilomètres en aval.
 
 *26 décembre 2026 · Précision sur les copies partielles et remplacement de comparaisons non vérifiées par un exemple reproductible.*

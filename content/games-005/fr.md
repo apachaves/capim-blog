@@ -1,37 +1,29 @@
 ---
 title: "Quel chemin pour le bac ?"
-excerpt: "Deux chemins mènent au même bac. Lequel prendre, si quelqu’un se souvient de la personne qui a marché à ses côtés ?"
+excerpt: "Un détour, une brioche et un billet de retour. Pour faire deux fins différentes, une seule image suffit parfois."
 ---
-## Les deux chemins mènent au bac
+Autant vous prévenir, à la fin de mon jeu vous prenez le dernier bac. Je vous le dis d’emblée pour qu’on puisse discuter de la petite escroquerie dont vous allez peut-être m’accuser.
 
-Imagine un jeu où tu peux prendre le raccourci vers la rivière ou faire le détour avec un vieux voisin. Dans les deux cas, tu attrapes le dernier bac. Le même soleil plonge dans l’eau. Le même générique défile.
+Vous descendez vers le port avec un vieux voisin. Il vous raconte comment, enfant, il a quitté l’île. À mi-chemin, un escalier permet de couper. Le voisin, lui, préfère la route en lacets. Si vous l’accompagnez, vous aurez le fin mot de l’histoire. Par l’escalier, vous arrivez à temps pour acheter une brioche encore chaude.
 
-Tu te sens floué. Avant de récrire la fin, je te dois une question. Qu’est-ce que je t’avais promis de pouvoir changer ?
+Au coucher du soleil, vous êtes tous les deux sur le pont du bac. Pour le générique de fin, j’ai fait une économie substantielle sur les frais de dessin.
 
-## Une bifurcation dans le récit
+Dans [l’atelier d’écriture interactive d’inkle](https://www.inklestudios.com/ink/web-tutorial/), on peut s’amuser à faire converger deux branches d’un récit vers une seule phrase. Essayez donc avec celle-ci.
 
-Dans [l’initiation d’inkle à la fiction interactive](https://www.inklestudios.com/ink/web-tutorial/), tu peux essayer d’écrire une histoire qui bifurque au gré des choix du lecteur. Dessine les branches sur du papier et réunis-les au bac. À en juger par la dernière scène, les trajets sont identiques.
+*Il sort de sa poche un billet de retour et le défroisse sur son genou.*
 
-Supposons que le voisin essaie de te raconter pourquoi il a quitté l’île dans son enfance. Le détour lui laisse le temps de finir. Par le raccourci, tu n’entends que la moitié du récit.
+Si vous avez pris la route, vous savez que sa mère, le jour du départ, avait tout juste de quoi lui payer l’aller. Il s’était juré que, si jamais il revenait sur l’île, il s’offrirait l’aller-retour, quitte à rester. Sous vos yeux, un vieux monsieur vient de tenir une promesse faite à un petit garçon.
 
-Ce que tu sais de l’homme assis à côté de toi a changé. Dans un jeu sur l’amitié, tout pourrait être là. Si j’avais promis que tu pourrais décider du départ du bateau, je te devrais toujours des excuses.
+Par l’escalier, vous avez eu droit à une excellente brioche. Vous me direz que c’est toujours ça de pris. Seulement, dans un instant, ce monsieur va peut-être vous demander ce que vous faites sur l’île.
 
-## Qu’a décidé l’auteur ?
+« Je rentre chez moi. » Je me demande si, après la promenade, je lui répondrais avec autant de désinvolture.
 
-Je pourrais écrire chaque réplique. Je pourrais aussi donner au voisin une vitesse de marche, une destination et quelques choses à dire, puis laisser la durée du trajet en commun déterminer ce que tu entends. Dans cette version, je serais peut-être le premier surpris de l’endroit où sa voix s’arrête.
+Alors, escroquerie ? Si je vous ai vendu un jeu où le sort du bateau était entre vos mains, je vous dois un remboursement. Si je vous ai proposé de faire connaissance avec un voisin, il me semble que j’ai tenu parole. Encore que… De quel droit ai-je décidé que pour écouter quelqu’un il fallait se priver de goûter ? Ils auraient très bien pu la partager, cette brioche.
 
-Dans les deux cas, j’ai décidé qu’écouter coûterait du temps. Le jeu porte déjà un regard sur l’amitié avant même que tu touches à la manette.
+[Jesper Juul](https://www.jesperjuul.net/text/gameplayerworld/) fait remarquer que les joueurs peuvent négocier entre eux les conséquences du jeu dans la vie courante. On peut convenir, par exemple, que le perdant paiera le déjeuner. Il est plus difficile de prévoir de quoi on parlera à table.
 
-## Que rapportons-nous de la traversée ?
+Dans [Overboard!](https://www.inklestudios.com/press/overboard/), vous avez huit heures avant que le navire accoste pour échapper à la justice. C’est vous qui avez commis le meurtre. Faites une traversée en cherchant à savoir ce qu’un témoin a vu. Puis recommencez en vous appliquant à le discréditer.
 
-[Jesper Juul](https://www.jesperjuul.net/text/gameplayerworld/) décrit comment on peut négocier les conséquences d’un jeu hors de la partie. Pense à deux amis qui décident si le perdant paiera le déjeuner. Dans le récit, je peux faire en sorte que le voisin te pardonne. J’ai beaucoup moins de prise sur le débat que tu auras à table avec ton ami.
-
-J’hésiterais à juger ton caractère sur un seul choix. Tu as peut-être pris le raccourci pour vérifier si je m’étais donné la peine d’écrire l’autre chemin. J’espère bien que oui.
-
-Dans [Overboard!](https://www.inklestudios.com/press/overboard/), le paquebot accoste dans huit heures. Je sais exactement qui a commis le meurtre. Je joue la coupable.
-
-Fais la traversée deux fois. La première, reconstitue ce qu’un témoin a vu. La seconde, arrange-toi pour que personne ne le croie. Tu pourrais arriver dans le même port et descendre librement la passerelle les deux fois.
-
-Comme passager, je voulais connaître la destination. Comme témoin, je voudrais savoir qui aura le droit de raconter l’histoire à l’arrivée.
+Admettons que vous débarquiez libre dans les deux cas. Pour ma part, je préférerais de beaucoup avoir à raconter la première traversée au déjeuner.
 
 *26 décembre 2026 · Un exemple fictif et des sources vérifiables remplacent des mentions non confirmées d’une sortie de jeu, d’une étude et d’une table ronde.*

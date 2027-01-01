@@ -1,35 +1,27 @@
 ---
 title: "La clôture et le nid"
-excerpt: "Plus de nids arrivent à l’éclosion, plus de nids sont abandonnés. Comment un même grillage peut-il produire ces deux effets ?"
+excerpt: "Un poussin de pluvier vient de naître. Pour la couverture du rapport, la photo est toute trouvée. À quelle date faut-il arrêter les comptes ?"
 ---
-J’allais écrire « Ça marche » dans mon carnet. Et puis je me suis aperçu que j’avais oublié les parents.
+Pour la couverture du rapport sur la protection du pluvier siffleur, je n’hésite pas une seconde. Un poussin couleur de sable vient de s’offrir une plage immense.
 
-Le pluvier siffleur pond dans un petit creux à même le sable. Entourez le nid de grillage. Les oiseaux passent entre les mailles. Certains voleurs d’œufs restent dehors.
+C’est la date à laquelle il convient de clore le rapport qui m’embarrasse.
 
-Au New Jersey, avec le grillage, davantage de nids ont tenu jusqu’à l’éclosion. Davantage de nids ont aussi été abandonnés.
+Le pluvier pond à même le sable, dans un petit creux. On peut entourer le nid d’un grillage dont les mailles laissent passer les parents et découragent certains amateurs d’œufs. Au New Jersey, les nids ainsi protégés parviennent plus souvent à l’éclosion. Ils sont aussi plus souvent abandonnés. Ramenons les estimations à deux plages imaginaires de cent nids chacune.
 
-## Comment les deux chiffres peuvent-ils augmenter ?
+## Où sont passés les autres nids ?
 
-Un nid peut échouer de plusieurs façons. Si assez d’œufs échappent aux prédateurs, plus de nids peuvent arriver à l’éclosion même si plus de parents désertent le leur.
+Sur la plage sans grillage, environ 38 nids donnent au moins un poussin et quatre sont abandonnés. Restent **58 échecs pour d’autres raisons**. Les deux parents peuvent être fidèles au poste et se faire voler leurs œufs.
 
-C’est ici que mon crayon s’est arrêté.
+Sur la plage équipée, il ne reste dans cette dernière catégorie qu’environ 26 nids. La baisse est assez forte pour que les éclosions et les abandons augmentent de concert. Me voilà rassuré sur mes capacités en calcul.
 
-> Un couple qui perd ses œufs peut faire une nouvelle tentative. Pour l’oiseau qui perd son partenaire, le printemps prend une autre tournure.
+Pour les oiseaux, c’est autre chose. Un couple qui perd ses œufs peut tenter une nouvelle ponte. Pour qui perd son partenaire, le printemps suivant se présente autrement.
 
-Les chercheurs ont constaté que les adultes qui abandonnaient un nid survivaient moins souvent. Ils soupçonnent que, dans certains cas, l’un des parents était mort. Le nid vide, à lui seul, ne le dit pas.
+Je soumettrais volontiers mes comptes à [Jeremy Bentham](https://plato.stanford.edu/entries/bentham/), puis à [Aldo Leopold](https://www.aldoleopold.org/about/the-land-ethic). Le premier me demanderait peut-être à quelle ligne j’ai inscrit la souffrance d’un parent. Le second s’inquiéterait du sort de la communauté des êtres qui vivent sur cette plage, voleurs d’œufs compris.
 
-En se projetant dans l’avenir, l’équipe a estimé que le grillage n’améliorerait pas la croissance de la population locale de pluviers.
+En sept ans de suivi au [New Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554), les chercheurs ont observé une moindre survie des adultes associée à l’abandon du nid. Ils soupçonnent la mort de l’un des parents dans certains cas. Un nid vide ne suffit pas à l’établir. D’après leurs projections, la population locale ne croîtrait pas davantage avec les protections.
 
-Anderson se demandait un jour comment aider en levant les obstacles. L’idée m’a tellement plu que j’ai failli oublier qui avait tracé la ligne d’arrivée. C’est moi qui avais choisi le jour de l’éclosion.
+Faut-il pour autant ranger le grillage ? Dans [le nord des Grandes Plaines](https://www.usgs.gov/publications/experimental-evaluation-predator-exclosures-nest-chick-and-adult-survival-piping), une expérience a montré que l’avantage se prolongeait jusqu’à l’envol des jeunes. L’équipe n’a décelé aucune différence de survie annuelle des adultes selon que le nid était protégé ou non.
 
-Je garde la photo. Un petit oiseau couleur de sable vient de se retrouver avec une immense plage pour lui.
+C’est [une question d’Anderson sur les obstacles qu’on pourrait lever](https://capim.blog/notes/hn-002/) qui m’a conduit sur cette plage. J’avais tant admiré l’astuce d’une clôture qui laisse passer le bon oiseau que j’allais arrêter mes comptes le jour de l’éclosion.
 
-Si je tendais mon carnet à [Bentham](https://plato.stanford.edu/entries/bentham/), il me demanderait peut-être où j’ai consigné la souffrance d’un parent. [Aldo Leopold](https://www.aldoleopold.org/about/the-land-ethic) s’enquerrait peut-être du sort de la communauté vivante sur ce bout de plage. Même un comptage parfait au printemps me laisserait le soin de décider quelles pertes accepter et pour qui.
-
-Je laisse aussi une ligne blanche dans mon carnet pour le printemps prochain.
-
-Qui est revenu ?
-
-*[New Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554) · [Grandes Plaines du Nord](https://www.usgs.gov/publications/experimental-evaluation-predator-exclosures-nest-chick-and-adult-survival-piping)*
-
-C’est [la question d’Anderson sur les obstacles à lever](https://capim.blog/notes/hn-002/) qui m’a conduit sur cette plage.
+Je garde la couverture. Pour la dernière page, je voudrais une photo de la même plage au printemps suivant, avec le nom des oiseaux qui sont revenus.

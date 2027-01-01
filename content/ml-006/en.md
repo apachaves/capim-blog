@@ -1,36 +1,34 @@
 ---
 title: "The Machine That Forgot the Mail"
-excerpt: "My mail sorter learned a second job. By Friday it had forgotten which letters couldn’t wait. Or so I wrote in my notebook."
+excerpt: "It’s eleven minutes to noon, the bridge is closing and the only letter on the express truck is about a scarf."
 date: "2026-04-09"
 tags: ["machine learning", "catastrophic forgetting", "memory", "AI philosophy"]
 category: "tech"
 topics: ["ai"]
-readTime: 3
+readTime: 2
 art: "ml-006.webp"
 ---
-One envelope says, “The bridge closes at noon.” Another says, “I’ve knitted you a scarf.”
+**Complaint received at 11:49** · Please explain why “The bridge closes at noon” is still in the ordinary mail while “I’ve knitted you a scarf” is enjoying the full resources of our express delivery service.
 
-My imaginary post office has a machine that sorts urgent letters from ordinary ones. On Monday it gets nine out of ten right. I put those ten test letters in a drawer.
+I’m in a spot of trouble at my imaginary post office.
 
-On Tuesday I teach it a new job. Sort the mail by destination.
+On Monday the new sorting machine correctly identified the urgency of nine letters out of ten. On Tuesday we began teaching it to sort by destination as well. On Friday, back on urgency with the same ten letters, it got four right.
 
-On Friday I put the same ten letters back on the desk, this time with the headings in capitals, and ask about urgency. Four right. The bridge closes in eleven minutes. My scarf is on its way by express delivery.
+I have drafted a reply explaining *catastrophic forgetting*. Sometimes training a neural network on a new task badly damages its performance on an old one. The two jobs share many of the same adjustable numbers. Imagine trying to tune a piano for the evening concert while somebody’s still playing the matinée.
 
-## Which skill did we pay with?
+[James Kirkpatrick and colleagues](https://pubmed.ncbi.nlm.nih.gov/28292907/) tried to find out which settings were especially important to the old tasks. During subsequent training, they put a penalty on moving those settings too far. You can see why you’d want some room for movement. I could have guaranteed Monday’s score by turning the machine off on Tuesday. How would it have done on destinations?
 
-When training on a new task badly damages performance on an old one, researchers call the problem *catastrophic forgetting*. The numbers in my post office are invented. The problem is real.
+My reply was ready to post when I remembered something about Friday. I’d put the headings in capitals.
 
-[James Kirkpatrick and colleagues](https://pubmed.ncbi.nlm.nih.gov/28292907/) tried giving some parts of a neural network more freedom to change than others. During new training, they made it costly to move the settings that mattered most to earlier tasks too far from their old values.
+## A small matter of stationery
 
-I picture a piano tuner who has been told which notes the choir needs tonight.
+In [a study of apparent forgetting](https://aclanthology.org/2025.findings-acl.1212/), researchers found cases where an instruction ceased to bring out an ability that a language model still had. And [Melanie Sclar and colleagues](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) found striking differences in performance just from changing the format of examples.
 
-There’s a test I nearly left out. Can the machine actually sort by destination now? I could have preserved Monday’s score perfectly by unplugging the poor thing on Tuesday.
+Fortunately I kept a copy of Monday’s machine. That gives us two more questions to ask. Can Monday’s machine cope with the new headings? Can Friday’s machine cope with the old ones?
 
-I’d like to see both jobs on the report. And before I write “forgotten” in ink, I’d like to know whether I changed anything about the way I asked.
+In the little table below, keep an eye on the top left and bottom right as you switch between two possible endings. The nine and the four I reported to the postmaster never move. The two scores I left out change who’s going to have a difficult conversation with him.
 
-Consider [a study of apparent forgetting](https://aclanthology.org/2025.findings-acl.1212/). In some language models, an instruction that once worked stopped calling up a skill the system could still use. That gives the postmaster a wonderfully cheap first experiment. Put the old heading back. Try other wordings on fresh letters. Leave the machine’s training alone.
-
-[Melanie Sclar and colleagues](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) have shown how much the layout of examples alone can change some scores. I want a little square of results. Old and new machines down the side, old and new stationery across the top. If the machine fails only on the new paper, I’ll call the printer before I call the piano tuner.
+I’ve put my letter of explanation back in the drawer. First somebody needs to telephone the bridge.
 
 ## What changed in this article
 

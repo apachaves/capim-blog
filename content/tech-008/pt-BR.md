@@ -1,17 +1,19 @@
 ---
 title: "Um jantar que a cidade não vê"
-excerpt: "A viagem leva vinte minutos nos dois casos. Só um dos horários me permite chegar para a sopa."
+excerpt: "O trem leva vinte minutos. O expediente da minha amiga termina às quinze pras oito. Faltam cinco minutos que a prefeitura não enxerga."
 ---
-Toda terça às oito da noite, a equipe de um pequeno restaurante ao lado da estação se senta para jantar. Guardaram uma cadeira pra mim.
+Toda terça, antes de o restaurante da estação encher, o pessoal da cozinha se reúne pra jantar. O combinado é às oito em ponto. Já guardaram uma cadeira pra mim e eu queria levar uma amiga que há meses troca cartas com o cozinheiro por causa de uma batata. Ela jura que faz toda a diferença na sopa. Ele acha um desperdício de batata.
 
-Minha cidade imaginária precisa escolher entre dois trens. Nos dois casos há uma saída por hora e a viagem dura vinte minutos. Termino meu trabalho na plataforma às 19h30. Uma amiga sai do turno quinze minutos depois.
+Acontece que, nessa cidade que inventei, nós dois trabalhamos na outra ponta da linha. Eu largo às sete e meia da noite. Ela, quinze minutos depois. O trem passa de hora em hora e leva vinte minutos até lá. A prefeitura está consultando os moradores pra decidir a que horas ele deve sair.
 
-A tela de comparação da prefeitura declara empate. Minha amiga e eu ficamos olhando para uma cadeira vazia.
+Se sair às sete e trinta e cinco, chego com cinco minutos de folga. Lá do guichê, minha amiga me dá tchau. Se sair às sete e cinquenta, a gente vai junto e chega dez minutos atrasado. A sopa até espera. O cozinheiro, a essa altura, já está às voltas com os pedidos do salão.
 
-Encontrei um detalhe útil num [documento técnico bem árido sobre transporte público](https://gtfs.org/documentation/schedule/reference/). Num arquivo padrão de horários, uma parada pode ter hora de partida e de chegada. Um planejador de viagens consegue me dizer qual trem me deixa lá até as oito. Em algum ponto entre o arquivo e o resumo que chegou ao prefeito, alguém jogou fora o relógio e guardou a duração.
+Fui montar uma tabelinha pra facilitar a escolha e, por pouco, não dei empate. Quantos trens por hora? Um. Quanto tempo de viagem? Vinte minutos. Se você trocasse as duas colunas de lugar, eu nem ia perceber.
 
-No Brasil, o [projeto Acesso a Oportunidades, do Ipea](https://www.ipea.gov.br/portal/ipea-g20/noticias-g20/2293-ipea-apresenta-diagnostico-da-desigualdade-de-acessibilidade-e-lanca-plataforma), pergunta aonde os moradores de cada bairro conseguem chegar de fato. Os mapas mostram um abismo entre centros bem servidos e periferias com muito menos oportunidades ao alcance. Empregos, escolas e atendimento de saúde formam uma lista bem mais séria que a minha sopa.
+Achei curioso que o aplicativo no meu celular consiga me dizer que vou perder o jantar e a minha tabela, feita pra decidir o horário de uma cidade inteira, não consiga. Fui espiar [o padrão usado pra divulgar os horários do transporte público](https://gtfs.org/documentation/schedule/reference/). Dá pra registrar a hora em que o trem chega a cada estação e a hora em que sai. O dado estava lá. Quem resolveu que dava pra abrir mão dele fui eu.
 
-Gosto da sopa por um motivo. Posso dizer à cidade a que horas estou livre e quando preciso chegar sem contar quem guardou uma cadeira pra mim.
+O [projeto Acesso a Oportunidades do Ipea](https://www.ipea.gov.br/portal/ipea-g20/noticias-g20/2293-ipea-apresenta-diagnostico-da-desigualdade-de-acessibilidade-e-lanca-plataforma) dá uma boa ideia do que muda quando a gente pergunta quantos empregos, escolas e serviços de saúde estão ao alcance de quem mora em cada bairro. A diferença entre o centro e a periferia salta aos olhos.
 
-Agora que você viu os horários, me ajuda a explicar ao prefeito por que nenhuma proposta leva minha amiga a tempo para o jantar?
+Pra cuidar do nosso caso, eu acrescentaria duas perguntas. A partir de que horas você pode sair? E até que horas precisa chegar? A prefeitura descobriria que nenhum dos horários atende à minha amiga sem precisar saber da vida dela, muito menos da batata.
+
+Por enquanto, na terça que vem vou cobrir os últimos quinze minutos do turno dela. Já pedi que me escreva contando como foi o jantar.

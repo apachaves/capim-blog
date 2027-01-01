@@ -1,23 +1,31 @@
 ---
 title: "O silêncio na fita"
-excerpt: "A gravação acaba no meio de uma receita. Uma máquina se oferece pra terminar."
+excerpt: "O bolo deu certinho. O problema foi descobrir, um ano depois, até onde a receita tinha sido ditada pela avó."
 ---
-Vovó chegou à parte crucial da receita quando alguém derrubou uma panela. Na fita, dá para ouvi-la dizer “Quando a manteiga começar a…” Depois, uma risada. Depois, nada.
+“Quando a manteiga começar a…”
 
-Uma máquina treinada com gravações da família preenche a lacuna com a voz dela. “Espumar.”
+Pronto. Tinham que derrubar a panela justo nessa hora. Na fita dá pra ouvir a gargalhada da vó e aquele estalinho de quando o gravador chega ao fim do lado A. Você vira a fita.
 
-O bolo fica excelente.
+O lado B está virgem.
 
-Um ano depois, seu irmão conta à filha que a vovó sempre mandava esperar a espuma. Por um instante, você já não sabe onde a gravação terminava.
+Na família que inventei, tem gravação da vó que chega pra ensinar uma máquina a imitar a voz dela. Você pede que complete a frase. “Espumar”, diz a vó.
 
-[John Locke](https://plato.stanford.edu/entries/locke-personal-identity/index.html) se perguntava até onde a consciência de uma pessoa podia alcançar seus atos e pensamentos passados. Nessa cozinha, uma voz familiar fez algo curioso. Deu aos vivos uma nova lembrança de uma fala. Quem se lembra de ter dito aquilo?
+Quer dizer, a gente ouve a vó dizendo. Olha a dificuldade que eu já estou tendo pra contar o caso.
 
-Agora imagine que encontramos outra fita. Vovó pede expressamente que terminemos a primeira.
+O bolo fica uma beleza. Um ano depois, seu irmão está ensinando a filha a fazer o mesmo bolo. “Espera a manteiga espumar, viu? Sua bisa sempre dizia isso.” Você abre a boca pra corrigir e, de repente, já não tem tanta certeza de onde a fita acabava.
 
-Num [artigo sobre a vida digital após a morte](https://link.springer.com/article/10.1007/s13347-024-00744-w), Tomasz Hollanek e Katarzyna Nowaczyk-Basińska imaginam um pai que providencia um encontro dos filhos com uma versão digital dele depois de sua morte. Pensou com cuidado no que queria. Esqueceu o pequeno detalhe de perguntar aos filhos.
+O engraçado é que dá pra acertar a receita uma dúzia de vezes seguidas e continuar sem saber se a vó alguma vez na vida disse pra esperar a manteiga espumar. A gente pode estar passando adiante uma receita ótima e uma história de família meio fajuta.
 
-Meu primeiro impulso foi etiquetar a nova gravação e guardar a original em segurança. Ainda faria isso. Mas uma etiqueta só ajuda quem já concordou em apertar o botão de tocar.
+[John Locke](https://plato.stanford.edu/entries/locke-personal-identity/index.html) se perguntava até onde a consciência de uma pessoa alcança os próprios atos e pensamentos do passado. Na minha cozinha, a pergunta ganhou uma complicação. Tem um bocado de gente que se lembra de ter ouvido a vó terminar a frase. Quem é que se lembra de ter dito aquilo?
 
-Domingo que vem, levo o bolo. Deixo a fita na mesa.
+Minha primeira providência seria guardar a fita original. Na cópia, antes de entrar a voz da vó, seu irmão explicaria com a própria voz como fez a montagem. Acontece que, fuçando numa gaveta, ele acha outra fita. Nela, a vó pede com todas as letras que, se um dia der, a família termine a gravação.
 
-Saio da sala antes que alguém se sinta na obrigação de me agradecer.
+Sossego? Nem tanto.
+
+Num [artigo sobre a vida digital depois da morte](https://link.springer.com/article/10.1007/s13347-024-00744-w), Tomasz Hollanek e Katarzyna Nowaczyk-Basińska imaginam um pai que deixa tudo acertado pra que, depois que ele morrer, os filhos possam conversar com uma versão digital dele. O homem pensou bastante no assunto. E os filhos, alguém perguntou se queriam?
+
+O aviso do seu irmão até daria tempo de sair da sala. Agora imagine a família toda reunida pro almoço de domingo. Quem vai ser o primeiro a se esticar por cima da mesa pra desligar a vó?
+
+Eu passaria a receita pro papel. Ao lado de “espumar”, o nome do seu irmão e a data em que testou. Quem quiser ouvir a gravação pede uma cópia depois.
+
+E o lado B? Tem uma menina naquela cozinha que acabou de fazer um bolo. Vai que ela queira contar pra gente como foi.

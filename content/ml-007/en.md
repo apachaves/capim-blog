@@ -1,6 +1,6 @@
 ---
 title: "Can You Predict My Sixth Move?"
-excerpt: "Shuffle the pieces behind the pawns. How much does a chess AI still know about you?"
+excerpt: "My new chess coach predicted ten moves out of ten. I have a nasty suspicion it could have done that with its back to the board."
 date: "2026-12-28"
 tags: ["machine learning","games","AI"]
 category: "tech"
@@ -8,20 +8,22 @@ topics: ["ai"]
 readTime: 2
 art: "ml-007.webp"
 ---
-I would like to hire a chess teacher. I have one rather awkward requirement. Six months from now I want my teacher to be worse at predicting my mistakes.
+I’ve put a mechanical owl in charge of the chess club. On its first evening it correctly predicts White’s choice between castling and moving a knight in ten games out of ten.
 
-Picture a mechanical owl that guessed ten moves by memorising the names on ten score sheets. All ten right. I would like to see it try an eleventh.
+Before I pay for the second lesson, have a look at the results. Now read the names.
 
-I thought of this while reading about [Maia-2](https://arxiv.org/abs/2409.20553), a model built to predict the move a human would play at a given skill level. A machine that can see a trap eight moves away has one talent. A machine that can tell which trap I am about to fall into has another.
+Lia castled every time. Tom always moved a knight. My imaginary owl could have spent the evening facing the cloakroom, keeping an eye on whose coat was hanging up.
 
-How much of that second talent comes from knowing the opening by heart?
+Predicting what somebody will actually play is a fascinating job for a chess engine. [Maia-2](https://arxiv.org/abs/2409.20553) takes account of the player’s strength. Where an expert might see an invitation to disaster, a beginner like me sees a perfectly good free bishop. For a teacher, knowing when I’ll take that bishop is valuable information.
 
-In a [December 2026 preprint](https://arxiv.org/abs/2612.07598), Maria Rigaki and Sebastian Garcia looked at a later model, Maia-3. They compared moves by the same online players in ordinary chess and Chess960. In the latter, the pieces behind the pawns begin in an unfamiliar arrangement. Somewhere a bishop wakes up with a very good reason to ask for directions.
+How do you separate a feel for the player from a good memory for familiar openings? You could try rearranging the furniture.
 
-Before extra training, larger versions of the model did better at ordinary chess and worse at the shuffled game. Much of the reversal came in the first five moves by each side, a stretch the authors say standard evaluations leave out.
+In Chess960 the pieces behind the pawns start in one of 960 arrangements. In [a December 2026 preprint](https://arxiv.org/abs/2612.07598), Maria Rigaki and Sebastian Garcia compared a later model, Maia-3, on games by the same online players in ordinary chess and Chess960.
 
-Then the result turned again. With practice on the unfamiliar game, the biggest model adapted especially well.
+The larger models did better on ordinary chess and worse when first confronted with Chess960. Much of that reversal happened in the first five moves by each side. Start marking my paper at move six, as the standard evaluations the authors describe effectively do, and you’ll miss the most embarrassing part of my exam.
 
-I’d like to try a different exam. Give the machine ten minutes to help me see why I keep losing a bishop. Next week, put the trap somewhere neither of us has seen it. Leave me alone with the board.
+I was ready to write a rather smug note about memorisation. Then the authors let the models practise. With 256 training games of Chess960, their largest model beat the smallest trained on 65,536. The improvement carried over to unfamiliar players and starting positions too.
 
-If I spot it, we can celebrate. If the machine foresaw my blunder with exquisite precision, I’d like my ten minutes back.
+Which owl would I hire? The one that knows me best on Monday or the one that learns fastest when I surprise it on Tuesday?
+
+Actually, give them a week each. Then leave me alone with a board and an entirely new way of losing a bishop. This time I’d like to be the one who sees it coming.

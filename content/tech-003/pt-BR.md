@@ -1,24 +1,30 @@
 ---
 title: "O ônibus que ficou mais rápido sem mim"
-excerpt: "A prefeitura pede a uma IA que torne os ônibus mais eficientes. Eu perco meu ponto."
+excerpt: "A prefeitura conseguiu economizar um minuto por passageiro. Queria convidar o prefeito pra conhecer o caminho até o ponto."
 ---
-Imagine que estou no último ponto, à beira do rio. O ônibus passa direto. Está andando que é uma beleza.
+Qualquer dia desses, vou convidar o prefeito pra pegar o ônibus comigo. Pensando bem, se ele topar ir andando comigo até o ponto, já fico satisfeito.
 
-A prefeitura pediu a um computador que reduzisse o tempo médio de viagem de quem está a bordo. Pouca gente sobe no meu ponto. Pular a parada economiza um minuto de cada passageiro.
+É que a prefeitura resolveu melhorar o transporte público aqui da cidade. Pediu a um computador que fizesse as contas e descobrisse onde dava pra ganhar tempo. Uma das sugestões foi cortar alguns pontos em que quase ninguém embarcava. O da beira do rio, bem na porta de casa, foi um dos primeiros a rodar.
 
-Agora ando meia hora até o ponto seguinte. Minha caminhada acrescenta exatamente zero minuto à média.
+Eu era o quase.
 
-Inventei o ponto. No Brasil, o [projeto Acesso a Oportunidades, do Ipea](https://www.ipea.gov.br/portal/ipea-g20/noticias-g20/2293-ipea-apresenta-diagnostico-da-desigualdade-de-acessibilidade-e-lanca-plataforma), faz a pergunta que minha cidade imaginária deveria ter feito primeiro. A quais empregos, escolas e serviços de saúde as pessoas conseguem chegar saindo de casa? Os mapas revelam grandes diferenças entre centro e periferia.
+E olha que deu resultado. Segundo a prefeitura, quem anda de ônibus na minha cidade passa, em média, um minuto a menos dentro dele. O pessoal que me esperava subir aquele degrau todo santo dia agora chega mais cedo ao trabalho. Já eu, quando ponho a pata no primeiro degrau, estou com meia hora de caminhada nas costas.
 
-Comece a contar o tempo na porta de casa e acontece algo extraordinário. Quem nunca consegue embarcar finalmente aparece numa estatística de transporte.
+Minha primeira reação foi desconfiar das contas. Aí fui reler a frase. Quanto tempo eu passo *dentro do ônibus*? Ué, se me perguntassem isso, eu também começaria a contar na hora de subir.
 
-Em IA, chamamos uma versão dessa dificuldade de alinhamento. O computador executou maravilhosamente bem uma descrição péssima do que queríamos.
+O prefeito só se empolgou um pouquinho na hora de dar a notícia. Disse que tinha ficado mais fácil se deslocar pela cidade. Aí já são outros quinhentos.
 
-Uma engenheira poderia incluir a caminhada na conta. Ótimo. Agora imagine que o dinheiro da cidade dê pra manter meu ponto ou oferecer um ônibus mais tarde pra turma do turno da noite. O tempo de quem a gente deve proteger?
+A cidade e o prefeito eu inventei. A meia hora a pé, por coincidência, é uma das medidas que o pessoal do [projeto Acesso a Oportunidades do Ipea](https://www.ipea.gov.br/portal/ipea-g20/noticias-g20/2293-ipea-apresenta-diagnostico-da-desigualdade-de-acessibilidade-e-lanca-plataforma) usou pra estudar as maiores cidades brasileiras. Saindo de casa, quantos postos de trabalho ficam a até meia hora de caminhada de você?
 
-Quero ver quem ficou sem viagem. Depois, onde essas pessoas podem recorrer.
+Em São Paulo, a média de postos ao alcance dos 10% mais ricos era mais de nove vezes a dos 40% mais pobres. E dá pra fazer a mesma pergunta sobre escolas ou postos de saúde.
 
-De preferência antes de chover.
+Fiquei pensando numa vaga de emprego do outro lado da cidade. Digamos que o primeiro ônibus chegue à fábrica às seis e dez e o expediente comece às seis em ponto. Nem vou me candidatar. Agora me diga como é que alguém, olhando o histórico do meu cartão de transporte, vai descobrir que me faltou um ônibus às cinco da manhã.
+
+Quem trabalha com inteligência artificial conhece bem uma versão desse aperto. A gente dá à máquina um objetivo tão claro, tão bem definido, que só quando ela consegue cumpri-lo é que a gente percebe o tanto de coisa que ficou de fora. É uma das dificuldades do tal do alinhamento.
+
+Por mim, voltava o ponto aqui da beira do rio. Mas e se, com o mesmo dinheiro, desse pra pôr um ônibus na saída do turno da noite?
+
+Vou combinar com o pessoal da fábrica. Eu levo o prefeito pra passear de manhã e eles trazem o homem de volta pra casa de madrugada. A pé.
 
 ## O que mudou neste artigo
 

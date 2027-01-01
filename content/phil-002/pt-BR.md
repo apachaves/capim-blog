@@ -1,22 +1,32 @@
 ---
 title: "A folha que guardei"
-excerpt: "A composteira responde a uma pergunta que eu não fiz."
+excerpt: "A primeira ligação era pra contar o caso. A segunda, pra contar a melhor parte, que ela tinha esquecido."
 ---
-Imagine que estou levando uma cesta de folhas secas para a composteira. Uma delas tem um furo com o desenho de um país pequenininho. Guardo a folha num livro.
+Na história que eu queria contar hoje, tem uma amiga que liga duas vezes. Na primeira, conta o que aconteceu. Você se despede, desliga e, antes de conseguir guardar o celular, lá vem ela de novo.
 
-Na primavera, sei contar muita coisa sobre as outras. Escureceram, se desfazem na mão. Dá pra plantar salsinha naquilo que viraram. Agora experimente me perguntar onde foi parar uma folha em particular.
+“Menino, esqueci de te contar a melhor parte!”
 
-Às vezes, pra consolar alguém de luto, a gente diz que tudo o que compunha a pessoa amada continua em algum lugar do mundo.
+É dessa segunda ligação que eu não sei dar conta quando tento imaginar a falta que ela faria.
 
-Entendo a vontade de dizer isso. Também sinto. Mas e se o que me faz falta é o jeito que ela tinha de deixar tocar duas vezes, desligar e ligar de novo porque tinha lembrado da parte mais engraçada?
+Tem uma ideia que me consola um bocado e que às vezes a gente oferece, com a melhor das intenções, a quem perdeu uma pessoa querida. Tudo de que aquela pessoa era feita continua por aí, participando da vida do mundo. Se você me pedisse pra explicar por que gosto tanto dessa ideia, era capaz de eu te levar lá pro fundo do quintal.
 
-O que significaria dizer que *isso* ainda existe em algum lugar?
+Meses atrás, na minha história, despejei um cesto de folhas secas na composteira. Hoje tenho um adubo ótimo pra plantar salsinha. Se quiser saber onde foram parar as folhas, puxe um banquinho que a conversa vai longe. Agora, se me perguntar por uma folha em particular, me apertou.
 
-[Numa carta a um amigo de luto, Sêneca](https://forage.com/seneca/letters/seneca-letters.pdf#page=179) espera que lembrar uma amizade possa se tornar um prazer. Penso na segunda ligação e sorrio. Aí [Matthew Ratcliffe](https://thereader.mitpress.mit.edu/what-a-philosopher-learned-from-a-decade-studying-grief/) me faz olhar para a outra ponta da linha. O luto pode transformar o próprio futuro que nos parece possível.
+De uma eu sei. Tinha um furo no meio que parecia o mapa de um país pequenininho. Guardei dentro de um livro.
 
-Imagine que amanhã aconteça algo engraçado. Por meio segundo, sei exatamente para quem ligar. Que coisa estranha perder uma conversa que ainda nem aconteceu.
+Posso acreditar, com a maior convicção, que a gente faz parte de uma Natureza só, que vive se transformando, e ainda querer saber onde foi parar aquele jeito de ligar duas vezes. Acho que eu estava exigindo demais da salsinha.
 
-Abro meu livro. O pequeno país perdeu um pedacinho do litoral. Que bom que guardei a folha.
+Numa [carta a um amigo de luto](https://forage.com/seneca/letters/seneca-letters.pdf#page=179), Sêneca deseja que a lembrança de quem a gente perdeu venha a nos dar prazer. Consigo imaginar a alegria de ouvir de novo, de cabeça, até a puxadinha de ar que a amiga dava antes de contar a melhor parte.
+
+Foi lendo [o filósofo Matthew Ratcliffe](https://thereader.mitpress.mit.edu/what-a-philosopher-learned-from-a-decade-studying-grief/) que me ocorreu olhar pro outro lado da linha. Digamos que amanhã aconteça com você uma coisa tão absurda que dê vontade de sair contando. Por uma fração de segundo, você sabe direitinho pra quem vai ligar.
+
+Pois dá pra lembrar de todas as conversas que vocês tiveram e ainda sentir a falta daquela que não deu tempo de ter.
+
+Se um dia alguém me disser que fulana ia adorar uma história dessas, quero ver se resisto à tentação de explicar pra onde vão as folhas. Melhor puxar o banquinho. Quem sabe eu descubra qual era a parte que ela ia esquecer de contar da primeira vez.
+
+Abri o livro. Caiu um farelinho de folha na dobra da página. O país perdeu um pedaço do litoral.
+
+Ainda bem que guardei.
 
 ## O que mudou neste artigo
 

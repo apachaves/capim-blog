@@ -1,46 +1,38 @@
 ---
 title: "The Book Nobody Borrowed"
-excerpt: "A library installs a recommendation system. A year later the code is unchanged and the shelves look different. What should an ethical review examine?"
+excerpt: "The library has a year’s worth of evidence that nobody wants a little blue book. How much of that evidence did the library produce?"
 date: "2026-02-24"
 tags: ["process philosophy", "ethics", "AI", "ontology"]
 category: "philosophy"
 readTime: 3
 art: "phil-008.webp"
 ---
-## The book nobody borrowed
+The librarian has given me until Friday to come up with a good reason to keep a slim blue volume of poetry. Space is tight, the new books are arriving on Monday and, in the year since this one arrived, nobody has taken it home.
 
-Imagine a library where a screen by the entrance recommends five books. Every Monday a little blue volume of poetry waits on the bottom shelf. Every Friday it is still there.
+I’m prepared to defend it on the grounds that blue is a lovely colour. The librarian, who has met me before, would like a second reason.
 
-At the end of the year the librarian has to make room. She checks the loans. The blue book has never gone out. Would you keep it?
+There’s a screen by the entrance to our imaginary library. Every morning it recommends five titles based on what readers have borrowed. When the system was installed, somebody checked the figures, compared the recommendations with the records and made sure the arithmetic was right. A year later we can do all that again. The code hasn’t changed.
 
-## What stays the same?
+What has to happen every day for the *same* five books to keep coming up?
 
-One way to describe the recommendation system is to list its parts. A program, a catalogue, a screen. We can inspect each one and come back a year later to check that it still works.
+That’s the sort of question I’ve acquired a taste for from reading about [process philosophy](https://plato.stanford.edu/entries/process-philosophy/). For Alfred North Whitehead, events and their relations are fundamental. Try describing a bestseller that way. You’ll need somebody to walk past the screen, notice a cover, pick up a book and take it to the desk. A librarian scans it. Next morning the machine has a little more evidence that this is a book people want.
 
-[Process philosophy](https://plato.stanford.edu/entries/process-philosophy/) invites a different opening question. What has to keep happening for a pattern to persist? In Alfred North Whitehead’s account, events and their relations are fundamental. I find that thought useful in a library because even a remarkably stable list of favourites may take a great deal of daily activity to sustain.
+Our poetry collection has spent the year three shelves below eye level.
 
-## How a prediction acquires a past
+## An experiment for Friday
 
-Suppose the program predicts demand from previous loans. A recommended book gets noticed. Someone borrows it. The loan becomes evidence for recommending it again. The little blue book has had no such introduction.
+[Juan Perdomo and his colleagues](https://arxiv.org/abs/2002.06673) use the term *performative prediction* for cases in which acting on a prediction can influence the outcome you’re trying to predict. My library has a particularly neat arrangement. It can help a book become popular and then congratulate itself on having spotted the demand.
 
-[Perdomo and colleagues](https://arxiv.org/abs/2002.06673) call a prediction *performative* when acting on it can influence the outcome being predicted. The library is my example. Its rule can stay fixed while its influence accumulates in the records it consults.
+The librarian points out that the poems might be dreadful.
 
-## A fair objection
+Of course. Everything I’ve told you so far also fits a world in which the book gets picked up, opened and put back with a little shudder. I’d like to give some of the quieter books a turn on the screen, chosen at random, and record how often each is shown. If comparable exposure over several weeks still leaves our book untouched, I’ll have lost much of my case.
 
-Perhaps the readers simply dislike poetry. I have given you a story that fits the evidence. I have yet to give you a reason to prefer it.
+What if somebody borrows it on the very first day? I can already hear myself claiming we’ve uncovered a taste for poetry that was there all along.
 
-I would rotate some of the display places among less visible books and record how often each title appeared. If the blue book still drew little interest after comparable exposure, I would be less confident that invisibility explained its fate. Even then a loan tells us very little about what a poem meant to somebody.
+[Heraclitus, of river fame](https://plato.stanford.edu/entries/process-philosophy/), might have something to say about *all along*. On Monday morning someone reads a line on a screen, spends the afternoon turning it over in her head and on Tuesday comes back for the rest. When did she start wanting that book?
 
-## Who gets another look?
+I’ve asked for six weeks, a small share of the screen and a second appointment with the librarian. She’s agreed on one condition.
 
-A review on opening day could check that the program counted correctly. Months later I would want to know whose books had stopped appearing and who could ask for a second look before a title left the collection.
-
-[Heraclitus and his river](https://plato.stanford.edu/entries/process-philosophy/) suggest a test. Keep the same library, the same readers and the same books. For a week, let chance decide what goes on the screen. If a neglected title finally goes home with someone, when did that reader’s interest begin?
-
-The librarian reaches for the date of the loan. Whitehead has me wondering about the moment the cover caught her eye.
-
-## A place on the shelf
-
-I would keep the blue book for one more round. On the slip inside its cover I’d write the date of the next review and the name of the person who agreed to come back. That name is where my ethics of process begins.
+By Friday I have to read the poems.
 
 *26 December 2026 · Replaced unverified conference and publication references with a philosophical source and a research paper. The library is a thought experiment.*

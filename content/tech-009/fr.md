@@ -1,24 +1,34 @@
 ---
 title: "Comment la rivière apprend la nouvelle"
-excerpt: "Voyager 1 écoutait toujours. Pourquoi sa réponse était-elle devenue illisible ?"
+excerpt: "De proche en proche, toute la rivière apprend que le bac circule. Une grenouille attend encore une nouvelle un peu plus précise."
 ---
-Le 18 avril 2024, une équipe sur Terre a envoyé un correctif à Voyager 1. De quoi rentrer chez soi, dormir, revenir au travail, rentrer encore et se faire pas mal de souci.
+Une grenouille allume sa lanterne. En aval, une deuxième aperçoit la lumière et allume la sienne. Une troisième, une quatrième. À la nuit tombée, toute la rivière sait que le bac circule.
 
-À cette distance, [un signal radio mettait environ 22 h 30 dans chaque sens](https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/).
+Tout le monde est enchanté du dispositif, sauf la première grenouille.
+
+Sa fille devait prendre ce bac.
+
+J’allais équiper la fille d’une lanterne pour qu’elle puisse répondre quand je suis tombé sur le récit d’une conversation par radio. Le délai entre la question et la réponse y laissait largement le temps de réfléchir à ce qu’on espérait apprendre.
+
+## Un long week-end sur Terre
+
+Le 18 avril 2024, une équipe de la NASA envoie de nouvelles instructions à Voyager 1. À cette distance, [le signal radio met environ vingt-deux heures et demie à faire le trajet](https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/). Même si la sonde répond sur-le-champ, il s’écoulera près de deux jours avant qu’on l’entende sur Terre.
 
 |Avril 2024|Signal|
 |---|---|
 |18|Envoi du correctif|
 |20|Données techniques lisibles|
 
-Depuis cinq mois, l’équipe était dans une drôle de situation. Elle savait que la sonde recevait toujours les commandes. Ce qui revenait était devenu illisible. La défaillance d’un composant d’un ordinateur de bord avait perturbé l’emballage des données pour le voyage de retour.
+Depuis cinq mois, les ingénieurs disposaient d’un renseignement à la fois rassurant et exaspérant. La sonde recevait toujours les commandes. Elle émettait en retour. Impossible de tirer quoi que ce soit d’intelligible des données reçues.
 
-Le 20 avril, l’équipe pouvait enfin lire les rapports techniques de la sonde. Pour les données scientifiques, il restait du travail.
+Une partie de la mémoire d’un ordinateur de bord était défaillante. Là se trouvait notamment le code chargé de préparer pour l’envoi les données sur l’état de santé de la sonde. L’équipe a trouvé de quoi le loger ailleurs. Le 20 avril, on a enfin pu lire le bulletin de santé de Voyager. Pour les données scientifiques, il restait du travail.
 
-Je pense à quatre grenouilles au bord d’une rivière. Chacune allume une lanterne quand elle aperçoit la lumière en amont. Très vite, toute la rivière sait que le bac circule. La première grenouille se demande toujours si sa fille a reçu le message.
+Entendre une voix, comprendre une phrase et obtenir la nouvelle qu’on attendait peuvent donc être trois événements fort éloignés dans le temps.
 
-Les ordinateurs diffusent parfois des nouvelles en s’adressant tour à tour à différents voisins. [Le système Dynamo d’Amazon](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) utilisait ce principe pour signaler quelles machines faisaient partie du groupe. Les nouvelles peuvent circuler à merveille pendant que quelqu’un attend toujours une réponse.
+## Retour sur la berge
 
-J’ai donné une lanterne à la fille. Puis je la lui ai reprise. Une lumière pouvait dire à sa mère qu’elle avait vu le message. Sa mère voulait savoir si elle avait pris le bac.
+En informatique distribuée, toute une famille de méthodes porte le joli nom de *gossip*, le commérage. Dans [la première version de Dynamo, chez Amazon](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf), les machines échangeaient périodiquement des renseignements sur la composition du groupe. Une nouvelle pouvait ainsi se propager sans que la première machine ait à prévenir personnellement toutes les autres.
 
-Demandons-lui de l’allumer en montant à bord.
+Je garderais volontiers les lanternes pour annoncer le passage du bac. Mais le signal en retour que j’avais prévu risque de valoir une nuit blanche à la première grenouille. Si sa fille répond dès qu’elle aperçoit la lumière, sa mère saura que la nouvelle lui est parvenue.
+
+Je lui demanderais d’attendre d’avoir posé la patte sur le pont du bateau.

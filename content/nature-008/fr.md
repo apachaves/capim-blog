@@ -1,21 +1,23 @@
 ---
 title: "Deux vers sur la même photo"
-excerpt: "Compter les têtes me convenait très bien. Puis on m’a demandé de compter celles de demain."
+excerpt: "Deux planaires ont retrouvé une silhouette tout à fait ordinaire. Qu’est-ce qui a bien pu changer chez l’une d’elles à notre insu ?"
 ---
-J’ai toutes les qualifications pour ce travail. Je sais compter jusqu’à deux.
+Sujet de zoologie. On vous présente la photographie de deux petits vers plats. Combien comptez-vous de têtes ?
 
-Voici deux petits vers plats. Une tête chacun. Question suivante. Si chacun doit reconstruire une partie de son corps, combien de têtes aura-t-il ensuite ?
+Deux, une à chaque extrémité... Pardon, une par animal. J’allais déjà perdre un point.
 
-Je pose mon stylo.
+Au verso, la même photo. Cette fois on vous demande combien de têtes ces animaux auront à l’issue d’une prochaine régénération.
 
-Dans [l’étude de Fallon Durant et de ses collègues](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/), certains vers ont régénéré deux têtes après une perturbation temporaire de la communication entre cellules. D’autres en ont formé une seule. Ceux qui avaient l’air ordinaires, je les aurais laissés passer.
+Les planaires savent reconstituer des parties entières de leur corps. Je miserais assez volontiers sur le retour à l’état initial, une tête d’un côté, une queue de l’autre. Encore faudrait-il s’entendre sur ce qu’on appelle l’état initial.
 
-À la régénération suivante, bien après la perturbation, certains de ces animaux ont formé deux têtes. Une carte des minuscules différences de potentiel électrique de part et d’autre des membranes cellulaires donnait un indice. Chez des vers d’aspect ordinaire, une zone inhabituelle pouvait apparaître près de la queue.
+Dans [les travaux de Fallon Durant et de ses collègues](https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/), à la suite d’une perturbation passagère de la communication entre cellules, certaines planaires se sont régénérées avec une tête à chaque bout. D’autres avaient retrouvé leur silhouette habituelle. Il faut un certain effort pour s’intéresser à celles-ci quand on a sous les yeux un ver à deux têtes. L’effort en vaut la peine.
 
-J’allais écrire « la queue se souvient ». Me voilà en congé pour l’après-midi. Où logerait ce souvenir pendant que les cellules se transforment ?
+Bien après la fin de la perturbation, lors d’une nouvelle régénération, certains de ces animaux d’apparence banale ont à leur tour formé deux têtes. Un indice avait pourtant échappé au photographe. De part et d’autre de la membrane d’une cellule règne une petite différence de potentiel électrique. En dressant la carte de ces tensions, on pouvait déceler près de la queue une zone singulière.
 
-Dans une [étude de 2026 sur des tissus en développement](https://www.sciencedirect.com/science/article/pii/S0012160626001661), Patrick McMillen et Michael Levin ont suivi pendant plus de dix-sept heures les motifs électriques de cellules en migration, celles de la crête neurale. Pensez à ce qu’apporte un film. Une tache lumineuse peut rester au même endroit parce que les mêmes cellules restent éclairées. Ou chaque cellule peut s’éclairer en passant à cet endroit, comme une succession de visages sous un réverbère.
+En quel sens un corps peut-il garder le souvenir d’une forme qu’il n’a pas ?
 
-Voilà deux possibilités qu’un film permet d’interroger. L’étude portait sur un autre système. L’énigme du ver reste entière.
+Une tache claire persiste une heure durant sur un trottoir très fréquenté. Quelqu’un en manteau blanc attendrait-il depuis une heure ? Un réverbère pourrait tout aussi bien éclairer une succession d’épaules. Il faudrait pouvoir suivre les passants un à un.
 
-J’ai une mission autrement plus délicate pour ma vieille photo. Trouvez-moi ce qui reste identique pendant que l’animal se refait.
+Dans [une autre étude](https://www.sciencedirect.com/science/article/pii/S0012160626001661), Patrick McMillen et Michael Levin ont suivi pendant plus de dix-sept heures les motifs électriques d’un ensemble de cellules en migration issues de tissus de grenouille en développement. Avec un tel film, on peut commencer à distinguer ce qui accompagne les cellules de ce qui demeure en un lieu. La question de la planaire, elle, reste entière.
+
+Pour l’examen, je compte déposer une réclamation. En guise de deuxième photo, on aurait pu nous donner la biographie des deux vers.

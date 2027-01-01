@@ -1,30 +1,26 @@
 ---
 title: "The Ant Who Couldn’t Get Any Closer"
-excerpt: "If a familiar view stops guiding an ant home, what would count as evidence that she has forgotten it?"
+excerpt: "An ant walks towards home without getting an inch closer. Then the scenery changes, briefly, and a memory reappears."
 date: "2026-12-24"
 tags: ["ants", "navigation", "memory"]
 category: "nature"
 readTime: 2
 art: "nature-007.webp"
 ---
-Put a bull ant on a little ball that turns under her feet. Give her a familiar view of the way home.
+You’re walking to the station. Above the rooftops you can see the clock. Five minutes later the clock is still precisely the same size, the same distance above the same chimney pot.
 
-She walks. The ball turns. Home gets no closer.
+I’d begin to have doubts about the clock. Would you conclude that I’d forgotten where the station was?
 
-After a while she steers less reliably towards the nest. Has she forgotten the way?
+There’s a lovely experiment with bull ants in which the problem of the stationary clock comes up. An ant walks on a ball that rolls under her feet. She has a familiar view of the way home and all the exercise she could wish for. What she can’t get, however long she walks, is a better view.
 
-I nearly wrote that she had. Then I tried to imagine how you would tell the difference between an ant who no longer recognises the view and one for whom the view has ceased to be a useful guide. From above, both ants might draw much the same wobbly line.
+[Leo Clement, Cody Freas and Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) found that as time went by, the familiar scene exerted less and less pull on the direction the ants took. The effect was specific to that view. A day later it was still detectable.
 
-## What the ball lets us see
+Here I’d like you to put a finger over the next paragraph and make a prediction. What would happen if, for a little while, you showed the ant somewhere she’d never been?
 
-On an ordinary walk, every few steps bring a little news. The gap between two tree trunks widens. A root disappears under your nose. On the ball, a familiar view can stay put however earnestly you walk towards it.
+When the old view returned, **some of its power to steer her home came back**.
 
-A step is a way of asking the world a question. Does the gap look any wider now? The ball lets the ant ask and holds the answer still.
+I’d have bet on a rest helping a tired ant. I would never have thought to offer her a change of scenery. What can she possibly have learned about the way to her own nest from a glimpse of a place she doesn’t know?
 
-[Leo Clement, Cody Freas and Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) measured how strongly the nest view guided the ants as they walked. Its pull weakened over time. The effect was specific to the view they had been seeing, and the researchers could still detect it a day later.
+Imagine that the link between the familiar scene and home had been rubbed out altogether. Now we have to explain how the new scene supplied the missing directions. It seems far more likely that the old link survived and that something changed in how much the ant relied on it. That still leaves a fine puzzle about what the interruption did.
 
-The researchers briefly showed the ants an unfamiliar scene. When the familiar view returned, **some of its power to guide them came back**.
-
-Suppose the first view had lost every trace of its connection with home. How would a glimpse of a different place teach the ants that particular route all over again? The recovery makes more sense if some of the old association survived. How much survived, and what made it available again, are harder questions. We can measure a turn much more easily than we can inspect a memory.
-
-I had imagined an insect forgetting a landscape. Now I wonder whether she learned something quite sensible about this particular landscape. However hard she walks, it refuses to come any closer.
+My favourite possibility is that the ant has learned something quite accurate about the particular stretch of country the researchers gave her. You can spend all day walking towards that clock and still miss your train.

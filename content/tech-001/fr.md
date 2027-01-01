@@ -1,12 +1,12 @@
 ---
 title: "À qui appartient la feuille en Rust ?"
-excerpt: "À qui revient la responsabilité d’une feuille tombée ? Pour une chaîne de caractères, Rust a une réponse précise. La forêt complique les choses."
+excerpt: "Le programme affiche deux fois « mango ». Si j’insiste pour le voir une troisième fois, il refuse tout service. À quel moment ai-je perdu la main ?"
 ---
-## À qui la feuille ?
+Je cherche querelle au compilateur Rust. Tout ce que je lui demande, c’est de me laisser lire trois fois le mot « mango ».
 
-Une feuille de manguier tombe dans un ruisseau. Appartient-elle encore à l’arbre ? Au courant ? J’espérais tirer de cette feuille une leçon de programmation et voilà que je bute déjà sur le verbe.
+Un peu en amont, une feuille de manguier est tombée dans la rivière. J’inscris le nom de l’arbre dans mon carnet de terrain. Sur la question de savoir à qui appartient désormais la feuille, Rust me laisse toute latitude. Pour ce qui est de la ligne du carnet, il a des idées très arrêtées.
 
-En Rust, la [propriété](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) répond à une question pratique. Quand un texte occupe de la mémoire, qui se charge de la libérer ? Suivons le nom du fruit dans un tout petit programme.
+La notion de [propriété](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) permet à Rust de déterminer qui a la charge d’une valeur et à quel moment la mémoire qu’elle occupe pourra être libérée. Même si vous n’avez jamais programmé, repérez les deux barres obliques vers la fin. Elles dispensent le compilateur de lire la suite de la ligne.
 
 ```rust
 fn consume(s: String) {
@@ -22,22 +22,20 @@ fn main() {
 }
 ```
 
-## Prêter et donner
+En l’état, le programme affiche deux fois le nom du fruit. Ôtez les barres et vous n’aurez plus une seule mangue. La compilation échoue.
 
-La variable `leaf` possède la chaîne. La petite esperluette de `&leaf` permet de [l’emprunter](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html). On affiche l’étiquette et on peut encore utiliser l’original. Imaginez que vous prêtiez votre carnet de terrain à quelqu’un qui veut y lire le nom d’un arbre.
+## Quand ai-je perdu la main ?
 
-Puis nous passons la chaîne elle-même à `consume`. La propriété est transférée au paramètre de la fonction. À la fin de celle-ci, la chaîne est détruite et la mémoire libérée. Retirez les deux barres obliques de la dernière ligne et Rust protestera avant même l’exécution. Nous avons donné le carnet et nous essayons d’y lire quelque chose.
+Au départ, la chaîne de caractères appartient à `leaf`. Grâce à l’esperluette dans `&leaf`, `label` peut [l’emprunter](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html). Quelqu’un lit par-dessus mon épaule. La lecture finie, j’ai toujours le carnet en main.
 
-On pourrait en conclure que tout doit avoir un gardien unique. Rust fournit lui-même un contre-exemple. Avec [Rc](https://doc.rust-lang.org/book/ch15-04-rc.html), plusieurs propriétaires peuvent partager une valeur. Dans un cas simple, sans cycle, la valeur est détruite quand la dernière référence forte disparaît.
+Puis je passe le carnet à la fonction `consume`. C’est son paramètre `s` qui possède à présent la chaîne. La fonction l’affiche et, en se terminant, libère la mémoire. À la dernière ligne, je voudrais relire une page dont le papier pourrait déjà servir à une tout autre expédition.
 
-## Pourquoi le moment compte
+Vous me direz qu’il est assez courant, sur le terrain, de tenir un carnet à plusieurs. Dans un même fil d’exécution, [`Rc`](https://doc.rust-lang.org/book/ch15-04-rc.html) permet de partager la propriété d’une valeur. Dans le cas simple où les références ne forment pas de cycle, la valeur disparaît avec la dernière référence forte. Toute la difficulté était de savoir quand chacun en aurait fini.
 
-Imaginez que les pages du carnet aient resservi pour une autre expédition. Lire à l’ancienne adresse vous renseigne désormais sur la mauvaise forêt. Un langage qui empêche cette lecture vient de rendre un fier service.
+La [feuille de route de Rust pour Linux](https://goals.rust-lang.org/2026/roadmap-rust-for-linux.html) pose à sa façon la question de la durée. L’un des objectifs est de pouvoir compiler les versions du noyau en s’en tenant au langage stable. Cela suppose de stabiliser des fonctionnalités dont dépend le noyau.
 
-J’ai trouvé une épreuve très concrète de responsabilité dans [la feuille de route de Rust pour Linux](https://goals.rust-lang.org/2026/roadmap-rust-for-linux.html). Un objectif est de pouvoir compiler le noyau avec la seule version stable de Rust. Pour y parvenir, l’équipe du langage doit stabiliser des fonctionnalités dont le noyau dépend déjà. Cette ligne du programme décrit du travail qui reste à faire.
+Mettez-vous à la place de la personne chargée d’entretenir un pilote pendant dix ans. Aujourd’hui, le compilateur lui indique très précisément jusqu’à quand elle pourra consulter sa page. Demain, si une fonctionnalité expérimentale change, son programme risque de ne plus compiler.
 
-Imaginez que vous entreteniez un pilote pendant dix ans. Quelqu’un améliore le compilateur. Votre pilote reposait sur une fonctionnalité encore susceptible de changer. Vous voilà obligé de reprendre un code qui convenait parfaitement vendredi.
-
-Le compilateur demande combien de temps ma référence à la feuille reste valide. La personne qui entretient le pilote demande combien de temps tiendra la promesse du compilateur. Je suis bien content qu’on pose les deux questions.
+J’étais venu chercher une garantie sur la durée de vie d’une feuille. J’aimerais maintenant connaître la durée de vie de la garantie.
 
 *26 décembre 2026 · Date du rapport et explication de la propriété partagée corrigées. Retrait d’une estimation insuffisamment étayée sur les vulnérabilités.*

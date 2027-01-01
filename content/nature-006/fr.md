@@ -1,30 +1,24 @@
 ---
 title: "Où mettre le museau ?"
-excerpt: "J’imaginais un petit voyageur perdu dans un labyrinthe. Puis j’ai vu la place qu’il y occupait."
+excerpt: "Pour traverser un labyrinthe, j’ai besoin de savoir où j’en suis. Un organisme unicellulaire me fait entrevoir une autre manière de s’y prendre."
 ---
-J’espérais un petit museau jaune.
+Dans les labyrinthes qu’on imprime au dos des paquets de céréales, je me perds en général à hauteur du toucan. Je reconnais très bien le toucan. Ce que je n’arrive jamais à me rappeler, c’est par où je suis passé la fois précédente.
 
-C’est ainsi que j’imagine quelqu’un qui résout un labyrinthe. Un museau pointe au mauvais coin, se retire un peu gêné et essaie de l’autre côté.
+Je vous propose une autre méthode. Avec un crayon gras, grisez tous les couloirs. Choisissez deux endroits où prendre le petit déjeuner. Puis, à la gomme, effacez les impasses, supprimez les détours les plus coûteux et ne gardez qu’un mince trait gris reliant vos deux cantines par un chemin aussi court que possible.
 
-Puis j’ai rencontré le blob *Physarum polycephalum* dans [un article de Toshiyuki Nakagaki, Hiroyasu Yamada et Ágota Tóth](https://www.nature.com/articles/35035159).
+L’idée m’est venue en lisant [Toshiyuki Nakagaki, Hiroyasu Yamada et Ágota Tóth](https://www.nature.com/articles/35035159). À ce stade de son existence, qu’on appelle le plasmode, le myxomycète *Physarum polycephalum* est une seule grande cellule déployée en un réseau de tubes. Disposez de la nourriture en deux endroits du labyrinthe, et la cellule peut finir par les relier en empruntant l’un des trajets les plus courts.
 
-## Où mettre le museau ?
+Mon petit exercice à la gomme a tout de même un défaut. Sur le carton, une fois que vous avez fini, le trait conserve la trace de votre solution. Dans le labyrinthe, le trait est en train de déjeuner.
 
-Au stade étudié, qu’on appelle *plasmode*, l’organisme est une seule grande cellule. Son corps se déploie en un réseau de tubes. Un même voyageur peut occuper plusieurs couloirs à la fois.
+## Où chercher le souvenir ?
 
-Avec de la nourriture en deux points du labyrinthe, les chercheurs ont montré que l’organisme pouvait relier ces deux points en suivant un chemin de longueur minimale.
+J’aimerais bien lui dessiner un museau. Je saurais au moins de quel côté chercher ce qui, chez cette créature, a pu garder le souvenir d’un bon repas. À lire [Mirna Kramar et Karen Alim](https://pmc.ncbi.nlm.nih.gov/articles/PMC7958412/), il faudrait plutôt regarder l’épaisseur du trait.
 
-Imaginez un labyrinthe sur papier. Au crayon, coloriez d’abord les couloirs. Puis gommez les ramifications en trop jusqu’à ce qu’il reste un court trait entre les deux repas.
+Au voisinage d’une source de nourriture, le réseau se remanie. Certains tubes s’élargissent, d’autres s’amincissent. Le liquide qui y circule par la suite emprunte donc des passages dont le calibre porte encore la marque de l’endroit où la cellule a trouvé à manger. Le passé infléchit la circulation présente sans qu’il soit nécessaire de consulter les archives.
 
-Voilà ce que mon crayon peine à rendre. Le trait qui reste est le corps vivant du voyageur. Je dois deux excuses à cet organisme. Je l’ai pris pour un animal et je lui ai fait porter un crayon.
+J’appellerais volontiers cela une forme de mémoire. Quant au petit plaisir de reconnaître le toucan, j’ignore s’il en existe l’équivalent dans cet écheveau jaune.
 
-Qu’avons-nous appris sur l’intelligence ? On peut mesurer la longueur du trajet et la comparer à celle des autres chemins. Pour dire que la cellule a *envisagé* les possibilités, il faudrait expliquer ce que ce verbe veut dire et à quoi je le reconnaîtrais.
-
-[Mirna Kramar et Karen Alim](https://pmc.ncbi.nlm.nih.gov/articles/PMC7958412/) ont trouvé où chercher le souvenir d’un repas. La nourriture a marqué les diamètres relatifs des tubes de l’organisme. Le liquide circulait ensuite dans un réseau dont la tuyauterie même gardait une trace de l’emplacement de la nourriture.
-
-Imaginez une ville où les routes s’élargissent quand vous rapportez le dîner. Demain, sans consulter de plan, la circulation ressentira l’appétit d’hier. Quelle part de ce que j’appelle une décision pourrait tenir à la largeur d’une rue ?
-
-Je cherchais peut-être un museau parce que j’avais besoin d’un endroit où placer le mot *je*. Où le mettriez-vous sur ce trait jaune ?
+Combien de carrefours aurais-je besoin de retenir si la rue qui mène à la boulangerie s’élargissait un peu à chaque petit déjeuner ?
 
 ## Pourquoi cette révision ?
 

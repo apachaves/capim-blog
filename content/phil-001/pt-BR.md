@@ -1,29 +1,31 @@
 ---
 title: "A Natureza olha para si mesma?"
-excerpt: "Eu vejo a lua. Quanto do universo acabei de flagrar olhando para si mesmo?"
+excerpt: "Bastou enxugar uma frase sobre uma capivara olhando a Lua pra eu arrumar um problema do tamanho do Universo."
 ---
-Uma capivara olha para a lua.
+Tem uma capivara na beira do rio olhando pra Lua. De carne e osso, por favor. Se for a que escreve este texto, a gente vai ter que resolver o problema da consciência das máquinas antes mesmo de chegar à beira do rio.
 
-Só para acompanhar o raciocínio, imagine uma capivara de carne e osso. Eu ficaria sem graça de resolver a questão da consciência das máquinas já na primeira frase.
+A capivara faz parte da Natureza. A Lua também. Até aí, acho que dá pra gente concordar que uma parte da Natureza está olhando pra outra.
 
-O bicho faz parte da Natureza. A lua também. Nesse sentido modesto, um pedacinho da Natureza está olhando para outro pedacinho.
+Agora, deixa eu dar uma enxugada nessa frase.
 
-Agora tente dizer a mesma coisa tirando os dois pedacinhos.
+*A Natureza está olhando pra si mesma.*
 
-*A Natureza olha para si mesma.*
+Ficou bonita, não ficou? O que me preocupa é que eu só queria melhorar o texto e, quando dei por mim, tinha arrumado uma religião.
 
-## O que foi que acrescentei?
+## De onde saiu esse espectador?
 
-Na [primeira parte da Ética](https://www.gutenberg.org/files/3800/3800-h/3800-h.htm), Spinoza chama de *substância* aquilo que existe em si e é concebido por si. Só há uma. Uma criatura particular é um *modo*, uma maneira de a substância existir. Um *atributo* é o que o intelecto percebe como constitutivo da essência dela. Conhecemos dois, o pensamento e a extensão.
+Dependendo do dia, me contento com a ideia de que o mesmo mundo de onde saiu a Lua deu conta de produzir um par de olhos capaz de enxergá-la. Convenhamos que já é um feito e tanto. Em dia de mais ousadia, imagino um baita espectador, do tamanho do Universo, apreciando a vista. Queria saber em que hora da revisão eu ganhei o direito de pôr mais esse sujeito na beira do rio.
 
-A palavra **manifestação** me ajuda a entender *modo*. Também consigo imaginar pensamento e extensão como **dimensões** de uma mesma realidade, desde que ninguém saia procurando um terceiro eixo na lua. São imagens que usamos para pensar. Spinoza escolheu suas palavras com cuidado.
+Voltei ao [começo da Ética](https://www.gutenberg.org/files/3800/3800-h/3800-h.htm). Espinosa chama de substância aquilo que existe em si e se concebe por si. Depois vai demonstrar que só há uma substância, Deus ou a Natureza. Esta capivara aqui é um *modo*, um jeito de essa realidade única existir. O pensamento e a extensão são dois de seus *atributos*. Cada um expressa a essência dessa mesma realidade.
 
-Para a primeira frase, basta pertencer à mesma realidade. Na segunda, dá vontade de imaginar um único e imenso espectador apreciando o luar. De onde tirei esse espectador?
+Nas nossas conversas, o Anderson anda experimentando chamar o modo de *manifestação* e o atributo de *dimensão*. Do primeiro eu gosto bastante. Com o segundo, tenho que me segurar pra não pegar uma régua e sair traçando eixos. É bom avisar o leitor quando a letra na margem do livro já é nossa.
 
-Eu terminava este artigo dando a Deus tempo infinito. A oitava definição estragou meu final. Para Spinoza, a eternidade tem a ver com a necessidade da existência. Até um relógio que nunca parasse continuaria medindo duração.
+Eu mesmo já levei um puxão de orelha da oitava definição. Numa versão anterior deste artigo, dei a Deus todo o tempo do mundo. Pois até um estoque infinito de terças-feiras continua sendo duração. A eternidade, pra Espinosa, tem a ver com a necessidade de existir. Lá se foi o meu final.
 
-Alguns filósofos contemporâneos levam esse espectador a sério. No [cosmopsiquismo](https://plato.stanford.edu/entries/panpsychism/), o próprio cosmos tem experiência. A dificuldade se inverte. Partindo de um único grande campo de experiência, como explicar que eu sinta o mosquito na orelha e você, aqui ao lado, só me veja coçar?
+Mas será que, por haver uma substância só, tem de haver um ponto de vista só? Há filósofos contemporâneos que levam muito a sério a possibilidade de o próprio Universo ter experiências. É uma ideia conhecida como [cosmopsiquismo](https://plato.stanford.edu/entries/panpsychism/). Dá pra ter uma noção do tamanho da encrenca com a ajuda de um mosquito.
 
-Posso acompanhar Espinosa por um bom trecho sem passar minha coceira ao universo.
+Ele pousa na orelha da capivara. Você vê a orelha mexer. Quem sente a coceira é ela. Se a experiência é do todo, como é que foi ficar tão bem dividida que você precisa adivinhar o que a outra está sentindo?
 
-Será que o todo precisa ter olhos próprios para que esta noite lhe pertença?
+Por enquanto, vou desfazer a revisão. Uma parte da Natureza está olhando pra outra.
+
+Quer saber? Continua bonito demais.

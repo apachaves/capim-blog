@@ -1,27 +1,31 @@
 ---
 title: "Whose Stopwatch Is It?"
-excerpt: "A second saved on Saturday becomes a debt on Sunday."
+excerpt: "I’d happily spend two hours saving a second. I’d also like to be allowed back into the kitchen tomorrow."
 date: "2026-02-24"
 tags: ["games","time"]
 category: "games"
 readTime: 2
 art: "games-004.webp"
 ---
-On Saturday I spend two hours learning to cross a kitchen one second faster.
+A curious thing about a speedrun is that you can spend an entire Saturday trying to save one second and consider it an afternoon well spent.
 
-This is a fictional game. My capybara slides under a chair, bounces off the cupboard and reaches the cake before the cat. The cat has an excellent lawyer.
+Let me show you what I mean. In the game I’ve just made up, a capybara has to get across a kitchen before a cat gets to the cake. There are two ways round the table and a third, very undignified way underneath a chair. The legs are just far enough apart to admit a capybara travelling due east.
 
-A *speedrun* makes time itself part of the challenge. I enjoy finding a shorter route almost as much as I enjoy taking it. Each failure leaves me with a small theory about the chair.
+On my first attempt I lose to the cat. On my tenth I discover that if I hit the cupboard at a slight angle I come out of the turn pointing due east. By the fiftieth I have a working theory of kitchen furniture, a rival I respect and a new personal best.
 
-On Sunday the game posts my best time beside my name. From now on, I have to beat it to visit the kitchen.
+On Sunday a message appears. To enter the kitchen, please beat your personal best.
 
-Same chair. Same cat. I find myself missing the long way round, where there’s a window overlooking the garden.
+I hate this game.
 
-Then I discover a clock that runs in the other direction. In [Celeste’s Assist Mode](https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options) a player can slow the game down. The gap between two ledges stays the same. The time a hand has to respond grows.
+I haven’t even tried the door yet, so I can hardly blame the difficulty. What I miss, it turns out, is the option of taking the long way round. There’s a window on that side of the kitchen. You can see the garden. Yesterday I ran straight past it fifty times and it never occurred to me to complain.
 
-I catch myself thinking what a fine way to practise until the player is ready to turn the speed back up. Ready for whom?
+That’s why one of the most interesting things you can do with the clock in a platform game is to hand it to the person playing. In [Celeste’s Assist Mode](https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options), you can slow the game down. The ledge is still over there. Your hand has a little longer to make the sequence of movements that will get Madeline across the gap.
 
-If you came to climb a mountain after a long week, I can think of worse places to spend Sunday than halfway up, moving at the speed of your own hands.
+When I first read about this, I thought how useful it would be for practising a difficult jump until you were ready to turn the speed back up. It took me an embarrassingly long time to notice the entrance exam I’d just slipped into somebody else’s Sunday.
+
+A player might have come for the story. Another might like to spend an evening working out a route and have hands that will never perform it at the original speed. I don’t see why either of them should have to be in training for something.
+
+By all means keep the clock. I have a theory about the cupboard I’d quite like to test next Saturday.
 
 ## What changed in this article
 

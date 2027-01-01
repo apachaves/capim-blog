@@ -46,7 +46,7 @@ jobs:
             grep -qF "$2" "$RUNNER_TEMP/page.html"
           }
           check '' 'href="/capim-blog/post/phil-009"'
-          check 'post/phil-009/' 'Beyond Speciesism'
+          check 'post/phil-009/' 'The capybara was in the river.'
           check 'notes/hn-002/' 'href="/capim-blog/post/nature-003"'
           check 'support/' 'Suggest a topic or correction'
           if grep -Eq 'href="https://(ko-fi.com|buymeacoffee.com|github.com/sponsors)' "$RUNNER_TEMP/page.html"; then exit 1; fi

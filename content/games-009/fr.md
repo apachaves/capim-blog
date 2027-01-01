@@ -1,17 +1,23 @@
 ---
 title: "La fraise la plus rapide du monde"
-excerpt: "Dans Celeste, une fraise est-elle un détour ou le but de la course ?"
+excerpt: "Avant de féliciter la personne la plus rapide du monde, j’aimerais savoir dans quelle catégorie elle s’est inscrite."
 ---
-Imaginez que je mette sur pause une vidéo d’une ascension. Une fraise se trouve un peu à l’écart du chemin. Avant de laisser l’alpiniste repartir, dites-moi si aller la cueillir va lui faire perdre du temps.
+À votre avis, combien de temps perd-on à cueillir une fraise ?
 
-Oui, dit mon chronomètre, très content de lui.
+Dans [Celeste](https://www.celestegame.com/), Madeline, une jeune femme qui a entrepris de gravir une montagne, en trouve à des endroits où même une fraise particulièrement ambitieuse hésiterait à pousser. Imaginez qu’on regarde ensemble la vidéo d’une partie. La joueuse s’apprête à franchir un précipice. Elle pourrait filer tout droit. La voilà qui plonge sous le rebord, attrape le fruit au vol et se rétablit de justesse sur la plateforme d’en face.
 
-Dans [Celeste](https://www.celestegame.com/), une jeune femme appelée Madeline a décidé de gravir une montagne. L’ascension est déjà assez difficile sans courir après des fruits suspendus à des endroits où même une fraise raisonnablement ambitieuse hésiterait à pousser.
+Joli, mais pour le record de vitesse, quel dommage… C’est du moins ce que je m’apprêtais à dire quand on a ouvert le petit menu qui figure au-dessus du [classement des joueurs](https://www.speedrun.com/celeste).
 
-Dans [les classements de la communauté](https://www.speedrun.com/celeste), il y a une catégorie appelée Any%. Le but est de finir le jeu le plus vite possible. Il y a aussi All Red Berries. Dans cette course, on peut atteindre la fin en un temps magnifique et avoir encore des affaires en souffrance à flanc de montagne.
+Dans la catégorie *Any%*, il s’agit de terminer le jeu le plus vite possible. Passez maintenant à *All Red Berries*. Vous avez beau gravir la montagne en un temps record, s’il vous manque une seule fraise rouge, vous êtes bon pour remonter la chercher.
 
-Regardez à nouveau ce saut. Dans une course, l’alpiniste peut filer tout droit. Dans l’autre, elle passera peut-être la soirée à trouver comment cueillir la fraise sans perdre de vitesse. J’avais pris un petit coin de l’écran pour du décor. Quelqu’un en avait fait une discipline sportive.
+J’ai d’abord trouvé sympathique qu’on ait prévu une catégorie pour les gens qui aiment flâner en chemin. Puis j’ai imaginé notre joueuse s’acharnant toute une soirée à grappiller un dixième de seconde sur ce fameux plongeon. Des deux, c’est probablement elle la plus pressée.
 
-J’envie la facilité avec laquelle ces joueurs peuvent ajouter une deuxième colonne au palmarès. Ils peuvent admirer à la fois la personne qui a su contourner le fruit et celle qui a trouvé un geste magnifique pour l’attraper au vol.
+Ce qui me plaît, à la réflexion, c’est que les joueurs se sont réservé le droit de décider ensemble à quel moment on peut considérer qu’on a fini. Une fois la question réglée, ils s’en remettent de très bonne grâce à la sévérité du chronomètre.
 
-Quand on parle de progrès humain, j’entends souvent le chronomètre. J’aimerais rencontrer les gens qui ont décidé quelles fraises on pouvait laisser derrière soi.
+Si j’avais une seule chose à emprunter au jeu vidéo pour nos discussions sur le progrès, ce serait ce petit menu déroulant.
+
+Prenez deux équipes qui travaillent à la traduction automatique d’un roman. La première s’engage à livrer le livre avant midi. La seconde voudrait s’inscrire dans une catégorie où il faudrait réussir à traduire un gag qui revient tout au long du livre, y compris le jour où, deux cents pages plus loin, il cesse de faire rire.
+
+Comment départager les concurrents de la seconde épreuve ? Je n’en ai pas la moindre idée. On passerait sans doute un excellent après-midi à se disputer à propos du roman. Encore faudrait-il obtenir des membres du jury qu’ils aillent jusqu’à la page deux cents.
+
+Ça m’ennuierait beaucoup que la première équipe puisse se proclamer championne du monde pendant qu’on cherche encore un nom à l’autre épreuve.

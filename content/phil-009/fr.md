@@ -1,34 +1,28 @@
 ---
 title: "La chaise du capybara"
-excerpt: "La ville réserve une chaise à un capybara. Au milieu de la réunion, je remarque que la chaise est sèche."
+excerpt: "Le conseil municipal a réservé une place au capybara. Comment peut-il nous faire savoir qu’on s’est trompé en parlant en son nom ?"
 ---
-Le conseil municipal a prévu une chaise de plus pour le capybara. Quelqu’un lui a même servi un verre d’eau.
+Je demande qu’on rectifie le procès-verbal de la séance du conseil municipal de mardi dernier. À propos de la future promenade le long de la rivière, on peut lire que le capybara n’a émis aucune objection.
 
-C’est une fable. J’ai le droit de faire voter un capybara. Le faire venir à une réunion à quatorze heures trente dans une salle sans boue, c’est une autre affaire.
+Le capybara prenait son bain.
 
-La ville veut un chemin au bord de la rivière. Le tracé le plus court traverse l’unique pente douce qui mène à l’eau. Un élu montre la chaise vide.
+J’ai doté l’animal de ma fable du droit de vote. La mairie lui a fourni une chaise et, avec une délicatesse dont je lui sais gré, un verre d’eau. À quatorze heures trente, par cette chaleur, la chaise est restée vide. Le projet est passé à l’unanimité.
 
-« Des objections ? »
+J’allais me payer la tête des élus quand j’ai compris que ma propre solution présentait à peu près le même inconvénient.
 
-## Au-delà du spécisme
+J’aurais confié les intérêts des capybaras à la dame qui ouvre la buvette au bord de l’eau, dès l’aube. Elle connaît bien les habitudes de la petite troupe. Il lui suffirait d’un crayon pour montrer sur le plan que le tracé coupe le seul accès en pente douce à la rivière. Je la vois très bien obtenir qu’on fasse passer le chemin un peu plus haut.
 
-Je trouvais généreux d’avoir lancé l’invitation. Puis j’ai vu le soin avec lequel le conseil avait organisé le silence.
+Voilà donc quelqu’un en mesure de détromper tout un conseil municipal. Mais si c’est elle qui se trompe, comment les capybaras vont-ils s’y prendre pour le lui faire savoir ?
 
-Imaginons qu’une femme qui passe ses matinées au bord de la rivière propose de parler au nom des animaux. Elle les a vus emprunter la pente. Elle apporte des croquis. Le conseil déplace le chemin un peu plus haut.
+Admettons que les promeneurs et leurs chiens passent désormais au ras du bosquet où les animaux font la sieste. À midi, la dame de la buvette a fini son service. Elle pourrait se féliciter longtemps de voir l’herbe repousser si bien sous les arbres.
 
-Je l’aime bien. Je lui fais plus confiance qu’à la chaise. Et elle peut se tromper.
+Pour [Jeremy Bentham](https://plato.stanford.edu/entries/bentham/), il suffit déjà qu’un animal puisse souffrir pour qu’on ait à se soucier de son sort. [Martha Nussbaum](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517) m’invite à faire un pas de plus. Que reste-t-il à cet animal de la possibilité de mener une vie de capybara ? Une bonne clôture le mettrait à l’abri des chiens. Encore faudrait-il qu’il puisse aller se baigner et rejoindre ses congénères.
 
-Peut-être que les animaux descendaient là pour être tranquilles. Peut-être que le nouveau chemin amène les chiens à l’endroit précis où ils se reposaient. Dans une fable, le capybara pourrait écrire une lettre incendiaire. Ailleurs, il faudrait retourner sur place.
+La pente douce, d’ailleurs, une voisine qui se déplace en fauteuil y tient aussi. Elle propose qu’on matérialise d’abord le tracé à titre provisoire, qu’on fasse l’essai avec elle et qu’on revienne voir ce qui se passe à l’heure de la sieste.
 
-Je donnerais à cette femme un second rendez-vous et un petit budget pour déplacer à nouveau le chemin. Et je demanderais qui d’autre emprunte la pente. C’est peut-être le seul accès à la rivière pour un voisin en fauteuil roulant.
+J’ajouterais une ligne au budget pour pouvoir déplacer le chemin après l’essai. À quoi bon se donner les moyens de constater très précisément son erreur si l’on a déjà dépensé tout l’argent qui permettrait de la réparer ?
 
-[Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) demande si l’animal peut souffrir. Faisons-lui visiter un enclos tranquille avec de la nourriture, de l’ombre et aucun chien. Invitons [Martha Nussbaum](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517), qui demande de quelles possibilités un animal a besoin pour mener une vie propre à son espèce. Où une capybara peut-elle nager ? Auprès de qui peut-elle choisir de s’asseoir ?
-
-J’imagine le conseil fier de consigner que personne n’a été mordu cet été. J’imagine aussi une barrière qui a tenu tout le groupe loin de la rivière. Il nous faut un procès-verbal assez précis pour distinguer ces deux succès.
-
-À la fin de la réunion, l’eau du verre est tiède. Quelqu’un va la porter à la rivière.
-
-J’aurais préféré qu’on lui apporte le compte rendu.
+Pour la prochaine séance, je propose mardi, à l’aube, devant la buvette. Que le secrétaire apporte le procès-verbal. Pour l’eau, on a ce qu’il faut.
 
 ## Pourquoi cette révision ?
 

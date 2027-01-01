@@ -1,40 +1,38 @@
 ---
 title: "Is the Headset Still Optional?"
-excerpt: "Would you still call a focus aid optional if the timetable assumed you wore it?"
+excerpt: "Mara loves the new headset. Then the director does something rather clever with the time it saves her."
 date: "2026-02-24"
 tags: ["philosophy", "ethics", "technology", "neuroenhancement"]
 category: "society"
 readTime: 3
 art: "phil-007.webp"
 ---
-Mara wants the headset. That matters to me, because I had planned to begin this story with a villain.
+If I wanted to take something away from Mara that would make it nearly impossible for her to do her job tonight, I’d take her pencil.
 
-Imagine a small theatre. Mara runs the lights. During rehearsals she marks the script in pencil so she can find her next cue when an actor skips half a page. Now suppose she can wear a device that reads a brain signal and gives her a discreet tap when her attention drifts. For this thought experiment, grant me that it works as she wishes. The theatre and the device are inventions.
+She’s in charge of the lights at a small theatre. The actor playing the ghost occasionally leaves out half a page, so Mara has drawn little arrows all over her script. When the ghost appears at the window, she can find her place again before anyone notices the moon is late.
 
-She takes it home after the first rehearsal. She likes having a moment to look up and see the play.
+Now let me give this imaginary theatre a piece of imaginary equipment. A headset picks up a signal from Mara’s brain and gives her a gentle tap when her attention wanders. For the sake of the argument, it works exactly as she’d like it to. She can even look up from the script now and then to enjoy the play.
 
-## A pencil has a history too
+I was planning to defend Mara against the intrusion. She’d quite like to keep it.
 
-In [The Extended Mind](https://doi.org/10.1093/analys/58.1.7), Andy Clark and David Chalmers imagine a man called Otto whose notebook does some of the work of remembering. They ask whether something we rely on so intimately can count as part of our thinking.
+## What comes home in the bag
 
-Mara would be furious if I took her script away to give her back her natural memory. I owe her a better reason for taking away the headset. Where the tool sits, in her hand or against her scalp, tells me very little about who gets to direct her attention.
+In [The Extended Mind](https://doi.org/10.1093/analys/58.1.7), Andy Clark and David Chalmers tell us about Otto, who consults a notebook to find his way to a museum. He relies on it so routinely that the authors ask whether the notebook does part of his remembering for him. Suppose you agree. At what point in Mara’s career did the arrows become part of the way she thinks through a scene?
 
-## The second rehearsal
+I can’t give you a date. I do know how absurd it would sound to confiscate her pencil in the interests of restoring her natural powers of concentration. I’d want a pretty good reason to reach into her bag for the headset, too.
 
-With the headset, Mara manages a scene in a single run. The director is delighted. So is everyone who gets to go home early. Next season the budget allows one run per scene.
+Then I saw next season’s budget.
 
-The headset stays optional. The extra rehearsal has disappeared.
+## A bargain struck on somebody else’s behalf
 
-This is where I begin to worry. Yesterday Mara could put the device in a drawer and work as before. Today doing so might cost the cast an evening they haven’t been paid for. Nobody had to issue an order. They only had to spend the time she saved.
+The new setup has let the company get a tricky scene right in one rehearsal. Everybody gets home early. Next season the director budgets for a single run. Mara can still leave the headset at home, although now, if she needs that second rehearsal, she’ll have to ask her colleagues to stay late for free.
 
-[UNESCO’s 2025 recommendation on neurotechnology](https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology), paragraph 124, calls for a free and informed choice at work. Workers should be able to withdraw at any time and report abusive use without facing any negative consequences or discrimination. I have a question for the director. **Where in next week’s schedule have you left room for a change of mind?**
+Paragraph 124 of [UNESCO’s recommendation on neurotechnology](https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology) says workers should be able to withdraw from using it at any time without penalty. I’d love to know how you’d check that by inspecting a consent form. The most revealing document in this theatre is the rehearsal schedule.
 
-## What would count as a real choice?
+[John Stuart Mill](https://plato.stanford.edu/entries/mill/) worried about the power of social pressure to police behaviour without any help from the law. It’s a little chilling how little malice my example requires. I’d like to get home early too.
 
-Keeping every old rehearsal forever seems a steep price. Mara might reasonably ask why the freedom to refuse a tool should outweigh her freedom to leave early.
+So I’d put some paid rehearsal time in reserve, available to anyone without an explanation. Mara thinks I’ve overlooked something. If the company has the money for extra hours, perhaps she and her colleagues would prefer to divide it among themselves.
 
-I’d try a reserve of paid rehearsal time that anyone can draw on without explaining why. If the crew can put the headset down and still do the job, I’m happy to give up my extra run. If that reserve exists only on paper, I’d like the director to show me how to use it on opening night.
-
-[Mill](https://plato.stanford.edu/entries/mill/) feared the pressure a majority could exert without a law. Imagine everyone except one stagehand loves the new schedule. Now give that stagehand Mara’s argument. If her headset deserves protection because it has become part of how she thinks, what protection do we owe his way of thinking without it?
+Fair enough. I’ll come back when they’ve discussed it. This time I’d ask to sit in on the meeting where they decide what to do with the time, well before anyone passes round a form for Mara to sign.
 
 *28 December 2026 · The earlier essay mixed fictional references with factual claims. This revision removes the unverified announcement, cultural generalizations and unsupported attributions. Mara’s story is a thought experiment.*

@@ -1,36 +1,32 @@
 ---
 title: "Who Fed the Tree?"
-excerpt: "Following carbon from one tree to another is the beginning of a detective story. How would we know who benefited?"
+excerpt: "A tiny change in the caption under a picture of a forest can turn a remarkable observation into a family romance."
 date: "2026-01-22"
 tags: ["mycorrhiza", "ecology", "networks", "individuality", "symbiosis"]
 category: "nature"
-readTime: 3
+readTime: 2
 art: "nature-001.webp"
 ---
-If I find a little of your lunch in my pocket, have you been feeding me?
+I have a job for you at the natural history museum. Our illustrator has drawn two trees, their roots and a froth of fine fungal threads. There’s room for about twelve words under the picture. So far we have *A mother tree feeds her young*.
 
-Perhaps you have. Perhaps we both leaned against the same very sticky table. If I’m going to write a story about your generosity, I should probably ask how the crumbs got there.
+The illustrator would like to know which way to draw the arrow.
 
-## A trace in the roots
+There’s good reason to draw one. High in the crowns of spruce trees, [Tamir Klein and his colleagues](https://pubmed.ncbi.nlm.nih.gov/27081070/) gave carbon a distinctive signature. Different forms of the same element, called isotopes, occur in different proportions. A change in that mixture gave the team a way of recognising carbon from the spruces underground.
 
-A mycorrhiza is an association between a fungus and a plant root. When fungal threads connect roots of different plants, we call that a common mycorrhizal network. Now imagine trying to follow a particular bit of carbon through all that underground traffic.
+They found the signature in neighbouring trees’ roots where the root systems overlapped. I’d have been delighted to get that far. The illustrator, unfortunately, has another question. Should the arrow run *inside* the threads?
 
-[In a temperate forest study](https://pubmed.ncbi.nlm.nih.gov/27081070/), Tamir Klein and colleagues used a distinctive carbon isotope signature, a kind of traceable label, high in the crowns of spruce trees. They detected that signature in roots of neighbouring trees where the trees’ root zones overlapped. The authors interpreted the pattern as evidence for carbon exchange assisted by shared fungi.
+A fungus can live in close association with a root, a partnership called a mycorrhiza. Its threads can link several trees. The authors thought fungi helped the carbon across. But a trace at the destination leaves room for more than one itinerary, including a stretch of the journey through the soil.
 
-Notice how much work the word *assisted* is doing. To isolate the route, I’d want to compare what reaches a neighbour with the fungal connection intact and what reaches it when only that connection is interrupted. Disturb the soil in the process and I have a new puzzle. Which change mattered?
+## How much of our caption survives?
 
-Even a perfect answer would leave me two questions. Did the recipient grow or survive any better? Would a seedling related to the donor receive more than an unrelated seedling at the same distance?
+I’m afraid *her young* is in particular trouble. In a [2023 review](https://www.nature.com/articles/s41559-023-01986-1), Justine Karst and her colleagues looked for published, peer-reviewed evidence from forests that mature trees favour their offspring when sending resources or warnings through these networks. They couldn’t find any.
 
-Do mature trees give their own offspring priority when sending resources or defence signals through common mycorrhizal networks? In their [2023 review](https://www.nature.com/articles/s41559-023-01986-1), Justine Karst, Melanie Jones and Jason Hoeksema reported no published, peer-reviewed evidence from forest studies for that specific claim. A trace of carbon alone can’t settle it.
+Even *feeds* gives me pause. In [a study of young pines and oaks](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.14645), shaded oaks with a below-ground connection to the pines accumulated more carbohydrates in their roots and branches than comparable isolated oaks. Had you gone round measuring growth, you’d have seen no advantage. I wonder which measurement you’d want if a long spell of bad weather were about to begin.
 
-One result made me put down the word *generous*. In [a study of pine and oak saplings](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.14645), shaded recipient oaks had more carbohydrates stored in their roots and branches than comparable oaks separated below ground. The researchers saw no growth benefit. A pantry can fill up without a child growing taller. How long would you watch before deciding who benefited?
+At this point somebody on the museum committee will suggest *trade*. There’s a lovely [experiment in which plants sent more carbon to more cooperative fungi](https://pubmed.ncbi.nlm.nih.gov/21836016/). To use it here we’d have to redraw the picture. The trading partner is one of those fine threads we’ve been treating as plumbing.
 
-## I was too quick to call it a market
+I’d give the fungus a little more room. And for the caption, twelve words exactly.
 
-In [an experiment with plants and their fungal partners](https://pubmed.ncbi.nlm.nih.gov/21836016/), E. Toby Kiers and colleagues found that plants allocated more carbon to more cooperative fungi. That gives me a reason to consider the language of trade. But the partners in that experiment were plants and fungi. I quietly changed the cast when I used it to describe the relationship between two trees.
-
-I still want to count two trees. If one dies, it matters which one. If I want to explain how carbon reached a particular root, though, drawing a line around the trunk leaves almost the whole mystery outside.
-
-I’d keep the individual and give up the idea that an individual should be explanation enough.
+*Carbon caught in the crown of one tree turned up in another.*
 
 *28 December 2026 · I replaced two unrelated references and removed an unsupported estimate. The market was my analogy. A separate [correction to the 2023 review](https://doi.org/10.1038/s41559-023-02035-7) removed four extraneous references and renumbered the citations.*

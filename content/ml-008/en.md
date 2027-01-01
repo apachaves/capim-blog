@@ -1,6 +1,6 @@
 ---
 title: "Is Anybody in the Audience?"
-excerpt: "If a machine says something disturbed its thoughts, can it point to where it happened?"
+excerpt: "My smoke alarm has never missed a fire. The insurance company would like to know whether it can tell the kitchen from the bedroom."
 date: "2026-02-23"
 tags: ["attention","consciousness","AI"]
 category: "tech"
@@ -8,27 +8,29 @@ topics: ["ai"]
 readTime: 2
 art: "ml-008.webp"
 ---
-I have invented an exceptionally sensitive smoke alarm. Whisper “Is something burning?” and it says yes.
+The theatre is dark. A voice on stage asks, “Is anybody in the audience?”
 
-It has never missed a fire. My insurance company has a follow-up question.
+“Yes,” comes a voice from the back.
 
-In [a preprint](https://arxiv.org/abs/2601.01828), Jack Lindsey describes introducing a signal associated with a known concept into a language model’s internal activity. Sometimes the model reported something unusual and could even name the concept. That is a much more interesting starting point than asking a chatbot whether it has feelings. An observer knows what changed.
+So far we have established that the sound system works.
 
-But what if the change itself makes the word “yes” easier to produce?
+I have much the same difficulty when a language model assures me it has noticed something happening inside itself. I can make the puzzle a little more respectable by arranging for something to happen and keeping a record of what it was.
 
-[Ely Hahami and colleagues](https://arxiv.org/abs/2512.12411) found just that problem in a separate preprint on a Llama model. They gave it a harder job. Here are ten sentences. Which one was disturbed?
+In [a preprint by Jack Lindsey](https://arxiv.org/abs/2601.01828), the experimenters introduced a signal associated with a particular concept into the internal activity of a model. Under some conditions the model reported something unusual and even identified the concept. The results varied considerably. Still, for once we have a witness whose account we can check.
+
+Here’s a nasty possibility. Suppose the disturbance itself makes *yes* a more likely word to come out. I could sell you a smoke alarm with a wire running from the test button straight to the bell. You’d be impressed with its reliability until the first time you burned the toast.
+
+In [a separate preprint](https://arxiv.org/abs/2512.12411), Ely Hahami and colleagues found that a bias towards the affirmative could account for the apparent success of a yes-or-no test on a Llama model. So they asked it for a seat number, so to speak. Of ten sentences, which one had been disturbed?
 
 |Finding the sentence|Accuracy|
 |---|---|
 |Random choice|10%|
 |Best tested case|88%|
 
-In the most favourable conditions it picked the right one as often as 88% of the time. Blind guessing gets you about 10%. Move the disturbance to later stages of the model’s processing and that advantage disappeared.
+That 88% is the best case. The disturbance had to come early in the model’s processing. Move it to later stages and performance fell back to chance. Knowing which room the alarm can hear now seems quite important.
 
-I’d quite like an assistant that could warn me when something had interfered with its work. Before relying on it, I’d want to know which kinds of interference it was in a position to detect.
+I can imagine a useful assistant that interrupts me halfway through a long piece of work. “Something went wrong three pages ago. Can we check the paragraph about the bridge?” I’d love to know how often it points to the right paragraph, how often it cries wolf, and what tends to get past it.
 
-The insurance company has asked whether my alarm can tell the kitchen from the bedroom. Fair enough.
+I’d call that a considerable achievement even if we were still sitting in the dark theatre, wondering whether there was anybody in the audience.
 
-There is another question I keep wanting to ask it. Does smoke smell like anything to you?
-
-The first question has an answer key. I have yet to make one for the second.
+After all, we could wire the seats to the sound system too.

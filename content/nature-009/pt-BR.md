@@ -1,23 +1,21 @@
 ---
 title: "Qual retrato vai pro guia de campo?"
-excerpt: "O ilustrador desenhou dois bichos diferentes. O editor só tem espaço pra um."
+excerpt: "Tem a pulga-d’água de verão e a de inverno. O leitor que resolveu ir à lagoa em abril mandou avisar que o guia está incompleto."
 ---
-Minha editora quer o retrato de uma pulga-d’água típica. Mando dois desenhos e uma dobradiça de latão.
+Tenho uma certa solidariedade com o sujeito que comprou um guia de aves e, em cada página, encontrou um macho lindíssimo, todo enfeitado pra arrumar namoro. No dia em que viu uma fêmea, teve que comprar outro livro.
 
-Num [estudo antigo sobre dáfnias](https://pubmed.ncbi.nlm.nih.gov/28311015/), animais de uma mesma linhagem genética desenvolveram formas diferentes conforme as condições de cada estação. Desenhei as duas. Levante o bichinho de inverno e aparece o de verão.
+Agora sou eu com uma página pra desenhar uma pulga-d’água. Você prefere a de verão ou a de inverno?
 
-Minha editora quer saber se a dobradiça é mesmo indispensável.
+Lá em 1984, [um grupo de pesquisadores](https://pubmed.ncbi.nlm.nih.gov/28311015/) comparou pulgas-d’água de duas populações, imitando em laboratório a temperatura e a duração do dia das duas estações. Mesmo dentro de uma linhagem, o formato do bicho podia variar conforme a estação que tinham preparado pra ele.
 
-Receio que eu tenha acabado de encomendar mais cinco.
+Já estava bolando uma página com uma dobradiça de latão bem miudinha. Você levanta o verão e embaixo está o inverno. Aí me ocorreu que o leitor tem todo o direito de ir à lagoa em abril.
 
-Num [estudo de 2026](https://pubmed.ncbi.nlm.nih.gov/42729709/), Xiaofei Tian, Wenping Feng e Xiumei Zhang compararam cinco linhagens genéticas de pulgas-d’água em seis combinações de temperatura e disponibilidade de alimento. Mediram o comprimento do corpo e a atividade de cinco enzimas digestivas.
+Dá pra fazer um retrato interessante da pulga sem desenhar uma perninha sequer. Vamos escolher o comprimento do corpo. Pra cada temperatura, marque um ponto na altura correspondente ao comprimento médio dos bichos daquela linhagem. Vá acompanhando os pontos com os olhos. Essa relação entre o ambiente e uma característica, pra um dado genótipo, é o que os biólogos chamam de *norma de reação*.
 
-Eis a aposta que eu teria perdido. Se várias características de um corpo tendem a mudar juntas, eu esperaria que o animal tivesse menos liberdade para se ajustar. Tente dobrar um dedo só dentro de uma luva sem divisórias.
+Só cuidado com o espaço entre os pontos. Meu lápis vai de janeiro a julho em linha reta com a maior facilidade. A pulga nunca me prometeu isso.
 
-Quando havia pouca comida, uma ligação mais estreita entre as características estava associada a uma capacidade maior de mudança. Pense nos dedos se fechando em torno da alça de uma xícara. Às vezes é o movimento conjunto que torna o gesto possível.
+E tem a fome. [Xiaofei Tian, Wenping Feng e Xiumei Zhang](https://pubmed.ncbi.nlm.nih.gov/42729709/) compararam cinco linhagens em seis combinações de temperatura e oferta de comida. Além do comprimento, mediram a atividade de cinco enzimas digestivas. Até o jeito como essas características variavam em conjunto mudava conforme a linhagem e o ambiente.
 
-É uma associação observada em condições específicas. Ainda precisamos perguntar como essas mudanças se coordenam e o que oferecem ao animal faminto.
+No mesmo calor, talvez eu tenha que reservar uma página pra pulga de barriga cheia e outra pra que passou aperto. E duas pulgas do mesmíssimo tamanho podem estar fazendo a digestão de maneiras bem diferentes.
 
-Minha editora devolve os desenhos. Dobrou a página de um jeito que, quando levanto uma patinha, o resto do bicho se mexe junto.
-
-Vou pedir que ela ilustre o livro.
+Os desenhos ficam. Quando tem um troço se mexendo numa gota d’água, ajuda muito saber que cara ele tem. Mas queria pôr a dobradiça no índice também. Uma parte do que define a pulga-d’água está nas formas que ela pode vir a ter.

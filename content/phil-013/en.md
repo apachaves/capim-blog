@@ -1,28 +1,34 @@
 ---
 title: "The Part of the Tape That Was Blank"
-excerpt: "A recording ends halfway through a recipe. A machine offers to finish it."
+excerpt: "Grandma’s voice supplies the missing word. The cake comes out beautifully. By next Sunday nobody can remember where the tape ran out."
 date: "2026-02-23"
 tags: ["identity","memory","technology"]
 category: "philosophy"
-readTime: 2
+readTime: 3
 art: "phil-013.webp"
 ---
-Grandma has reached the crucial part of her cake recipe when somebody drops a pan. On the cassette you can hear her say “When the butter starts to…” Then a laugh. Then nothing.
+Somebody drops a pan at the worst possible moment. On the old cassette you can hear Grandma say, “When the butter starts to…” Then the crash, a great deal of laughter and the little click that means you’ve come to the end of side A.
 
-A machine trained on family recordings fills in the gap in her voice. “Foam.”
+Side B is blank.
 
-The cake is excellent.
+In the family I’ve imagined, there are enough other recordings to let a machine finish the sentence in a very good imitation of Grandma’s voice. You try it. “Foam,” she says. Or rather, you hear her say it. I’m already having trouble writing this down.
 
-A year later your brother tells his daughter that Grandma always said to wait for the foam. For a moment you can’t remember where the tape ran out.
+The cake comes out beautifully.
 
-[John Locke](https://plato.stanford.edu/entries/locke-personal-identity/index.html) wondered how far back a person’s consciousness could reach into earlier actions and thoughts. A familiar voice has done a curious thing in this kitchen. It has given the living a new memory of an act of speech. Who remembers doing the speaking?
+A year later your brother is teaching his daughter to make it. “Wait for the foam,” he tells her. “Your great-grandmother always said that.” You open your mouth to correct him and discover you can’t quite remember where the cassette ran out.
 
-Now suppose we find a second cassette. Grandma has explicitly asked us to finish the first one.
+What interests me about the missing word is that we could settle the culinary question beyond all reasonable doubt and be no closer to knowing whether Grandma ever uttered it. A dozen perfect cakes would give us an excellent recipe. We could still be passing on a rather bad family history.
 
-In [a paper on digital afterlives](https://link.springer.com/article/10.1007/s13347-024-00744-w), Tomasz Hollanek and Katarzyna Nowaczyk-Basińska imagine a father who arranges for his children to meet a digital version of him after his death. He has thought carefully about what he wants. He has left out the small matter of asking his children.
+[John Locke](https://plato.stanford.edu/entries/locke-personal-identity/index.html) wondered how far a person’s consciousness could reach back into earlier actions and thoughts. My kitchen puts an odd wrinkle in the question. Several people now remember hearing Grandma finish that sentence. Who, if anyone, can remember *saying* it?
 
-My first instinct was to label the new recording and keep the original safe. I still would. But a label only helps someone who has already agreed to press play.
+My instinct is to keep the cassette, put the reconstruction on a separate track and have somebody introduce it in their own voice. Your brother, perhaps. He’s got flour on his hands and a good reason to explain the difference.
 
-Next Sunday I’ll bring the cake. I’ll put the cassette on the table.
+Then, just as I’m feeling pleased with this solution, he finds a second tape. On it Grandma specifically asks the family to finish the first recording one day, if they ever get the chance.
 
-I’ll leave the room before anybody has to decide whether to thank me.
+I’m borrowing a difficulty from [Tomasz Hollanek and Katarzyna Nowaczyk-Basińska](https://link.springer.com/article/10.1007/s13347-024-00744-w). In one of their imagined futures, a father makes arrangements for his children to encounter a digital version of him after his death. He’s given the matter considerable thought. How much say have the children had in it?
+
+My careful introduction would give a listener some warning before the voice came on. At a family lunch, though, who wants to be the one who reaches across the table to switch Grandma off?
+
+I’d write the recipe out by hand. Beside “foam” I’d put my brother’s name and the date he tried it. Anyone who wants to hear the recording can ask him for a copy later.
+
+As for side B, there’s a little girl in this kitchen learning to make a cake. I wonder if she’d like to tell us how it went.

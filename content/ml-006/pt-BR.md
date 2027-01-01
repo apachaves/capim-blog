@@ -1,30 +1,28 @@
 ---
 title: "A máquina que esqueceu as cartas"
-excerpt: "Minha máquina de separar cartas aprendeu um segundo ofício. Na sexta já tinha esquecido quais cartas não podiam esperar. Pelo menos foi o que anotei."
+excerpt: "Faltam onze minutos pro meio-dia. A ponte vai fechar e o correio expresso saiu levando notícias de um cachecol."
 ---
-Num envelope, “A ponte fecha ao meio-dia”. No outro, “Fiz um cachecol pra você”.
+**Reclamação recebida às 11h49** · Queira esclarecer por que “A ponte fecha ao meio-dia” continua na pilha de correspondência comum, enquanto “Fiz um cachecol pra você” segue a todo vapor por entrega expressa.
 
-Na minha agência de correios imaginária, uma máquina separa as cartas urgentes das comuns. Na segunda, acerta nove em dez. Guardo as dez cartas do teste numa gaveta.
+Arrumei uma encrenca na minha agência de correios de faz de conta.
 
-Na terça, ensino um novo ofício à máquina. Separar as cartas por destino.
+Na segunda, a máquina nova acertou a urgência de nove cartas em dez. Na terça, começamos a ensinar um segundo serviço, separar as cartas por destino. Sexta voltei à prova de urgência com as mesmas dez cartas. Quatro acertos.
 
-Na sexta, ponho as mesmas dez cartas na mesa, desta vez com os cabeçalhos em maiúsculas, e pergunto sobre a urgência. Quatro acertos. A ponte fecha em onze minutos. Meu cachecol já vem por entrega expressa.
+Preparei uma resposta caprichada sobre *esquecimento catastrófico*. Às vezes o treino de uma rede neural pra uma tarefa nova derruba o desempenho numa tarefa antiga. Os dois serviços dependem de vários ajustes em comum. Tente afinar o piano pro concerto da noite enquanto o pianista ainda está tocando na matinê.
 
-## Com que habilidade pagamos a conta?
+[James Kirkpatrick e colegas](https://pubmed.ncbi.nlm.nih.gov/28292907/) procuraram saber quais ajustes faziam mais falta pras tarefas antigas. No treino seguinte, ficava caro mexer demais nesses pontos. Alguma folga tem que haver. Pra garantir a nota de segunda, bastava eu ter puxado a tomada na terça. Queria ver a máquina acertar o destino de uma carta.
 
-Quando o treinamento numa tarefa nova prejudica muito o desempenho numa antiga, os pesquisadores chamam o problema de *esquecimento catastrófico*. Inventei os números da minha agência. O problema existe mesmo.
+Já ia despachar minha resposta quando lembrei de um detalhezinho. Na sexta, pus os cabeçalhos todos em letra maiúscula.
 
-[James Kirkpatrick e seus colegas](https://pubmed.ncbi.nlm.nih.gov/28292907/) deram a algumas partes de uma rede neural mais liberdade para mudar do que a outras. Durante o novo treinamento, tornaram mais custoso afastar demais os ajustes mais importantes para as tarefas anteriores dos valores que tinham antes.
+## Um problema de papelaria
 
-Imagino um afinador de piano a quem contaram de quais notas o coral vai precisar hoje à noite.
+Num [estudo sobre esquecimento aparente](https://aclanthology.org/2025.findings-acl.1212/), pesquisadores encontraram casos em que a instrução de sempre deixou de acionar uma habilidade que o modelo de linguagem ainda tinha. E [Melanie Sclar e colegas](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) mostraram o tamanho da diferença que só a formatação dos exemplos pode fazer na nota.
 
-Quase deixei um teste de fora. A máquina já sabe separar por destino? Eu poderia ter preservado direitinho a pontuação de segunda se tivesse tirado a coitada da tomada na terça.
+Ainda bem que guardei uma cópia da máquina de segunda. Como será que ela se sai com os cabeçalhos novos? E a de sexta, com os antigos?
 
-Quero ver os dois ofícios no boletim. E antes de escrever “esqueceu” a caneta, quero conferir se mudei alguma coisa no jeito de fazer a pergunta.
+Na tabelinha, troque o final da história e fique de olho em dois cantos. O nove lá em cima à esquerda e o quatro embaixo à direita, as duas notas que passei pro chefe, nem se mexem. Quem vai ser chamado pra uma conversa na sala dele depende justamente dos dois números que eu não mandei.
 
-Veja [um estudo sobre o esquecimento aparente](https://aclanthology.org/2025.findings-acl.1212/). Em alguns modelos de linguagem, uma instrução que antes funcionava deixou de acionar uma habilidade ainda disponível. O chefe dos correios pode começar com uma experiência baratinha. Repor o cabeçalho antigo. Tentar outras instruções em cartas inéditas. Deixar o treinamento da máquina em paz.
-
-[Melanie Sclar e colegas](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) mostraram quanto a simples formatação dos exemplos pode mudar algumas notas. Quero um quadradinho de resultados. Máquinas antiga e nova nas linhas, papéis antigo e novo nas colunas. Se a máquina só falhar no papel novo, vou chamar a gráfica antes do afinador de piano.
+Devolvi minha carta pra gaveta. Alguém, pelo amor de Deus, liga pra ponte.
 
 ## O que mudou neste artigo
 

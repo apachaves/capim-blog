@@ -1,47 +1,35 @@
 ---
 title: "La septième case"
-excerpt: "Deux règles courtes expliquent les six cases visibles sur une bande de papier. Que demanderait à voir une élève astucieuse ?"
+excerpt: "Je suis prêt à donner une excellente note à l’élève qui conteste l’énoncé. J’avoue avoir moi-même raté la première question."
 ---
-Prenez une bande de papier de mille cases. Coloriez les cases impaires en vert et les paires en bleu. Pliez la bande de façon à ne me laisser voir que les six premières.
+Prenez une bande de papier de douze cases. J’ai fait le coloriage et replié la moitié droite sous la moitié gauche.
 
-Vert, bleu, vert, bleu, vert, bleu.
+Vous voyez, dans l’ordre, vert, bleu, vert, bleu, vert, bleu.
 
-Je crois connaître la septième couleur. J’en suis même un peu trop sûr.
+De quelle couleur est la septième case ?
 
-## Deux consignes pour l’imprimante
+J’ai répondu vert avec un tel aplomb que j’ai failli passer à côté de la jolie petite machine que je venais de construire. Il me suffit de dire à une imprimante « Répétez six fois le motif vert, bleu ». Pour mille cases, je n’ai qu’un nombre à changer. Songez à la longueur de la liste des couleurs que je viens de m’épargner.
 
-Pour conserver une copie exacte de votre bande, je pourrais enregistrer mille noms de couleurs. Je pourrais aussi donner une seule consigne à une imprimante.
+C’est une forme de compression. Encore faut-il pouvoir restituer l’original à l’identique et préciser ce que l’imprimante savait faire au déballage. La mienne connaît déjà les couleurs, sait compter et comprend le verbe « répéter ».
 
-**Imprime du vert puis du bleu. Imprime en tout 500 fois cette paire.**
+J’ai ici une seconde imprimante, qui sait faire une chose de plus. Avant de déplier la bande, vous miseriez un grain de raisin sur le vert ?
 
-C’est de la compression. Ici, une description courte suffit pour retrouver chaque case, à condition de s’entendre au préalable sur le sens des consignes. Je dois beaucoup à l’imprimante. Elle sait déjà compter, répéter et reconnaître les couleurs. Pour comparer honnêtement deux descriptions, il faut préciser ce que la machine savait faire au départ.
+La seconde sait imprimer en miroir. Trois fois le motif vert, bleu, puis les six mêmes cases dans l’ordre inverse. Au pli, les deux bleus se touchent.
 
-Maintenant, je voudrais faire de mon imprimante une élève. Je lui montre les six premières cases d’une nouvelle bande de douze cases et lui demande de prédire la septième. Elle dit vert. Vous dépliez le papier. La septième case est bleue.
+## Une protestation au fond de la classe
 
-Vous avez dessiné un reflet. Les six premières cases reviennent dans l’ordre inverse sur les six suivantes. Les deux cases bleues se touchent au niveau du pli.
+« Vous n’avez pas dit de quelle imprimante vous vous étiez servi. »
 
-## Où l’élève s’est-elle trompée ?
+Objection retenue. Il m’est facile de rendre la suite évidente en vous fournissant une touche RÉPÉTER et en laissant le miroir à la maison. Si je vous note ensuite sur la brièveté de votre consigne, quelle part de l’intelligence que je prétends mesurer ai-je moi-même installée dans la machine ?
 
-Votre nouvelle bande se décrit elle aussi en peu de mots. Imprime trois paires, puis les mêmes six cases en sens inverse. Deux règles courtes s’accordent sur tout ce que l’élève a vu. Elles divergent précisément là où j’ai choisi de l’interroger.
+Dans [*On the Measure of Intelligence*](https://arxiv.org/abs/1911.01547), François Chollet propose de s’intéresser à l’efficacité avec laquelle un système acquiert une compétence, compte tenu de ses connaissances de départ et de l’expérience dont il dispose.
 
-Voilà qui gâche un argument auquel je tenais. J’espérais mesurer ce qu’une personne avait compris à la brièveté de sa description. Il me faut maintenant lui demander comment elle a départagé les descriptions et ce qui lui ferait changer d’avis.
+Reprenons. Je vous livre les deux règles et vous garantis que j’ai suivi l’une d’elles. Vous avez le droit de découvrir une case au choix. Un grain de raisin pour chaque case encore cachée dont vous devinez la couleur.
 
-Dans [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), François Chollet propose d’étudier l’efficacité avec laquelle un système acquiert des compétences, compte tenu de ses connaissances préalables et de son expérience. Cette lecture m’a donné une meilleure idée pour mon imprimante.
+Je soulèverais la septième. À vrai dire, n’importe laquelle des six dernières convient. Partout où la première imprimante donne du vert, la seconde donne du bleu, et réciproquement. Une question bien choisie vous rapporte cinq réponses.
 
-## Une leçon pour l’examinateur
+Les problèmes d’[ARC-AGI-2](https://arxiv.org/abs/2505.11831) me donnent envie de pousser le jeu plus loin. La machine y observe plusieurs exemples de transformation d’une grille de couleur et doit appliquer la règle à une nouvelle grille. Je lui accorderais un privilège supplémentaire. Qu’elle puisse d’abord dessiner sa propre grille et m’en demander la transformation.
 
-Cette fois, je donne aux deux élèves les deux règles possibles. Sur une nouvelle bande de douze cases, soit les couleurs alternent de bout en bout, soit les six dernières cases reproduisent les six premières en miroir. Je leur garantis avoir suivi une de ces règles. Toutes deux voient les six premières cases, dans le même ordre que tout à l’heure. Chacune peut me demander la couleur d’une seule case, même déjà visible, avant de prédire la suite.
-
-Laquelle choisiriez-vous ?
-
-Je choisirais la septième. Avec l’alternance, elle est verte. Avec le miroir, elle est bleue. En fait, n’importe quelle case de la moitié cachée permet de départager ces deux règles. Redemander la couleur de la première ne nous avance guère, à supposer que l’encre ne bouge pas.
-
-J’accorderais un point pour une question qui permet de trancher. Comme j’ai fourni les deux règles, j’ignore toujours si mes élèves sauraient les inventer. Au prochain tour, j’apporterais une bande avec un rythme différent et je garderais les règles pour moi.
-
-Dans les énigmes d’[ARC-AGI-2](https://arxiv.org/abs/2505.11831), une machine doit déduire une transformation à partir d’exemples et l’appliquer à une grille inédite. Je lui accorderais un privilège de plus. Avant de répondre, elle peut dessiner sa propre grille et me demander de la transformer.
-
-La question habile est celle sur laquelle ses deux règles préférées divergent. Un assistant capable de trouver cette question m’éviterait de consacrer tant de travail au mauvais problème avec une parfaite assurance.
-
-Une règle courte est une merveilleuse façon d’emporter mille cases dans sa poche. Pour savoir ce que l’élève a appris, je lui tendrais le papier en la laissant choisir où le déplier.
+Il faut parfois voir un ordinateur exécuter scrupuleusement une consigne pour découvrir ce qu’on aurait dû lui demander. Je donnerais volontiers une belle grappe à celui qui saurait me dessiner le plus petit exemple possible de notre malentendu.
 
 *28 décembre 2026 · Correction de la date et de l’interprétation du texte de Chollet. Retrait des liens sans rapport attribués à Chollet, Sutton et Levine et des affirmations non étayées sur la robotique. L’imprimante est un exemple fictif.*

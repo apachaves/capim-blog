@@ -1,22 +1,28 @@
 ---
 title: "Duas ilhas chamadas Sete"
-excerpt: "Prometi mandar minha ilha. Mandei um número."
+excerpt: "Mandei um número pra você conhecer a minha ilha. A resposta veio com uma foto linda de um lago que eu nunca tinha visto."
 ---
-Aqui vai um joguinho. Digite sete e uma máquina desenha um porto, três morros e uma figueira. Sete é a *semente*, o número que dá partida no nosso gerador imaginário de mapas.
+O recado que chegou junto com a foto dizia “Bonito esse lago. E pra chegar no mar, por onde é que eu vou?”
 
-Mando sete. Você devolve a foto de um lago.
+Pelas minhas contas, na altura em que você tirou a foto, já era pra estar debaixo d’água.
 
-Eu ia registrar o desaparecimento de um mar quando reparei no númerozinho ao lado do título do seu jogo. Sua versão faz os morros primeiro. A minha começa pelo litoral. As duas seguem as instruções direitinho.
+Deixa eu explicar. No joguinho que inventei, basta digitar o número 7 e pronto, lá está a minha ilha. Tem um porto cercado por três morros e uma figueira tão debruçada sobre a água que dá pra tomar café da manhã sem sair do barco. Achei a sua cara. Mandei o 7.
 
-Mesma versão, mesmas configurações, mesma semente. Agora os mapas são iguais até o último figo.
+Em jogos desse tipo, o pessoal chama esse número de *semente*. Pra entender como é que uma ilha inteira cabe num algarismo, imagine uma fita comprida com uma porção de números. A semente diz em que ponto da fita o jogo vai começar a ler. Digamos que o primeiro número que apareça ali seja 12. No meu computador, o jogo usa o 12 pra decidir até onde o mar vai entrar pelo continente. No seu, usa pra calcular a altura de um morro.
 
-Construo um píer. Você derruba a figueira para fazer um barco.
+A fita é igualzinha. Acontece que na terça você instalou a versão nova do jogo. Eu ainda estou baixando a minha.
 
-Em [Blue Prince](https://www.blueprincegame.com/), até a casa se recusa a cooperar. A cada porta posso escolher um cômodo para acrescentar à mansão. Amanhã a planta recomeça do zero. Para azar do arquiteto, ainda sei o que encontrei na biblioteca.
+Acertamos a versão, conferimos as configurações e, enfim, apareceu o porto. Quando fui perguntar se tinha gostado dos figos, você já tinha derrubado a árvore pra fazer um barco.
 
-Sente aqui comigo na primeira manhã. Vemos os mesmos três cômodos. Você escolhe o que eu teria escolhido ontem. Estendo a mão para pegar um lápis.
+Pensei em mandar logo o arquivo com a partida salva. Aí me lembrei de [Blue Prince](https://www.blueprincegame.com/). Nesse jogo, quando a gente dá de cara com uma porta fechada na mansão de Mount Holly, pode escolher que cômodo vai encontrar do outro lado. No dia seguinte a planta da casa muda. E quem anda pela casa também já não é bem a mesma pessoa.
 
-Quando me pediu o jogo salvo, você queria o arquivo na máquina ou o caderno ao lado?
+Digamos que ontem eu tenha passado a tarde desenhando no caderno um detalhe do papel de parede até cismar que aquilo ali era uma pista. Hoje, quando o jogo me oferece a chance de entrar em determinado cômodo, vou que nem bala. Você, do meu lado, nem entende a pressa.
+
+Se eu abrir o caderno, é bem capaz de você escolher a mesma porta. Em compensação, lá se foi a tarde em que um papel de parede perfeitamente inocente ia começar a levantar suspeitas.
+
+Acho que, de tanto querer que você conhecesse a minha ilha, eu estava tentando mandar junto a graça de descobrir uma.
+
+Quer saber? Fica com o 7. Agora é a minha vez de querer conhecer o lago.
 
 ## O que mudou neste artigo
 

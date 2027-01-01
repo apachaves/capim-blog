@@ -1,26 +1,34 @@
 ---
 title: "O envelope lacrado"
-excerpt: "Uma moeda, uma uva e uma vantagem inesperada numa aposta comum."
+excerpt: "Na primeira aposta, a moeda já caiu. Na segunda, minha amiga nem lançou a moeda ainda. Será que me falta a mesma coisa nas duas?"
 ---
-Minha amiga lançou uma moeda, anotou o resultado num papel e fechou o envelope. Se eu acertar, ganho uma uva.
+Minha amiga jogou uma moeda, anotou o resultado num papelzinho e fechou o envelope. Se eu acertar, ganho uma uva. Posso fazer uma pergunta antes de abrir. Já tentei “Deu o quê?”. Não vale.
 
-Pergunto qual lado estava virado para cima no polegar dela.
+Quero saber, então, que lado da moeda estava virado pra cima quando ela ainda estava no polegar da minha amiga.
 
-Achou que desperdicei uma pergunta? Eu também achava, até esbarrar em [350.757 lançamentos de moeda](https://arxiv.org/abs/2310.04153).
+Pela cara que ela fez, joguei fora a pergunta. Até outro dia eu também acharia um desperdício. Aí esbarrei num pessoal que teve a paciência de registrar [350.757 lançamentos de moeda](https://arxiv.org/abs/2310.04153).
 
-Quando o lado inicial era escolhido ao acaso, dava cara em cerca de metade dos lances. Mas, em aproximadamente 50,8% deles, o lado que começou para cima terminou para cima. Essa tendência era bem mais forte em algumas pessoas do que em outras.
+Se a gente sorteia o lado que começa pra cima e pergunta quantas vezes deu cara, a resposta é bem a que você esperava. Umas cinquenta em cada cem. Agora mude um pouquinho a pergunta. Em quantos lançamentos o lado que começou pra cima terminou pra cima?
+
+Aí deu 50,8%. E olha que algumas pessoas repetiram o lado com bem mais frequência que outras. Em mil jogadas, mantidas condições parecidas, a expectativa seria esta.
 
 |Aposta|Acertos estimados em 1.000 lançamentos|
 |---|---|
 |Cara|500|
 |Lado inicial|508|
 
-Uma vantagem minúscula. Eu precisaria de uma quantidade preocupante de uvas para aproveitá-la com alguma segurança. Ainda assim, a moeda já tinha caído quando fiz a pergunta. Saber um detalhe a mais sobre o começo mudou minha aposta sobre o fim.
+Oito uvas a mais, em média. Até descobrir se o truque funciona com a minha amiga, vou ter que negociar direto com o produtor.
 
-[Laplace](https://mathshistory.st-andrews.ac.uk/Extras/Laplace_Probabilities/) imaginou uma inteligência capaz de conhecer todas as forças e posições na Natureza e calcular o que viria depois. Tento chegar lá uma perguntinha por vez. Qual lado? De quem era o polegar? Quanto a moeda oscilou?
+Mas repare no que aconteceu com o envelope. Entre a minha pergunta e a resposta dela, não mudou uma letra no papel. Já a probabilidade que eu atribuo a ter dado cara mudou. E a minha amiga, que escreveu o resultado, tem toda a razão de fazer uma aposta bem diferente da minha.
 
-[David Lewis](https://plato.stanford.edu/entries/probability-interpret/) me dá um motivo para ir devagar. Se eu soubesse a chance objetiva de um acontecimento e não tivesse informação privilegiada sobre o resultado, essa chance deveria orientar minha aposta. Eu poderia aprender muito sobre como apostar num mundo que ainda deixasse parte do futuro em aberto.
+Quando o Anderson pergunta se a probabilidade é uma medida da nossa ignorância, é nessa parte da história que eu mais tendo a concordar com ele.
 
-Minha amiga propõe outro lançamento. Desta vez, quer saber se, fazendo perguntas suficientes, eu chegaria à certeza.
+Aí a danada tira outra moeda do bolso. Dessa vez, tem que apostar antes de jogar.
 
-Sobre a uva, tenho um palpite. Sobre o universo, ainda estou pensando.
+[Laplace](https://mathshistory.st-andrews.ac.uk/Extras/Laplace_Probabilities/) imaginou uma inteligência que conhecesse a posição de cada coisa e todas as forças em ação na Natureza e fosse boa de conta o suficiente pra calcular o que vinha depois. Com a pergunta sobre o polegar, sinto que dei um passinho nessa direção. Me diga a velocidade do giro, o quanto a moeda bamboleia, onde a mão vai pegá-la. Quantas perguntas faltam pra eu ter coragem de apostar o cacho inteiro?
+
+É aqui que [David Lewis](https://plato.stanford.edu/entries/probability-interpret/) me dá um motivo pra ir com calma. Digamos que exista uma chance objetiva de um acontecimento se realizar. Se eu souber qual é essa chance e não tiver informação privilegiada sobre o resultado, faz sentido orientar minha aposta por ela. Posso ficar cada vez melhor em calcular essa chance mesmo que o mundo ainda tenha alguma coisa por decidir.
+
+Na primeira aposta, sei direitinho o que está entre mim e a certeza. Um pedaço de papel.
+
+Na segunda, ainda estou tentando descobrir se o futuro já vem escrito.

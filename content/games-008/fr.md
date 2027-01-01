@@ -1,19 +1,23 @@
 ---
 title: "La tour qui est rentrée chez elle"
-excerpt: "Deux photos, les mêmes pièces sur les mêmes cases. Dans une seule des parties, les Blancs ont un coup de plus. Lequel ?"
+excerpt: "Les Blancs ont un coup de plus sur l’un des deux échiquiers. Prenez tout votre temps. Et méfiez-vous du photographe."
 ---
-J’ai deux photos d’un échiquier. Aux blancs de jouer. Dans une seule des parties, le roi peut roquer avec la tour en bas à droite.
+Vous avez les blancs. Sur l’un des deux échiquiers, vous pouvez décaler votre roi de deux cases vers la droite et faire passer la tour par-dessus. Sur l’autre, si vous tentez le coup, votre adversaire risque de vous demander des explications. Vous voyez la différence ?
 
-Je vous prête volontiers mes lunettes. Ou je vous épargne cet effort. J’ai imprimé deux fois la même photo.
+Je vous arrête avant que vous alliez chercher vos lunettes. J’ai mis deux fois la même photo.
 
-Dans une partie, un cavalier est sorti se promener puis rentré chez lui. Dans l’autre, c’est la tour qui a fait un tour. Toutes les pièces ont fini aux mêmes endroits. D’après [les règles des échecs](https://handbook.fide.com/chapter/E012023), une tour qui a bougé perd le droit de participer au roque, même si elle regrette aussitôt sa promenade.
+Les parties, en revanche, sont bien distinctes. Vous pouvez d’ailleurs les rejouer. Dans la première, un cavalier blanc fait un petit aller-retour. Dans la seconde, c’est la tour de droite qui se dégourdit les jambes. Les noirs ont la courtoisie de remettre eux aussi leurs pièces en place avant l’arrivée du photographe.
 
-Une ligne sur la feuille de partie tranche la question. J’ai trouvé cet arrangement merveilleux jusqu’au moment où j’ai essayé de le prêter à un personnage de [Récursion, le roman de Blake Crouch](https://www.penguinrandomhouse.com/books/553713/recursion-by-blake-crouch/9781524759803/).
+Or [la règle du roque](https://handbook.fide.com/chapter/E012023), puisque c’est de ce coup qu’il s’agit, est impitoyable. Une tour qui a déjà bougé, ne serait-ce que d’une case, a définitivement perdu le droit de participer à la manœuvre. Elle a beau être rentrée chez elle, il y a quelque chose qu’elle a laissé en chemin.
 
-Imaginez-vous au réveil avec des souvenirs précis d’une vie que personne d’autre ne vous a vu mener. Voici ma petite variation sur cette idée. Quelque part dans ces années, il y a une personne que vous avez aimée. Vous pouvez décrire sa cuisine, son rire, le bruit de la porte du placard qui raclait le sol.
+Ce qui m’enchante, c’est le peu de mémoire dont on a besoin pour trancher le différend. À propos de cette tour, il suffit de savoir si elle a bougé. Où elle est allée, combien de temps elle est restée là-bas et surtout ce qui vous a pris de jouer un coup pareil, mon programme d’échecs peut se permettre de l’oublier.
 
-Je peux vous montrer les registres. Vous n’avez jamais habité ensemble. Quelque chose me dit que cette nouvelle vous consolera assez peu.
+Je trouvais le procédé d’une élégance folle. Et puis j’ai repensé à [*Recursion*, de Blake Crouch](https://www.penguinrandomhouse.com/books/553713/recursion-by-blake-crouch/9781524759803/), et à ce que ce serait de se souvenir dans les moindres détails d’une vie que, de l’avis général, on n’a jamais vécue.
 
-La feuille de partie a du pouvoir parce que deux joueurs ont convenu à l’avance de la laisser déterminer ce qu’ils auront le droit de faire ensuite. Qui a accepté de lui confier le soin de décider de qui vous pouvez faire le deuil ?
+J’imagine une scène toute simple. Quelqu’un vous manque. Vous pourriez me dessiner la cuisine où vous avez vécu ensemble, jusqu’à cette marque en arc de cercle sur le sol, à force d’ouvrir un placard dont la porte frottait. J’ai beau chercher dans les registres, je ne trouve aucune adresse commune.
 
-Je range mes lunettes. Parlez-moi donc de la cuisine.
+Admettons que j’aie raison et que je puisse le prouver. Me voilà fort bien renseigné sur votre bail. De là à vous expliquer que vous n’avez personne à regretter…
+
+Aux échecs, nous avions pris soin de convenir à l’avance de ce qui méritait d’être retenu du passé. Quel luxe, tout de même, de pouvoir dresser une liste aussi courte.
+
+Le placard, c’était celui sous l’évier ? J’essaie de me représenter la cuisine.

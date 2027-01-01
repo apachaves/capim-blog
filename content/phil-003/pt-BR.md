@@ -1,24 +1,30 @@
 ---
 title: "Solidão com convergências ocasionais"
-excerpt: "Eu tinha inventado o clube de leitura ideal. Aí alguém se inscreveu."
+excerpt: "Meu clube do livro tinha uma regra só. A primeira pessoa que apareceu pra se inscrever já pediu uma mudança."
 ---
-Minha proposta era simples. Cada um leva um livro pra casa. Se alguém empacar numa frase, a gente se encontra à beira do rio. Do contrário, um ótimo mês pra todo mundo.
+Pessoal, quando pintar uma dúvida durante a leitura, a gente se encontra debaixo da árvore na beira do rio pra conversar. Até lá, um abraço e boa leitura.
 
-Chamei a ideia de *solidão com convergências ocasionais*. Um nome e tanto pra dois troncos e um pedaço de sombra.
+Estava pronto o convite. Pro clube, que na prática consistia em dois troncos deitados na sombra, arrumei um nome de fazer inveja a muito congresso. *Solidão com convergências ocasionais*.
 
-A primeira leitora chegou com uma frase banal. Leu em voz alta, mudou a entonação, discordou de si mesma e de repente caiu na risada. Tinha descoberto o que a incomodava.
+A primeira interessada em entrar pro meu clube imaginário quis saber se podia chegar um pouquinho antes.
 
-Eu esperava educadamente que ela acabasse de pensar pra gente começar a reunião.
+Antes de quê?
 
-A reunião já tinha acontecido.
+Da dúvida.
 
-Para [Aristóteles](https://plato.stanford.edu/entries/friendship/), parte da alegria da amizade está em fazer juntos aquilo de que gostamos. Imaginei dois amigos lendo o mesmo livro. [A pluralidade em Hannah Arendt](https://plato.stanford.edu/entries/arendt/) me faz apreciar a ousadia da leitora que traz outro. Na companhia dela, o mundo ganha um lado que não consigo ver da minha cadeira.
+Trouxe um romance e perguntou se podia ler um trecho em voz alta. “Eu nunca disse que ela roubou o dinheiro.” Repetiu, dessa vez caprichando no “disse”. Depois carregou no “roubou”. A certa altura, fechou o livro e caiu na risada. Tinha descoberto o que estava incomodando. Quem foi que decidiu que aquele dinheiro era da família, pra começo de conversa?
 
-Preciso decidir se ponho outro exemplar do meu livro favorito na mesa ou deixo o espaço livre.
+E eu ali, quietinho, esperando a moça acabar de pensar pra gente começar a reunião.
 
-Ainda quero ter o direito de sumir com um livro. Também quero que na minha pequena comunidade caiba quem só consegue pensar em companhia.
+Uma das graças da amizade, pra [Aristóteles](https://plato.stanford.edu/entries/friendship/), é poder fazer junto o que dá gosto à vida. Quando li isso, imaginei dois amigos debruçados sobre o mesmo livro. Nunca tinha me ocorrido que, pra alguém, ler em voz alta na companhia de outra pessoa fosse um jeito de pensar. No convite, eu tinha pedido à moça que fizesse sozinha justamente a parte pra qual ela queria companhia.
 
-Tem uma parte do convite que ainda não sei escrever. Como prometer a alguém um par de ouvidos sem prometer a tarde de outra pessoa?
+Fui buscar em [Hannah Arendt e na ideia de pluralidade](https://plato.stanford.edu/entries/arendt/) uma desculpa pra saber se o que se ouviu do outro lado da roda também interessava. É que eu tinha dado ênfase ao “ela”. Quando a moça começou a rir, eu já estava atrás de outro suspeito.
+
+Continuo achando uma delícia passar a tarde sozinho com um livro. E quero garantir a ela o mesmo sossego. Se eu prometer a cada sócio um ouvinte à disposição na hora em que bater a vontade de conversar, daqui a pouco estou distribuindo as tardes dos outros.
+
+Acrescentei um recadinho ao convite. No primeiro sábado do mês, das três às quatro, alguém que se ofereceu pra escutar vai estar debaixo da árvore. Pode levar o livro, uma frase pela metade ou só a vontade de ler em voz alta.
+
+Já me escalei pro primeiro plantão. Tomara que ela leve o resto do romance. Estou desconfiadíssimo do tio.
 
 ## O que mudou neste artigo
 

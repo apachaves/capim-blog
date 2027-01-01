@@ -1,43 +1,45 @@
 ---
 title: "One Order, Two Reservations"
-excerpt: "One order, two copies and a very disappointed neighbour. What must a bookshop remember to survive a lost message?"
+excerpt: "The bookseller can see two copies on the shelf. You’ve reserved one. How on earth has she sold out?"
 date: "2026-04-09"
 tags: ["event-driven architecture", "software design", "ecological thinking", "digital ecosystems"]
 category: "tech"
 topics: ["engineering"]
-readTime: 3
+readTime: 2
 art: "tech-006.webp"
 ---
-There are two copies of a field guide to wetland birds on the shelf. You order one. A minute later the shop tells your neighbour it has sold out.
+“Would you mind looking again? I can see it from the pavement.”
 
-I’m afraid the second book is sitting right beside yours.
+Your neighbour is standing outside the bookshop pointing at a field guide to wetland birds. There are two copies in the window. You ordered one this morning. The bookseller has just checked the computer and both copies are spoken for.
 
-## One order, the same event delivered twice
+I’m afraid I know who reserved the other one. At least according to the computer, you did, in the brief silence after you reserved the first.
 
-The shop sends a message when something happens. “Order 42 placed” tells the warehouse to reserve a book. Another service can use the same news to send you a receipt.
+## What the silence cost
 
-The warehouse receives the message and reduces the available stock from two to one. Just then the connection drops. The warehouse has saved the change, but its acknowledgement never reaches the system delivering the message.
+In our imaginary shop, the order service announces that order 42 has been placed. Let’s call that announcement E7. A service that sends receipts can use the news. So can the warehouse, which puts one copy aside. One left.
 
-So the system sends it again. The warehouse subtracts one. Zero.
+The warehouse sends back a little message saying it’s done. The connection fails and that reply is lost.
 
-We made delivery more reliable and the inventory less accurate. I find that a useful little embarrassment for anyone, myself included, tempted to praise resilience without naming what survives.
+If you’re in charge of delivering the original message, what do you do? From where you’re sitting, a warehouse that never got the order and a warehouse that did the work and lost the reply sound exactly alike.
 
-## The small matter of remembering
+You send E7 again. The warehouse reserves a second book. Now even if you cancel order 42, the cancellation, E8, will release only one of them. A reservation with no reader attached will survive you.
 
-Let’s rewind to the moment when both copies are still available. **42 identifies the order. E7 identifies the event announcing that order.** Sending the announcement again keeps the same E7. Cancelling order 42 later would be a different event, say E8.
+## A bookshop with a memory
 
-This time the warehouse keeps a register of the events it has processed. It records E7 and reserves one copy in **one database transaction**. Both changes take effect together or neither does. A uniqueness rule prevents the same warehouse from recording E7 twice.
+I’d give the warehouse a register. Write down E7 and reserve the book in **one transaction**. Either both changes stick or neither does. Allow only one entry per event for this warehouse, even if two copies of the message arrive together.
 
-Now a retry after a successful reservation finds E7 already taken. The warehouse leaves the stock alone and acknowledges delivery. A retry after a failed transaction can do the work. [Chris Richardson calls this an idempotent consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html). Processing the same message again leaves the same result here.
+If the first attempt failed, the second can do the work. If it succeeded, the warehouse can acknowledge the repeat and leave the stock alone. That’s the idea behind what [Chris Richardson calls an idempotent consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html).
 
-There’s a limit to our repair. Suppose the cancellation E8 reaches the warehouse before E7. The two events have different identifiers. Our register can recognise both and still leave a perfectly cancelled book on hold. We need a rule for what a late order means once a cancellation is on record.
+Why bother numbering the messages? Couldn’t we just check whether you’d ordered the same book that morning?
 
-## One book left
+You’ve just remembered your other nephew’s birthday.
 
-[AWS describes a useful convention](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp04.html). Give the request a token that travels with each retry. Now order two copies on purpose, one for each nephew. Identical address, identical title, two fresh tokens. My nephews would be very upset if I tried to identify an intention by comparing shopping baskets.
+[AWS describes a useful convention](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp04.html). Give each new request a token and keep it through every retry. Same customer, same book, same minute, two different intentions. The second nephew gets a present.
 
-Back in the first version of our shop, both books are still on the shelf and the screen says zero. The new rule won’t fix yesterday’s mistake. Someone has to check order 42 and undo the duplicate reservation. Then I’d call your neighbour back. “I’m sorry we told you we’d sold out. Would you still like that field guide?”
+There’s still trouble available. If E8 overtakes E7, our register can recognise both messages perfectly. We need a separate rule to stop a late announcement from reviving a cancelled order.
 
-If a bird gives the same alarm twice, how would you tell a second warning from an echo?
+And all this ingenuity leaves your neighbour out on the pavement. Somebody has to check the original order, release the extra reservation and open the door.
+
+“Sorry about that. Did you want the one in the window?”
 
 *28 December 2026 · Replaced a general claim about decentralization and resilience with a worked example of duplicate delivery. The bookshop is fictional and the ecological comparison is a question.*

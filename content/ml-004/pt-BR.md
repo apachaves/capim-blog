@@ -1,47 +1,35 @@
 ---
 title: "O sétimo quadrado"
-excerpt: "Duas regras curtas explicam seis quadradinhos de papel. O que uma aluna esperta pediria para ver em seguida?"
+excerpt: "Na minha prova de inteligência, quem reclamar do enunciado já ganha ponto. Confesso que errei a primeira questão."
 ---
-Pegue uma tira de papel com mil quadradinhos. Pinte os ímpares de verde e os pares de azul. Agora dobre o papel de modo que eu só consiga ver os seis primeiros.
+Pegue uma tira de papel com doze quadradinhos. Já pintei todos e dobrei a metade da direita pra trás.
 
-Verde, azul, verde, azul, verde, azul.
+Da esquerda pra direita, dá pra ver verde, azul, verde, azul, verde, azul.
 
-Acho que sei a cor do sétimo. Aliás, tenho bem mais certeza do que deveria.
+Qual é a cor do sétimo quadradinho?
 
-## Duas instruções para a impressora
+Respondi verde tão depressa que quase não reparei na maquininha que montei na cabeça. Basta pedir pra impressora repetir seis vezes o par verde, azul. Quer uma tira com mil quadradinhos? Troque o seis por quinhentos. Olhe o tamanho da lista de cores que eu me poupei de escrever.
 
-Para guardar uma cópia exata da sua tira, eu poderia registrar mil nomes de cores. Também poderia dar uma única instrução a uma impressora.
+O nome dessa economia é *compressão*. Pra valer, tenho que conseguir recuperar a tira original inteirinha. E convém dizer o que veio de fábrica. Minha impressora já conhece as cores, sabe contar e entende o que é repetir.
 
-**Imprima verde e depois azul. Imprima esse par 500 vezes ao todo.**
+Tenho aqui uma segunda impressora que sabe fazer uma coisinha a mais. Antes de abrir a dobra, vale apostar uma uva no verde?
 
-Isso é compressão. Aqui dá para recuperar cada quadradinho a partir de uma descrição curta, desde que a gente já tenha combinado o significado das instruções. Devo muito à impressora. Ela sabe contar, repetir e reconhecer cores. Uma comparação justa precisa dizer o que já veio de fábrica.
+A segunda imprime no espelho. Faz três pares e depois imprime os mesmos seis quadradinhos de trás pra frente. Bem na dobra, um azul encosta no outro.
 
-Agora quero transformar a impressora em aluna. Mostro os seis primeiros quadradinhos de uma nova tira de doze quadradinhos e peço que adivinhe a cor do sétimo. Ela diz verde. Você desdobra o papel. O sétimo é azul.
+## Reclamação lá do fundão
 
-Você desenhou um reflexo. Os seis primeiros quadradinhos reaparecem na ordem inversa nos seis seguintes. Os dois azuis ficam encostados na dobra.
+“Mas você não disse qual impressora usou!”
 
-## Onde foi que a aluna errou?
+Tem razão. É fácil deixar a resposta óbvia se eu entregar a você uma máquina com um botão enorme escrito REPETIR e esquecer o espelho em casa. Se depois eu der nota pra quem escreveu a instrução mais curta, quanto da inteligência que estou medindo já veio instalado na impressora?
 
-Também dá para descrever sua nova tira em poucas palavras. Imprima três pares e depois os mesmos seis quadradinhos de trás para a frente. Duas regras curtas concordam em tudo que a aluna viu. Divergem justamente no ponto que escolhi para a prova.
+Em [*On the Measure of Intelligence*](https://arxiv.org/abs/1911.01547), François Chollet propõe olhar a eficiência com que um sistema aprende uma habilidade, levando em conta o que ele já sabia e a experiência que teve.
 
-Lá se vai um argumento de que eu gostava. Eu queria medir quanto alguém entendeu pela concisão da descrição. Agora preciso perguntar como a pessoa escolheu entre as descrições e o que a faria mudar de ideia.
+Vamos refazer a prova. Agora você conhece as duas regras e eu garanto que usei uma delas. Pode espiar um quadradinho à sua escolha. Pra cada cor que acertar entre as que continuam escondidas, leva uma uva.
 
-Em [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547), François Chollet propõe examinar a eficiência com que um sistema adquire habilidades, levando em conta seus conhecimentos prévios e sua experiência. O artigo me deu uma ideia melhor para a impressora.
+Eu espiaria o sétimo. Pensando bem, qualquer um da metade escondida serve. Onde uma impressora põe azul, a outra põe verde e vice-versa. Uma pergunta boa rende cinco respostas.
 
-## Uma lição para o examinador
+Fiquei com vontade de inventar uma modalidade nova pros desafios do [ARC-AGI-2](https://arxiv.org/abs/2505.11831). A máquina vê exemplos de uma transformação feita em grades coloridas e precisa descobrir como transformar uma grade nova. Eu deixaria a máquina desenhar primeiro uma grade por conta própria e me pedir pra mostrar como ficaria o resultado.
 
-Desta vez, apresento às duas alunas as duas regras possíveis. Numa nova tira de doze quadradinhos, ou as cores se alternam do começo ao fim, ou os seis últimos repetem os seis primeiros em ordem inversa. Garanto que usei uma dessas regras. As duas veem os seis primeiros quadradinhos na mesma ordem de antes. Cada uma pode me perguntar a cor de um único quadradinho, mesmo que já esteja à vista, antes de prever o restante.
-
-Qual você escolheria?
-
-Eu escolheria o sétimo. Pela regra da alternância, ele é verde. Pela do espelho, é azul. Na verdade, qualquer quadradinho da metade escondida permite distinguir as duas regras. Perguntar de novo a cor do primeiro não resolve nada, desde que a tinta continue no lugar.
-
-Eu daria um ponto por uma pergunta capaz de tirar a dúvida. Como fui eu que forneci as regras, continuo sem saber se as alunas conseguiriam inventá-las. Na próxima rodada, traria uma tira com outro ritmo e guardaria as regras para mim.
-
-Os desafios do [ARC-AGI-2](https://arxiv.org/abs/2505.11831) pedem que uma máquina deduza uma transformação a partir de exemplos e a aplique a uma grade inédita. Eu daria um privilégio a mais. Antes de responder, ela poderia desenhar uma grade e me pedir para transformá-la.
-
-A pergunta esperta é aquela em que suas duas regras favoritas discordam. Um assistente que encontrasse essa pergunta me pouparia um bocado de trabalho confiante no problema errado.
-
-Uma regra curta pode ser um jeito maravilhoso de levar mil quadradinhos no bolso. Para descobrir o que a aluna aprendeu, eu entregaria o papel a ela e deixaria que escolhesse onde desdobrá-lo.
+Às vezes a gente só descobre o que queria pedir ao computador depois que vê o danado fazer exatamente o que a gente mandou. Pagaria um cacho de uvas por uma máquina que soubesse desenhar o menor exemplo possível do nosso mal-entendido.
 
 *28 de dezembro de 2026 · Correção da data e da interpretação do artigo de Chollet. Retirada de links sem relação com os trabalhos de Chollet, Sutton e Levine e de afirmações sem respaldo sobre robótica. A impressora é um exemplo fictício.*

@@ -1,39 +1,29 @@
 ---
 title: "Le scarabée et la pente"
-excerpt: "Une prédiction s’améliore. La proportion de coléoptères verts augmente. Qu’est-ce qui a changé dans chaque cas ?"
+excerpt: "Pour photographier les progrès d’un modèle, deux clichés peuvent suffire. Pour ceux d’un coléoptère, il va me falloir l’album de famille."
 ---
-Deux coléoptères se posent sur une feuille. L’un est vert, l’autre brun. Quelque part, une programmeuse fait passer un nombre de 2 à 1,8. Jusqu’où puis-je aller en disant que, dans les deux cas, on cherche une solution ?
+Je voudrais illustrer la sélection naturelle par deux photos d’un coléoptère, avant et après amélioration. Le même individu, si possible sur la même feuille, avec un petit dossard pour éviter toute contestation.
 
-## Là où l’analogie tient
+Je sens que ma commande va rester en souffrance.
 
-Supposons qu’un modèle prédise le même nombre pour chaque feuille et qu’aujourd’hui la bonne réponse soit 1. Pour mesurer l’erreur, élevons au carré la distance à 1. À 2, l’erreur vaut 1. À 1,8, elle vaut 0,64.
+Avec un modèle informatique, j’aurais déjà mes deux clichés. Prenons le plus modeste des modèles de prédiction. Quelle que soit la feuille qu’on lui présente, il répond 2. Aujourd’hui, la réponse attendue est 1. Convenons de lui facturer le carré de l’écart. Il nous doit 1.
 
-Comment la programmeuse a-t-elle choisi la direction ? À 2, la pente de la courbe d’erreur est positive. Faisons un petit pas en descente, vers les nombres plus petits. C’est le principe de la [descente de gradient](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent-exercise). La longueur du pas compte. Un bond magnifique de 2 à −1 quadruplerait l’erreur.
+Remplaçons 2 par 1,8. La facture tombe à 0,64. Comment savoir de quel côté partir ? Traçons la courbe du montant à payer en fonction de la réponse. À 2, elle monte vers la droite. Faisons un petit pas vers la gauche. C’est le principe de la [descente de gradient](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent-exercise). J’insiste sur la taille du pas. D’un bond jusqu’à −1, on porte la facture à 4.
 
-Donnons maintenant à nos coléoptères toute une population. Imaginons que la couleur soit héréditaire, que les oiseaux repèrent plus facilement les bruns sur les feuilles vertes et que les verts laissent donc en moyenne davantage de descendants. Au fil des générations, la proportion de verts peut augmenter par sélection naturelle, le mécanisme que [Francisco Ayala décrit au chapitre 1 du premier volume de *In the Light of Evolution*](https://www.nationalacademies.org/read/11790/chapter/3).
+Sur une feuille verte, imaginons à présent des coléoptères bruns et verts dont la couleur est héréditaire. Les oiseaux repèrent plus facilement les bruns et les verts ont en moyenne davantage de descendants. Au fil des générations, la proportion de verts peut ainsi augmenter par [sélection naturelle](https://www.nationalacademies.org/read/11790/chapter/3).
 
-C’est là que la comparaison me plaît. Chaque étape peut se faire sans connaître le résultat final. Inutile de dessiner aux oiseaux un avenir plus vert.
+## Qui faut-il photographier la deuxième fois ?
 
-## Là où elle cède
+Toute la parenté, j’en ai peur. Le brun qui porte le dossard 7 peut rester brun sa vie durant. Ce qui change, c’est la fréquence de sa couleur dans la population. Dans le modèle, nous avions un seul nombre, que nous avons remplacé.
 
-Le nombre du modèle a changé. Le coléoptère brun est resté brun.
+Et puis, dans le cas du modèle, j’avais fixé le tarif. Personne n’a donné pour mission à la forêt de verdir ses coléoptères. L’automne venu, je prendrais volontiers le dossard 7.
 
-Dans le premier récit, on ajuste un seul jeu de paramètres. Notre nombre peut prendre bien des valeurs, mais il n’en a qu’une à cet instant. Dans le second, les coléoptères de différentes couleurs coexistent réellement. C’est la fréquence de leurs caractères héréditaires qui évolue au fil des générations. Aucun oiseau ne calcule la pente d’une courbe.
+Les programmeurs aussi ont leur automne. Sur une île où la bonne réponse serait 3, notre progrès de tout à l’heure nous en aurait éloignés. D’où mon goût pour les bulletins de notes un peu encombrés de [HELM](https://arxiv.org/abs/2211.09110). On y évalue, entre autres, la justesse des réponses, la robustesse et l’efficacité des modèles de langue. Encore faut-il savoir où ils vont travailler.
 
-Pourtant, quelqu’un a bien fixé un objectif au calcul. J’ai décidé de mesurer l’erreur par le carré de l’écart à 1. La descente de gradient cherche à réduire la quantité que j’ai choisie. La sélection naturelle, elle, n’a pas de but global. Si le vert gagne du terrain, c’est une conséquence possible des différences de succès reproductif dans ce milieu. Personne n’avait donné pour consigne de verdir.
+Avec [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/), chez Google DeepMind, un modèle de langue propose des modifications de programmes. Des tests automatiques évaluent les variantes et contribuent à choisir celles qui auront une descendance.
 
-## Une épreuve pour les deux récits
+Je sais enfin à qui distribuer mes dossards. Aux programmes. Le soir venu, j’en aurai peut-être un beaucoup plus rapide, sans avoir la moindre preuve que le modèle qui propose les modifications ait appris quoi que ce soit de nouveau.
 
-Faites brunir la feuille. L’avantage d’être vert me paraît soudain bien moins sûr.
-
-Je peux jouer le même tour au modèle. Hier, je récompensais une prédiction proche de 1. Aujourd’hui, je veux l’utiliser sur une autre île où la réponse est 3. Mon petit pas de 2 à 1,8, dont j’étais si fier, l’en a éloigné.
-
-Voilà pourquoi je veux voir les questions derrière une note. Dans [HELM](https://arxiv.org/abs/2211.09110), des chercheurs ont évalué des modèles de langage dans plusieurs scénarios en mesurant entre autres l’exactitude, la robustesse et l’efficacité. Un modèle peut répondre juste et coûter cher à faire tourner. L’importance de chaque critère dépend de l’usage prévu.
-
-Puis [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/) a posé les deux coléoptères sur mon bureau. D’après Google DeepMind, un modèle de langage entraîné propose des modifications à des programmes. Des tests automatiques évaluent les candidats. Les résultats aident à choisir les programmes qui auront droit à une nouvelle série de variations.
-
-Qui apprend ici ? Pendant cette recherche, la population de programmes évolue. L’apparition d’un meilleur programme me dit peu de chose sur les progrès du modèle qui l’a proposé.
-
-J’aimerais revoir la feuille. Cette fois, c’est le test écrit par un humain. Quelle invention utile échouerait à l’examen ?
+Il me reste une question pour la personne qui a écrit les tests. De quelle couleur sont les feuilles sur votre île ?
 
 *28 décembre 2026 · Correction du lien vers HELM et des explications contradictoires sur la population et l’hérédité. Retrait de comparaisons non étayées sur la vitesse et la robustesse. Les insectes et les chiffres servent d’illustration.*

@@ -1,6 +1,6 @@
 ---
 title: "The Day the Camera Learned to Wait"
-excerpt: "The machine counts birds beautifully. Then the reeds move."
+excerpt: "One squeaky gate is about to earn my marsh a place in the birdwatching guides."
 date: "2026-02-23"
 tags: ["AI","blue-green","ecology"]
 category: "tech"
@@ -8,22 +8,30 @@ topics: ["ai"]
 readTime: 2
 art: "ml-003.webp"
 ---
-My camera is very good at counting birds crossing a strip of sky. Then the reeds move. I fetch a microphone.
+At 6:14 on Sunday morning, a bird last seen in these parts forty years ago returns to the marsh. By 6:16 I’ve mentally organised the welcome party. At 6:20 somebody shuts the gate again and the bird makes exactly the same noise.
 
-A bird calls a hundred times. A computer misses ten calls. I still know the bird is there. Now suppose it mistakes one squeaky gate for a species nobody has seen here in years. One error and my marsh has acquired a new resident.
+A small disaster at my imaginary field station. The camera, trained on the reeds, has brought back some lovely pictures of reeds. So I’ve been relying on a microphone and a program that puts names to bird calls.
 
-[A study of BirdNET](https://onlinelibrary.wiley.com/doi/full/10.1111/ibi.70013) compared 4,224 one-minute recordings from 67 locations. The program gives a detection a score. We decide how high it has to be to count. Give equal weight to catching real calls and avoiding false alarms, and the best setting changes with the question.
+Here’s the awkward part. I might be delighted with that program if I were doing another job with the very same recording.
+
+Suppose a bird sings a hundred times and the machine picks up ninety songs. I’m ten short if I’m studying how often it sings. If all I want is a list of the species present this morning, the eighty-nine correct detections after the first one would be a luxury. A single creak, meanwhile, can add a whole imaginary species to my list.
+
+There’s a dial of sorts on [BirdNET](https://onlinelibrary.wiley.com/doi/full/10.1111/ibi.70013). Each detection comes with a score. Set a low threshold and you let more doubtful calls through. Turn it up and some genuine ones go missing too.
+
+Researchers compared 4,224 one-minute recordings from 67 locations. Giving equal importance to catching the real calls and keeping false alarms out of the results, they found different sweet spots for the two jobs.
 
 |Question|Threshold|
 |---|---|
 |Which calls?|0.1–0.3|
 |Which species live here?|Around 0.5|
 
-These are settings for that study. A score of 0.5 doesn’t mean that half the birds made it onto the list.
+Those are settings that worked well in that comparison. Turning the dial to 0.5 won’t give you half the birds.
 
-Anderson calls the impulse to improve the instrument *Blue*. He calls the habit of paying attention to what is already happening *Green*. I thought I’d need to put the microphone down to do the second job.
+Anderson has a colour for the impulse to improve the instrument, *Blue*, and one for the patience to notice what’s already going on, *Green*. I’d assumed I had to leave the equipment at home to practise the second.
 
-Instead I’ve asked the computer to play me the one call that would change the species list. I’d like to listen for a hinge.
+Now I want to give the machine a new job. When one lonely sound would change the entire species list, play it back to me, with a minute on either side.
+
+I’m listening for footsteps.
 
 ## What changed in this article
 

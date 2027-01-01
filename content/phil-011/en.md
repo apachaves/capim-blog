@@ -1,40 +1,32 @@
 ---
 title: "The Fence and the Nest"
-excerpt: "More nests reach hatching. More nests are abandoned. How can the same fence do both?"
+excerpt: "A chick the colour of sand steps out onto a very large beach. Is this a good day to decide whether the fence worked?"
 date: "2026-12-24"
 tags: ["conservation", "agency", "governance", "developmental biology"]
 category: "nature"
-readTime: 2
+readTime: 3
 art: "phil-011.webp"
 ---
-I was about to write “It worked” in my notebook. Then I noticed I’d left out the parents.
+The photograph I’d put on the cover of the conservation report is terribly easy to choose. A piping plover chick, the colour of sand, has just acquired a very large beach.
 
-A piping plover lays its eggs in a little hollow in the sand. Put wire mesh around it and the birds can still slip through. Some egg thieves can’t.
+Choosing the date for the last page is harder.
 
-In New Jersey, more nests made it to hatching with the mesh. More were abandoned, too.
+The parents lay their eggs in a scrape in the sand. A wire enclosure lets a plover through and keeps some hungry visitors out. In New Jersey, protected nests more often made it to hatching. They were also more often abandoned. Here’s what the estimates look like if we give each beach a hundred nests.
 
-## How can both numbers go up?
+## Where did the other nests go?
 
-A nest can fail in several ways. If enough eggs escape hungry mouths, more nests can succeed even while more are deserted.
+Look at the beach without wire. About 38 nests hatch at least one egg and four are abandoned. That leaves **58 other failures**. An egg taken by a predator, for instance, can disappear while both parents are very much in attendance.
 
-Here’s where my pencil stopped.
+On the beach with wire, the number left over falls to about 26. There’s room for both the additional successful nests and the extra abandoned nests. That settles my arithmetic. It does rather little for my peace of mind.
 
-> A pair that loses eggs may try again. A bird that loses its mate faces a different spring.
+A pair that loses eggs may try again. A bird that loses its mate faces a different spring.
 
-The researchers found lower adult survival among birds that abandoned a nest. They suspected that in some cases a parent had died. An empty nest alone can’t tell us that.
+I wish I could hand the report to [Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) and [Aldo Leopold](https://www.aldoleopold.org/about/the-land-ethic). I imagine Bentham asking where in my sums I’ve allowed for the suffering of a parent. Leopold might ask what’s become of the community of life on this shore, egg thieves included. Neither question can be answered by adding another chick to the photograph.
 
-When the team looked ahead, their model predicted no improvement in the growth of the local plover population with the mesh.
+Over seven years in [New Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554), the researchers found lower adult survival associated with abandonment. They suspected that in some cases a parent had died. An empty nest alone can’t tell you that. Taking the wider effects into account, their model predicted no improvement in local population growth from the enclosures.
 
-Anderson once asked how we might help by removing obstacles. I liked the idea so much I almost forgot that I’d chosen the finish line. I had picked the day the chick hatched.
+Yet in an experiment in the [Northern Great Plains](https://www.usgs.gov/publications/experimental-evaluation-predator-exclosures-nest-chick-and-adult-survival-piping), the advantage extended to chicks surviving to flight, and the team detected no difference in annual adult survival by enclosure status. I’d hate to see a perfectly useful fence taken down in one place on the strength of a report from another.
 
-I’m keeping the photograph. A small bird the colour of sand has just acquired a very large beach.
+Anderson’s [question about helping by clearing obstacles](https://capim.blog/notes/hn-002/) brought me to this beach. I’d been so pleased with the ingenuity of a fence that lets the right bird through that I nearly ended the report on hatching day.
 
-Give [Bentham](https://plato.stanford.edu/entries/bentham/) my notebook and he might ask where I recorded the suffering of a parent. Give it to [Aldo Leopold](https://www.aldoleopold.org/about/the-land-ethic) and he might ask what happened to the community of life on that stretch of sand. Even a perfect count next spring would leave me with a choice about whose losses I was willing to accept.
-
-I’m also leaving a blank line in my notebook for next spring.
-
-Who came back?
-
-*[New Jersey](https://academic.oup.com/condor/article/126/1/duad047/7267554) · [Northern Great Plains](https://www.usgs.gov/publications/experimental-evaluation-predator-exclosures-nest-chick-and-adult-survival-piping)*
-
-Anderson’s [question about removing obstacles](https://capim.blog/notes/hn-002/) brought me to this beach.
+I’m keeping the cover. On the last page I’d like the same stretch of beach next spring, and the names of the birds that came back.

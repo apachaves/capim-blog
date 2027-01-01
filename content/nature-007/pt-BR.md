@@ -1,25 +1,21 @@
 ---
 title: "A formiga que não chegava mais perto"
-excerpt: "Se uma paisagem conhecida deixa de guiar a formiga de volta ao ninho, como saber se ela se esqueceu do caminho?"
+excerpt: "A formiga anda, anda e a paisagem não sai do lugar. O que me espantou foi o jeito que os pesquisadores arrumaram de refrescar a memória dela."
 ---
-Ponha uma formiga do gênero *Myrmecia* em cima de uma bolinha que gira sob as patas dela. Deixe que caminhe na direção de uma paisagem conhecida, ali perto do ninho.
+Você vai a pé pra estação. De longe já dá pra ver o relógio por cima dos telhados. Cinco minutos de caminhada depois, olha de novo. O relógio continua do mesmo tamanhinho, aparecendo o mesmo tantinho acima da mesma chaminé.
 
-Ela anda. A bolinha gira. A paisagem não chega mais perto.
+Se eu visse você parar ali, meio sem saber pra que lado ir, seria justo dizer que esqueceu o caminho da estação?
 
-Depois de um tempo, ela segue com menos firmeza na direção do ninho. Será que esqueceu o caminho?
+Pois arrumaram uma encrenca dessas pra umas formigas-buldogue. A formiga anda em cima de uma bolinha que gira debaixo dos pés dela. A paisagem é aquela que ela conhece bem, que indica o caminho de casa. Exercício ela faz à vontade. Chegar um pouquinho mais perto que é bom, nada.
 
-Quase escrevi que sim. Aí tentei imaginar como distinguir uma formiga que já não reconhece a paisagem de outra pra quem a paisagem deixou de ser uma boa guia. Vistas de cima, as duas talvez desenhassem a mesma linha vacilante.
+[Leo Clement, Cody Freas e Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) viram que, com o passar do tempo, aquela vista ia pesando cada vez menos na direção que as formigas tomavam. O efeito era específico daquela paisagem e ainda dava pra perceber a diferença no dia seguinte.
 
-## O que a bolinha deixa ver
+Agora tape o próximo parágrafo com o dedo e dê um palpite. O que aconteceria se mostrassem à formiga, bem rapidinho, um lugar onde ela nunca pôs os pés?
 
-Numa caminhada comum, a cada poucos passos chega uma notícia. O vão entre dois troncos aumenta. Uma raiz some debaixo do seu nariz. Na bolinha, por mais que você ande, a paisagem pode ficar parada.
+Quando a paisagem de sempre voltou, **voltou também parte da capacidade que ela tinha de orientar a formiga**.
 
-Um passo é um jeito de perguntar ao mundo se o vão já parece maior. A bola deixa a formiga perguntar e mantém a resposta imóvel.
+Se o problema fosse cansaço, até eu teria pensado em dar uma folga à coitada. Mas trocar a vista? Que informação sobre o caminho do formigueiro dela pode haver num lugar que ela nem conhece?
 
-[Leo Clement, Cody Freas e Antoine Wystrach](https://link.springer.com/article/10.1007/s10071-026-02089-7) mediram a influência da vista do ninho na direção que as formigas tomavam. Essa influência foi diminuindo ao longo da caminhada. O efeito era específico daquela vista e ainda dava pra detectá-lo um dia depois.
+Se tivesse sumido de vez a ligação entre aquela paisagem e a direção de casa, ia ser um custo explicar como a visita a um lugar estranho teria ensinado tudo de novo. Faz mais sentido pensar que a lembrança continuou lá e o que variou foi o quanto a formiga se guiava por ela. Ainda queria saber o que essa espiadinha lá fora fez.
 
-Os pesquisadores mostraram às formigas, por um instante, uma paisagem desconhecida. Quando a vista familiar voltou, **recuperou parte da capacidade de orientá-las**.
-
-Se todo vestígio da ligação daquela vista com o ninho tivesse sumido, como é que um vislumbre de outro lugar ensinaria de novo aquele caminho específico? A recuperação faz mais sentido se parte da associação sobreviveu. Quanto sobrou e o que tornou essa lembrança acessível outra vez? É bem mais fácil medir uma curva do que examinar uma memória.
-
-Imaginei um inseto esquecendo uma paisagem. Agora me pergunto se a formiga aprendeu algo bem sensato sobre aquela paisagem específica. Por mais que ela ande, a paisagem se recusa a chegar mais perto.
+Gosto de pensar que a formiga talvez tenha aprendido uma coisa certíssima a respeito daquele lugar. Pode andar o dia inteiro na direção do relógio. Vai perder o trem.

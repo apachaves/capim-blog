@@ -1,26 +1,20 @@
 ---
 title: "A árvore que a gente não conhecia"
-excerpt: "Uma caixa vazia ao lado do nome de uma árvore pode ter dois sentidos. O que acontece quando o programa nos obriga a escolher um?"
+excerpt: "A voluntária queria voltar no inverno pra ver se a árvore perdia as folhas. Pelo relatório que chegou à prefeitura, ela já sabia a resposta."
 ---
-## Uma árvore numa caixinha
+No fim da tarde, uma voluntária volta do parque com duas árvores na cabeça.
 
-Uma voluntária mapeia as árvores de um parque. O formulário pergunta se cada árvore mantém a folhagem o ano inteiro. Uma caixinha espera pela marcação.
+A primeira é velha conhecida. Se duvidar, ela sabe até a semana em que a árvore vai perder as folhas. Uma igual à segunda ela nunca viu. Ficou de voltar no inverno pra dar uma olhada.
 
-Ela sabe que a primeira perde as folhas todo ano. Nunca viu a segunda. Deixa as duas caixas em branco. O programa registra duas respostas iguais.
+No celular, ao lado de “Mantém as folhas o ano inteiro?”, deixou as duas caixinhas em branco. Quando o relatório chega à minha mesa, tenho duas árvores que perdem as folhas e motivo nenhum pra mandar alguém de volta ao parque no inverno.
 
-Pra onde foi a dúvida dela?
+Eu ia escrever sobre a dificuldade de ensinar a um computador o que é uma árvore. No caminho entre o dedo da moça e a tela a gente já perdeu uma parte do que ela sabia.
 
-## O mundo que cabe no programa
+## Onde cabe uma interrogação?
 
-Uma ontologia descreve que tipos de coisa existem num domínio e como se relacionam. O [guia do W3C sobre OWL](https://www.w3.org/TR/owl2-primer/) mostra como formalizar esse conhecimento. Um tipo em programação tem outra tarefa. Ele delimita os valores que podemos usar e as operações que podemos fazer com eles.
+Pra descrever os tipos de coisa que existem num parque e as relações entre elas, dá pra usar uma ontologia. O [guia do W3C sobre OWL](https://www.w3.org/TR/owl2-primer/), uma linguagem pra escrever ontologias, explica uma convenção que bem podia pegar entre o pessoal que faz formulário. Pela chamada *hipótese de mundo aberto*, se ainda não consegui estabelecer que a árvore mantém as folhas o ano inteiro, não posso concluir daí que ela perde as folhas.
 
-O OWL faz uma escolha desconcertante para quem vive de listas. Pela hipótese de mundo aberto, o silêncio sobre as folhas é compatível com várias respostas. Uma lacuna pode sobreviver ao raciocínio. Aí alguém torna o campo obrigatório e a voluntária tem de inventar um fato para ir jantar.
-
-Chamo um tipo de ontologia em miniatura porque escolher os valores permitidos decide quais distinções sobrevivem à viagem do parque até o banco de dados. A comparação tem limites. O compilador pode conferir o formato da observação. Nunca viu a árvore.
-
-## Espaço para uma pergunta
-
-Digamos que o levantamento só distinga folhagem persistente e caduca. Em TypeScript uma [união](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) permite enumerar alternativas. Podemos separar também os casos em que sabemos a resposta daqueles em que ainda há dúvida.
+Do lado da programação, dá pra mexer numa coisa bem pequena. Vamos fazer de conta que só há dois tipos de folhagem no parque. Em TypeScript uma [união](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) permite listar as alternativas. Agora repare que a segunda escolha no código diz respeito ao que a gente sabe.
 
 ```typescript
 type Foliage = "evergreen" | "deciduous";
@@ -34,20 +28,12 @@ function label(o: Observation): string {
 }
 ```
 
-O campo `kind` indica o caso. Depois que a função retorna para o caso desconhecido, [o TypeScript deduz](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) que o caso restante contém um valor de folhagem. Agora dá pra imprimir uma interrogação sem fazer afirmação alguma sobre as folhas.
+A função olha primeiro o campo `kind`. Se a resposta for desconhecida, devolve um ponto de interrogação e encerra o expediente. Dali em diante, [o TypeScript consegue deduzir](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) que há uma informação sobre a folhagem pra consultar. Experimente pôr a última instrução no começo da função. O compilador vai querer saber o que você pretende fazer com a segunda árvore.
 
-## O preço da precisão
+O novo relatório ficou curtinho. Uma árvore que perde as folhas. Uma visita marcada pro inverno.
 
-Imagine contar as árvores de folhas caducas pelas caixas em branco. No nosso pequeno parque, daria duas. Com o novo formulário temos uma árvore de folhas caducas confirmada e uma visita pendente. Um tipo de dado acabou de mudar o trabalho de amanhã.
+Quero levar o formulário de volta ao parque. Já estou até ouvindo uma terceira resposta. “Essa aqui eu sei direitinho o que faz. Vocês é que não puseram a opção.”
 
-E se a voluntária reconhecer outro padrão? “Sei o que vi e a lista de vocês não tem lugar pra isso” é uma terceira situação. Antes de acrescentar doze caixinhas, eu daria a ela espaço para anotações.
-
-## Um documento vivo
-
-[O histórico do projeto](https://capim.blog/post/tech-002/) pode dizer quando acrescentamos a interrogação. Não recupera a informação que o formulário antigo descartou. Para os registros antigos, a resposta honesta talvez seja “já não dá pra saber”.
-
-## Dar nome com cuidado
-
-Eu levaria a próxima versão do formulário ao parque. Pediria à voluntária que me mostrasse a primeira árvore que a fizesse hesitar. Desconfio que o próximo tipo útil começa ali.
+Deixem pelo menos um lápis com ela. Pelo [histórico do programa](https://capim.blog/post/tech-002/) talvez dê pra saber até o dia em que a gente acrescentou a interrogação. Agora, em quais dos quadradinhos vazios do verão passado era pra ter uma?
 
 *26 de dezembro de 2026 · A versão anterior citava um suposto debate em um fórum e indicava um endereço fictício. Retirei essa afirmação e outras atribuições sem respaldo. O levantamento das árvores do parque é fictício.*

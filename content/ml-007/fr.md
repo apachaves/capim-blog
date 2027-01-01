@@ -1,21 +1,23 @@
 ---
 title: "Pouvez-vous prédire mon sixième coup ?"
-excerpt: "Mélangez les pièces derrière les pions. Que sait encore de vous une IA qui joue aux échecs ?"
+excerpt: "Mon professeur d’échecs a deviné dix coups sur dix. Avant de le rétribuer, j’aimerais m’assurer qu’il a regardé l’échiquier."
 ---
-Je cherche un professeur d’échecs. J’ai une exigence un peu embarrassante. Dans six mois, je voudrais qu’il ait plus de mal à prévoir mes erreurs.
+J’ai confié le club d’échecs à un hibou mécanique. Dix parties le premier soir, dix fois le bon pronostic. Il s’agissait de deviner si les Blancs allaient roquer ou jouer un cavalier.
 
-Imaginez un hibou mécanique qui a deviné dix coups en mémorisant les noms sur dix feuilles de partie. Dix sur dix. J’aimerais bien le voir à la onzième.
+Avant de lui régler ses honoraires, regardez le détail des résultats. Puis faites apparaître les prénoms.
 
-J’y ai pensé en lisant les travaux sur [Maia-2](https://arxiv.org/abs/2409.20553), un modèle qui cherche à prévoir le coup d’une personne en fonction de son niveau. Une machine capable de voir un piège huit coups à l’avance a un talent. Celle qui sait dans quel piège je vais tomber en a un autre.
+Lia a toujours roqué. Tom a toujours joué un cavalier. Mon hibou aurait pu passer toute la soirée tourné vers le vestiaire, à surveiller les manteaux.
 
-Quelle part de ce deuxième talent tient à la récitation des ouvertures ?
+Prévoir le coup que jouera une personne est un métier assez particulier pour un programme d’échecs. [Maia-2](https://arxiv.org/abs/2409.20553) tient compte du niveau du joueur. Là où quelqu’un d’aguerri flaire un piège, j’aperçois pour ma part un fou qu’on m’offre très gentiment. Un professeur qui sait à quel moment je vais le prendre a déjà de quoi préparer sa leçon.
 
-Dans une [prépublication de décembre 2026](https://arxiv.org/abs/2612.07598), Maria Rigaki et Sebastian Garcia examinent un modèle plus récent, Maia-3. Ils comparent les coups des mêmes joueurs en ligne aux échecs classiques et aux échecs 960. Dans cette variante, les pièces derrière les pions commencent dans un ordre inhabituel. Quelque part, un fou se réveille avec une excellente raison de demander son chemin.
+Mais comment faire la part de ce qu’il sait des joueurs et de ce qu’il a retenu des ouvertures ? Déplaçons un peu les meubles.
 
-Avant tout entraînement supplémentaire, les grandes versions du modèle faisaient mieux aux échecs classiques et moins bien dans la variante. Une bonne partie de cette inversion se jouait dans les cinq premiers coups de chaque camp, que les évaluations habituelles écartent, selon les auteurs.
+Aux échecs 960, les pièces derrière les pions prennent l’une de 960 dispositions de départ possibles. Dans [une prépublication de décembre 2026](https://arxiv.org/abs/2612.07598), Maria Rigaki et Sebastian Garcia ont comparé les prédictions d’un modèle ultérieur, Maia-3, pour les mêmes joueurs en ligne dans les deux variantes.
 
-Puis, surprise. Une fois entraîné à la variante, le plus grand modèle s’y adaptait particulièrement bien.
+Plus le modèle était grand, mieux il se débrouillait aux échecs classiques et moins il s’en sortait à ses débuts aux échecs 960. Ce renversement se jouait surtout dans les cinq premiers coups de chaque camp. En commençant à noter au sixième, comme le font les évaluations usuelles décrites par les auteurs, on passe à côté d’une bonne partie de l’histoire.
 
-Je propose un autre examen. Accordez dix minutes à la machine pour m’aider à comprendre pourquoi je perds toujours un fou. La semaine prochaine, cachez le piège dans une position inédite. Laissez-moi seul devant l’échiquier.
+J’allais faire une remarque désobligeante sur le bachotage. Puis les modèles ont eu le temps de s’exercer. Avec 256 parties d’entraînement aux échecs 960, le plus grand a fait mieux que le plus petit avec 65 536. Le progrès tenait aussi face à de nouveaux joueurs et à des positions de départ inédites.
 
-Si je le repère, on fête ça. Si la machine a prévu ma gaffe avec une précision exquise, je réclame mes dix minutes.
+Quel hibou engager ? Celui qui me connaît le mieux le lundi ou celui qui apprend le plus vite le mardi, quand je le surprends ?
+
+Une semaine chacun, et puis qu’on me laisse seul devant une manière inédite de perdre un fou. Cette fois, le piège, j’aimerais bien le voir venir moi-même.
