@@ -1,24 +1,28 @@
 ---
 title: "The Rook That Came Home"
-excerpt: "Two photographs, every piece on the same square. In one game White has an extra move. Can you spot it?"
+excerpt: "White has one more legal move on the left. I’m prepared to lend you my glasses, although I doubt they’ll help."
 date: "2026-12-28"
 tags: ["games","memory","player choice"]
 category: "games"
 readTime: 2
 art: "games-008.webp"
 ---
-I have two photographs of a chessboard. White to play. In only one game may the king castle with the rook in the bottom right corner.
+In both games it’s White’s turn. In one of them the white king can move two squares to the right and have the rook hop over him. In the other, playing that move will get you into an argument. How long do you reckon it’ll take you to spot the difference?
 
-I’m happy to lend you my glasses. I could also save you the trouble. I printed the photograph twice.
+I owe you an apology. I used the same picture twice.
 
-In one game a knight went for a walk and came home. In the other, the rook took the walk. Every piece ended up in the same place. Under [the laws of chess](https://handbook.fide.com/chapter/E012023), a rook that has moved loses the right to take part in castling, however promptly it regrets the excursion.
+The games are real enough, in the sense that you can play through both sequences on a board. In A, a white knight goes out and comes home. In B, it’s the rook on the right that takes a little walk. The black pieces politely retrace their steps too. By the time the photographer gets there, nothing is out of place.
 
-A line on the score sheet settles the argument. I thought that was a splendid arrangement until I tried to lend it to a character in [Blake Crouch’s novel Recursion](https://www.penguinrandomhouse.com/books/553713/recursion-by-blake-crouch/9781524759803/).
+But castling, the manoeuvre I described, comes with a clause in [the laws of chess](https://handbook.fide.com/chapter/E012023) that a photograph can’t capture. Once a rook has moved, you can never castle with it again. Even if the poor thing has gone just one square and immediately thought better of it.
 
-Imagine waking up with detailed memories of a life nobody else remembers you living. Here’s my own small version of that predicament. Somewhere in those years is a person you loved. You can describe their kitchen, their laugh, the sound the cupboard made when it caught on the floor.
+I like how little history we have to carry around to settle this dispute. For that particular rook a single yes or no will do. If I’m writing a chess program, I can forget what possessed you to move it. I can even forget where it went.
 
-I can show you the records. You never shared an address. I am beginning to suspect that this will be of very little comfort.
+I’d been rather pleased with this economy until I started thinking about the predicament at the heart of [Blake Crouch’s *Recursion*](https://www.penguinrandomhouse.com/books/553713/recursion-by-blake-crouch/9781524759803/). What would you do with detailed memories of a life the world insists you never lived?
 
-The score sheet is powerful because two players have agreed in advance to let it settle what they can do next. Who agreed to let it settle what you can grieve?
+Here’s a small, domestic version of my own. You miss somebody. You can draw the kitchen you shared, right down to the little arc worn into the floor by a cupboard door. I’ve checked the records. The two of you never lived at the same address.
 
-I’ll put my glasses away. I think I’d like to hear about the kitchen.
+Suppose I could establish beyond doubt that the records were right. I’d have answered a perfectly good question about a tenancy. I’d be a fool to think I’d established whether you had anybody to miss.
+
+At the chessboard we agreed in advance which scraps of the past would be allowed to matter. It’s an extraordinary privilege, when you think about it, to be able to make a list that short.
+
+Was it the cupboard under the sink? I’ve been trying to picture the kitchen.

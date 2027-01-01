@@ -1,36 +1,32 @@
 ---
 title: "Você ouviu o sino?"
-excerpt: "Você pode tocar o sino ou ficar quieto. A balsa parte de qualquer jeito. Sua escolha fez diferença?"
+excerpt: "Tocar o sino do porto é por minha conta. Já o aceno de despedida, o jogo resolveu dar por mim. Justo hoje que a gente brigou."
 ---
-Assim que perco o controle da minha personagem, ela faz uma coisa que eu nunca faria. Acena.
+Até hoje estou tentando entender por que, de tudo o que um jogo já me obrigou a fazer, o que mais me incomodou foi um gesto tão educado.
 
-Vou inventar um jogo pra você. Sua irmã decidiu ir embora da ilha. Você prometeu tocar o sino do porto se chegasse a tempo ao cais. Ela vai estar lá embaixo com as malas. Vai saber que você veio.
+Dar tchau.
 
-No pé da ladeira, aparece um botãozinho de latão na tela. **Tocar o sino.**
+Explico. No jogo que inventei, minha irmã vai embora da ilha. A gente brigou e a conversa ficou pela metade. Como ela vai viajar lá embaixo, junto da bagagem, prometi que, se chegasse a tempo de me despedir, tocaria o sino do cais. Pelo menos ela ia saber que eu tinha ido.
 
-Eu aperto. O sino toca. O botão some, solto o controle e minha personagem acena para uma janelinha redonda. A balsa vai embora.
+Chego esbaforido. Aparece um botãozinho de latão no canto da tela. Aperto, o sino toca e aí começa a cena de despedida. A câmera vai se afastando e lá estou eu, que até agora há pouco mandava nos meus movimentos, todo sorridente, dando tchau pra uma janelinha vazia.
 
-Carrego a partida de novo. Desta vez, espero. Nada de sino. Mesmo aceno. Mesma balsa.
+Volto ao começo e deixo o botão sumir sem fazer nada. Dessa vez, silêncio absoluto. E lá vai o abestado dar tchau de novo.
 
-## Uma pequena reclamação sobre o final
+## Rascunho de uma reclamação
 
-Eu já ia escrever uma carta bem malcriada a quem fez o jogo, reclamando das falsas escolhas, quando me lembrei do que tinha prometido à minha irmã.
+A primeira coisa que escrevi pro autor do jogo foi que eu queria dois finais. Custava fazer a balsa dar meia-volta quando tocasse o sino?
 
-Nunca prometi parar o barco.
+Fiquei até meio sem graça depois que li. Minha irmã arrumou a mala, comprou passagem, resolveu ir embora. Prometi avisar que tinha chegado. Em que hora foi que eu ganhei o direito de cancelar a viagem dela?
 
-Gosto de uma palavra para esse instante entre jogar e assistir. *Liminar* vem de limiar, a soleira da porta. Do meu lado, eu podia cumprir uma promessa. Do outro, já não conseguia nem manter a mão no bolso.
+Pra mim, bastava um cartão-postal no capítulo seguinte. Se eu tocasse o sino, vinha escrito “Eu ouvi”. Se não tocasse, “Deu tempo de você chegar?”. Sei bem qual dos dois ia me dar mais trabalho pra responder.
 
-Imagine que, no capítulo seguinte, chega um cartão-postal. Numa versão, minha irmã escreve “Ouvi o sino”. Na outra, pergunta “Deu tempo de chegar?”
+Já estava satisfeito com a solução quando me lembrei da Helly, no [quarto episódio de *Ruptura*](https://tv.apple.com/us/episode/the-you-you-are/umc.cmc.2juexqckb67v0zn5e6vrcgdua). Ela quer se encontrar com a mulher que sai do escritório no fim do expediente. As duas dividem o mesmo corpo, só que cada uma tem as próprias lembranças. Já imaginou pedir demissão e descobrir que a pessoa que pode recusar o pedido é você mesmo, depois que bate o ponto?
 
-A travessia é a mesma. Já a próxima carta que devo a ela acaba de mudar.
+Manda agora pra Helly um cartão dizendo “Eu ouvi”. Resolveu o quê?
 
-Existe uma versão bem mais arrepiante desse sino no [quarto episódio de Ruptura](https://tv.apple.com/us/episode/the-you-you-are/umc.cmc.2juexqckb67v0zn5e6vrcgdua). Helly quer encontrar a mulher que pode ir embora do escritório. As duas dividem um corpo. As lembranças do trabalho e as do mundo lá fora ficam separadas. Tente escrever um pedido de demissão quando a pessoa que pode recusá-lo é você.
+No cais, o que eu queria era poder dar um recado à minha irmã. No escritório, eu ia querer poder decidir se amanhã cedo vão levar o meu corpo de volta pra lá. Um botão que manda recados resolve lindamente o primeiro problema. No segundo, chega a ser deboche.
 
-Uma mensagem consegue atravessar essa fronteira. O que valeria como resposta? Um aceno da outra margem bastaria para minha irmã. Duvido que Helly se contentasse com isso. Ela precisa poder mudar o que vai acontecer amanhã de manhã.
-
-Foi o que me escapou quando contei os botões. Um pode me dar voz. Outro pode dar a quem escuta um motivo para me levar a sério.
-
-Aliás, ainda vou escrever a quem fez o jogo. Quero meu aceno de volta.
+Risquei da carta a parte dos dois finais. A do tchau ficou. A gente brigou, poxa. Quero ter o direito de ficar ali com as patas nos bolsos.
 
 ## O que mudou neste artigo
 

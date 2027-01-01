@@ -1,34 +1,28 @@
 ---
 title: "A cadeira da capivara"
-excerpt: "A cidade reserva uma cadeira para uma capivara. No meio da reunião, reparo que a cadeira está seca."
+excerpt: "Consta em ata que a capivara não fez nenhuma objeção à obra. Gostaria de registrar que, na hora da votação, ela estava dentro do rio."
 ---
-A câmara municipal pôs uma cadeira a mais para a capivara. Alguém até encheu um copo d’água.
+Tenho uma ressalva a fazer à ata da última reunião da Câmara. No trecho que trata da construção de uma pista de caminhada na beira do rio, consta que a capivara não levantou nenhuma objeção ao projeto.
 
-É uma fábula. Posso dar direito a voto a uma capivara. Fazer a bichinha comparecer a uma reunião às duas e meia da tarde numa sala sem lama já é outra história.
+Na hora da votação, a capivara estava dentro do rio.
 
-A cidade quer uma trilha à beira do rio. O caminho mais curto corta a única descida suave até a água. Um vereador aponta para a cadeira vazia.
+Nessa fábula, fiz questão de dar à bicha direito a voto. A Câmara providenciou uma cadeira na mesa e, numa gentileza que me comoveu, um copo d’água. Duas e meia da tarde, debaixo daquele calor, quem disse que a capivara saiu do banho? Aprovaram a obra por unanimidade.
 
-“Alguma objeção?”
+Eu ia aproveitar a deixa pra tirar um sarro dos vereadores. Só que a minha ideia, pensando bem, esbarrava num problema bem parecido.
 
-## Para além do especismo
+Quem eu chamaria pra falar pelas capivaras era a dona da barraca que abre cedinho na beira do rio. Ela vê o bando descer todo santo dia. Com um lápis e dez minutos de conversa, mostrava na planta que a pista ia cortar o único trecho de barranco por onde dá pra descer sem escorregar. Era bem capaz de convencer o pessoal a fazer a pista mais pra cima.
 
-Eu achava que a generosidade da história estava no convite. Aí reparei no capricho com que a câmara tinha organizado o silêncio.
+Até aí, uma beleza. Se os vereadores estivessem enganados, a dona da barraca tinha como avisar. E se a enganada fosse ela? Como é que as capivaras iam avisar a dona da barraca?
 
-Imagine que uma mulher que passa as manhãs à beira do rio se ofereça para falar pelos bichos. Ela já os viu usar aquela descida. Traz desenhos. A câmara muda a trilha para um pouco mais acima.
+Digamos que, com a mudança, o pessoal passe a levar os cachorros pra passear bem debaixo das árvores onde o bando dorme depois do almoço. Meio-dia a nossa representante já fechou a barraca e foi pra casa. Ainda corre o risco de achar uma maravilha a grama estar crescendo de novo naquele pedaço.
 
-Gosto dela. Confio mais nela do que na cadeira. E ela pode estar enganada.
+[Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) queria saber se o bicho era capaz de sofrer. Já é uma boa razão pra gente prestar atenção na cachorrada. Com [Martha Nussbaum](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517), eu me perguntaria também o que sobrou de espaço pra capivara levar uma vida de capivara. Uma cerca bem-feita pode deixá-la a salvo dos cachorros e, de quebra, impedir que chegue à água e ao resto do bando.
 
-Talvez os bichos descessem por ali por causa do sossego. Talvez a trilha nova leve cachorros justamente ao lugar onde costumavam descansar. Numa fábula eu poderia fazer a capivara escrever uma carta desaforada. Fora da fábula, teríamos de voltar lá para olhar.
+A essa altura, uma vizinha que usa cadeira de rodas pediu a palavra. Ela também depende daquela descida. Sugeriu marcar o caminho no chão, experimentar o trajeto com ela e pagar alguém pra voltar depois do almoço e ver como anda a sesta das capivaras.
 
-Eu marcaria um segundo encontro com a mulher e reservaria algum dinheiro para mudar a trilha de novo. Também perguntaria quem mais usa a descida. Talvez seja o único acesso ao rio para um vizinho em cadeira de rodas.
+Por mim, aprovado. Só deixaria uma verba reservada pra mudar a pista de lugar depois do teste. Já pensou a gente descobrir direitinho onde foi que errou e ter gasto até o último centavo fazendo o erro durar pra sempre?
 
-[Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) pergunta se o animal pode sofrer. Vamos mostrar a ele um cercado tranquilo com comida, sombra e nenhum cachorro. Agora convidemos [Martha Nussbaum](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517), que pergunta de quais oportunidades um animal precisa para viver uma vida própria de sua espécie. Onde uma capivara pode nadar? Ao lado de quem pode escolher se sentar?
-
-Imagino o conselho registrando com orgulho que ninguém foi mordido neste verão. Também imagino um portão que manteve o bando inteiro longe do rio. Precisamos de uma ata detalhada o suficiente para distinguir esses dois sucessos.
-
-Quando a reunião acaba, a água no copo está morna. Alguém vai levá-la ao rio.
-
-Eu preferia que levassem a ata.
+Pra próxima reunião, sugiro terça, bem cedinho, na barraca. Tragam a ata. Água tem.
 
 ## O que mudou neste artigo
 

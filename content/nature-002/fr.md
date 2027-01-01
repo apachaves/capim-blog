@@ -1,20 +1,22 @@
 ---
 title: "Un col pour un étang dangereux"
-excerpt: "Une puce d’eau porte des dents là où je n’aurais jamais pensé à chercher."
+excerpt: "Une puce d’eau peut se faire pousser des dents sur la nuque. Combien lui coûte cette faculté les années où tout va bien ?"
 ---
-Je regardais du mauvais côté de la bouche. J’aurais même pu oublier la bouche.
+À quoi bon attendre que le danger se manifeste pour se protéger ? La question me tracasse depuis que j’ai découvert les dents que certaines puces d’eau portent sur la nuque.
 
-Les jeunes puces d’eau de l’espèce *Daphnia pulex* peuvent développer de petites pointes derrière la tête. On les appelle des dents cervicales. Un signal chimique émis par des larves de moucherons prédateurs peut faire la différence.
+La jeune *Daphnia pulex* doit ce curieux collier à un renseignement qui lui parvient par l’eau de la mare. Les larves d’un moucheron qui fait volontiers son repas de daphnies libèrent des substances auxquelles le petit crustacé est sensible. En leur présence, des pointes peuvent se former à l’arrière de la tête.
 
-[Chez les animaux étudiés ici](https://pubmed.ncbi.nlm.nih.gov/28306785/), la réponse était la plus forte au deuxième stade juvénile. Même une minuscule armure a sa saison.
+Encore faut-il regarder au bon moment. La daphnie grandit par mues successives. [Chez les animaux étudiés ici](https://pubmed.ncbi.nlm.nih.gov/28306785/), c’est au deuxième stade juvénile que les pointes sont le plus développées. Or, à cette taille, une daphnie à la nuque lisse est particulièrement vulnérable.
 
-Imaginez deux jeunes génétiquement identiques. L’un rencontre le signal et développe des dents bien visibles. Chez l’autre, dans une eau plus tranquille, on les distingue à peine. Cette capacité à se développer différemment selon le milieu s’appelle la *plasticité phénotypique*.
+L’explication paraît toute trouvée. Fabriquer une armure coûte cher, autant s’en passer quand on peut. Seulement, il faudrait aussi savoir ce que coûte la possibilité de s’en passer.
 
-J’ai envie de dire que l’étang a écrit un avertissement sur l’animal. J’oublierais alors cette merveille. L’animal avait déjà de quoi le lire.
+Prenons deux lignées imaginaires, dans une mare sans prédateur. Toutes les nuques sont lisses. Dans une seule des deux lignées, pourtant, les petits sauraient réagir à l’arrivée du moucheron. Si cette lignée avait un peu moins de descendants, on pourrait se demander ce que lui coûte l’entretien d’un atelier qui, cette année-là, n’aura pas produit le moindre collier.
 
-Je m’attendais à une facture pour cette souplesse. [Scheiner et Berrigan](https://pubmed.ncbi.nlm.nih.gov/28568340/) l’ont cherchée chez les daphnies. Ils ont rapproché les variations de taille et de forme des mesures de croissance et de reproduction. Ils ont trouvé peu de traces des coûts recherchés. Leurs mesures ne donnaient pas le prix de chaque dent.
+[Samuel Scheiner et David Berrigan](https://pubmed.ncbi.nlm.nih.gov/28568340/) ont cherché à distinguer ces deux dépenses chez la daphnie. Ils ont examiné, entre autres, la hauteur du corps et la longueur de l’épine caudale des jeunes, puis cherché dans la croissance et la fécondité des adultes la trace d’un éventuel sacrifice. Ils en ont trouvé bien peu, dans un cas comme dans l’autre.
 
-Dans [une étude plus récente](https://pubmed.ncbi.nlm.nih.gov/42729709/), quand la nourriture manquait, une évolution coordonnée de plusieurs caractères allait de pair avec une plus grande souplesse. Et si le moyen le plus économique de changer une chose était d’en changer plusieurs ?
+J’avais d’ailleurs fait mes comptes pièce par pièce. Or, [dans une étude portant sur cinq lignées](https://pubmed.ncbi.nlm.nih.gov/42729709/), quand la nourriture venait à manquer, les animaux dont les caractères variaient le plus étroitement de concert étaient aussi, en général, les plus aptes à changer selon le milieu. C’est cette souplesse qu’on appelle la plasticité phénotypique.
+
+Moi qui voyais dans la solidarité des pièces une contrainte, je me demande si elle ne donne pas justement au tailleur une jolie marge de manœuvre.
 
 ## Pourquoi cette révision ?
 

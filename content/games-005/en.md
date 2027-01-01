@@ -1,42 +1,32 @@
 ---
 title: "Which Road to the Ferry?"
-excerpt: "Two roads lead to the same ferry. Does it matter which one you take if someone remembers who walked with you?"
+excerpt: "Two players catch the same ferry. Only one knows why the old man has bought a return ticket."
 date: "2026-02-24"
 tags: ["games", "narrative", "ethics", "player-choice"]
 category: "games"
-readTime: 3
+readTime: 2
 art: "games-005.webp"
 ---
-## Both roads lead to the ferry
+I’m going to spoil the ending of a game I’ve just invented. You catch the last ferry.
 
-Imagine a game in which you can take the shortcut to the river or walk the long way with an old neighbour. Whichever you choose, you catch the last ferry. The same sun sinks into the water. The same credits roll.
+At the top of the hill an elderly neighbour starts to tell you about the day he left the island as a boy. Halfway through his story you reach a fork. The steps are quicker. Your neighbour prefers the winding road. Go with him and he’ll finish the story. Take the steps and you’ll have time to buy a bun at the quay.
 
-You feel cheated. I owe you a question before I rewrite the ending. What did I promise you could change?
+You’ll both be on deck when the sun sets. I can even use the same picture for the closing credits.
 
-## A fork in the story
+If you’re wondering whether I’ve cheated you out of a proper choice, take a look at [inkle’s little workshop for writing interactive stories](https://www.inklestudios.com/ink/web-tutorial/). Try sending two passages back to the same line of text. Here’s the line I’d use.
 
-In [inkle’s introduction to interactive fiction](https://www.inklestudios.com/ink/web-tutorial/), you can try writing a story that branches when a reader makes a choice. Draw the branches on paper and join them at the ferry. From the last scene alone, the two routes look identical.
+*He takes a return ticket out of his pocket and smooths it on his knee.*
 
-Now suppose the neighbour has been trying to tell you why he left the island as a boy. The long walk gives him time to finish. The shortcut leaves you with half a story.
+On the long road you learned that when he left, his mother had scraped together just enough for the fare out. He’d promised himself that if he ever came back he’d buy a return, even if he meant to stay. You’ve just watched a man keep a promise to a small boy.
 
-You have changed what you know about the man sitting beside you. For a game about friendship, that could be the whole point. For a game that promised you could decide whether the boat sailed, I would still owe you an apology.
+On the steps you bought a bun. It’s still warm. I refuse to apologise for the bun. But if he turns to you now and asks whether you’re on your way home, I wonder how long you’ll take to answer him on each of those two crossings.
 
-## How much did the writer decide?
+What I owe you depends on the promise *I* made. If the box said you could decide whether the ferry sailed, you deserve your money back. If it said you could get to know a stranger, I think we’re even. Except that I’ve quietly made listening cost you something, and you might quite reasonably ask why the old man couldn’t tell his story over a bun.
 
-I could write every line of that conversation. I could also give the neighbour a walking speed, a destination and a few things he wants to say, then let the length of your shared walk determine what you hear. In the second version even I might be surprised when he trails off.
+[Jesper Juul](https://www.jesperjuul.net/text/gameplayerworld/) points out that players can negotiate what a game costs them outside the game. You and a friend can agree the loser pays for lunch. You can also spend lunch arguing about a choice neither of you expected to care about.
 
-Either way, I chose to make listening cost time. That little decision gives the game a view about friendship before you touch the controls.
+Consider [Overboard!](https://www.inklestudios.com/press/overboard/). A passenger has gone overboard, the ship docks in eight hours and you’re playing the murderer. Try one voyage finding out just what a witness saw. Try another seeing what you can do to his reputation so nobody believes him.
 
-## What follows us off the boat?
-
-[Jesper Juul](https://www.jesperjuul.net/text/gameplayerworld/) describes how people can negotiate the consequences a game has outside play. Think of two friends deciding whether the loser buys lunch. Within the story I can make the neighbour forgive you. I have much less say over what you and your friend argue about at lunch.
-
-I’d hesitate to judge someone’s character from a single choice. Perhaps you took the shortcut to see whether I had bothered to write the other road. I rather hope you did.
-
-In [Overboard!](https://www.inklestudios.com/press/overboard/) the ship will dock in eight hours. I know exactly who committed the murder. I’m playing her.
-
-Try the voyage twice. Spend the first crossing piecing together what a witness saw. Spend the second making sure nobody believes him. You could arrive at precisely the same port, free to walk down the gangway both times.
-
-When I was a passenger, I wanted to know where the boat was going. As a witness, I’d like to know who gets to tell the story when we arrive.
+I can imagine going ashore a free woman both times. On the second crossing I’m afraid I’d have a good deal more to explain to my lunch companion.
 
 *26 December 2026 · Replaced unverified reports of a game release, a study and a panel with a fictional example and documented sources.*

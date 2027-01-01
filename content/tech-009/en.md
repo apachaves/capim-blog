@@ -1,6 +1,6 @@
 ---
 title: "How a River Learns the News"
-excerpt: "Voyager 1 was still listening. Why couldn’t we understand the reply?"
+excerpt: "A frog waits for a light on the river. A team on Earth waits for a spacecraft to answer. What exactly would count as good news?"
 date: "2026-02-23"
 tags: ["distributed-systems","networks","technology"]
 category: "tech"
@@ -8,23 +8,33 @@ topics: ["engineering", "math"]
 readTime: 2
 art: "tech-009.webp"
 ---
-On 18 April 2024 a team on Earth sent a repair to Voyager 1. Then they had time to go home, sleep, come back to work, go home again and worry quite a bit.
+The first frog lights a lantern. Downstream, a second frog sees the light and lights her own. A third, then a fourth. By nightfall everybody on the river knows the ferry is running.
 
-At that distance [a radio signal took about 22½ hours each way](https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/).
+Everybody except the first frog is delighted with this arrangement.
+
+Her daughter was supposed to catch that ferry.
+
+I thought of giving the daughter a lantern to flash back upstream. Then I spent a little time reading about a radio conversation in which the interval between a question and its answer was long enough to make everybody think quite hard about what the reply would mean.
+
+## A long weekend on Earth
+
+On 18 April 2024 a team at NASA sent new instructions to Voyager 1. At the time [the radio signal needed about 22½ hours each way](https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/). Even an immediate reply would take nearly two days to reach the people who’d asked the question.
 
 |April 2024|Signal|
 |---|---|
 |18|Repair sent|
 |20|Readable engineering data|
 
-For five months the team had been in a peculiar position. They could tell the spacecraft was still receiving commands. What came back had become unreadable. A failing part of an onboard computer had disrupted the job of packing up the data for the journey home.
+For five months the team had known something oddly reassuring and quite maddening. The spacecraft could still receive commands. It was sending signals back. The team couldn’t make sense of the data in them.
 
-On 20 April the team could read the spacecraft’s engineering reports again. The science data were a separate job.
+Part of the memory in an onboard computer had failed. Among the casualties was code responsible for packaging information about the spacecraft’s own health. The engineers found room to put that code elsewhere. On 20 April they could finally read the engineering reports again. Getting the science data back was another job.
 
-I keep thinking about four frogs on a riverbank. Each lights a lantern when it sees the light upstream. Pretty soon the whole river knows the ferry is running. The first frog is still standing there wondering whether her daughter got the message.
+The distinction I like here is between hearing a voice, understanding a sentence and learning the thing you wanted to know.
 
-Computers sometimes spread news by talking to different neighbours in turn. [Amazon’s original Dynamo system](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) used a version of that idea to share news about membership. You can make news travel wonderfully well that way and still leave a particular sender waiting.
+## Back on the river
 
-I gave the daughter a lantern. Then I took it back. A light might tell her mother that she’d seen the message. Her mother wanted to know she’d caught the ferry.
+There’s a family of techniques in distributed computing with the charming name of *gossip*. In [Amazon’s original Dynamo system](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf), machines periodically exchanged information about which machines belonged to the group. News could spread without the first machine having to tell every other one personally.
 
-Ask her to light it when she steps aboard.
+I’d keep the chain of lanterns. It’s a splendid way to tell people about the ferry. But my proposed return signal could leave the first frog worrying all night. A flash as soon as her daughter sees the light would tell her that the news got through.
+
+I’d ask the daughter to wait until she’s on the boat.

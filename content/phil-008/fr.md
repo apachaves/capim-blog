@@ -1,41 +1,31 @@
 ---
 title: "Le livre que personne n’empruntait"
-excerpt: "Une bibliothèque installe un système de recommandation. Un an plus tard, le code est inchangé et les rayons ont changé. Que faut-il examiner ?"
+excerpt: "Personne n’a emprunté le petit livre bleu depuis un an. J’ai jusqu’à vendredi pour convaincre la bibliothécaire de lui laisser une chance."
 ---
-## Le livre que personne n’a emprunté
+La bibliothécaire m’accorde jusqu’à vendredi. Si je ne lui donne pas une bonne raison de garder ce mince recueil de poésie, il faudra faire de la place pour les nouveautés qui arrivent lundi. En un an, personne ne l’a emprunté.
 
-Imaginez une bibliothèque où un écran à l’entrée recommande cinq livres. Chaque lundi, un petit recueil de poésie bleu attend sur la tablette du bas. Chaque vendredi, il est encore là.
+J’ai fait valoir que le bleu de la couverture était ravissant. La bibliothécaire, qui me connaît, attend un deuxième argument.
 
-À la fin de l’année, la bibliothécaire doit faire de la place. Elle consulte les prêts. Le livre bleu n’est jamais sorti. Le garderiez-vous ?
+À l’entrée de cette bibliothèque imaginaire, un écran recommande chaque matin cinq livres en s’appuyant sur les emprunts passés. À la mise en service, on a vérifié les chiffres, refait les calculs, comparé le résultat aux titres affichés. Un an plus tard, on pourrait recommencer. Le programme n’a pas bougé.
 
-## Qu’est-ce qui reste identique ?
+En revanche, pour que les cinq mêmes titres continuent de s’afficher, que de monde il faut mettre à contribution !
 
-On peut décrire le système de recommandation en énumérant ses éléments. Un programme, un catalogue, un écran. On peut les examiner un à un et revenir dans un an vérifier que chacun fonctionne encore.
+C’est une drôle d’habitude que j’ai prise en m’intéressant à [la philosophie du processus](https://plato.stanford.edu/entries/process-philosophy/). Chez Alfred North Whitehead, les événements et les relations qu’ils entretiennent jouent un rôle fondamental. Essayez de décrire ainsi un succès de librairie. Il faut qu’un lecteur passe devant l’écran, remarque une couverture, aille chercher le livre et le fasse enregistrer au comptoir. Le lendemain matin, voilà le programme un peu plus sûr de lui. Ce livre plaît.
 
-La [philosophie du processus](https://plato.stanford.edu/entries/process-philosophy/) invite à commencer par une autre question. Que faut-il continuer à faire pour qu’une régularité persiste ? Pour Alfred North Whitehead, les événements et leurs relations sont fondamentaux. Cette idée m’intéresse ici parce que même une liste de favoris remarquablement stable peut demander beaucoup d’activité quotidienne pour se maintenir.
+Pendant ce temps, mon recueil bleu attend son heure, trois rayons plus bas que le regard des passants.
 
-## Comment une prévision se fabrique un passé
+## Un sursis de six semaines
 
-Supposons que le programme estime la demande à partir des prêts antérieurs. On remarque un livre recommandé. Quelqu’un l’emprunte. Le prêt devient une raison de le recommander à nouveau. Le petit livre bleu n’a jamais eu droit à ces présentations.
+[Juan Perdomo et ses collègues](https://arxiv.org/abs/2002.06673) parlent de *prédiction performative* lorsque les décisions prises à la lumière d’une prévision peuvent modifier ce qu’on cherche à prévoir. Dans ma bibliothèque, le système est admirablement placé pour contribuer au succès d’un ouvrage, puis se féliciter d’avoir su déceler la demande.
 
-[Perdomo et ses collègues](https://arxiv.org/abs/2002.06673) qualifient une prédiction de *performative* quand les décisions qu’elle inspire peuvent influencer le résultat qu’elle annonce. J’ai inventé la bibliothèque. Sa règle peut rester fixe pendant que ses effets s’accumulent dans les registres qu’elle consulte.
+La bibliothécaire me fait observer que les poèmes sont peut-être épouvantables. Je dois reconnaître qu’au vu des chiffres, rien n’exclut qu’une bonne centaine de lecteurs aient ouvert ce livre et l’aient reposé en frissonnant.
 
-## Une objection légitime
+Je propose de tirer au sort, parmi les ouvrages peu empruntés, quelques titres qui auront droit à l’écran. On notera le nombre de passages de chacun. Si, au bout de six semaines, à visibilité comparable, personne ne veut toujours de mon recueil, j’aurai perdu le plus solide de mes arguments.
 
-Peut-être que les lecteurs n’aiment tout simplement pas la poésie. Je vous ai donné une explication compatible avec les faits. Il me reste à vous donner une raison de la préférer.
+Et si quelqu’un l’emprunte dès le premier jour ? Je me vois déjà annonçant qu’on a révélé un goût pour la poésie qui existait depuis toujours.
 
-Je réserverais à tour de rôle quelques places à l’écran à des titres peu visibles et je noterais leurs apparitions. Si, à visibilité comparable, le livre bleu suscitait toujours aussi peu d’intérêt, je serais moins convaincu que son invisibilité expliquait son sort. Même alors, un prêt nous dirait bien peu de ce qu’un poème a représenté pour quelqu’un.
+J’en toucherais bien un mot à [Héraclite, celui du fleuve](https://plato.stanford.edu/entries/process-philosophy/). Lundi matin, une passante lit un vers à l’écran. Elle y repense tout l’après-midi. Mardi, elle revient chercher la suite. À quel moment a-t-elle commencé à avoir envie de ce livre ?
 
-## Qui peut demander un nouvel examen ?
-
-Le jour de l’ouverture, on peut vérifier que le programme compte juste. Quelques mois plus tard, j’aimerais savoir quels auteurs ont disparu de l’écran et qui peut demander qu’on réexamine un titre avant de le retirer de la collection.
-
-[Héraclite et son fleuve](https://plato.stanford.edu/entries/process-philosophy/) me suggèrent une expérience. Gardez la bibliothèque, le public et les livres. Pendant une semaine, tirez au sort les titres à l’écran. Si un ouvrage délaissé trouve enfin preneuse, quand l’intérêt de cette lectrice a-t-il commencé ?
-
-La bibliothécaire cherche la date du prêt. Whitehead me fait penser au moment où la couverture a attiré le regard de la lectrice.
-
-## Une place sur l’étagère
-
-Je garderais le livre bleu pour un tour de plus. Sur la fiche, à l’intérieur de la couverture, j’inscrirais la date du prochain examen et le nom de la personne qui a accepté de revenir. C’est avec ce nom que commence pour moi une éthique du processus.
+La bibliothécaire m’accorde mes six semaines et un deuxième rendez-vous. À une condition. D’ici vendredi, il faut que j’aie lu les poèmes.
 
 *26 décembre 2026 · Une source philosophique et un article de recherche remplacent des références non vérifiées à des conférences et publications. La bibliothèque est une expérience de pensée.*

@@ -1,23 +1,21 @@
 ---
 title: "Quel portrait pour le guide de terrain ?"
-excerpt: "L’illustrateur a dessiné deux animaux différents. La rédaction n’a de place que pour un."
+excerpt: "L’été et l’hiver ont chacun leur portrait de la daphnie. Comment s’y prendre pour reconnaître celle du mois d’avril ?"
 ---
-Ma rédactrice en chef veut le portrait d’une puce d’eau typique. Je lui envoie deux dessins et une petite charnière en laiton.
+J’ai une pensée pour l’amateur d’oiseaux dont le premier guide ne représentait, à chaque page, qu’un superbe mâle en plumage nuptial. Le jour où il a croisé une femelle, il a dû racheter un livre.
 
-Dans [une étude ancienne sur les daphnies](https://pubmed.ncbi.nlm.nih.gov/28311015/), des animaux d’une même lignée génétique ont pris des formes différentes selon les conditions saisonnières. J’ai dessiné les deux. Soulevez l’animal d’hiver, vous découvrez celui d’été.
+Or je dispose d’une page pour représenter la daphnie, ce minuscule crustacé d’eau douce. Voulez-vous celle de l’été ou celle de l’hiver ?
 
-Ma rédactrice aimerait savoir si la charnière est indispensable.
+Dès 1984, [des chercheurs](https://pubmed.ncbi.nlm.nih.gov/28311015/) ont comparé des daphnies de deux populations en reproduisant au laboratoire la température et la durée du jour propres à chaque saison. Au sein d’une même lignée, la silhouette pouvait varier selon la saison qu’on lui avait préparée.
 
-Je crains de venir d’en commander cinq autres.
+Je voyais déjà la page, avec une petite charnière en laiton. On soulève l’été, on découvre l’hiver. Seulement, mon lecteur risque fort d’aller à la mare en avril.
 
-Dans [une étude de 2026](https://pubmed.ncbi.nlm.nih.gov/42729709/), Xiaofei Tian, Wenping Feng et Xiumei Zhang ont comparé cinq lignées génétiques de puces d’eau dans six combinaisons de température et de ressources alimentaires. Ils ont mesuré la longueur du corps et l’activité de cinq enzymes digestives.
+Il existe une manière assez ingénieuse de faire le portrait d’une daphnie sans dessiner la moindre patte. Choisissez un caractère, la longueur du corps par exemple. Pour chaque température, reportez sur une feuille la longueur moyenne des individus d’une même lignée. En suivant les points du regard, vous découvrez comment, pour un génotype donné, ce caractère varie selon le milieu. Les biologistes parlent de *norme de réaction*.
 
-Voici le pari que j’aurais perdu. Si plusieurs caractéristiques d’un corps tendent à varier ensemble, je m’attendrais à ce que l’animal ait moins de latitude pour s’adapter. Essayez donc de plier un seul doigt dans une moufle.
+Entre les points, le crayon court un peu vite. Il lui est très facile d’aller en ligne droite de janvier à juillet. La daphnie, elle, ne s’y est jamais engagée.
 
-Quand la nourriture se faisait rare, des liens plus étroits entre les caractères allaient de pair avec une plus grande capacité de changement. Imaginez les doigts se refermant sur l’anse d’une tasse. Parfois, le mouvement devient possible parce qu’ils bougent ensemble.
+Et puis il y a la faim. [Xiaofei Tian, Wenping Feng et Xiumei Zhang](https://pubmed.ncbi.nlm.nih.gov/42729709/) ont comparé cinq lignées dans six situations combinant température et abondance de nourriture. Ils ont mesuré la longueur du corps et l’activité de cinq enzymes digestives. Les relations mêmes entre ces différents caractères se réorganisaient selon la lignée et les conditions du milieu.
 
-C’est une association observée dans certaines conditions. Reste à comprendre comment ces changements se coordonnent et ce qu’ils apportent à l’animal affamé.
+À température égale, il faudrait donc prévoir une place pour la daphnie qui a bien mangé et une autre pour celle qui a le ventre creux. À taille égale, on peut encore digérer fort différemment.
 
-Ma rédactrice me renvoie les dessins. Elle a plié la page de telle façon que, quand je soulève une petite patte, tout l’animal bouge avec elle.
-
-Je vais lui demander d’illustrer le livre.
+Je garde les portraits. Quand ça gigote dans une goutte d’eau, on est bien content de savoir à quoi ça ressemble. Mais je voudrais une entrée dans l’index pour la charnière. Ce qui fait qu’une daphnie est une daphnie, c’est aussi l’éventail des formes qu’elle peut prendre.

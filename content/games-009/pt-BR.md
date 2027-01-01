@@ -1,17 +1,27 @@
 ---
 title: "O morango mais rápido do mundo"
-excerpt: "Em Celeste, um morango é um desvio ou a razão da corrida?"
+excerpt: "A pessoa acabou de bater um recorde de velocidade. Tenho uma perguntinha sobre um morango que ficou lá atrás."
 ---
-Imagine que pausei o vídeo de alguém escalando uma montanha. Há um morango um pouco fora da trilha. Antes de soltar o vídeo, me diga se a alpinista vai perder tempo indo buscá-lo.
+Você acaba de zerar o jogo em tempo recorde, todo orgulhoso da façanha, e alguém pergunta se pegou aquele morango lá no começo da fase.
 
-Sim, diz meu cronômetro, todo satisfeito.
+Que morango, criatura?
 
-Em [Celeste](https://www.celestegame.com/), uma jovem chamada Madeline decidiu escalar uma montanha. A subida já é difícil o bastante sem perseguir frutas suspensas em lugares onde até um morango razoavelmente ambicioso hesitaria em crescer.
+Em [Celeste](https://www.celestegame.com/), a Madeline resolve subir uma montanha. Já é uma trabalheira chegar lá em cima e ainda espalharam morangos pelo caminho, alguns em lugares onde eu não me arriscaria nem pra colher uma jaca madura. Imagine a cena. A jogadora pega impulso pra atravessar um buraco e, em vez de ir direto, mergulha por baixo da plataforma, pega o morango no ar e dá um jeito de voltar pra terra firme.
 
-Nos [placares da comunidade](https://www.speedrun.com/celeste), há uma categoria chamada Any%. O objetivo é terminar o jogo o mais rápido possível. Existe também a categoria All Red Berries. Nessa corrida, dá para chegar ao fim com um tempo magnífico e ainda ter assuntos pendentes lá atrás, na montanha.
+Bonito demais. Agora, pra quem está com pressa, que desperdício de tempo.
 
-Olhe de novo para o salto. Numa corrida, a alpinista pode passar direto. Na outra, talvez passe a noite descobrindo como pegar o morango sem perder velocidade. Eu tinha confundido um cantinho da tela com o cenário. Alguém fez dele uma modalidade esportiva inteira.
+Pois é aí que faz falta olhar um negócio que fica bem em cima da lista dos [melhores tempos do mundo](https://www.speedrun.com/celeste). É um menu. Se você escolher *Any%*, ganha quem terminar o jogo mais depressa. Mude pra *All Red Berries* e experimente chegar ao fim da corrida faltando um morango vermelho pra ver se alguém aceita o seu recorde.
 
-Invejo a facilidade com que esses jogadores acrescentam uma segunda coluna ao livro dos recordes. Podem admirar tanto a pessoa que descobriu como contornar a fruta quanto aquela que achou um jeito lindo de pegá-la no ar.
+Minha primeira reação foi achar uma simpatia terem criado uma categoria pra quem gosta de passear pelo cenário. Aí pensei na moça passando a noite inteira tentando tirar um décimo de segundo daquele mergulho. É bem capaz de a apressada da história ser ela.
 
-Quando falamos de progresso humano, ouço muito o cronômetro. Quero conhecer quem decidiu quais morangos podíamos deixar para trás.
+O que eu invejo mesmo é a facilidade com que essa turma se reúne e combina o que vai valer como terminar o jogo. Feito o acordo, pode soltar o cronômetro.
+
+Volta e meia, quando leio uma notícia sobre mais um avanço da inteligência artificial, sinto falta daquele menu.
+
+“Traduzimos um romance em tempo recorde.” Eu acredito. Só queria saber em que modalidade.
+
+Digamos que duas equipes estejam desenvolvendo um programa pra traduzir romances. Uma se inscreve na prova de entregar o livro inteiro até a hora do almoço. A outra quer abrir uma categoria em que o desafio é traduzir uma piada que se repete pelo livro afora e, lá pelas tantas, duzentas páginas depois, perde a graça de propósito.
+
+Como é que a gente dá nota pra segunda prova? Não faço ideia. Ia render uma tarde ótima de discussão sobre o livro, isso eu garanto. E ia dar um trabalho convencer o júri a ler até a página duzentos.
+
+Meu receio é que a primeira equipe já esteja dando entrevista como campeã mundial enquanto a gente ainda está escolhendo o nome da outra prova.

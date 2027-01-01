@@ -1,53 +1,37 @@
 ---
 title: "Um jogo que se lembra das suas ausências"
-excerpt: "A balsa sai em dez minutos. Dá tempo de encher a cisterna ou de levar uma carta à outra margem do rio. Antes de escolher, vale perguntar que relógio a ilha segue."
+excerpt: "A mangueira vai sentir sua falta na terceira manhã. E a pessoa que ficou esperando aquela carta, vai sentir quando?"
 ---
-Quem pode sentir sua falta quando você fecha um jogo?
+Gosto da ideia de passar uma temporada longe de uma ilha e, na volta, dar de cara com uma notícia dessas. Perdi a época de pescar o peixe que eu queria. Pelo visto o peixe tinha mais o que fazer.
 
-Numa noite de inverno, dá pra pescar em [Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/) e descobrir que alguns bichos que você pegava no verão sumiram. A ilha acompanha suas horas e estações. Gosto de imaginar um peixe com compromisso em outro lugar.
+Em [Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/), a hora do dia e a estação do ano fazem diferença na hora da pescaria. Em [The Longing](https://store.steampowered.com/app/893850/The_Lonely_The_Longing/), a tarefa de um bichinho é esperar quatrocentos dias até o rei acordar. Se você tira uma semana de férias, quando volta já adiantou uma semana de serviço. Tenho um carinho especial por esse regime de trabalho.
 
-Em [The Longing](https://store.steampowered.com/app/893850/The_Lonely_The_Longing/), uma criaturinha espera 400 dias até um rei acordar. A contagem continua quando você fecha o jogo. Passe uma semana fora e terá feito uma semana de trabalho. Queria que mais empregadores estudassem essa ideia.
+Agora ponha na ilha uma mangueira novinha, dessas que ainda precisam de água todo dia. E me deixe viajar em paz pra ver se eu consigo.
 
-Já não sei bem o que sinto por uma árvore que precisa de mim na terça-feira.
+Vamos jogar? Arrume um envelope e três moedas. No verso, desenhe uma casa, uma mangueira e uma cisterna. Ponha duas moedas em cima da cisterna. Cada uma vale a água de uma manhã. Na frente do envelope, escreva o nome de alguém de quem você adoraria receber notícias. Dentro tem uma carta pra essa pessoa.
 
-No verso de um envelope, desenhe uma ilha pequena. Dê a ela uma casa, uma cisterna e um pé de manga ainda novo. Tem um nome riscado no reboco, ao lado da porta. Escolha o nome de alguém de quem você gostaria de receber uma carta.
+Você vai passar três manhãs fora. Antes de sair, dá tempo de encher a cisterna, acrescentando a terceira moeda, ou de pegar a balsa e entregar a carta do outro lado do rio.
 
-A cisterna é uma reserva de água. A mangueira consome o equivalente a uma moeda toda manhã.
+Escolha logo, que a balsa está apitando. A mangueira sobrevive de qualquer jeito, eu garanto.
 
-Agora ponha duas moedas em cima da cisterna. Cada uma vale um dia de água.
+Vamos experimentar primeiro com o relógio parado. Você volta, confere as moedas e encontra a cisterna do jeitinho que deixou.
 
-Você vai passar três dias fora. Dá tempo de fazer uma última coisa.
+Agora deixe o tempo correr. Tire uma moeda por manhã. No dia em que faltar água, pinte uma folha de marrom. Na última linha da tabela tem uma novidade. Na segunda manhã sai a última balsa do correio antes de o rio baixar demais pra travessia.
 
-**Água.** Acrescente uma terceira moeda. A carta fica na mesa da cozinha.
+## De quem é o relógio?
 
-**Balsa.** Entregue a carta. Vire o envelope por um instante e escreva a primeira frase que gostaria de ler na resposta. Deixe as duas moedas onde estão.
+Quando escrevi sobre [dois caminhos que levam à mesma balsa](https://capim.blog/post/games-005/), fiquei encucado com a liberdade que sobra pro jogador quando o autor já escolheu o final da história. Pois aqui, mesmo deixando a decisão todinha na sua mão, consigo dar um jeito de convencer você a regar a planta.
 
-Escolha agora. Prometo que a árvore sobrevive.
+É só não contar nada sobre o correio.
 
-Quando o relógio da ilha roda, a árvore bebe uma medida por manhã. Numa manhã sem água, uma folha fica marrom. Se você parar o relógio, o nível da cisterna fica igual.
+Repare na segunda linha da tabela. A mangueira sente sede. Já a pessoa que está esperando sua carta pode esperar até o fim dos tempos. Sem saber sequer o que você tinha pra contar a ela, dei um jeito de fazer a jardinagem parecer mais urgente. Bateu uma dúvida quando você soube que a balsa ia parar de passar?
 
-## Como formar um jardineiro dedicado
+Uma coisa que me encanta em [Dwarf Fortress é ver quanta história pode sair das regras do jogo](https://capim.blog/post/games-003/). Agora ando prestando atenção nas histórias que a gente impede que aconteçam. Dei três manhãs à mangueira. Pra pessoa que mora do outro lado do rio não dei nem uma terça-feira.
 
-Num [ensaio sobre as escolhas de quem joga](https://capim.blog/post/games-005/), perguntei quanta liberdade a gente tem quando o autor já escreveu todos os finais. Acho que eu estava olhando pro lugar errado. Eu poderia oferecer cem maneiras de atravessar o rio e fazer você sentir culpa em todas elas.
+## A chave de casa
 
-Só preciso daquela folha marrom.
+Se o envelope ainda estiver aí, desenhe uma vizinha e deixe a chave com ela. No dia em que faltar água, ela rega a planta. Na volta, vem pedir sua canoa emprestada. É levinha, passa até com o rio baixo.
 
-Dei um relógio à água e nenhum à correspondência. A árvore sente sede com hora marcada. A pessoa cujo nome você riscou ao lado da porta pode esperar a vida toda sem que isso, aparentemente, lhe faça a menor diferença.
+Gostei dela. No lugar onde eu tinha posto um castigo pra quem viaja, apareceu uma pessoa com planos próprios.
 
-## Mais uma partida
-
-Jogue uma terceira vez. Na segunda manhã, a balsa leva a última remessa de cartas antes que o rio fique raso demais. Se a carta ainda estiver na mesa nessa manhã, desenhe um barquinho na margem do papel. Ele marca uma travessia perdida. Mantenha as regras da água da segunda partida. Agora é inevitável perder alguma coisa. O que você escolhe?
-
-O jardineiro cuidadoso perde a remessa. O correspondente fiel encontra uma folha marrom. Finalmente dei a você um motivo pra perguntar o que havia na carta.
-
-Em fevereiro admirei como [as regras de *Dwarf Fortress* dão origem a uma história](https://capim.blog/post/games-003/). Esqueci uma pergunta. Que partes do mundo têm direito a uma história? Antes do último barco, a árvore tinha três manhãs e a pessoa à espera da sua carta não tinha nenhuma.
-
-É assim que um relógio pode enfiar um julgamento num jogo. **Quem cria o jogo escolhe quais consequências da sua ausência você vai enxergar.** Na segunda versão, dava pra confundir meu silêncio sobre a carta com uma prova de que ela não importava.
-
-## Uma última jogada
-
-Apague a folha marrom e desenhe uma vizinha. Dê a ela uma chave. Na primeira manhã sem água, ela rega a mangueira. Na sua volta, pede o barco emprestado.
-
-É a minha versão favorita. Uma ausência que antes rendia uma penalidade agora trouxe à história uma personagem com planos próprios.
-
-Pra que será que ela quer o barco?
+Vire o envelope. É o nome dela que está lá na frente?

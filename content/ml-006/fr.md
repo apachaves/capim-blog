@@ -1,30 +1,28 @@
 ---
 title: "La machine qui avait oublié le courrier"
-excerpt: "Ma machine à trier le courrier a appris un second métier. Vendredi, elle avait oublié quelles lettres ne pouvaient pas attendre. C’est du moins ce que j’ai noté."
+excerpt: "Le pont ferme à midi et le courrier express vient de partir avec des nouvelles d’une écharpe. La direction des postes me demande des explications."
 ---
-Sur une enveloppe, « Le pont ferme à midi ». Sur l’autre, « Je t’ai tricoté une écharpe ».
+**Réclamation reçue à 11 h 49** · Pourriez-vous m’expliquer pourquoi « Le pont ferme à midi » attend toujours au courrier ordinaire alors que « Je t’ai tricoté une écharpe » bénéficie de toutes les ressources de notre service express ?
 
-Dans mon bureau de poste imaginaire, une machine sépare le courrier urgent du courrier ordinaire. Lundi, elle classe correctement neuf lettres sur dix. Je range les dix lettres du test dans un tiroir.
+J’ai quelques ennuis dans mon bureau de poste imaginaire.
 
-Mardi, je lui apprends un nouveau métier. Trier le courrier par destination.
+Lundi, la nouvelle machine à trier le courrier a correctement apprécié le degré d’urgence de neuf lettres sur dix. Mardi, nous avons entrepris de lui apprendre aussi à trier les lettres par destination. Vendredi, de retour aux dix mêmes lettres pour juger de leur urgence, quatre bonnes réponses.
 
-Vendredi, je repose les dix mêmes lettres sur le bureau, cette fois avec les en-têtes en majuscules, et je l’interroge sur l’urgence. Quatre bonnes réponses. Le pont ferme dans onze minutes. Mon écharpe arrive par courrier express.
+J’avais préparé une réponse fort savante sur l’*oubli catastrophique*. Il arrive qu’en entraînant un réseau de neurones à une nouvelle tâche, on dégrade considérablement ses résultats sur une tâche antérieure. Les deux font appel en partie aux mêmes réglages. Essayez donc d’accorder un piano pour le concert du soir pendant qu’on y joue encore le programme de la matinée.
 
-## Quel savoir-faire a payé la facture ?
+[James Kirkpatrick et ses collègues](https://pubmed.ncbi.nlm.nih.gov/28292907/) ont cherché à repérer les réglages auxquels tenaient le plus les performances antérieures. Lors de l’apprentissage suivant, ils pénalisaient les écarts trop importants sur ces réglages. Il faut bien se ménager une marge. En débranchant la machine mardi, je conservais sans peine la note du lundi. Pour le tri par destination, en revanche…
 
-Quand l’apprentissage d’une tâche dégrade fortement les performances sur une ancienne, les chercheurs parlent d’*oubli catastrophique*. J’ai inventé les chiffres de ma poste. Le problème existe bel et bien.
+J’allais poster ma réponse quand un détail m’est revenu. Vendredi, j’avais mis les en-têtes en capitales.
 
-[James Kirkpatrick et ses collègues](https://pubmed.ncbi.nlm.nih.gov/28292907/) ont donné à certaines parties d’un réseau de neurones plus de liberté de changer qu’à d’autres. Pendant le nouvel apprentissage, ils ont pénalisé les trop grands écarts par rapport aux réglages qui comptaient le plus pour les anciennes tâches.
+## Une affaire de papeterie
 
-J’imagine un accordeur de piano à qui l’on a dit de quelles notes la chorale aura besoin ce soir.
+Dans [une étude sur l’oubli apparent](https://aclanthology.org/2025.findings-acl.1212/), des chercheurs décrivent des cas où la consigne habituelle ne parvient plus à mobiliser une compétence dont le modèle de langue dispose encore. [Melanie Sclar et ses collègues](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) ont par ailleurs montré à quel point la seule présentation des exemples pouvait infléchir les résultats.
 
-J’ai failli oublier un test. La machine sait-elle maintenant trier par destination ? J’aurais pu préserver à merveille le score du lundi en débranchant la pauvre machine le mardi.
+Par bonheur, j’ai conservé la version du lundi. Comment s’en tire-t-elle avec les nouveaux en-têtes ? Et celle du vendredi avec les anciens ?
 
-J’aimerais voir les deux métiers sur le bulletin. Et avant d’écrire « oublié » à l’encre, j’aimerais vérifier que la façon de poser ma question n’a pas changé.
+Dans le tableau, passez d’un dénouement à l’autre en surveillant les deux coins opposés. Le neuf en haut à gauche et le quatre en bas à droite, les deux notes que j’avais communiquées au directeur, ne bougent pas. Ce sont les deux cases que j’avais laissées vides qui vont décider de la personne qu’il convoquera dans son bureau.
 
-Prenons [une étude sur l’oubli apparent](https://aclanthology.org/2025.findings-acl.1212/). Chez certains modèles de langage, une consigne autrefois efficace ne mobilisait plus une capacité encore disponible. Le receveur des postes peut commencer par une expérience très économique. Rétablir l’ancien en-tête. Essayer d’autres consignes sur du courrier inédit. Laisser l’entraînement de la machine tranquille.
-
-[Melanie Sclar et ses collègues](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html) ont montré à quel point la seule présentation des exemples pouvait changer certains scores. Je veux un petit carré de résultats. Ancienne et nouvelle machines en lignes, ancien et nouveau papier en colonnes. Si la machine échoue seulement sur le papier neuf, j’appelle l’imprimeur avant l’accordeur de piano.
+Ma lettre attendra. Il serait peut-être temps de passer un coup de fil au pont.
 
 ## Pourquoi cette révision ?
 

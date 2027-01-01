@@ -1,22 +1,20 @@
 ---
 title: "The River Was a Centimetre Higher"
-excerpt: "If the river gauge was off by one, should we correct the readings or keep them? A Haskell function gives us room to do both."
+excerpt: "Monday’s river rose a centimetre on Thursday afternoon. Nobody got wet."
 date: "2026-02-24"
 tags: ["functional-programming", "immutability", "philosophy", "ecology"]
 category: "tech"
 topics: ["engineering"]
-readTime: 3
+readTime: 2
 art: "tech-004.webp"
 ---
-## A river and a ruler
+On Thursday afternoon the river rose a centimetre last Monday.
 
-Three mornings, three marks in a notebook. The water stood one, two and three centimetres above the zero on a gauge. Then someone noticed that the gauge had slipped. Suppose every reading needs one centimetre added.
+I promise there’s nothing wrong with the tenses. On Monday, Tuesday and Wednesday the observer wrote down the height of the water above the zero on a gauge. One centimetre, two, three. On Thursday we discovered that the gauge had been a centimetre too high. We think all three readings need correcting.
 
-A very small river, I grant you. I wanted it to fit in a list.
+I want to change the past and I’d like a receipt.
 
-## Change without erasure
-
-In [Haskell](https://www.haskell.org/), a pure function can take a list and return another one. The name for the property we need here is *immutability*. The original list keeps its values.
+Here’s a little program in [Haskell](https://www.haskell.org/). Read the line with `map` as “add one to every item on the list”. If you skip to the bottom you’ll see I’ve asked to print both lists.
 
 ```haskell
 incrementAll :: [Int] -> [Int]
@@ -29,26 +27,22 @@ main = do
   print (oldList, newList)
 ```
 
-The program prints `([1,2,3],[2,3,4])`. The function `map` applies the same operation to each element. The first list answers “What did the observer write?” The second answers “What do we now think the level was?” Both answers earn their space on the page.
+Out comes `([1,2,3],[2,3,4])`. The observer insists that Monday’s entry was 1. I insist that the water was at 2. We can sign the same report.
 
-## A little permanence
+The original list is *immutable*. The function produces a new result and leaves its input alone. There’s a small philosophical pleasure in being able to inspect the whole of `incrementAll` and know that it hasn’t quietly raised the river in the next valley.
 
-The old puzzle about stepping into the same river twice seems less abstract when someone has moved the ruler. Before comparing two visits, I need to say what stayed put. Here I can hold the observations still while I change my interpretation.
+## Friday’s photograph
 
-## How long does the past last?
+Close the program and come back tomorrow. Where are the two lists? You can lose an immutable list just as thoroughly as any other.
 
-Close the program. Where are the readings tomorrow? Immutability alone promises no archive. We printed both lists because we kept a way to reach each of them.
+One way of keeping a history, [event sourcing](https://martinfowler.com/eaaDev/EventSourcing.html), records the events from which you can reconstruct the state of a system. We might keep the three observations, then Thursday’s decision to apply a correction and the dates it covers.
 
-[Martin Fowler describes event sourcing](https://martinfowler.com/eaaDev/EventSourcing.html), a design in which we store the changes that led to a state. We could record each reading and later record a correction with its date. Two stations could reconstruct the same series if they used the same events and rules. If they disagree about when the gauge slipped, replaying the arithmetic will faithfully reproduce their disagreement.
+On Friday a photograph arrives, taken on Monday evening. The gauge is still in the right place.
 
-## The pleasure of a small function
+Now we have two perfectly sensible requests. Reproduce the report that went out on Thursday. And tell me what, in the light of Friday’s photograph, you believe the river was doing on Monday.
 
-I can inspect `incrementAll` without wondering whether it secretly corrected the notebook next door. That leaves me free to worry about the interesting part. Was the ruler already loose on Monday?
+The [W3C vocabulary for recording provenance](https://www.w3.org/TR/prov-o/) includes a relation called `wasRevisionOf`. I’d use it to link the new report to Thursday’s and record the photograph that prompted the change. I also owe Tuesday a closer look. Sometime after Monday evening is a rather large window.
 
-[The W3C’s provenance vocabulary](https://www.w3.org/TR/prov-o/) gives me a verb for saying that one set of readings revises another, *wasRevisionOf*. I can also record the activity that produced the revision. Suppose we discover the gauge moved on Tuesday. My beautifully pure function has just raised Monday’s river by a centimetre it never earned.
-
-## Two ways of being careful
-
-Keep the original where it can be checked. Give the correction a reason and a date. Then tell the next observer which list to use. It would be a shame to have preserved the past so beautifully that someone adds the centimetre twice.
+The old puzzle asks whether you can step into the same river twice. I’d settle for knowing, on my second visit, whether I’d brought the same ruler.
 
 *26 December 2026 · Corrected the Haskell example and the reference to Fowler. Removed unsupported publication claims and clarified the limits of immutability.*

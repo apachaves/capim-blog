@@ -1,36 +1,32 @@
 ---
 title: "Tu as entendu la cloche ?"
-excerpt: "Vous pouvez sonner la cloche ou vous taire. Le bac part dans les deux cas. Votre choix comptait-il ?"
+excerpt: "Je veux bien que le bateau parte dans les deux cas. En revanche, j’aimerais qu’on me laisse décider de ce que je fais de mes mains."
 ---
-À l’instant où je perds la main, mon personnage fait une chose que je n’aurais jamais faite. Elle agite le bras.
+J’ai une réclamation à adresser à l’auteur d’un jeu vidéo. Comme c’est moi qui ai inventé le jeu, j’ai bon espoir qu’elle aboutisse.
 
-Je vous invente un jeu. Votre sœur a décidé de quitter l’île. Vous lui avez promis de sonner la cloche du port si vous arriviez à temps sur le quai. Elle sera en bas avec les bagages. Elle saura que vous êtes venu.
+Ma sœur quitte l’île. On s’est disputés. Elle sera dans la cale avec les bagages et je lui ai promis, si j’arrive à temps pour le départ du bac, de faire sonner la cloche du port. Elle saura que je suis venu.
 
-Au pied de la colline, un petit bouton en laiton apparaît à l’écran. **Sonner la cloche.**
+J’arrive en courant. En bas de l’écran apparaît un petit bouton de cuivre. J’appuie, la cloche sonne. Aussitôt le jeu reprend la main, la caméra s’éloigne et je me vois adresser un joyeux signe d’adieu à un hublot désert.
 
-J’appuie. La cloche sonne. Le bouton disparaît, je lâche les commandes et mon personnage fait un signe de la main à un hublot. Le bac s’en va.
+Je recharge la partie. Cette fois, je m’abstiens. Pas un son.
 
-Je recharge la partie. Cette fois, j’attends. Pas de cloche. Même geste. Même bac.
+Et me revoilà tout sourire, la patte en l’air.
 
-## Une petite réclamation sur la fin
+## Pour qui sonne la cloche ?
 
-J’allais écrire au créateur du jeu une lettre assez sèche sur les faux choix quand je me suis souvenu de ma promesse.
+Dans la première version de ma lettre, je réclamais deux fins différentes. Après tout, si on s’était donné la peine d’installer une cloche, on aurait bien pu prévoir que le bateau fasse demi-tour.
 
-Je n’avais jamais promis d’arrêter le bateau.
+En me relisant, j’ai eu un peu honte. Ma sœur a fait ses valises, pris son billet, décidé de partir. Je lui ai promis de la prévenir de ma présence. D’où est-ce que je sors ce droit de lui faire rebrousser chemin ?
 
-J’aime bien un mot pour cet instant entre jouer et regarder. *Liminal*, c’est ce qui se tient sur un seuil. De mon côté, je pouvais tenir une promesse. De l’autre, je ne pouvais même plus garder ma main dans ma poche.
+Une carte postale au chapitre suivant me suffirait. Dans un cas, elle m’écrirait « Je t’ai entendu ». Dans l’autre, « Tu as pu venir ? ». Je sais déjà à laquelle des deux j’aurais le plus de mal à répondre.
 
-Imaginons qu’au chapitre suivant arrive une carte postale. Dans une version, ma sœur écrit « Je t’ai entendu ». Dans l’autre, elle demande « Tu es arrivé à temps ? »
+J’étais assez content de ma trouvaille jusqu’à ce que je repense à Helly, dans [le quatrième épisode de *Severance*](https://tv.apple.com/us/episode/the-you-you-are/umc.cmc.2juexqckb67v0zn5e6vrcgdua). Elle cherche à rencontrer la femme qui, le soir, sort du bureau. Elles partagent un corps, mais chacune ignore ce que l’autre a vécu. Imaginez que vous vouliez démissionner et que la personne habilitée à refuser votre démission, ce soit vous, une fois rentré chez vous.
 
-La traversée reste la même. La prochaine lettre que je lui dois vient de changer.
+À quoi servirait à Helly de recevoir en retour un petit mot lui disant qu’on a bien entendu sa demande ?
 
-Il existe une version bien plus glaçante de cette cloche dans [le quatrième épisode de Severance](https://tv.apple.com/us/episode/the-you-you-are/umc.cmc.2juexqckb67v0zn5e6vrcgdua). Helly veut rencontrer la femme qui peut quitter le bureau. Elles partagent un corps. Leurs souvenirs du travail et du monde extérieur sont séparés. Essayez de rédiger une lettre de démission quand la personne qui peut la refuser, c’est vous.
+Sur le quai, je voulais pouvoir dire quelque chose à ma sœur. Au bureau, je voudrais avoir mon mot à dire sur ce qu’on fera de mon propre corps demain matin. Ça se ressemble beaucoup, en français. Dans le deuxième cas, le bouton qui me convenait si bien dans le premier a tout d’une mauvaise plaisanterie.
 
-Un message peut franchir cette frontière. Que vaudrait une réponse ? Un signe depuis l’autre rive aurait suffi à ma sœur. Je doute qu’Helly s’en contente. Elle a besoin de pouvoir changer ce qui arrivera demain matin.
-
-Voilà ce que j’ai manqué en comptant les boutons. L’un peut me donner la parole. Un autre peut donner à la personne qui écoute une raison de me prendre au sérieux.
-
-Au fait, je vais quand même écrire au créateur. J’aimerais récupérer la main.
+J’ai rayé de ma lettre le passage sur les deux fins. Je maintiens ma réclamation pour le signe de la main. On s’est disputés, tout de même. Je tiens à pouvoir garder les pattes dans les poches.
 
 ## Pourquoi cette révision ?
 

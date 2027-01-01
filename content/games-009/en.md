@@ -1,22 +1,30 @@
 ---
 title: "The Fastest Strawberry in the World"
-excerpt: "In Celeste, is a strawberry a detour or the point of the race?"
+excerpt: "A strawberry hangs just out of reach. Two people racing up the same mountain have very good reasons to disagree about the quickest way past it."
 date: "2026-02-23"
 tags: ["games","speedrunning","optimization"]
 category: "games"
 readTime: 2
 art: "games-009.webp"
 ---
-Imagine I’ve stopped a recording of someone climbing a mountain. There is a strawberry just off the path. Before I let the climber move again, tell me whether going after it will cost her time.
+The most interesting thing on a speedrunning website may be the little menu just above the name of the fastest person in the world.
 
-Yes, says my stopwatch, feeling very pleased with itself.
+Before we open it, let me show you a strawberry. It’s hanging in mid-air in [Celeste](https://www.celestegame.com/), a game in which a young woman called Madeline sets out to climb a mountain. Whoever planted the strawberries up there has some very peculiar ideas about the harvest.
 
-The game is [Celeste](https://www.celestegame.com/), a game about a young woman called Madeline who has decided to climb a mountain. The climb is difficult enough without pursuing fruit suspended in places where even a reasonably ambitious strawberry would hesitate to grow.
+Imagine a recording of a player approaching a ledge. She could dash straight across the gap. Instead she drops below the lip, swings out towards the fruit and somehow makes it back onto solid ground. Beautiful. A pity about the time she lost.
 
-On the [community leaderboards](https://www.speedrun.com/celeste), there’s a category called Any%. Finish the game as quickly as you can. There’s also All Red Berries. In that race you can reach the end in magnificent time and still have unfinished business back on the mountain.
+I’d like to withdraw that last sentence until we’ve checked the menu.
 
-Now look at the jump again. In one race the climber can afford to sail straight past. In the other she may spend an evening finding a way to collect the berry without losing her speed. I had mistaken a little patch of the screen for scenery. Somebody else had made a whole athletic discipline out of it.
+On the [community leaderboards](https://www.speedrun.com/celeste) you can choose *Any%*, where the idea is to finish the game as fast as possible. You can also choose *All Red Berries*. Try setting a record in that category with one red strawberry left on the mountain and see how far your excellent finishing time gets you.
 
-What I envy is how easily those players can add a second column to the record book. They can admire the runner who found a way around the fruit and the runner who found a beautiful way through it.
+It took me a while to understand what I liked about this arrangement. I thought I was pleased that the community had found room for people who like to take their time and explore. Then I pictured our player spending all evening shaving a fraction of a second off the trip underneath that ledge. She might be in a far greater hurry than I am.
 
-When we talk about human progress I often hear the stopwatch. I’d like to meet the people who decided which strawberries we could leave behind.
+What she and her fellow players have done is decide, among themselves, what counts as finishing. Once they’ve settled that, they’re quite happy to submit to the merciless judgement of a stopwatch.
+
+If I could borrow one invention from video games for a discussion of human progress, it would be that little menu.
+
+Imagine two teams working on a machine that can translate a novel. One enters a race to finish a book by lunchtime. The other proposes a category in which the translator has to preserve a recurring joke, including the moment, two hundred pages later, when the joke stops being funny.
+
+I have absolutely no idea how to score the second event. I suspect we’d spend an enjoyable afternoon arguing about the book. And somebody would have to persuade the judges to read all the way to page two hundred.
+
+I’d be very sorry if the first team got to declare a world record while the rest of us were still looking for a name for the race.

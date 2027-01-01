@@ -1,16 +1,14 @@
 ---
 title: "La rivière était un centimètre plus haut"
-excerpt: "Si la jauge de la rivière est décalée d’un centimètre, faut-il corriger les mesures ou les conserver ? Une fonction Haskell nous permet de faire les deux."
+excerpt: "Jeudi après-midi, le niveau de la rivière a monté d’un centimètre lundi dernier. Je tiens beaucoup aux deux dates."
 ---
-## Une rivière et une règle
+Jeudi après-midi, la rivière a monté d’un centimètre lundi dernier.
 
-Trois matins, trois marques dans un carnet. L’eau dépassait le zéro de la jauge de un, deux puis trois centimètres. Quelqu’un s’est ensuite aperçu que la jauge avait glissé. Supposons qu’il faille ajouter un centimètre à chaque relevé.
+La phrase est bancale, j’en conviens. Je tiens pourtant aux deux dates. Lundi, mardi et mercredi, la personne de permanence a relevé la hauteur d’eau au-dessus du zéro de l’échelle. Un centimètre, deux, trois. Jeudi, on découvre que l’échelle est placée un centimètre trop haut. On pense devoir rectifier les trois relevés.
 
-Une bien petite rivière, j’en conviens. Je voulais qu’elle tienne dans une liste.
+Je voudrais donc modifier le passé. Et obtenir un reçu.
 
-## Changer sans effacer
-
-En [Haskell](https://www.haskell.org/), une fonction pure peut recevoir une liste et en renvoyer une autre. La propriété qui nous intéresse s’appelle l’*immuabilité*. La liste initiale garde ses valeurs.
+Voici quelques lignes de [Haskell](https://www.haskell.org/). Celle où figure `map` se lit à peu près « ajoutez un à chaque élément de la liste ». Tout en bas, j’ai demandé qu’on affiche les deux listes.
 
 ```haskell
 incrementAll :: [Int] -> [Int]
@@ -23,26 +21,22 @@ main = do
   print (oldList, newList)
 ```
 
-Le programme affiche `([1,2,3],[2,3,4])`. La fonction `map` applique la même opération à chaque élément. La première liste répond à la question « Qu’a écrit la personne sur place ? » La seconde répond à « À quelle hauteur pensons-nous aujourd’hui que l’eau se trouvait ? » Les deux réponses méritent leur place sur la page.
+Résultat, `([1,2,3],[2,3,4])`. La personne de permanence maintient qu’elle a écrit 1 lundi. Je maintiens que l’eau était à 2. Nous pouvons signer le même rapport.
 
-## Un peu de permanence
+La liste initiale est *immuable*. La fonction fournit un nouveau résultat en laissant intactes les valeurs qu’elle a reçues. J’éprouve un certain plaisir à pouvoir lire `incrementAll` en entier et à savoir qu’elle n’en a pas profité pour faire monter la rivière dans la vallée voisine.
 
-La vieille énigme de la rivière où l’on entre deux fois devient très concrète quand quelqu’un a déplacé la règle. Pour comparer deux visites, il faut préciser ce qui est resté en place. Ici, je peux garder les observations intactes tout en changeant mon interprétation.
+## La photo du vendredi
 
-## Combien de temps le passé dure-t-il ?
+Fermez le programme. Demain, où retrouverez-vous vos deux listes ? Une liste immuable se perd aussi bien qu’une autre.
 
-Fermons le programme. Où retrouverons-nous les mesures demain ? L’immuabilité seule ne garantit aucune archive. Nous avons pu afficher les deux listes parce que nous avions gardé un moyen d’accéder à chacune.
+Une manière de conserver l’histoire d’un système, que [Martin Fowler décrit sous le nom d’*event sourcing*](https://martinfowler.com/eaaDev/EventSourcing.html), consiste à enregistrer les événements qui permettent d’en reconstituer l’état. On garderait ici les trois observations, puis la décision prise jeudi de les corriger, en précisant la période concernée.
 
-[Martin Fowler décrit une approche appelée *event sourcing*](https://martinfowler.com/eaaDev/EventSourcing.html). On conserve les changements qui ont conduit à un état donné. On pourrait consigner chaque mesure puis ajouter une correction datée. Deux stations pourraient reconstruire la même série avec les mêmes événements et les mêmes règles. Si elles divergent sur le jour où la jauge a glissé, refaire les calculs reproduira fidèlement leur désaccord.
+Vendredi arrive une photo prise lundi soir. L’échelle est encore à la bonne place.
 
-## Le plaisir d’une petite fonction
+Deux demandes tout à fait légitimes vont alors nous parvenir. Veuillez reproduire le rapport diffusé jeudi. Et, compte tenu de la photo reçue vendredi, à quelle hauteur estimez-vous aujourd’hui que se trouvait l’eau lundi ?
 
-Je peux examiner `incrementAll` sans me demander si elle a corrigé en douce le carnet voisin. Il me reste toute latitude pour m’inquiéter de la question intéressante. La règle avait-elle déjà du jeu lundi ?
+Le [vocabulaire du W3C consacré à la provenance des données](https://www.w3.org/TR/prov-o/) propose une relation, `wasRevisionOf`, qui permet de rattacher le rapport rectifié à celui de jeudi. Je garderais aussi la référence de la photo à l’origine du changement. Quant au relevé de mardi, il mérite qu’on y retourne. « Après lundi soir », c’est encore bien vague.
 
-[Le vocabulaire de provenance du W3C](https://www.w3.org/TR/prov-o/) me donne un verbe pour dire qu’une série en révise une autre, *wasRevisionOf*. Je peux aussi consigner l’opération à l’origine de la révision. Si la jauge a bougé mardi, ma fonction si pure vient d’offrir à la rivière du lundi un centimètre qu’elle n’a jamais eu.
-
-## Deux formes de soin
-
-Conserver l’original là où on pourra le vérifier. Donner à la correction une raison et une date. Puis dire à la prochaine personne quelle liste utiliser. Ce serait dommage d’avoir si bien préservé le passé que quelqu’un ajoute le centimètre deux fois.
+À qui me demande si l’on entre deux fois dans la même rivière, je serais déjà reconnaissant de me dire si, la seconde fois, on avait apporté la même règle.
 
 *26 décembre 2026 · Exemple Haskell et référence à Fowler corrigés. Retrait de mentions de publications non vérifiées et précision sur les limites de l’immuabilité.*

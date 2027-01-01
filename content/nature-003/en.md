@@ -1,26 +1,28 @@
 ---
 title: "Which End of the Tadpole?"
-excerpt: "An eye on a tail sounds like the punchline. The part that interests me is the turn the tadpole took."
+excerpt: "I’d like to show you two films of the same experiment. The more convincing one would look terribly dull without a word of explanation."
 date: "2026-02-23"
 tags: ["michael-levin", "bioelectricity", "morphogenesis", "intelligence", "biology"]
 category: "nature"
 readTime: 2
 art: "nature-003.webp"
 ---
-If you put an eye on a tail, which end of the animal do you watch?
+In the first film, the camera moves in close. Swimming away from us is a tadpole with an eye on its tail.
 
-I’d have spent the whole afternoon admiring the eye. I should have been watching where the tadpole swam.
+In the second, all you see is a little dark comma against a coloured background. The comma swims out of the red.
 
-## What the turn tells us
+If I could keep only one film of [Douglas Blackiston and Michael Levin’s experiment](https://pubmed.ncbi.nlm.nih.gov/23447666/), I’d take the second. I might have a little trouble getting people to come to the screening.
 
-In [a study by Douglas Blackiston and Michael Levin](https://pubmed.ncbi.nlm.nih.gov/23447666/), researchers grafted developing eye tissue onto tadpoles. In some animals, an eye on the tail was the only eye available. Could they use it?
+Here’s what I’d tell them before the lights went down. The eye grew from tissue the researchers had grafted there. In some tadpoles it was the only eye they had. The researchers wanted to know whether the animals could learn to avoid an area identified by the colour of the light. Some of them did.
 
-Some learned to avoid the part of their surroundings lit in red. Think how much more that tells us than a photograph of a handsome little eye. A difference in the light could make a difference to where the animal went.
+It’s the *learn* part I’d ask you to watch for. One trip out of the red could be a whim, or a lifelong distaste for red. You’d want the film long enough to compare the animal’s choices before and after the colour took on a new significance.
 
-My first account gave the tadpole credit for growing an eye there without a graft. I even drew a confident route for the signal all the way to the brain. Both claims outran the experiment.
+Imagine waking up with an extra camera clipped to your ankle. The engineer is very proud of the picture quality. You have a pressing question. How do you get the picture?
 
-[Levin suggests](https://doi.org/10.3389/fpsyg.2019.02688) asking how far a living system can sense and act in pursuit of a goal. I like what that question does to my attention. I start watching the whole animal. I’m still wary of giving every cell a little pair of spectacles.
+I once drew the signal a nice neat route to the tadpole’s brain. I was making up the part of the story I most wanted to understand. I also credited the animal with putting the eye there all by itself.
 
-Here’s a different way to watch a body at work. In [2026, Patrick McMillen and Michael Levin](https://www.sciencedirect.com/science/article/pii/S0012160626001661) followed electrical activity in developing frog tissue. They could see changes unfolding over hours alongside others lasting seconds. Choose a camera that takes one picture every minute and a whole conversation could escape between frames.
+[Levin proposes](https://doi.org/10.3389/fpsyg.2019.02688) thinking about the reach of a living thing’s goals. How far away can it detect a change and do something about it? The lovely difficulty here is deciding how much of a body to keep in the frame.
 
-These were migrating cells, a separate question from how the tadpole used the eye. Still, I owe the animal an apology. I was so busy asking where to look that I forgot to ask how often.
+For a quite different film, [Patrick McMillen and Levin](https://www.sciencedirect.com/science/article/pii/S0012160626001661) followed changes in electrical potential across cells in developing frog tissue. Some patterns took hours to unfold. Others came and went in seconds. A time-lapse that made the slow changes wonderfully clear could lose the quick ones altogether.
+
+That study won’t tell us how the eye worked. It did make me reconsider my two films. If I could have a third, I’d like the outtakes. All those long uneventful minutes before the first turn, when red was just another colour.

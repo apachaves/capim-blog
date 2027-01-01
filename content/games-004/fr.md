@@ -1,22 +1,26 @@
 ---
 title: "À qui appartient le chronomètre ?"
-excerpt: "Une seconde gagnée le samedi devient une dette le dimanche."
+excerpt: "J’ai mis deux heures à gagner une seconde. Ça valait largement le coup. Seulement, le lendemain, le jeu a voulu que je recommence."
 ---
-Samedi, je passe deux heures à apprendre à traverser une cuisine une seconde plus vite.
+Deux heures pour gagner une seconde, comme rendement, on a vu mieux. C’est pourtant le genre de samedi après-midi qu’on peut passer très agréablement à essayer de battre son record dans un jeu vidéo.
 
-C’est un jeu imaginaire. Mon capybara glisse sous une chaise, rebondit sur le placard et atteint le gâteau avant le chat. Le chat a un excellent avocat.
+Je vous en propose un de mon cru. Un gâteau refroidit dans la cuisine. À vous de le rejoindre avant le chat. Vous êtes un capybara, précision qui a son importance pour la suite, et vous avez le choix entre contourner la table et passer sous une chaise.
 
-Dans un *speedrun*, le temps fait partie du défi. Trouver un raccourci me plaît presque autant que l’emprunter. Chaque échec me laisse une petite théorie sur la chaise.
+Sous la chaise, ça passe tout juste, à condition d’arriver bien dans l’axe. Au bout d’une dizaine d’essais, je m’aperçois qu’en heurtant le buffet un peu de biais, je rebondis dans la bonne direction. Une quarantaine de tentatives plus tard, j’ai gagné une seconde, conçu une théorie assez élaborée du mobilier de cuisine et acquis une certaine estime pour le chat.
 
-Dimanche, le jeu affiche mon record à côté de mon nom. Désormais, il faudra le battre pour entrer dans la cuisine.
+Le dimanche, en lançant le jeu, je tombe sur un message qui m’invite à battre mon record de la veille pour avoir accès à la cuisine.
 
-Même chaise. Même chat. Le chemin le plus long commence à me manquer. Il y a une fenêtre qui donne sur le jardin.
+Ça y est, il m’énerve.
 
-Puis je découvre une horloge qui fait l’inverse. Le [mode assistance de Celeste](https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options) permet de ralentir le jeu. L’écart entre deux corniches reste le même. La main a plus de temps pour réagir.
+Je n’ai même pas encore essayé. La difficulté n’y est donc pas pour grand-chose. Ce qui me manque, c’est de pouvoir faire le tour par la fenêtre qui donne sur le jardin. La veille, j’ai dû passer cinquante fois devant sans daigner y jeter un œil.
 
-Je me dis que c’est une excellente façon de s’entraîner en attendant d’être prêt à remettre la vitesse normale. Prêt pour qui ?
+Il y a, dans [le mode assistance de Celeste](https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options), une option toute simple qui consiste à vous laisser régler la vitesse du jeu. La plateforme d’en face reste à la même distance. Vous disposez d’un peu plus de temps pour enchaîner les gestes qui permettront à Madeline de l’atteindre.
 
-Si vous êtes venu gravir une montagne après une longue semaine, il y a de pires endroits où passer le dimanche qu’à mi-pente, au rythme de vos mains.
+Formidable, me suis-je dit en découvrant cette possibilité, on va pouvoir s’entraîner tranquillement jusqu’à ce qu’on soit prêt à repasser à la vitesse normale.
+
+Prêt à quoi, au juste ? On a bien le droit d’être venu pour connaître la suite de l’histoire. Ou d’adorer chercher comment franchir un précipice, avec des mains qui n’exécuteront jamais le mouvement à la vitesse prévue par les auteurs. À peine le jeu avait-il laissé le joueur tranquille que je lui organisais déjà une petite épreuve de passage.
+
+Pour ma part, je garde le chronomètre. Samedi prochain, j’ai une hypothèse à vérifier au sujet du buffet.
 
 ## Pourquoi cette révision ?
 

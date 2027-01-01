@@ -1,20 +1,24 @@
 ---
 title: "Une cellule et deux bibliothèques"
-excerpt: "Pourquoi garder des pages à l’atelier quand l’essentiel des instructions se trouve à l’autre bout de la ville ?"
+excerpt: "Les mitochondries ont gardé une petite bibliothèque bien à elles. Pour comprendre ce qui les lie au reste de la cellule, suivons une livraison."
 ---
-Je dessine une cellule. Au centre, un noyau, la bibliothèque de ma petite ville. Dans un coin, une mitochondrie, un atelier qui contribue à fournir de l’énergie.
+Ouvrez le noyau d’une cellule humaine, sortez-en l’ADN et annoncez que vous avez réuni toute la documentation génétique de la cellule. Au fond de la salle, vous entendrez une bibliothécaire toussoter.
 
-Puis je dois dessiner une autre bibliothèque. Minuscule. Dans l’atelier.
+Vous avez oublié le fonds des mitochondries.
 
-[Les mitochondries ont leur propre ADN](https://www.ncbi.nlm.nih.gov/books/NBK26924/). Leurs ancêtres étaient des bactéries. Au fil de l’évolution, leur association est devenue si intime qu’aujourd’hui [la plupart des protéines mitochondriales](https://www.ncbi.nlm.nih.gov/books/NBK9896/) sont fabriquées à partir d’instructions du noyau et importées dans les mitochondries.
+Ces petits compartiments de la cellule contribuent à rendre utilisable l’énergie que nous tirons des aliments. [Les mitochondries descendent de bactéries](https://www.ncbi.nlm.nih.gov/books/NBK26924/) et possèdent encore leur propre ADN. De là à se les représenter comme autant de petites entreprises indépendantes hébergées par la cellule, il n’y a qu’un pas. Pour ma part, je l’ai franchi assez allègrement.
 
-Effacez le mur de l’atelier. Impossible désormais de demander comment une protéine entre. Effacez le contour de la cellule et on peine à voir que les deux bibliothèques appartiennent au même être vivant.
+Puis j’ai voulu commander une pièce de rechange.
 
-Une mitochondrie a deux membranes. Imaginez que vous arriviez avec un colis, sonniez à la première porte et découvriez la deuxième de l’autre côté d’une cour.
+Les instructions nécessaires à la fabrication de [la plupart des protéines de la mitochondrie](https://www.ncbi.nlm.nih.gov/books/NBK9896/) se trouvent dans le noyau. Une fois fabriquées à l’extérieur de la mitochondrie, ces protéines doivent encore y entrer. Et l’une d’elles me pose un joli problème de livraison.
 
-[Une étude de 2026 sur les mitochondries humaines](https://www.nature.com/articles/s41594-026-01849-w) a mis en évidence une liaison directe entre deux éléments du service de livraison. TOM se trouve dans la membrane externe. TIM22 aide à installer des protéines de transport dans la membrane interne. Les deux peuvent se rejoindre pour la livraison.
+Figurez-vous un immeuble parisien, avec une porte cochère, une cour et, au fond de la cour, une seconde porte. Le livreur a pour mission de remettre un colis au gardien. Le colis en question est un morceau de la seconde porte.
 
-J’avais dessiné les livres dans leurs moindres détails. J’avais oublié le quai de déchargement. Si les deux catalogues restaient intacts et que le quai fermait demain, quelle autonomie garderait ma petite bibliothèque ?
+La mitochondrie est entourée de deux membranes. Celle de l’intérieur accueille notamment des protéines qui assurent le transport de certaines molécules. Comment ces protéines lui parviennent-elles ? [Des chercheurs ont montré chez l’être humain](https://www.nature.com/articles/s41594-026-01849-w) que le dispositif d’entrée de la membrane externe, TOM, peut s’arrimer directement à TIM22, chargé d’insérer ces transporteurs dans la membrane interne. Pour cette livraison, les deux portes se rejoignent.
+
+Je trouve qu’on raconte volontiers l’histoire de cette longue vie commune en dressant l’inventaire de ce que la mitochondrie a perdu. Il suffit de faire la liste de tout ce qu’elle ne sait plus faire seule.
+
+Où mettriez-vous, dans cet inventaire, les deux portes qui se rejoignent ? Il y a tout de même quelque chose d’étrange à vouloir rendre compte d’une telle intimité en ne comptant que les absences.
 
 ## Pourquoi cette révision ?
 

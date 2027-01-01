@@ -1,53 +1,35 @@
 ---
 title: "Un jeu qui se souvient de tes absences"
-excerpt: "Le bac part dans dix minutes. Tu peux remplir la citerne ou porter une lettre de l’autre côté du fleuve. Avant de choisir, demande-toi à quelle heure vit l’île."
+excerpt: "Vous partez trois jours. Il reste de l’eau pour deux jours et une lettre à poster. J’ai un petit jeu à vous proposer, sur le dos d’une enveloppe."
 ---
-À qui peux-tu manquer quand tu fermes un jeu ?
+Il y a quelque chose de réjouissant à rentrer sur son île après des semaines d’absence, à sortir sa canne à pêche et à s’apercevoir qu’on a raté la saison du poisson qu’on comptait attraper. Ce poisson avait donc autre chose à faire que de nous attendre.
 
-Un soir d’hiver, en allant pêcher dans [Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/), tu peux découvrir que certaines espèces que tu attrapais en été ont disparu. L’île suit tes heures et tes saisons. J’aime l’idée qu’un poisson puisse avoir rendez-vous ailleurs.
+C’est l’un des plaisirs d’[Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/), où les espèces qu’on rencontre dépendent de la saison et de l’heure. Dans [The Longing](https://store.steampowered.com/app/893850/The_Lonely_The_Longing/), il faut patienter quatre cents jours en compagnie d’une petite créature jusqu’au réveil d’un roi. Partez une semaine en vacances et, à votre retour, vous aurez déjà fait une semaine de bon boulot.
 
-Dans [The Longing](https://store.steampowered.com/app/893850/The_Lonely_The_Longing/), une petite créature attend 400 jours le réveil d’un roi. Le compte à rebours continue quand tu quittes le jeu. Pars une semaine et tu as fait une semaine de travail. J’aimerais que davantage d’employeurs étudient la formule.
+Je suis nettement moins tranquille à l’idée de laisser un jeune manguier tout seul sur une île.
 
-Je suis moins sûr de ce que je ressens pour un arbre qui a besoin de moi mardi.
+Si vous avez sous la main une enveloppe et trois pièces de monnaie, on peut faire un essai. Au dos de l’enveloppe, dessinez le manguier, une maison et une citerne. Posez deux pièces sur la citerne. Chacune représente de quoi arroser l’arbre un matin. Sur le devant, inscrivez le nom d’une personne dont vous aimeriez recevoir des nouvelles. L’enveloppe contient une lettre à son intention.
 
-Au dos d’une enveloppe, dessine une petite île. Donne-lui une maison, une citerne et un jeune manguier. Dans le crépi, à côté de la porte, un nom a été gravé. Choisis celui de quelqu’un dont tu aimerais recevoir une lettre.
+Vous partez pour trois jours. Il vous reste le temps de faire une seule course. Soit vous complétez la réserve d’eau en ajoutant la troisième pièce, soit vous prenez le bac pour aller remettre votre lettre sur l’autre rive.
 
-La citerne est une réserve d’eau. Le manguier en consomme l’équivalent d’une pièce chaque matin.
+Décidez-vous. Quoi que vous fassiez, je vous garantis que le manguier s’en tirera.
 
-Pose maintenant deux pièces sur la citerne. Chacune représente une journée d’eau.
+Si l’île se met en pause, vous retrouverez vos pièces au retour. Si le temps s’écoule, retirez-en une chaque matin. Le jour où il n’y en a plus, coloriez une feuille en brun. Pour la dernière ligne du tableau, j’ajoute une règle. Le deuxième matin, le bateau qui transporte le courrier fait sa dernière traversée avant la baisse des eaux.
 
-Tu pars pour trois jours. Il te reste le temps de faire une seule course.
+## À chacun son horloge
 
-**L’eau.** Ajoute une troisième pièce. La lettre reste sur la table de la cuisine.
+Dans [une histoire de chemins qui mènent au même bac](https://capim.blog/post/games-005/), je me demandais quelle liberté il vous restait si l’auteur avait déjà choisi la fin. Ici, je peux vous laisser entièrement libre de vos mouvements et vous pousser assez efficacement à vous occuper du manguier.
 
-**Le bac.** Porte la lettre. Retourne un instant l’enveloppe et écris la première phrase que tu espères lire en réponse. Laisse les deux pièces à leur place.
+Il me suffit de passer sous silence les horaires du courrier.
 
-Choisis maintenant. Promis, l’arbre survivra.
+À la deuxième ligne du tableau, l’arbre a soif. Votre correspondant, lui, peut attendre l’éternité. Sans rien savoir de ce qui vous lie, j’ai réussi à faire de l’arrosage une priorité. Avez-vous eu un moment d’hésitation en apprenant que le bateau allait cesser de circuler ?
 
-Si l’horloge tourne, l’arbre boit une mesure chaque matin. Un matin à sec, une feuille brunit. Si tu arrêtes le temps, le niveau de la citerne reste le même.
+J’admire la façon dont [les règles de Dwarf Fortress font naître des histoires](https://capim.blog/post/games-003/). Je me demande désormais lesquelles j’ai empêchées de naître. J’ai accordé trois matinées au manguier. À votre ami, je n’ai même pas accordé un mardi.
 
-## Comment former un jardinier consciencieux
+## Un double des clés
 
-Dans [un essai sur les choix du joueur](https://capim.blog/post/games-005/), je me demandais quelle liberté il nous reste quand l’auteur a déjà écrit toutes les fins. Je crois que je cherchais au mauvais endroit. Je pourrais te donner cent façons de traverser la rivière et te donner mauvaise conscience pour chacune.
+Si vous avez gardé l’enveloppe, dessinez une voisine. Confiez-lui les clés. Le premier matin où la citerne est vide, elle arrose l’arbre. À votre retour, elle vous demande de lui prêter votre barque, assez légère pour passer là où le bateau du courrier s’échouerait.
 
-Il me suffit de cette feuille brune.
+À la place d’une petite punition pour vous être absenté, voilà quelqu’un qui a ses propres projets.
 
-J’ai donné une horloge à l’eau et aucune à la correspondance. L’arbre a soif à heure fixe. La personne dont tu as gravé le nom près de la porte peut attendre indéfiniment, sans que cela lui fasse apparemment le moindre effet.
-
-## Encore un départ
-
-Fais une troisième partie. Le deuxième matin, le bac emporte le dernier courrier avant que les eaux ne soient trop basses. Si la lettre est encore sur la table ce matin-là, dessine un petit bateau dans la marge. Il marque une traversée manquée. Garde les règles de la deuxième partie pour l’eau. Cette fois tu perdras forcément quelque chose. Que choisis-tu ?
-
-Le jardinier prévoyant manque le courrier. Le correspondant fidèle retrouve une feuille brune. Tu as enfin une raison de te demander ce qu’il y avait dans la lettre.
-
-En février j’admirais la façon dont [les règles de *Dwarf Fortress* font naître une histoire](https://capim.blog/post/games-003/). J’avais oublié une question. Quelles parties du monde ont droit à une histoire ? Avant le dernier bateau, l’arbre avait trois matins et la personne qui attendait ta lettre n’en avait aucun.
-
-C’est ainsi qu’une horloge peut glisser un jugement dans un jeu. **La personne qui conçoit le jeu choisit les conséquences de ton absence qui te seront visibles.** Dans la deuxième version, mon silence sur la lettre pouvait te faire croire qu’elle était sans importance.
-
-## Un dernier coup
-
-Efface la feuille brune et dessine une voisine. Donne-lui une clé. Le premier matin où la citerne est vide, elle arrose l’arbre. À ton retour, elle te demande de lui prêter le bateau.
-
-C’est ma version préférée. Une absence qui valait autrefois une pénalité a fait entrer dans le jeu un personnage qui a ses propres projets.
-
-Qu’est-ce qu’elle veut faire avec le bateau ?
+Retournez l’enveloppe. C’est son nom que vous avez écrit ?

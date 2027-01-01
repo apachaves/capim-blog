@@ -1,26 +1,20 @@
 ---
 title: "L’arbre qu’on ne connaissait pas"
-excerpt: "Une case vide à côté du nom d’un arbre peut avoir deux sens. Que se passe-t-il quand un programme nous oblige à en choisir un ?"
+excerpt: "Une bénévole voudrait revenir en hiver pour voir ce que devient le feuillage d’un arbre. À la mairie, son formulaire indique que l’affaire est réglée."
 ---
-## Un arbre dans une case
+En rentrant du parc, une bénévole pense encore à deux des arbres qu’elle vient de recenser.
 
-Une bénévole recense les arbres d’un parc. Le formulaire demande si leur feuillage est persistant. Une petite case attend sa coche.
+Le premier est une vieille connaissance. Elle saurait vous dire, à une semaine près, quand il perdra ses feuilles. Quant au second, elle n’en a encore jamais vu de pareil. Elle se promet de revenir en hiver.
 
-Elle sait que le premier arbre perd ses feuilles chaque année. Elle n’a jamais vu le deuxième. Elle laisse les deux cases vides. Le logiciel enregistre deux réponses identiques.
+Sur son téléphone, à la rubrique « Feuillage persistant », elle a laissé les deux cases vides. Quand le relevé arrive sur mon bureau, j’ai deux arbres à feuillage caduc et aucune raison d’envoyer qui que ce soit au parc cet hiver.
 
-Où est passée son incertitude ?
+Je m’apprêtais à vous entretenir de la difficulté de faire comprendre à une machine ce qu’est un arbre. Entre le doigt de la bénévole et l’écran, on a déjà perdu une partie de ce qu’elle en savait.
 
-## Le monde admis par le programme
+## Où mettre le point d’interrogation ?
 
-Une ontologie décrit les sortes de choses qui peuplent un domaine et les relations entre elles. Le [guide du W3C sur OWL](https://www.w3.org/TR/owl2-primer/) montre comment formaliser ces connaissances. Un type en programmation remplit une autre fonction. Il délimite les valeurs utilisables et les opérations qu’on peut leur appliquer.
+Pour décrire les différentes sortes de choses qu’on trouve dans un parc et les relations qu’elles entretiennent, on peut recourir à une ontologie. Le [guide du W3C consacré à OWL](https://www.w3.org/TR/owl2-primer/), un langage qui permet d’écrire de telles ontologies, présente une convention dont bien des formulaires gagneraient à s’inspirer. Dans l’hypothèse dite « du monde ouvert », il reste possible que mon arbre ait un feuillage persistant tant que je n’ai rien établi qui l’exclue.
 
-OWL fait un choix déroutant quand on a l’habitude des listes à cocher. Selon son hypothèse de monde ouvert, le silence sur le feuillage reste compatible avec plusieurs réponses. Un blanc peut survivre au raisonnement. Puis on rend la case obligatoire et la bénévole doit inventer un fait pour rentrer dîner.
-
-Je parle d’ontologie miniature parce que le choix des valeurs admises détermine quelles distinctions feront le trajet du parc à la base de données. La comparaison a ses limites. Un compilateur peut vérifier la forme d’une observation. Il n’a jamais rencontré l’arbre.
-
-## Une place pour la question
-
-Supposons que l’enquête ne distingue que les feuillages persistants et caducs. En TypeScript, une [union](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) permet d’énumérer les possibilités. On peut aussi distinguer une réponse connue d’une réponse inconnue.
+Du côté de la programmation, on dispose d’un autre moyen d’action. Admettons, pour les besoins du recensement, qu’il n’y ait que deux types de feuillage. En TypeScript, une [union](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) permet d’énumérer les possibilités. Ajoutons une deuxième alternative, qui porte cette fois sur l’état de nos connaissances.
 
 ```typescript
 type Foliage = "evergreen" | "deciduous";
@@ -34,20 +28,12 @@ function label(o: Observation): string {
 }
 ```
 
-Le champ `kind` indique le cas de figure. Une fois que la fonction a renvoyé un résultat pour le cas inconnu, [TypeScript en déduit](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) que le cas restant possède une valeur de feuillage. Nous pouvons afficher un point d’interrogation sans lui faire dire quoi que ce soit sur les feuilles.
+La fonction commence par consulter `kind`. En cas d’incertitude, elle renvoie un point d’interrogation et s’arrête là. Pour la suite, [TypeScript en déduit](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) qu’il y aura bien une indication sur le feuillage. Remontez la dernière instruction au début de la fonction. Le compilateur voudra savoir ce que vous comptez faire du deuxième arbre.
 
-## Le prix de la précision
+Le nouveau bilan tient en une ligne. Un arbre à feuillage caduc, une visite à prévoir cet hiver.
 
-Imaginons qu’on dénombre les arbres à feuillage caduc en comptant les cases vides. Dans notre petit parc, on en annoncerait deux. Le nouveau formulaire indique un arbre à feuillage caduc et une visite à refaire. Un type de données vient de changer le travail de demain.
+J’entends déjà une troisième réponse. « Celui-là, je sais très bien ce qu’il fait. C’est vous qui n’avez pas prévu la case. »
 
-Et si la bénévole reconnaît un autre comportement ? « Je sais ce que j’ai vu et votre liste ne le prévoit pas » est une troisième situation. Je lui proposerais un espace pour ses notes avant d’ajouter douze cases.
-
-## Un document vivant
-
-[L’historique du projet](https://capim.blog/post/tech-002/) peut nous dire quand le point d’interrogation a été ajouté. Il ne rendra pas les renseignements que l’ancien formulaire a éliminés. Pour les premières observations, il faudra peut-être écrire « impossible de trancher aujourd’hui ».
-
-## Nommer avec soin
-
-Je rapporterais la prochaine version du formulaire au parc. Je demanderais à la bénévole de me montrer le premier arbre devant lequel elle hésite. Je soupçonne que le prochain type utile commence là.
+Qu’on lui laisse au moins un crayon. [L’historique du logiciel](https://capim.blog/post/tech-002/) nous dira peut-être au jour près quand nous avons ajouté le point d’interrogation. Quant à savoir dans quelles cases vides de l’été dernier il aurait fallu le mettre…
 
 *26 décembre 2026 · Le texte initial citait un prétendu débat sur un forum en renvoyant à une adresse fictive. J’ai retiré cette affirmation et d’autres attributions non étayées. Le relevé des arbres du parc est fictif.*

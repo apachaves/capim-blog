@@ -1,35 +1,33 @@
 ---
 title: "O aparelho ainda é opcional?"
-excerpt: "O uso de um aparelho para manter o foco ainda é opcional se o cronograma já conta com ele?"
+excerpt: "Ninguém obrigou Mara a usar o aparelho. Bastou a direção do teatro descobrir o que fazer com as horas que ela economizou."
 ---
-Mara quer usar o aparelho. Isso me atrapalha um pouco. Eu tinha planejado começar esta história com um vilão.
+O fantasma dessa peça tem a mania de pular meia página de diálogo. A plateia nem percebe. Quem passa um aperto danado é a Mara, lá na cabine de luz, que de uma hora pra outra tem de fazer a lua nascer dois minutos mais cedo.
 
-Imagine um teatro pequeno. Mara cuida da iluminação. Nos ensaios, faz anotações a lápis no roteiro para saber quando mudar a luz se um ator pular meia página. Agora imagine um aparelho que Mara usa na cabeça, com sensores que captam um sinal cerebral. Quando a atenção dela se dispersa, o aparelho dá uma leve vibrada. Para este experimento mental, vamos supor que funcione do jeito que ela quer. Inventei tanto o teatro quanto o aparelho.
+A sorte dela é que existe o lápis. De tanto rabiscar o texto, Mara já sabe que, se o fantasma aparecer na janela antes da hora, é só seguir a setinha no canto da página que ela se acha de novo.
 
-Depois do primeiro ensaio, Mara leva o aparelho para casa. Gosta de poder levantar os olhos de vez em quando e assistir à peça.
+Agora, já que inventei o teatro, vou inventar também um aparelho que Mara usa na cabeça. Ele capta um sinal do cérebro e dá uma vibradinha quando ela se distrai. Vamos dar de barato que funciona direitinho, do jeito que ela quer. De vez em quando, sobra até tempo de tirar os olhos do papel e assistir à peça.
 
-## O lápis também tem uma história
+Eu vinha todo disposto a defender o direito da Mara de recusar o aparelho. Ela quer saber é se eu pretendo tirar o dela.
 
-Em [The Extended Mind](https://doi.org/10.1093/analys/58.1.7), Andy Clark e David Chalmers imaginam um homem chamado Otto cujo caderno faz parte do trabalho de lembrar. Será que um objeto do qual dependemos tão intimamente pode fazer parte do nosso pensamento?
+## Um lápis, um caderno e uma lua atrasada
 
-Mara ficaria uma fera se eu confiscasse o roteiro para devolver a ela sua memória natural. Preciso de um motivo melhor para pedir que ela abra mão do aparelho. Saber se a ferramenta fica na mão ou encostada na cabeça me diz muito pouco sobre quem decide para onde vai a atenção de Mara.
+Em [The Extended Mind](https://doi.org/10.1093/analys/58.1.7), Andy Clark e David Chalmers nos apresentam a Otto, um sujeito que consulta o caderno pra lembrar onde fica um museu. De tão incorporado à rotina dele, será que o caderno já não faz parte da memória do Otto?
 
-## O segundo ensaio
+No caso da Mara, desde quando aquelas setinhas fazem parte do jeito que ela tem de pensar a cena? Não saberia dizer. Mas imagine a cara dela se eu aparecesse na cabine disposto a devolver à moça a capacidade natural de concentração e, pra começar, levasse embora o lápis.
 
-Com o aparelho, Mara acerta a cena de primeira. O diretor fica encantado. Quem vai para casa mais cedo também. Na próxima temporada, o orçamento só permite passar cada cena uma vez.
+Pois eu já estava quase convencido a deixar o aparelho em paz quando me caiu nas mãos o orçamento da próxima temporada.
 
-O uso do aparelho continua opcional. O ensaio extra sumiu.
+## De quem é a folga?
 
-É aí que começo a me preocupar. Ontem, Mara podia guardar o aparelho na gaveta e trabalhar como antes. Hoje, fazer isso pode custar ao elenco uma noite de trabalho sem remuneração. Ninguém precisou dar uma ordem. Bastou gastar o tempo que ela economizou.
+Com a ajuda do aparelho, Mara acertou de primeira uma cena difícil. O elenco inteiro ganhou uma noite de folga. Na temporada seguinte, a direção cortou da planilha o segundo ensaio. Se quiser trabalhar sem o aparelho, Mara continua à vontade. Só vai ter de pedir aos colegas, caso precise repetir a cena, que fiquem até mais tarde sem ganhar nada por isso.
 
-No parágrafo 124 da [recomendação de 2025 sobre neurotecnologia](https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology), a UNESCO defende que a adesão no trabalho seja livre e informada. Quem participa deve poder desistir a qualquer momento e denunciar abusos sem sofrer prejuízo nem discriminação. Tenho uma pergunta para o diretor. **Onde, no cronograma da semana que vem, cabe uma mudança de ideia?**
+No parágrafo 124 da [recomendação sobre neurotecnologia](https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology), a UNESCO defende que o trabalhador possa voltar atrás a qualquer momento sem sofrer prejuízo. Fiquei pensando no trabalho que daria descobrir se a Mara tem essa liberdade lendo o termo que ela assinou. Bastou olhar a escala.
 
-## Como saber se existe escolha?
+[John Stuart Mill](https://plato.stanford.edu/entries/mill/) já se preocupava com a facilidade com que a gente enquadra o vizinho sem precisar aprovar uma lei sequer. E olha que, se eu estivesse no elenco, ia querer chegar cedo em casa também.
 
-Manter para sempre todas as horas de ensaio me parece um preço alto. Mara teria razão em perguntar por que a liberdade de recusar uma ferramenta deveria valer mais que a liberdade de ir para casa cedo.
+Minha sugestão seria reservar umas horas de ensaio remuneradas. Qualquer pessoa poderia usar, sem ter de se justificar. Mara pondera que, se tem dinheiro sobrando, talvez a turma prefira dividir a verba.
 
-Eu experimentaria reservar algumas horas de ensaio remuneradas que qualquer pessoa pudesse usar sem precisar se justificar. Se a equipe puder guardar o aparelho e ainda dar conta do espetáculo, abro mão de passar a cena de novo. Se a reserva só existir no papel, quero que o diretor me mostre como usá-la na noite da estreia.
-
-[Mill](https://plato.stanford.edu/entries/mill/) temia a pressão que uma maioria pode exercer sem lei nenhuma. Imagine que todos adorem o novo horário, menos um contrarregra. Vamos emprestar a ele o argumento de Mara. Se o aparelho dela merece proteção por fazer parte de sua maneira de pensar, que proteção devemos à maneira de pensar dele sem o aparelho?
+Está aí uma reunião pra qual eu gostaria de ser convidado. A que decide o destino da folga, bem antes de chegarem com a prancheta pra Mara assinar.
 
 *28 de dezembro de 2026 · A versão anterior misturava referências fictícias e afirmações factuais. Esta revisão retira o anúncio sem comprovação, as generalizações culturais e as atribuições sem respaldo. A história de Mara é um experimento mental.*

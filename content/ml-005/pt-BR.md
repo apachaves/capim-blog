@@ -1,39 +1,31 @@
 ---
 title: "Uma manga fora de alcance"
-excerpt: "Uma máquina sabe explicar como pegar uma manga. O que aprenderia se tivesse de pegar esta aqui?"
+excerpt: "Faltaram três centímetros de braço pro robô pegar a manga. E pra freguesa, quanto faltava?"
 ---
-## Uma manga quase ao alcance da mão
+Tem que ter muita fé no atrito pra montar uma pirâmide de mangas daquelas. E, claro, a manga que você quer está lá no fundo da banca.
 
-Imagine uma banca de feira no Brasil. Lá no fundo da pilha tem uma manga madura. Você pede a um robô que a pegue. Ele responde com toda razão “Estique o braço por trás das outras e levante a manga com cuidado”.
+“Pega aquela ali pra mim?”
 
-O vocabulário é uma beleza. Faltam três centímetros de braço.
+O robô que veio com você à feira explica que o melhor é passar o braço por cima da pilha, segurar a fruta com delicadeza e levantar bem na vertical. Ótimo, meu filho. Pode pegar.
 
-## O que o corpo acrescenta
+Faltaram três centímetros de braço.
 
-A [cognição incorporada](https://plato.stanford.edu/entries/embodied-cognition/) reúne ideias sobre como o corpo e suas interações com o mundo participam do pensamento. Tente avaliar se você alcança a manga. Incline-se um pouco. Mudaram tanto a vista quanto a distância a percorrer. Mexer o corpo pode fazer parte da busca pela resposta.
+Agora, pra descobrir se eu alcançava a manga, tive uma vantagem danada sobre o meu robô de faz de conta. Pude me inclinar pra frente. Quando soube a resposta, já tinha visto o que a fileira da frente escondia, encurtado a distância até a fruta e feito metade do movimento pra pegar a bendita.
 
-Uma descrição escrita poderia dar a distância exata. O difícil é saber qual distância importa pra esse braço, nesse ângulo, com um freguês ao lado.
+Tem uma família de ideias, conhecida como [cognição corporificada](https://plato.stanford.edu/entries/embodied-cognition/), que leva a sério a participação do corpo no pensamento. Tente separar, ali na feira, até onde vai o gesto que ajuda a descobrir se dá e onde começa o gesto de fazer.
 
-## Da frase ao gesto
+## Como tirar o robô do lugar?
 
-A equipe do [SayCan](https://arxiv.org/abs/2204.01691) descreve um problema parecido ao limpar um líquido derramado. Um modelo de linguagem ajuda a identificar próximos passos que fazem sentido. Uma estimativa separada da chance de o robô executar com sucesso cada habilidade disponível ajuda a escolher entre elas.
+No [SayCan](https://arxiv.org/abs/2204.01691), um modelo de linguagem ajuda a avaliar quais das ações que o robô sabe executar fazem sentido naquele momento. Entra na conta também uma estimativa da chance de ele dar conta de cada uma. “Pegar a manga” responde lindamente ao pedido. “Dar um passo pra frente” pode ganhar a disputa.
 
-Inventei o exemplo da manga. Nessa situação, “chegar mais perto” pode ser um primeiro passo melhor que “agarrar a fruta”. A utilidade do plano depende do que a máquina consegue fazer.
+Já no [RT-2](https://arxiv.org/abs/2307.15818) os pesquisadores representaram os movimentos do robô com *tokens*, pedacinhos de informação que o modelo consegue produzir em sequência, como faz com o texto. Assim, puderam juntar no treinamento exemplos de robôs em ação e tarefas com imagens e textos da internet.
 
-## Outra maneira de aprender
+A equipe do [Gemini Robotics](https://arxiv.org/abs/2503.20020) descreve um modelo que recebe imagens e um pedido em palavras e consegue controlar o robô diretamente. Queria ver um desses na prova da manga. Parte da nota ia depender de quantas mangas sobrassem em cima da banca.
 
-O [RT-2](https://arxiv.org/abs/2307.15818) segue outro caminho. A equipe treinou modelos tanto com exemplos de robôs em ação quanto com tarefas da internet que combinam imagens e linguagem. Os movimentos foram representados por *tokens*, unidades que o modelo consegue produzir de forma parecida com as palavras.
+Faltou contar um detalhe. A freguesa alcança a primeira fileira sem dificuldade. Na hora em que a manga chega ali, ela estende a mão.
 
-Temos pelo menos duas maneiras de ligar linguagem e movimento. Alguma delas dá à máquina a experiência de se esticar pra alcançar uma coisa? Pegar a fruta deixa a pergunta em aberto.
+Quando é que o robô solta a fruta?
 
-## O que testaríamos?
-
-Eu mudaria o comprimento do braço e manteria o pedido. A máquina se ajusta depois de uma tentativa frustrada? Na próxima vez que encontra uma pilha parecida, ela muda de lugar? Também olharia se derrubou as outras mangas. Uma nota que contasse só a fruta entregue poderia premiar um sucesso bem caro.
-
-O [Gemini Robotics](https://arxiv.org/abs/2503.20020) aproxima a questão. Seus criadores descrevem um modelo que recebe imagens e linguagem e consegue controlar um robô diretamente. A manga escorregadia é a minha prova. Eis a versão que eu queria testar. Uma cliente com dificuldade para alcançar a fruta pede ajuda e estende a mão no meio do caminho. A máquina percebe a hora em que ela quer assumir o movimento?
-
-## De volta à feira
-
-Se a máquina pedir ao feirante que lhe passe a manga, conta como fracasso? Queria saber se estávamos testando o alcance do braço ou a inteligência de quem faz as compras.
+Pra quem precisa de uma ajudinha pra alcançar as coisas, ganhar três centímetros de braço e ter alguém fazendo a feira no seu lugar são duas experiências bem diferentes. Espero que a máquina, tão atenta ao movimento da manga, repare também no da mão.
 
 *26 de dezembro de 2026 · Dois trabalhos documentados de robótica substituem menções a artigos e eventos sem confirmação. A cena da feira e o teste são hipotéticos.*

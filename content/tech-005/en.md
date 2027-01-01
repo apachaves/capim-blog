@@ -1,6 +1,6 @@
 ---
 title: "The Tree We Didn’t Know"
-excerpt: "An empty box beside a tree’s name can mean two different things. What happens when a program forces us to pick one?"
+excerpt: "The park has acquired a second deciduous tree overnight. Our volunteer knows exactly which line of the form planted it."
 date: "2026-02-24"
 tags: ["type-systems", "ontology", "philosophy", "ecology"]
 category: "tech"
@@ -8,25 +8,19 @@ topics: ["engineering", "math"]
 readTime: 3
 art: "tech-005.webp"
 ---
-## A tree in a box
+At six in the evening, a volunteer comes home from the park with two trees on her mind.
 
-A volunteer maps the trees in a park. The form asks whether each tree is evergreen. A small box waits for a tick.
+The first is an old acquaintance. She could tell you almost to the week when it will lose its leaves. The second she’s never seen before. She’d like to go back in winter.
 
-She knows the first tree loses its leaves every year. She has never seen the second one before. She leaves both boxes empty. The software stores two identical answers.
+On her phone, beside the word *Evergreen*, she left both boxes unticked. By the time the survey reaches my desk I have two deciduous trees and absolutely no reason to send anybody back in winter.
 
-Where did her uncertainty go?
+I’d intended to write about the difficulty of getting a computer to understand a tree. We seem to have lost track of what a person knows about it somewhere between her finger and the screen.
 
-## The world a program admits
+## An excellent place to put a question mark
 
-An ontology describes the kinds of things a domain contains and the relations among them. The [W3C primer on OWL](https://www.w3.org/TR/owl2-primer/) shows how to express such knowledge formally. A programming type has a different job. It limits the values we can use and the operations we can perform on them.
+If you want to tell a computer what sorts of things there are in a park and how they relate to one another, you might use an ontology. The [W3C introduction to OWL](https://www.w3.org/TR/owl2-primer/), a language for writing ontologies, explains a convention I wish more forms would adopt. Under the *open-world assumption*, failing to establish that a tree is evergreen leaves open the possibility that it is.
 
-OWL makes an unsettling choice for anyone accustomed to a checklist. Under its open-world assumption, silence about a tree’s leaves is compatible with several answers. A blank can survive the reasoning. Then a form designer makes the box compulsory and the volunteer has to invent a fact to get home for dinner.
-
-I call a type a miniature ontology because choosing the permitted values decides which distinctions can survive the trip from the park to a database. The analogy has limits. A compiler can check the shape of an observation. It has never met the tree.
-
-## Making room for a question
-
-Suppose this survey distinguishes only two foliage patterns. In TypeScript a [union](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) lets us list alternatives. We can make a separate distinction between a known answer and an unknown one.
+A programming language offers another small lever. For this survey, let’s pretend the park has only two kinds of foliage. In TypeScript, a [union](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) lets us list the alternatives. Watch what happens when we make a second list for the state of our knowledge.
 
 ```typescript
 type Foliage = "evergreen" | "deciduous";
@@ -40,20 +34,12 @@ function label(o: Observation): string {
 }
 ```
 
-The field `kind` tells us which case we have. Once the unknown case returns, [TypeScript can infer](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) that the remaining case has a foliage value. We can now print a question mark without turning it into a claim about leaves.
+The function reads `kind` first. If the answer is unknown, it returns a question mark and we’re done. On the remaining path, [TypeScript can work out](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) that there is a foliage value to read. Try moving that last line to the top of the function. The compiler would like to know what you intend to do about the volunteer’s second tree.
 
-## Precision and its price
+The revised report is rather short. One deciduous tree. One visit in winter.
 
-Imagine counting deciduous trees by counting unticked boxes. In our tiny park we would report two. With the new form we can report one known deciduous tree and one outstanding visit. A data type has just changed tomorrow’s work.
+I’d like to take the form back to the park. I can already hear a third answer coming. “I know exactly what this one does. You haven’t got a box for it.”
 
-What if the volunteer recognises a pattern outside the two offered? “I know what I saw and your list has no place for it” is a third situation. I would give her a field for notes before adding another dozen boxes.
-
-## A living document
-
-[The history of a project](https://capim.blog/post/tech-002/) can tell us when we added the question mark. It cannot restore the information the old form discarded. For earlier records the honest answer may have to be “we can no longer tell.”
-
-## Naming with care
-
-I’d take the next draft of the form back to the park. I would ask the volunteer to show me the first tree that makes her hesitate. I suspect that is where the next useful type begins.
+Give her a pencil. And keep the old forms. [The history of the software](https://capim.blog/post/tech-002/) might tell us precisely when we added the question mark. It can’t tell us which of last summer’s empty boxes ought to have had one.
 
 *26 December 2026 · The earlier essay cited a supposed forum debate using a placeholder URL. I removed that claim and other unsupported attributions. The park survey is fictional.*

@@ -1,41 +1,35 @@
 ---
 title: "O livro que ninguém pegou emprestado"
-excerpt: "Uma biblioteca instala um sistema de recomendação. Um ano depois o código continua igual e as estantes mudaram. O que uma avaliação ética deveria examinar?"
+excerpt: "Um ano inteiro sem sair da estante. O que dá pra descobrir sobre um livro pelo número de vezes que ninguém o levou pra casa?"
 ---
-## O livro que ninguém pegou emprestado
+Até sexta-feira preciso arrumar um bom motivo pra manter na biblioteca um livrinho azul de poesia. Segunda chega uma remessa de livros novos, não cabe mais nada nas estantes e, no ano inteiro em que o dito-cujo esteve ali, ninguém o levou pra casa.
 
-Imagine uma biblioteca com uma tela na entrada que recomenda cinco livros. Toda segunda, um livrinho azul de poesia espera na prateleira de baixo. Toda sexta, continua lá.
+Argumentei que o azul da capa era uma beleza.
 
-No fim do ano a bibliotecária precisa abrir espaço. Consulta os empréstimos. O livro azul nunca saiu. Você guardaria o livro?
+A bibliotecária, que já me conhece, pediu outro motivo.
 
-## O que continua igual?
+Na entrada dessa biblioteca que inventei tem uma tela que todo dia sugere cinco livros com base nos empréstimos anteriores. Na inauguração, alguém conferiu os registros, refez as contas e verificou se os cinco títulos na tela eram os que deviam estar lá. Passou um ano. Dá pra repetir o teste hoje. Ninguém mexeu numa linha do programa.
 
-Um jeito de descrever o sistema de recomendação é listar as partes. Um programa, um catálogo, uma tela. Podemos examinar cada uma e voltar daqui a um ano pra conferir se ainda funciona.
+Agora experimente contar quanta gente precisa se mexer pra que, dia após dia, continuem aparecendo os mesmos cinco livros.
 
-A [filosofia do processo](https://plato.stanford.edu/entries/process-philosophy/) convida a começar com outra pergunta. O que precisa continuar acontecendo pra que um padrão se mantenha? Para Alfred North Whitehead, os acontecimentos e suas relações são fundamentais. Acho essa ideia útil numa biblioteca porque até uma lista de favoritos muito estável pode exigir um bocado de atividade diária pra se manter.
+Peguei essa mania lendo sobre [filosofia do processo](https://plato.stanford.edu/entries/process-philosophy/). Pra Alfred North Whitehead, os acontecimentos e as relações entre eles são fundamentais. Tente contar a história de um sucesso de vendas desse jeito. Alguém passa pela tela, se engraça com uma capa, vai até a estante e leva o livro pro balcão. A bibliotecária registra o empréstimo. Na manhã seguinte, o programa tem mais uma prova de que o povo gosta mesmo é daquele livro.
 
-## Como uma previsão ganha um passado
+E o meu, três prateleiras abaixo da altura dos olhos.
 
-Digamos que o programa estime a procura pelos empréstimos anteriores. Um livro recomendado chama a atenção. Alguém o leva pra casa. O empréstimo vira motivo pra recomendar o livro de novo. O livrinho azul nunca teve quem o apresentasse.
+## Uma proposta pra sexta-feira
 
-[Perdomo e colegas](https://arxiv.org/abs/2002.06673) chamam uma previsão de *performativa* quando agir com base nela pode influenciar o resultado previsto. A biblioteca é um exemplo meu. A regra pode ficar igual enquanto seus efeitos se acumulam nos registros que ela consulta.
+[Juan Perdomo e seus colegas](https://arxiv.org/abs/2002.06673) dão o nome de *previsão performativa* à situação em que uma decisão tomada com base numa previsão pode interferir no próprio resultado que se queria prever. A biblioteca ficou numa posição invejável. Pode dar uma bela mãozinha pra um livro fazer sucesso e depois se gabar de ter adivinhado o gosto do público.
 
-## Uma objeção justa
+A bibliotecária me lembra que os poemas podem ser muito ruins.
 
-Talvez os leitores simplesmente não gostem de poesia. Contei uma história compatível com os fatos. Ainda falta dar um motivo pra preferir essa explicação.
+Bem lembrado. Pelos números que tenho em mãos, pode ter passado uma multidão por aquela prateleira, lido dois versos e devolvido o livro ao lugar, cada um mais arrepiado que o outro. Proponho sortear alguns dos livros menos procurados pra aparecer na tela e anotar quantas vezes cada um foi mostrado. Se depois de umas semanas, com destaque parecido, o azul continuar encalhado, minha defesa vai perder bastante força.
 
-Eu reservaria algumas vagas na tela pra um rodízio de livros pouco visíveis e anotaria quantas vezes cada título apareceu. Se o livro azul continuasse atraindo pouco interesse com exposição comparável, eu teria menos confiança na explicação da invisibilidade. Mesmo assim, um empréstimo diz bem pouco sobre o que um poema significou pra alguém.
+Agora, se alguém levar o livro logo no primeiro dia, já estou até me vendo dizer que o gosto pela poesia estava ali o tempo todo, escondidinho.
 
-## Quem pode pedir outra avaliação?
+Queria ouvir [Heráclito, aquele do rio](https://plato.stanford.edu/entries/process-philosophy/), a respeito desse “o tempo todo”. Segunda de manhã, uma moça lê um verso na tela. Passa a tarde com ele na cabeça. Na terça, volta pra buscar o resto. Em que hora nasceu a vontade de ler o livro?
 
-No dia da inauguração, dá pra conferir se o programa conta direito. Meses depois, eu gostaria de saber quais autores sumiram da tela e quem pode pedir uma segunda avaliação antes que um título saia do acervo.
+Consegui seis semanas e uma nova conversa com a bibliotecária. Só que ela me fez prometer uma coisa.
 
-[Heráclito e seu rio](https://plato.stanford.edu/entries/process-philosophy/) me sugerem um teste. Mantenha a biblioteca, o público e os livros. Por uma semana, sorteie os títulos da tela. Se uma leitora enfim levar um livro esquecido para casa, quando começou o interesse dela?
-
-A bibliotecária procura a data do empréstimo. Whitehead me faz pensar no momento em que a capa chamou a atenção da leitora.
-
-## Um lugar na estante
-
-Eu guardaria o livrinho azul por mais uma rodada. Na ficha dentro da capa, escreveria a data da próxima avaliação e o nome de quem aceitou voltar. É com esse nome que começa, pra mim, uma ética do processo.
+Até sexta, vou ter que ler os poemas.
 
 *26 de dezembro de 2026 · Uma fonte filosófica e um artigo de pesquisa substituem referências sem confirmação a eventos e publicações. A biblioteca é um experimento mental.*

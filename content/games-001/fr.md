@@ -1,20 +1,30 @@
 ---
 title: "Qui a demandé son avis à la loutre ?"
-excerpt: "Le premier animal qui parle réclame un très bon avocat."
+excerpt: "La première loutre douée de parole demande qui a signé le formulaire. Sa sœur, elle, attend dans le couloir."
 ---
-Dans une histoire que j’invente, une loutre vient de recevoir la parole humaine. Ses premiers mots sont « Qui a signé pour ça ? »
+Ce qui m’amuse dans [Le Robot sauvage](https://www.dreamworks.com/movies/the-wild-robot), c’est l’idée de confier un oison à une machine conçue pour rendre service. D’ordinaire, quand on vous demande un service, on vous précise à peu près lequel. Essayez donc d’obtenir d’un oison qu’il vous explique comment on élève une oie.
 
-Les chercheurs avaient prévu un gâteau. Personne n’avait prévu de signature.
+Échouée sur une île, Roz se retrouve à prendre soin de ce petit orphelin. Le temps qu’il soit en âge de lui dire ce qu’il pense de son éducation, une bonne partie de l’affaire sera réglée. Il y a là de quoi occuper un robot un moment. Les parents qui me lisent me diront sans doute qu’ils connaissent le problème.
 
-La science-fiction appelle ce genre d’intervention une *élévation*. Le mot lui-même prête une échelle à l’inventeur et le place sur le dernier barreau.
+Je me suis demandé ce que donnerait l’histoire si, au lieu de perfectionner le robot, on s’avisait de perfectionner l’animal.
 
-Notre loutre aime raconter des blagues. Elle voudrait que sa sœur puisse lui répondre. Elle veut aussi un verrou sur la porte du laboratoire, de son côté.
+Transportons-nous dans un laboratoire où l’on vient, pour la première fois au monde, de donner la parole à une loutre. Le champagne est au frais. Un journaliste tend son micro. La loutre se penche.
 
-Je voulais demander si son plaisir justifiait l’opération. Elle a gâché ma question en éprouvant deux choses à la fois.
+« Qui a signé l’autorisation ? »
 
-Dans [Le Robot sauvage](https://www.dreamworks.com/movies/the-wild-robot), Roz, une machine échouée parmi les animaux, prend en charge un oison orphelin. Je me surprends à observer la mauvaise créature. À quel point un robot doit-il changer pour élever une oie ?
+La science-fiction a un mot pour ce genre d’intervention, *uplift*. Rien que l’idée d’élever un animal jusqu’à notre niveau me donne le vertige. Qui a tenu l’échelle pendant qu’on grimpait tout en haut ?
 
-Imaginons que le labo ait inventé une oreille capable d’entendre une loutre décliner une invitation. La sœur attend déjà à la porte. Avant de prévoir une deuxième opération, qui de nous devrait essayer cette oreille ?
+La loutre, elle, s’en donne à cœur joie. Elle vient de découvrir les jeux de mots. Elle réclame aussi un verrou à la porte du laboratoire, de son côté à elle. J’espérais qu’en lui demandant si elle était contente du résultat, je saurais enfin si les chercheurs avaient bien fait de se passer de son accord. Me voilà bien avancé.
+
+Dans le communiqué qu’on s’apprête à distribuer, je lis que la première volontaire est ravie du résultat. J’ai entouré « volontaire » au crayon. Il faudra qu’on m’explique.
+
+Et voilà qu’elle insiste pour qu’on opère sa sœur. Depuis ce matin, elle lui prépare un calembour dont elle me garantit qu’il est excellent.
+
+J’aimerais assez connaître l’avis de la sœur. Seulement, pour qu’elle puisse me le donner en français, il faudrait déjà l’avoir opérée. Je me méfie autant de l’enthousiasme de la famille que de l’avis d’un comité de capybaras bien intentionnés.
+
+Si le laboratoire a encore quelques crédits, je suggère qu’on s’en serve pour apprendre à un chercheur à reconnaître le moment où une loutre souhaite s’en aller. Pour vérifier s’il a fait des progrès, on pourrait installer une porte que la loutre saurait ouvrir toute seule.
+
+Le calembour, lui, peut attendre.
 
 ## Pourquoi cette révision ?
 

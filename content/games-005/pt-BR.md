@@ -1,37 +1,27 @@
 ---
 title: "Qual caminho leva à balsa?"
-excerpt: "Dois caminhos levam à mesma balsa. A escolha importa se alguém se lembra de quem caminhou ao seu lado?"
+excerpt: "Na descida pro cais, dá tempo de ouvir o fim de uma história ou de comprar um pão doce. A balsa espera nos dois casos."
 ---
-## Os dois caminhos levam à balsa
+Vou dar um baita spoiler do jogo que acabei de inventar. No fim, você pega a última balsa.
 
-Imagine um jogo em que você pode pegar o atalho até o rio ou dar a volta com um vizinho idoso. Nos dois casos, dá tempo de pegar a última balsa. O mesmo sol mergulha na água. Sobem os mesmos créditos.
+Na descida pro cais, um vizinho já de idade começa a contar como foi que saiu da ilha ainda menino. Bem no meio da história aparece uma escadaria que corta caminho. Ele prefere dar a volta pela estrada. Se for junto, você ouve o resto do caso. Se descer pela escada, ainda pega a fornada de pão doce da padaria do cais.
 
-Você se sente passado pra trás. Antes de reescrever o final, devo uma pergunta a você. O que eu prometi que daria pra mudar?
+Quando o sol se põe, estão os dois a bordo. Até o desenho que vai atrás dos créditos eu aproveitei de um final pro outro.
 
-## Uma bifurcação na história
+No [tutorial de histórias interativas da inkle](https://www.inklestudios.com/ink/web-tutorial/), dá pra experimentar um truque desses. Você escreve duas cenas bem diferentes e faz as duas terminarem na mesmíssima frase. No meu jogo eu colocaria assim.
 
-Na [introdução da inkle à ficção interativa](https://www.inklestudios.com/ink/web-tutorial/), dá pra escrever uma história que se ramifica conforme as escolhas de quem lê. Desenhe os caminhos no papel e junte os dois na balsa. Pela última cena, os trajetos parecem idênticos.
+*O velho tira do bolso a passagem de volta e alisa o papel no joelho.*
 
-Agora imagine que o vizinho esteja tentando contar por que saiu da ilha quando era menino. A volta mais longa dá tempo de terminar. Pelo atalho, você ouve só metade da história.
+Quem veio pela estrada sabe que, no dia em que ele foi embora, o dinheiro que a mãe conseguiu juntar só dava pra ida. O menino jurou que, se um dia voltasse à ilha, ia comprar ida e volta, nem que fosse pra ficar por lá. E agora, bem na sua frente, o velho acaba de cumprir uma promessa que fez ao menino.
 
-Mudou o que você sabe sobre o homem sentado ao seu lado. Num jogo sobre amizade, talvez seja esse o ponto. Se eu tivesse prometido que você decidiria se o barco ia partir, ainda estaria devendo um pedido de desculpas.
+Quem veio pela escada está comendo um pão doce quentinho. Longe de mim desmerecer a escolha. Mas, se o velho puxar conversa e perguntar se estou voltando pra casa, sei que vou pensar um bocadinho mais na resposta se tiver vindo pela estrada.
 
-## Quanto o autor decidiu?
+Você se sentiria enganado? Se na capa do jogo eu prometi que o destino da balsa estava nas suas mãos, pode me cobrar o dinheiro de volta. Agora, se a proposta era conhecer melhor um vizinho, acho que cumpri a minha parte. Se bem que fui eu que inventei essa história de que, pra dar atenção a alguém, a gente precisa abrir mão do lanche. Custava os dois dividirem o pão?
 
-Eu poderia escrever cada fala. Também poderia dar ao vizinho um ritmo de caminhada, um destino e algumas coisas que ele quer dizer. O tempo que vocês andassem juntos determinaria o que você ouviria. Nessa versão, até eu poderia me surpreender com o ponto em que ele se cala.
+[Jesper Juul](https://www.jesperjuul.net/text/gameplayerworld/) observa que, fora do jogo, os participantes podem combinar o que a partida vai valer. Quem perder paga o almoço, por exemplo. Já o assunto do almoço é mais difícil de combinar.
 
-Nos dois casos, decidi que escutar custaria tempo. O jogo já tem uma opinião sobre amizade antes de você encostar no controle.
+Em [Overboard!](https://www.inklestudios.com/press/overboard/), uma pessoa foi jogada ao mar e você tem oito horas, até o navio atracar, pra se safar. Quem cometeu o crime foi você. Experimente fazer a viagem procurando descobrir o que uma testemunha viu. Depois jogue de novo, dessa vez tentando acabar com a reputação do sujeito pra ninguém acreditar nele.
 
-## O que desembarca com a gente?
-
-[Jesper Juul](https://www.jesperjuul.net/text/gameplayerworld/) descreve como as pessoas podem negociar as consequências de uma partida fora do jogo. Pense em dois amigos combinando se o perdedor vai pagar o almoço. Na história posso fazer o vizinho perdoar você. Tenho bem menos poder sobre a discussão que você e seu amigo vão ter na hora do almoço.
-
-Eu hesitaria em julgar seu caráter por uma escolha só. Talvez você tenha pegado o atalho pra descobrir se me dei ao trabalho de escrever o outro caminho. Tomara que sim.
-
-Em [Overboard!](https://www.inklestudios.com/press/overboard/), o navio vai atracar em oito horas. Sei exatamente quem cometeu o assassinato. Estou jogando no papel da assassina.
-
-Faça a viagem duas vezes. Na primeira, reconstrua o que uma testemunha viu. Na segunda, cuide para que ninguém acredite nela. Você poderia chegar ao mesmo porto, livre para descer a prancha nas duas vezes.
-
-Como passageiro, eu queria saber para onde ia o barco. Como testemunha, quero saber quem vai poder contar a história quando a gente chegar.
+Digamos que das duas vezes você consiga desembarcar numa boa. Qual das viagens ia preferir contar no almoço?
 
 *26 de dezembro de 2026 · Um exemplo fictício e fontes verificáveis substituem menções sem confirmação ao lançamento de um jogo, a um estudo e a um debate.*

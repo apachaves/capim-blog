@@ -1,39 +1,31 @@
 ---
 title: "Une mangue hors de portée"
-excerpt: "Une machine peut expliquer comment saisir une mangue. Que pourrait-elle apprendre en essayant d’attraper celle-ci ?"
+excerpt: "Il manque trois centimètres au bras du robot pour attraper la mangue. Combien en manque-t-il à la cliente pour se débrouiller seule ?"
 ---
-## Une mangue juste hors de portée
+Au marché, quelqu’un qui a une confiance éperdue dans les lois du frottement a monté une pyramide de mangues. Celle qui vous tente est tout au fond.
 
-Sur un étal au Brésil, imaginez une mangue mûre au fond d’une pile. Vous demandez à un robot de la prendre. Il répond fort raisonnablement « Passez le bras derrière les autres et soulevez-la délicatement. »
+« Vous pourriez me passer celle-là ? »
 
-Son vocabulaire est splendide. Il manque trois centimètres à son bras.
+Le robot qui vous accompagne vous explique qu’il convient de passer le bras au-dessus de la pile, de saisir délicatement le fruit et de le soulever à la verticale. Très bien. Je vous en prie, allez-y.
 
-## Ce que le corps apporte
+Il lui manque trois centimètres de bras.
 
-La [cognition incarnée](https://plato.stanford.edu/entries/embodied-cognition/) rassemble des idées sur la contribution du corps et de ses interactions avec le monde à la pensée. Essayez de juger si vous pouvez atteindre la mangue. Penchez-vous un peu. Vous avez changé à la fois votre point de vue et la distance à parcourir. Bouger peut faire partie de la recherche de la réponse.
+Pour juger si la mangue était à ma portée, moi, j’ai triché. J’ai eu le droit de me pencher. Le temps de trouver la réponse, j’avais vu ce que cachait le premier rang, réduit la distance qui me séparait du fruit et fait la moitié du geste nécessaire pour le prendre.
 
-Un texte pourrait donner la distance exacte. La difficulté consiste à savoir quelle distance compte pour ce bras, sous cet angle, avec un client juste à côté.
+Sous le nom de [cognition incarnée](https://plato.stanford.edu/entries/embodied-cognition/), on rassemble des travaux qui s’intéressent à la part du corps dans la pensée. Sur ce marché imaginaire, essayez donc de dire où finit le geste qui permet de savoir et où commence celui qui permet de faire.
 
-## De la phrase au geste
+## Comment faire avancer le robot ?
 
-L’équipe de [SayCan](https://arxiv.org/abs/2204.01691) décrit un problème voisin avec un liquide renversé qu’il faut éponger. Un modèle de langage aide à repérer les suites plausibles. Une estimation distincte de la probabilité de réussite du robot pour chacun des gestes disponibles aide à choisir entre eux.
+Dans [SayCan](https://arxiv.org/abs/2204.01691), un modèle de langue aide à déterminer lesquelles des actions dont dispose le robot auraient du sens à ce stade. On tient également compte d’une estimation de ses chances de réussir chacune d’elles. « Prendre la mangue » répond à merveille à la demande. « Avancer un peu » pourrait bien l’emporter.
 
-J’ai inventé l’exemple de la mangue. Dans cette situation, « se rapprocher » pourrait être un meilleur premier geste que « saisir le fruit ». L’utilité du plan dépend des capacités réelles de la machine.
+Avec [RT-2](https://arxiv.org/abs/2307.15818), les chercheurs ont choisi de représenter les gestes par des unités que le modèle peut produire en séquence, comme il le fait pour du texte. Ils ont ainsi pu associer, au cours de l’apprentissage, des exemples d’actions de robots à des tâches mêlant images et textes issus du Web.
 
-## Une autre façon d’apprendre
+L’équipe de [Gemini Robotics](https://arxiv.org/abs/2503.20020) décrit quant à elle un modèle capable de commander directement le robot à partir d’images et d’une consigne verbale. Je lui ferais volontiers passer l’épreuve de la mangue. Dans la note, je tiendrais compte du nombre de fruits encore sur l’étal.
 
-[RT-2](https://arxiv.org/abs/2307.15818) suit une autre voie. L’équipe a entraîné des modèles à la fois sur des exemples de robots en action et sur des tâches associant images et langage tirées du Web. Les gestes sont représentés par des unités, les *tokens*, que le modèle peut produire un peu comme des mots.
+J’ai omis un détail. La cliente atteint sans difficulté le premier rang. Au moment où la mangue arrive à sa portée, elle tend la main.
 
-Voilà au moins deux façons de relier langage et mouvement. L’une ou l’autre donne-t-elle à la machine l’expérience de tendre le bras vers quelque chose ? Une prise réussie laisse la question ouverte.
+À quel moment le robot doit-il lâcher le fruit ?
 
-## Que testerions-nous ?
-
-Je changerais la longueur du bras en gardant la consigne. La machine s’ajuste-t-elle après une tentative manquée ? Se déplace-t-elle la fois suivante devant une pile semblable ? Je vérifierais aussi si elle fait tomber les autres mangues. Un score limité au fruit livré pourrait récompenser une réussite très coûteuse.
-
-[Gemini Robotics](https://arxiv.org/abs/2503.20020) rapproche l’épreuve. Ses concepteurs décrivent un modèle qui reçoit des images et des mots et peut commander directement un robot. La mangue glissante est mon examen à moi. Voici la version qui m’intéresse. Une cliente qui a du mal à atteindre le fruit demande de l’aide puis tend la main à mi-chemin. La machine sait-elle reconnaître l’instant où la cliente veut reprendre la main ?
-
-## Retour au marché
-
-Si la machine demande au marchand de lui passer la mangue, est-ce un échec ? J’aimerais savoir si nous testions la portée du bras ou l’intelligence de la personne qui fait les courses.
+Entre donner à quelqu’un trois centimètres de bras en plus et faire ses courses à sa place, la nuance peut tenir à bien peu de chose. Pour comprendre ce que cette personne attend de la machine, il faudra aussi regarder le geste qu’elle vient de faire.
 
 *26 décembre 2026 · Deux travaux de robotique documentés remplacent des mentions d’articles et de conférences non vérifiées. La scène du marché et le test sont imaginaires.*

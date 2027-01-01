@@ -1,37 +1,39 @@
 ---
 title: "Une commande, deux réservations"
-excerpt: "Une commande, deux exemplaires et une voisine bien déçue. Que doit retenir la librairie quand un message se perd ?"
+excerpt: "Deux livres en vitrine, un seul de réservé et le libraire annonce une rupture de stock. Tout s’est joué pendant un bref silence."
 ---
-Il reste deux exemplaires d’un guide des oiseaux des marais sur l’étagère. Vous en commandez un. Une minute plus tard, la librairie annonce à votre voisine que le livre est épuisé.
+« Vous voulez bien vérifier ? D’ici, je le vois très bien. »
 
-J’ai bien peur que le deuxième exemplaire soit juste à côté du vôtre.
+Votre voisine, sur le trottoir, désigne un guide des oiseaux des marais. Il en reste deux exemplaires en vitrine. Vous en avez commandé un ce matin. Le libraire vient de consulter son écran. Les deux sont réservés.
 
-## Une commande, un même événement reçu deux fois
+Je crois savoir qui a retenu le second. Vous, pendant le bref silence qui a suivi la réservation du premier.
 
-La librairie envoie un message quand il se passe quelque chose. « Commande 42 passée » indique à l’entrepôt qu’il faut réserver un livre. Un autre service peut s’en servir pour vous envoyer un reçu.
+## Le prix du silence
 
-L’entrepôt reçoit le message et fait passer le stock disponible de deux à un. À cet instant, la connexion tombe. L’entrepôt a enregistré la modification, mais son accusé de réception ne parvient jamais au système qui livre le message.
+Dans ma librairie imaginaire, un service annonce que la commande 42 vient d’être passée. Donnons à cette annonce le numéro E7. Le service qui vous envoie le reçu en prend connaissance. L’entrepôt aussi, qui met un livre de côté. En reste un.
 
-Le système le renvoie donc. L’entrepôt retire un exemplaire. Zéro.
+L’entrepôt renvoie un accusé de réception. La liaison se coupe et l’accusé se perd.
 
-Nous avons amélioré la fiabilité de la livraison des messages et dégradé la précision de l’inventaire. Voilà de quoi embarrasser utilement ceux qui, comme moi, vantent la résilience sans préciser ce qui résiste.
+Mettez-vous à la place du service chargé de transmettre E7. Un entrepôt qui n’a jamais reçu la commande et un entrepôt qui a fait le travail mais dont la réponse s’est perdue vous opposent exactement le même silence.
 
-## Le petit détail de la mémoire
+Vous renvoyez E7. L’entrepôt réserve un second livre. Si vous annulez ensuite la commande 42, l’avis d’annulation E8 ne libérera qu’un exemplaire. Il restera un livre réservé à personne.
 
-Reprenons la scène au moment où les deux livres sont encore disponibles. **42 désigne la commande. E7 désigne l’événement qui annonce cette commande.** Si le message est renvoyé, il porte toujours le numéro E7. Une éventuelle annulation de la commande 42 constituerait un autre événement, disons E8.
+## Donner de la mémoire à la librairie
 
-Cette fois, l’entrepôt tient un registre des événements traités. Il y inscrit E7 et réserve un exemplaire en **une seule transaction en base de données**. Les deux opérations prennent effet ensemble ou aucune ne le fait. Une contrainte d’unicité empêche le même entrepôt d’inscrire deux fois E7.
+Je confierais un registre à l’entrepôt. L’inscription de E7 et la réservation du livre se font au sein d’**une même transaction**. Les deux opérations sont validées ensemble ou aucune ne l’est. Une règle d’unicité interdit à cet entrepôt d’inscrire deux fois le même événement, même si deux exemplaires du message arrivent à la fois.
 
-Après une réservation réussie, un nouvel envoi trouve la place d’E7 déjà prise. L’entrepôt laisse le stock tranquille et accuse réception. Si la transaction a échoué, le nouvel essai peut faire le travail. [Chris Richardson appelle cela un consommateur idempotent](https://microservices.io/patterns/communication-style/idempotent-consumer.html). Traiter plusieurs fois le même message laisse ici le même résultat.
+Si la première tentative a échoué, la seconde peut aboutir. Si elle a réussi, l’entrepôt accuse réception sans toucher au stock. C’est le principe du [consommateur idempotent que décrit Chris Richardson](https://microservices.io/patterns/communication-style/idempotent-consumer.html).
 
-Notre réparation a ses limites. Supposons que l’annulation E8 parvienne à l’entrepôt avant E7. Les deux événements ont des identifiants distincts. Notre registre peut reconnaître les deux et tout de même bloquer un livre dont la commande a bel et bien été annulée. Il faut décider du sort d’une commande tardive quand son annulation figure déjà au registre.
+À quoi bon tous ces numéros ? On pourrait vérifier si vous avez déjà commandé ce livre ce matin.
 
-## Il reste un livre
+Vous venez justement de vous rappeler l’anniversaire de votre deuxième neveu.
 
-[AWS décrit une convention utile](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp04.html). Donnez à la requête un identifiant qui l’accompagne à chaque nouvelle tentative. Commandez délibérément deux exemplaires, un pour chaque neveu. Même adresse, même titre, deux identifiants distincts. Mes neveux seraient très contrariés si je tentais de deviner une intention en comparant des paniers.
+[AWS décrit une convention bien pratique](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp04.html). À chaque nouvelle demande, on attribue un identifiant qu’elle conserve à chaque nouvel essai. Même personne, même titre, même minute, deux intentions distinctes. Le deuxième neveu aura son cadeau.
 
-Dans la première version de notre librairie, les deux livres sont toujours sur l’étagère et l’écran affiche zéro. La nouvelle règle ne corrigera pas l’erreur d’hier. Il faut vérifier la commande 42 et annuler la réservation en double. Ensuite, je rappellerais votre voisine. « Excusez-nous, on vous a dit par erreur que le guide était épuisé. Vous le voulez toujours ? »
+Il reste de quoi s’occuper. Si E8 double E7 en chemin, le registre reconnaîtra fort bien les deux messages. Il faudra une règle supplémentaire pour empêcher l’annonce tardive de ressusciter une commande annulée.
 
-Si un oiseau donne deux fois l’alerte, comment distinguer un second avertissement d’un écho ?
+Et pendant ce temps, votre voisine est toujours sur le trottoir. Il va falloir vérifier la commande initiale, lever la réservation en trop et pousser la porte.
+
+« Excusez-moi de vous avoir fait attendre. Vous vouliez celui de la vitrine ? »
 
 *28 décembre 2026 · Remplacement d’une généralisation sur la décentralisation et la résilience par un exemple de message reçu deux fois. La librairie est fictive et la comparaison écologique reste une question.*

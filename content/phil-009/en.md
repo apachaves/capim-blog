@@ -1,39 +1,35 @@
 ---
 title: "The Capybara Conundrum"
-excerpt: "A town saves a chair for a capybara. Halfway through the meeting I notice the chair is dry."
+excerpt: "A capybara gets a seat on the town council. I have a small amendment to propose to the minutes."
 date: "2026-04-09"
 tags: ["philosophy", "ethics", "animal ethics", "political philosophy"]
 category: "society"
 readTime: 3
 art: "phil-009.webp"
 ---
-The council has put out an extra chair for the capybara. Someone has even filled a glass of water.
+I should like to correct an error in the minutes of Tuesday’s council meeting. Under item four, the riverside path, the secretary has written “No objections from the capybara.”
 
-It’s a fable. I’m allowed to give a capybara a vote. Getting one to attend a meeting at half past two in a room with no mud is another matter.
+The capybara was in the river.
 
-The town wants a riverside path. The shortest route cuts across the one gentle slope down to the water. A councillor points to the empty chair.
+In this fable the council has gone to considerable trouble to secure her participation. She has a vote, a chair at the big table and, in a touching concession to her aquatic habits, a glass of water. At half past two on a hot afternoon the chair is empty. The path is approved unanimously.
 
-“Any objections?”
+I could get a good deal of mileage out of the glass of water. Unfortunately I think I’d have made much the same mistake with a perfectly sensible proposal of my own.
 
-## Beyond Speciesism
+I’d have asked the woman who opens the riverside kiosk at dawn to represent the herd. She knows which bank they come down. She could show us how the proposed path cuts straight across the only gentle slope into the water. Give her ten minutes with a pencil and I suspect she could persuade the council to move the path uphill.
 
-I used to think the generous part of this story was the invitation. Then I noticed how neatly the council had arranged to hear nothing.
+So far I’ve given her every opportunity to correct the council. How does a capybara correct *her*?
 
-Suppose someone who spends her mornings by the river offers to speak for the animals. She has seen them use that slope. She brings sketches. The council moves the path uphill.
+Suppose the new path brings dogs past the patch of shade where the herd spends the afternoon. Our representative goes home at noon. If the animals disappear, she might spend years admiring how well the grass has recovered.
 
-I like her. I trust her more than I trust the chair. And she might still be wrong.
+[Jeremy Bentham’s question about an animal’s capacity to suffer](https://plato.stanford.edu/entries/bentham/) gives me a reason to take the dogs seriously. [Martha Nussbaum](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517) would have me look at the opportunities still open to an animal of this kind. Imagine a fence that keeps every dog out and leaves a capybara perfectly safe on the wrong side of the river. Where can she swim? Can she get to the others?
 
-Perhaps the animals went down that slope because it was quiet. Perhaps the new path brings dogs to the very place where they used to rest. In a fable I could have the capybara write a strongly worded letter. Outside the fable we’d have to go back and look.
+It turns out the slope matters to a neighbour who uses a wheelchair, too. I’m reluctant to bring her in at the end of a fable merely to make a point about complexity. She has a rather good idea. Before we pour anything permanent, could we mark out a temporary route, try it with her and pay someone to come back in the afternoon?
 
-I would give the woman a second appointment and a small budget to move the path again. I’d also ask who else uses that slope. It might be the only way a neighbour in a wheelchair can reach the river.
+I’d like the council to set aside the money to move the path before the trial begins. Otherwise the most attentive naturalist in the world might come back with a very accurate description of a mistake we can no longer afford to fix.
 
-[Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) famously asks whether an animal can suffer. Let him inspect a quiet enclosure with food, shade and no dogs. Now invite [Martha Nussbaum](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517), who asks what opportunities an animal needs to lead a life characteristic of its kind. Where can a capybara swim? Whom can she choose to sit beside?
+As for item four, I propose we put it back on the agenda. Tuesday suits me. Around dawn, by the kiosk. Bring the minutes.
 
-I can imagine the committee proudly recording that nobody was bitten this summer. I can also imagine a gate that kept the whole herd away from the river. We need minutes detailed enough to tell those two successes apart.
-
-By the time the meeting ends, the water in the glass is warm. Someone takes it out to the river.
-
-I’d rather they took the minutes.
+We have water.
 
 ## What changed in this article
 

@@ -1,54 +1,40 @@
 ---
 title: "A Game That Remembers Your Absences"
-excerpt: "A ferry leaves in ten minutes. You can fill the cistern or take a letter across the river. Before you choose, ask whose clock the island keeps."
+excerpt: "If a game can make you feel guilty about a mango tree, what would it take to make you worry about a letter?"
 date: "2026-12-24"
 tags: ["game design", "absence", "care"]
 category: "games"
 readTime: 3
 art: "games-007.webp"
 ---
-Who gets to miss you when you close a game?
+One of the nicer ways a game can tell you that life went on without you is to let you come home, unpack your fishing rod and discover you’ve missed the fish.
 
-On a winter evening you can go fishing in [Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/) and find that some of the creatures you caught in summer have gone. The island keeps your hours and your seasons. I like the thought of a fish having an appointment elsewhere.
+In [Animal Crossing: New Horizons](https://animalcrossing.nintendo.com/new-horizons/explore/), the seasons and the time of day affect what you can catch. I’m rather taken with the idea that a fish can have a prior engagement. In [The Longing](https://store.steampowered.com/app/893850/The_Lonely_The_Longing/), where a little creature waits 400 days for a king to wake up, you can get a week’s worth of waiting done simply by going away for a week.
 
-In [The Longing](https://store.steampowered.com/app/893850/The_Lonely_The_Longing/), a little creature waits 400 days for a king to wake up. The countdown keeps going when you quit. Go away for a week and you’ve done a week’s work. I wish more employers would study this arrangement.
+Now suppose the island has a young mango tree and you’re the only one with a watering can.
 
-I’m less sure how I feel about a tree that needs me on Tuesday.
+Get an envelope and three coins. On the back draw a tree, a house and a cistern. Put two coins on the cistern. Each buys the tree a morning’s water. On the front write the name of somebody you’d be especially pleased to hear from. Inside is a letter for them.
 
-Let’s invent a game small enough to fit on the back of an envelope. Draw a house, a young mango tree and a cistern, a tank that stores water. Scratch the name of somebody you would like to hear from beside the front door. There’s a letter for them on the kitchen table.
+You’ll be away for three mornings. Before you leave you have time to do one thing. You can fill the cistern by adding the third coin, or take the ferry across the river and deliver the letter.
 
-The tree needs one coin’s worth of water each morning. Put two coins on the tank. You’ll be away for three mornings. There is time for one last errand.
+Pick one before you read on. The tree survives either way.
 
-**Fill the cistern.** Add a third coin. Leave the letter on the table.
+If the island pauses while you’re away, you come back to precisely as much water as you left. Let the clock run and you must take a coin off the cistern each morning. On a morning with no coin, colour one leaf brown. Try both clocks below. The last row adds one more rule. On the second morning the last mail boat leaves before the water gets too shallow to cross.
 
-**Take the ferry.** Deliver the letter. Keep the two coins where they are. Turn the envelope over and write the first sentence you hope to receive in reply.
+## Who gets a clock?
 
-Choose now. I promise the tree survives.
+In [a story about two roads to a ferry](https://capim.blog/post/games-005/) I worried about whether a choice mattered if the writer had already decided where you’d end up. Here I can leave the ending entirely up to you and still put considerable pressure on you to water the tree.
 
-When the island’s clock runs, the tree drinks one measure each morning. On a dry morning a single leaf turns brown. Pause the clock and the water stays where you left it.
+All I have to do is keep quiet about the post.
 
-## How to make a dutiful gardener
+In the middle row the tree gets thirsty and the person waiting for your letter has all eternity. I’ve made a remarkably persuasive case for gardening without telling you a thing about the person or the letter. Did you hesitate when you realised that by the time you got back you might have missed the last boat?
 
-In [an earlier essay on player choice](https://capim.blog/post/games-005/) I wondered how much freedom a game gives you when the designer has already written all the endings. I think I was looking in the wrong place. I could give you a hundred ways to cross the river and still make you feel guilty about every one of them.
+I admire games like [Dwarf Fortress for the histories their rules can produce](https://capim.blog/post/games-003/). My envelope has taught me to look for the histories a designer forgot to make possible. I’d given the tree three mornings. I hadn’t given your friend so much as a Tuesday.
 
-All I need is that brown leaf.
+## A spare key
 
-Look at the letter. How long can that person wait for an answer? A day? A year? In my rules they can wait for ever. I gave the tree a way to show that time had passed. I gave the person none.
+If you still have the envelope, try this. Draw a neighbour and give her a key. On the first dry morning she waters the tree. When you get home she asks to borrow your boat, a little canoe that can still get across in shallow water.
 
-## One more departure
+I like her. In the space where I’d put a penalty for going away, I now have a person with plans of her own.
 
-Keep the water rules. On the second morning the last mail boat leaves before the river gets too shallow. If the letter is still on the table, draw a little boat in the margin for the crossing you missed.
-
-Now the careful gardener misses the mail. The faithful correspondent comes home to a brown leaf. I have finally given you a reason to ask what was in the letter.
-
-In February I admired the way [*Dwarf Fortress* lets a history grow from its rules](https://capim.blog/post/games-003/). I left a question out. Which parts of the world get to have a history? Until I added the last boat, the tree had three mornings and the person waiting for your letter had none.
-
-That is how a clock can smuggle a judgement into a game. **The designer chooses which consequences of your absence you’ll get to see.** In the second version you could easily have mistaken my silence about the letter for evidence that it didn’t matter.
-
-## One last move
-
-Erase the brown leaf and draw a neighbour. Give her a key. On the first dry morning she waters the tree, and on your return she asks to borrow the boat.
-
-I like this version best. An absence that used to incur a penalty has introduced a character with plans of her own.
-
-What does she want the boat for?
+Turn the envelope over. Is that her name on the front?

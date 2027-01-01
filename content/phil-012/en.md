@@ -1,31 +1,37 @@
 ---
 title: "The Sealed Envelope"
-excerpt: "A coin, a grape and an unexpected advantage in a very ordinary bet."
+excerpt: "A coin has already landed. What could it possibly mean to say there’s still a fifty-fifty chance of heads?"
 date: "2026-12-28"
 tags: ["philosophy","time"]
 category: "philosophy"
-readTime: 2
+readTime: 3
 art: "phil-012.webp"
 ---
-My friend has written the result of a coin toss on a slip of paper and sealed it in an envelope. She offers me a grape if I can guess which side came up.
+My friend has tossed a coin, written down the result and sealed it in an envelope. She’s offering a grape if I guess right. Before we open the envelope, I can ask her one question. The obvious one, I regret to say, has been ruled out.
 
-I ask which side was facing up on her thumb.
+I ask which side was facing up on her thumb before she tossed it.
 
-Perhaps you think I am wasting a perfectly good question. So did I, until I came across [350,757 coin tosses](https://arxiv.org/abs/2310.04153).
+She whispers the answer in my ear. The question strikes her as a splendid waste of a question. I’d have agreed until I came across a team of researchers with the patience to record [350,757 coin tosses](https://arxiv.org/abs/2310.04153).
 
-With the starting face chosen at random, heads came up about half the time. Here is why I asked about her thumb. The coin came back to the face it had started on about 50.8% of the time. Some people had a more pronounced tendency to do this than others.
+They asked two questions that sound suspiciously alike. How often do you get heads? And how often does the coin land with the side it started on facing up again?
+
+With the starting side chosen at random, heads came up about half the time. The starting side won about 50.8% of the time. Some people had a more pronounced tendency to throw a coin this way than others. Here’s what those estimates would buy us over a thousand tosses under similar conditions.
 
 |Bet|Estimated wins per 1,000|
 |---|---|
 |Heads|500|
 |Starting face|508|
 
-A tiny advantage, and I would need an alarming quantity of grapes to be reasonably confident of enjoying it. Still, the toss was over before I asked. One more fact about its beginning changed my best bet about its end.
+Eight extra grapes on average. I can see I’ll be doing a great deal of chewing before I can be confident the trick works with my friend.
 
-[Laplace](https://mathshistory.st-andrews.ac.uk/Extras/Laplace_Probabilities/) imagined an intelligence that could take in all the forces and positions in Nature and calculate what came next. I find myself reaching for that intelligence one small question at a time. Which face? Whose thumb? How much wobble?
+Something much more interesting has happened to the envelope. While we’ve been talking, the slip of paper inside it hasn’t changed. My best estimate of what it says has. You never heard her answer, and she knows the result. Three of us are looking at the same envelope with excellent reasons for offering different odds.
 
-[David Lewis](https://plato.stanford.edu/entries/probability-interpret/) gives me a reason to slow down. Suppose I learned the actual chance of an event and had no inside information about its outcome. That chance should guide my bet. I could learn a great deal about how to bet in a world that still left something open.
+When Anderson wonders whether probability measures our ignorance, this is where I’m most inclined to agree with him. The trouble starts when my friend gets out a second coin and waits for us to place our bets *before* she throws it.
 
-My friend offers me a second toss. This time she wants to know whether enough questions could get me all the way to certainty.
+[Laplace](https://mathshistory.st-andrews.ac.uk/Extras/Laplace_Probabilities/) imagined an intelligence that knew the positions of everything in Nature and all the forces at work, with the mathematical ability to work out what followed. My question about the thumb feels like a modest first instalment. Give me the speed of the spin, the wobble, the place where she’ll catch it. How many questions until I can put the whole bowl of grapes on the table?
 
-I have an answer about the grape. I’m still thinking about the universe.
+[David Lewis](https://plato.stanford.edu/entries/probability-interpret/) offers a useful check on that ambition. Suppose there really are objective chances. If I know the chance of an event and have no privileged information about its outcome, I ought to let that chance guide my bet. I could get better and better at estimating it even if the world left something genuinely undecided.
+
+I know why I’m uncertain about the first coin. Someone went to the trouble of buying stationery.
+
+What I don’t know is whether the future comes in an envelope.

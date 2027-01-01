@@ -1,35 +1,31 @@
 ---
 title: "Where Would You Put the Nose?"
-excerpt: "I imagined a tiny traveller lost in a maze. Then I noticed how much of the maze the traveller occupied."
+excerpt: "A slime mould solves a maze. I know where to put the cheese. I’m having some trouble placing the contestant."
 date: "2026-04-09"
 tags: ["slime mold", "intelligence", "biology", "philosophy"]
 category: "nature"
 readTime: 2
 art: "nature-006.webp"
 ---
-I was hoping for a little yellow nose.
+Two ways of doing a maze on the back of a cereal box.
 
-That’s how I picture anyone solving a maze. A nose peeks around the wrong corner, withdraws with some embarrassment and tries the other way.
+My way is to set off from the little arrow marked START, get lost somewhere near the toucan, and spend the rest of breakfast trying to remember which corners I’ve already tried.
 
-Then I met the slime mould *Physarum polycephalum* on the page of [a paper by Toshiyuki Nakagaki, Hiroyasu Yamada and Ágota Tóth](https://www.nature.com/articles/35035159).
+For the other way you’ll need a very soft pencil and a good eraser. Colour in the corridors. All of them. Pick two places for breakfast. Now start rubbing away the dead ends and the more extravagant detours until the two places are joined by a short grey line.
 
-## Where would you put the nose?
+I got the idea from [Toshiyuki Nakagaki, Hiroyasu Yamada and Ágota Tóth](https://www.nature.com/articles/35035159). Their contestant was a slime mould, *Physarum polycephalum*. At this stage of its life, the plasmodium, it’s a single cell spread out in a network of tubes. With food at two points it could end up connecting them along a shortest route through the maze.
 
-At the stage the researchers studied, called the *plasmodium*, the organism is one large cell. Its body spreads out into a network of tubes. Several corridors can contain the same traveller at once.
+There’s a slight difficulty with my instructions. When you put down the eraser, the line on the cereal box is a record of your solution. In the maze the line is still busy having breakfast.
 
-With food at two points in a maze, the researchers showed that the organism could form a connection along a shortest route between them.
+## Which part did the remembering?
 
-Imagine taking a pencil to a paper maze. First shade the corridors. Then rub away the extra branches until a short line remains between the two meals.
+I keep wanting to give the cell a little nose so I’ll know where to look for the bit that went down a blind alley and learned something. A later study by [Mirna Kramar and Karen Alim](https://pmc.ncbi.nlm.nih.gov/articles/PMC7958412/) suggests looking at the width of the line.
 
-Here is the detail my pencil can’t quite manage. The line you leave behind is the living body of the traveller. I owe the organism two apologies. I’ve called it an animal and made it carry a pencil.
+After an encounter with food, some tubes widen while others narrow. Fluid moving through the network afterwards encounters those altered passages. In the pattern of wide and narrow tubes you can read something of the location of an earlier meal. Yesterday’s experience can influence what happens today without anybody having to go and fetch the records.
 
-What did we learn about intelligence? We can measure the length of the connection. We can compare it with other possible routes. To say the cell considered the alternatives, I’d need to explain what I meant by *considered* and how I’d recognise it.
+I’m happy to call that a kind of memory. Whether anything in that yellow tangle feels the small glow of recognition I get on seeing the toucan again is another matter.
 
-[Mirna Kramar and Karen Alim](https://pmc.ncbi.nlm.nih.gov/articles/PMC7958412/) found a place to look for the memory of a meal. Food left its mark in the relative widths of the organism’s tubes. A later flow of fluid encountered a network whose very plumbing carried information about where food had been.
-
-Imagine a city where the roads widen as you take dinner home. Tomorrow, without consulting a map, the traffic will feel yesterday’s appetite. How much of what I call a decision could a change of street width accomplish?
-
-Perhaps I was looking for a nose because I wanted a place to put the word *I*. Where would you put it on that yellow line?
+I wonder how many corners I’d need to remember if, every time I had breakfast, the road to the bakery got a little wider.
 
 ## What changed in this article
 

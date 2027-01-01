@@ -1,20 +1,24 @@
 ---
 title: "Uma célula com duas bibliotecas"
-excerpt: "Por que guardar algumas páginas na oficina se quase todas as instruções ficam do outro lado da cidade?"
+excerpt: "A mitocôndria guarda um pouco de DNA só pra ela. O tamanho da parceria com o resto da célula aparece na hora de encomendar uma peça."
 ---
-Estou desenhando uma célula. No meio ponho um núcleo, a biblioteca da minha cidadezinha. Num canto, uma mitocôndria, uma oficina que ajuda a fornecer energia.
+Abra o núcleo de uma célula humana, tire de lá o DNA e anuncie que conseguiu reunir todo o acervo genético da célula. Lá no fundo da sala, uma bibliotecária vai dar um pigarrinho.
 
-Aí preciso desenhar outra biblioteca. Minúscula. Dentro da oficina.
+Você esqueceu a coleção das mitocôndrias.
 
-[As mitocôndrias têm DNA próprio](https://www.ncbi.nlm.nih.gov/books/NBK26924/). Suas ancestrais eram bactérias. Ao longo da evolução, a parceria ficou tão íntima que hoje [a maioria das proteínas mitocondriais](https://www.ncbi.nlm.nih.gov/books/NBK9896/) é produzida a partir de instruções do núcleo e importada para as mitocôndrias.
+São aqueles compartimentos que ajudam a transformar a energia dos alimentos numa forma que a célula consegue aproveitar. [As mitocôndrias descendem de bactérias](https://www.ncbi.nlm.nih.gov/books/NBK26924/) e guardam até hoje um DNA próprio. É uma delícia descobrir isso. A gente logo imagina uma firma pequena, mas independente, funcionando dentro de outra bem maior.
 
-Apague a parede da oficina. De repente já não dá para perguntar como uma proteína entra. Apague o contorno da célula e fica difícil ver que as duas bibliotecas pertencem ao mesmo ser vivo.
+Aí estraga tudo. Fui encomendar uma peça de reposição.
 
-Uma mitocôndria tem duas membranas. Imagine chegar com um pacote, tocar a primeira campainha e descobrir que a segunda porta fica do outro lado de um pátio.
+A receita pra fabricar [a maior parte das proteínas de que a mitocôndria precisa](https://www.ncbi.nlm.nih.gov/books/NBK9896/) ficou na outra biblioteca, a do núcleo. A célula fabrica essas proteínas do lado de fora da mitocôndria. Sobra pro entregador a tarefa de fazer o pacote chegar ao lugar certo.
 
-[Um estudo de 2026 sobre mitocôndrias humanas](https://www.nature.com/articles/s41594-026-01849-w) encontrou uma ligação direta entre duas peças do serviço de entrega. TOM fica na membrana externa. TIM22 ajuda a instalar proteínas transportadoras na membrana interna. As duas podem se encontrar na hora da entrega.
+Pense num prédio com um portão pra rua e uma porta de vidro do outro lado do pátio. O entregador aperta o interfone. “É pra deixar na portaria?” Complicou. A encomenda é um pedaço da porta de vidro.
 
-Desenhei os livros em minúcias. Esqueci a plataforma de descarga. Se os dois catálogos ficassem intactos e a plataforma fechasse amanhã, que autonomia teria minha pequena biblioteca?
+Pois a mitocôndria tem duas membranas. Na de dentro ficam, entre outras coisas, proteínas que transportam moléculas de um lado pro outro. Num [estudo com mitocôndrias humanas](https://www.nature.com/articles/s41594-026-01849-w), pesquisadores viram que o conjunto que recebe a encomenda na membrana de fora, chamado TOM, pode se encaixar diretamente no TIM22, que instala os transportadores na membrana de dentro. Na hora da entrega, as duas portas se encontram.
+
+Às vezes a gente conta a história dessa convivência tão antiga fazendo uma lista do que a mitocôndria perdeu pelo caminho. É só ir anotando tudo o que ela já não dá conta de fazer sozinha.
+
+Em que parte da lista você poria as duas portas que se encontram? Acho uma pena contar a história de uma intimidade dessas só pelo que ficou faltando.
 
 ## O que mudou neste artigo
 

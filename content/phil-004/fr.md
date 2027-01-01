@@ -1,22 +1,30 @@
 ---
 title: "À qui appartient la pause ?"
-excerpt: "Une femme essaie une nouvelle voix et réclame le retour d’une vieille hésitation."
+excerpt: "La machine avait deviné la fin de sa phrase. C’est précisément ce qui rend le problème intéressant."
 ---
-Imaginez une femme qui tape ce qu’elle veut dire. Un petit boîtier prononce les mots. Elle a choisi une voix grave, un débit rapide et de magnifiques R roulés.
+Il lui a fallu tout un après-midi pour choisir sa voix. Assez grave, un débit rapide et surtout un « r » qui roule à n’en plus finir. À la boulangerie, elle essaie « tarte à la rhubarbe ». Pour le plaisir de le redire, elle en commande une deuxième.
 
-Une mise à jour apprend à finir ses phrases. À la boulangerie, quand la queue se prolonge jusque dans la rue, elle adore.
+Dans cette histoire, une femme tape ce qu’elle veut dire sur un petit appareil qui le prononce à voix haute. Depuis la dernière mise à jour, dès que le logiciel estime avoir deviné la suite, il termine la phrase tout seul. Le matin, quand la queue déborde sur le trottoir, elle trouve ça formidable. À peine a-t-elle commencé à taper sa commande habituelle que le boulanger a déjà sorti le sachet.
 
-Le soir, elle tape *Je te*. Avant qu’elle puisse décider si elle en est capable, le boîtier ajoute *pardonne*.
+Le soir, au terme d’une conversation difficile, elle tape « Je ».
 
-J’allais demander si une voix d’emprunt pouvait être authentique. Elle a déjà répondu. Écoutez ce R.
+« Te pardonne », enchaîne l’appareil.
 
-Ce qui me trouble, c’est le petit intervalle perdu entre le moment où elle envisage une phrase et celui où elle la confie à quelqu’un. Si serviable au petit déjeuner, l’appareil a pris ses aises au dîner.
+En inventant cette histoire, je voulais savoir jusqu’où l’on pouvait transformer une voix sans qu’elle cesse d’appartenir à la personne qui s’en sert. Je m’attendais à passer un bon moment à discuter de la propriété du « r ». Au deuxième passage de la rhubarbe, la question m’a paru réglée.
 
-[John Stuart Mill](https://plato.stanford.edu/entries/mill/) s’inquiétait du pouvoir de l’opinion de régir une vie sans voter la moindre loi. Je lui donnerais un bouton pour couper la prédiction. Puis j’écouterais les soupirs dans la file.
+C’est le silence qui m’avait échappé.
 
-Les travaux sur [l’autonomie relationnelle](https://plato.stanford.edu/entries/feminism-autonomy/) demandent quelles relations permettent de choisir par soi-même. Imaginons que le boulanger mette le pain de côté et attende qu’elle ait fini pour appeler le client suivant. Même machine, même bouton. Elle vient de gagner quelques secondes pour changer d’avis.
+Admettons que le logiciel ait vu juste. Elle songeait effectivement à lui pardonner. Elle aurait même pu taper toute la phrase et la laisser longtemps à l’écran, le doigt en suspens au-dessus de la touche qui lui donne la parole. Il m’arrive d’avoir besoin d’écrire une lettre jusqu’au bout pour savoir si je tiens vraiment à l’envoyer.
 
-Qui a conçu cette partie de sa voix ?
+Qu’on lui permette donc de couper la fonction, me direz-vous. Bien volontiers. Je placerais même la commande sous le doigt qui lui demande le moins d’effort. Et le lendemain matin, je retournerais avec elle à la boulangerie.
+
+[John Stuart Mill](https://plato.stanford.edu/entries/mill/) avait très bien vu à quel point nous savons régler la conduite d’autrui en nous passant du législateur. Il suffit parfois d’un soupir derrière vous. Les habitués savent désormais à quelle vitesse elle est *capable* de commander.
+
+Les travaux sur [l’autonomie relationnelle](https://plato.stanford.edu/entries/feminism-autonomy/) invitent à regarder ce qui, dans nos rapports aux autres, nous donne les moyens de choisir. Imaginons que le boulanger repose le sachet. « Vous voulez voir ce qui vient de sortir du four ? »
+
+Il vient de lui faire une place pour une envie qu’hier encore le logiciel n’avait aucune chance de prévoir. Elle peut aussi bien être pressée, laisser l’appareil passer commande et filer avec ses deux tartes.
+
+Ce que je lui souhaite, c’est d’avoir tout le loisir de commencer par « Je… ».
 
 ## Pourquoi cette révision ?
 
